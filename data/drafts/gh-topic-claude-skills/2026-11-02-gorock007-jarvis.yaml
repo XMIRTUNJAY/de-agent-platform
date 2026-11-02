@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-gorock007-jarvis
+  slug: gorock007-jarvis
+  type: skill
+  title: gorock007/jarvis
+  description: >-
+    Jarvis: one lead agent you talk to, a fleet of workers that builds. Runs in
+    Superset or tmux, with Claude Code, Codex, OpenCode or any agent CLI as
+    workers.
+
+
+    Install (from source README):
+
+    Pick **one** of these.
+
+
+
+    Open a new Claude Code session and ask *"what skills do you have?"* You
+    should
+
+    see `setup` and `run` from the `jarvis` plugin.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - claude-skills
+    - codex
+    - multi-agent
+    - orchestration
+    - superset
+  url: https://github.com/gorock007/jarvis
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/gorock007/jarvis
+  github_url: https://github.com/gorock007/jarvis
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugins/jarvis/skills/run/SKILL.md
+    - plugins/jarvis/skills/setup/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-02T14:30:32.511Z
+    lane: extract

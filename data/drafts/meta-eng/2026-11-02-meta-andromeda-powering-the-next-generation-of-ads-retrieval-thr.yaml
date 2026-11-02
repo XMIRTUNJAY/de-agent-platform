@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-meta-andromeda-powering-the-next-generation-of-ads-retrieval-thr
+  slug: meta-andromeda-powering-the-next-generation-of-ads-retrieval-thr
+  type: reference
+  title: "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through
+    Model-System Co-Design"
+  description: This post describes the next generation of Meta Andromeda, Meta s
+    personalized ads retrieval engine, and how co-designing the model, system,
+    and GPU hardware unlocks a new efficiency frontier for ads retrieval. In
+    production, the system scores every eligible ad with near ranking-
+  category: cat-agentic
+  tags: []
+  url: https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-11-02T14:26:01.627Z
+    published: Wed, 28 Oct 2026 16:00:01 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

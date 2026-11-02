@@ -1,0 +1,84 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-emanuel-luis-ecommerce-scraping
+  slug: emanuel-luis-ecommerce-scraping
+  type: agent
+  title: emanuel-luis/ecommerce-scraping
+  description: >-
+    Polite Scrapy crawler for three Brazilian fashion stores: redacted raw
+    pages, validated Parquet by store and run date, DuckDB views. Reads JSON-LD,
+    so no browser is needed.
+
+
+    Install (from source README):
+
+    Needs [uv](https://docs.astral.sh/uv/) and make. This crawls the live stores
+    (5 products each)
+
+    and takes about a minute.
+
+
+    ```bash
+
+    git clone https://github.com/emanuel-luis/ecommerce-scraping && cd
+    ecommerce-scraping
+
+    make demo
+
+    ```
+
+
+    Without make:
+
+
+    ```bash
+
+    uv sync --locked
+
+    uv run ecommerce-scraping run --limit 5
+
+    uv run ecommerce-scraping stats
+
+    ```
+
+
+    With Docker Compose (10 products per store, data in the named volume
+    `data`):
+
+
+    ```bash
+
+    docker compose up --build    # crawler runs, then the stats service prints
+    the counts
+
+    docker compose down -v       # removes the containers and the volume
+
+    ```
+
+
+    ![Seq
+  category: cat-warehouses
+  tags:
+    - data-engineering
+    - data-ingestion
+    - data-quality
+    - duckdb
+    - json-ld
+    - parquet
+    - pydantic
+    - python
+  url: https://github.com/emanuel-luis/ecommerce-scraping
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/emanuel-luis/ecommerce-scraping
+  github_url: https://github.com/emanuel-luis/ecommerce-scraping
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-02T14:29:11.074Z
+    lane: extract

@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-duckdb-extension-ci-tools
+  slug: duckdb-extension-ci-tools
+  type: reference
+  title: duckdb/extension-ci-tools
+  description: Repository containing reusable workflows / actions for building
+    DuckDB extensions
+  category: cat-databases
+  tags: []
+  url: https://github.com/duckdb/extension-ci-tools
+  publisher: GitHub org — DuckDB
+  kind: blog
+  why: null
+  source_url: https://github.com/duckdb/extension-ci-tools
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-11-02T14:31:18.551Z
+    published: 2026-11-02T13:49:49Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+    suggested_type: null

@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-voxel51-fiftyone
+  slug: voxel51-fiftyone
+  type: agent
+  title: voxel51/fiftyone
+  description: >-
+    Refine high-quality datasets and visual AI models
+
+
+    Install (from source README):
+
+    As simple as:
+
+
+    ```shell
+
+    pip install fiftyone
+
+    ```
+
+
+    <details>
+
+    <summary>More details</summary>
+
+
+
+    FiftyOne supports Python 3.10 - 3.13.
+
+
+    For most users, we recommend installing the latest release version of
+    FiftyOne
+
+    via `pip` as shown above.
+
+
+    If you want to contribute to FiftyOne or install the latest development
+
+    version, then you can also perform a [source install](#source-install).
+
+
+    See the [prerequisites section](#prerequisites) for system-specific setup
+
+    information.
+
+
+    We strongly recommend that you install FiftyOne in a
+
+    [virtual environment](https://docs.voxel51.com/installation/virtualenv.html
+  category: cat-data-quality
+  tags:
+    - active-learning
+    - artificial-intelligence
+    - computer-vision
+    - data-centric-ai
+    - data-cleaning
+    - data-curation
+    - data-quality
+    - data-science
+  url: https://github.com/voxel51/fiftyone
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/voxel51/fiftyone
+  github_url: https://github.com/voxel51/fiftyone
+  license: Apache-2.0
+  install_command: pip install fiftyone
+  install_candidates:
+    - pip install fiftyone
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-02T14:29:26.120Z
+    lane: extract

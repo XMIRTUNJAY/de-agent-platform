@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-yannelli-be-concise
+  slug: yannelli-be-concise
+  type: skill
+  title: yannelli/be-concise
+  description: >-
+    Be concise catches the agent's own verbosity and makes it corrects in
+    real-time.
+
+
+    Install (from source README):
+
+    Git, Node.js, Bash, `jq`, `realpath`, and core Unix tools must be available
+    on `PATH`.
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - claude-code
+    - claude-code-plugin
+    - claude-hooks
+    - claude-marketplace
+    - codex-plugin
+    - hooks
+    - omp-plugin
+  url: https://github.com/yannelli/be-concise
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/yannelli/be-concise
+  github_url: https://github.com/yannelli/be-concise
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugins/concise/skills/concise-config/SKILL.md
+    - plugins/concise/skills/concise-rules/SKILL.md
+    - plugins/concise/skills/concise-tune/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-02T14:30:26.705Z
+    lane: extract

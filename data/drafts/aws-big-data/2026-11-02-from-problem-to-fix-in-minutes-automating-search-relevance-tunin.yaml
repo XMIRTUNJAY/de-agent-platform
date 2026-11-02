@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-problem-to-fix-in-minutes-automating-search-relevance-tunin
+  slug: from-problem-to-fix-in-minutes-automating-search-relevance-tunin
+  type: reference
+  title: "From Problem to Fix in Minutes: Automating Search Relevance Tuning with
+    the Amazon OpenSearch Service Relevance Agent"
+  description: "The Amazon OpenSearch Service Search Relevance Agent turns a low
+    NDCG score into a better search query in minutes. Describe the problem
+    through the Ask AI chat, and the agent analyzes your User Behavior Insights
+    data, generates an improved query, and validates it with an offline "
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/from-problem-to-fix-in-minutes-automating-search-relevance-tuning-with-the-amazon-opensearch-service-relevance-agent/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/from-problem-to-fix-in-minutes-automating-search-relevance-tuning-with-the-amazon-opensearch-service-relevance-agent/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-02T14:25:52.699Z
+    published: Tue, 27 Oct 2026 21:31:20 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

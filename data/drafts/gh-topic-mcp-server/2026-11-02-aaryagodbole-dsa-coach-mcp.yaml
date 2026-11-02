@@ -1,0 +1,70 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-aaryagodbole-dsa-coach-mcp
+  slug: aaryagodbole-dsa-coach-mcp
+  type: agent
+  title: aaryagodbole/dsa-coach-mcp
+  description: >-
+    MCP server that coaches your DSA practice across LeetCode and Codeforces:
+    cross-platform progress, spaced-repetition revision, and a mistake journal
+    that turns your recurring mistakes into practice sets.
+
+
+    Install (from source README):
+
+    Requires [uv](https://docs.astral.sh/uv/).
+
+
+    **Claude Desktop**: add to `claude_desktop_config.json`:
+
+
+    ```json
+
+    {
+      "mcpServers": {
+        "dsa-coach": {
+          "command": "uvx",
+          "args": ["dsa-coach-mcp"]
+        }
+      }
+    }
+
+    ```
+
+
+    **Claude Code**:
+
+
+    ```bash
+
+    claude mcp add dsa-coach -- uvx dsa-coach-mcp
+
+    ```
+
+
+    **Cursor**: same `command` and `args` as above in `.cursor/mcp.json`.
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - claude
+    - codeforces
+    - competitive-programming
+    - dsa
+    - leetcode
+    - llm
+    - mcp
+  url: https://github.com/aaryagodbole/dsa-coach-mcp
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/aaryagodbole/dsa-coach-mcp
+  github_url: https://github.com/aaryagodbole/dsa-coach-mcp
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-02T14:27:47.837Z
+    lane: extract

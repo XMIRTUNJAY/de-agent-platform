@@ -1,0 +1,51 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-or-tools
+  slug: google-or-tools
+  type: agent
+  title: google/or-tools
+  description: |-
+    Google's Operations Research tools:
+
+    Install (from source README):
+    This software suite has been tested under:
+
+    *   Ubuntu 18.04 LTS and up (64-bit);
+    *   Apple macOS Mojave with Xcode 9.x (64-bit);
+    *   Microsoft Windows with Visual Studio 2022 (64-bit).
+
+    OR-Tools currently builds with a Makefile, but also provides Bazel and CMake
+    support.
+
+    For installation instructions (both source and binary), please visit
+    https://developers.google.com/optimization/introduction/installing.
+
+
+    The best way to learn how to use OR-Tools is to follow the tutorials in our
+    developer guide:
+
+    https://developers.google.com/optimization/introduction/get_started
+
+    If you want to learn fro
+  category: cat-agentic
+  tags:
+    - combinatorial-optimization
+    - linear-programming
+    - operations-research
+    - optimization
+    - or-tools
+  url: https://github.com/google/or-tools
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/or-tools
+  github_url: https://github.com/google/or-tools
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-02T14:26:44.371Z
+    lane: extract

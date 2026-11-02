@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-deepseek-ai-deepseek-math-v2
+  slug: deepseek-ai-deepseek-math-v2
+  type: reference
+  title: deepseek-ai/DeepSeek-Math-V2
+  description: >-
+    Install (from source README):
+
+    DeepSeekMath-V2 is built on top of DeepSeek-V3.2-Exp-Base, which can be
+    downloaded from [🤗
+    HuggingFace](https://huggingface.co/deepseek-ai/DeepSeek-Math-V2).
+
+    For inference support, please refer to [the DeepSeek-V3.2-Exp github
+    repository](https://github.com/deepseek-ai/DeepSeek-V3.2-Exp).
+  category: cat-agentic
+  tags: []
+  url: https://github.com/deepseek-ai/DeepSeek-Math-V2
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/DeepSeek-Math-V2
+  github_url: https://github.com/deepseek-ai/DeepSeek-Math-V2
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-11-02T14:26:55.762Z
+    lane: extract

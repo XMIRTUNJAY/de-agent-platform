@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-implement-least-privilege-access-with-designations-in-amazon-sag
+  slug: implement-least-privilege-access-with-designations-in-amazon-sag
+  type: reference
+  title: Implement least-privilege access with designations in Amazon SageMaker
+    Unified Studio
+  description: "Amazon SageMaker Unified Studio now offers designations: named
+    permission sets that give administrators granular, least-privilege control
+    over what each project member can do. Learn how designations work and how to
+    create and assign your first one from the console and the AWS CLI"
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/implement-least-privilege-access-with-designations-in-amazon-sagemaker-unified-studio/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/implement-least-privilege-access-with-designations-in-amazon-sagemaker-unified-studio/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-02T14:25:52.693Z
+    published: Fri, 30 Oct 2026 17:22:32 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+    suggested_type: tutorial

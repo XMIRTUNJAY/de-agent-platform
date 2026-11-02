@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-took-the-internet-offline-in-q3-2026
+  slug: what-took-the-internet-offline-in-q3-2026
+  type: reference
+  title: What took the Internet offline in Q3 2026
+  description: An examination of global Internet disruptions observed by
+    Cloudflare Radar during the third quarter of 2026. This review analyzes how
+    power failures, natural disasters, and government shutdowns impacted network
+    connectivity and traffic.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/q3-2026-internet-disruption-summary/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/q3-2026-internet-disruption-summary/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-02T14:25:59.712Z
+    published: Tue, 27 Oct 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

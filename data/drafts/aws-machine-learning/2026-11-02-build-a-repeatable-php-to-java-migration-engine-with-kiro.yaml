@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-build-a-repeatable-php-to-java-migration-engine-with-kiro
+  slug: build-a-repeatable-php-to-java-migration-engine-with-kiro
+  type: reference
+  title: Build a repeatable PHP-to-Java migration engine with Kiro
+  description: "Turn a PHP-to-Java migration from a one-time leap of faith into a
+    measurable, repeatable process with Kiro. This post walks through a reusable
+    engine: a mechanical discovery scanner and an eight-phase, parity-first
+    workflow that treats the original PHP application as the specific"
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/build-a-repeatable-php-to-java-migration-engine-with-kiro/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/build-a-repeatable-php-to-java-migration-engine-with-kiro/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-02T14:25:53.212Z
+    published: Thu, 29 Oct 2026 18:14:17 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

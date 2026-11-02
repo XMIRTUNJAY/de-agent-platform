@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-mistralai-mistral-evals
+  slug: mistralai-mistral-evals
+  type: reference
+  title: mistralai/mistral-evals
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/mistralai/mistral-evals
+  publisher: GitHub org — Mistral AI
+  kind: blog
+  why: null
+  source_url: https://github.com/mistralai/mistral-evals
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-mistral
+    extracted_at: 2026-11-02T14:27:16.559Z
+    published: 2025-11-21T10:21:09Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

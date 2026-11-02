@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ryanjkelly-harnery
+  slug: ryanjkelly-harnery
+  type: skill
+  title: ryanjkelly/harnery
+  description: >-
+    Multi-agent coordination + harness adapters + portable CLI utilities for
+    Claude Code / Cursor / Codex.
+
+
+    Install (from source README):
+
+    ```bash
+
+    curl -fsSL https://harnery.com/install.sh | bash
+
+    ```
+
+
+    One line, no clone: it installs the `harn` CLI globally (npm preferred, Bun
+    fallback), puts it on your `PATH`, and verifies it. Or drive your package
+    manager directly: `npm install -g harnery` / `bun add -g harnery` (or `npm
+    install harnery` for a project dep). Then wire a project:
+
+
+    ```bash
+
+    harn init     # creates .harnery/ + registers the adapter hooks
+
+    harn doctor   # optional: one-time runtime + dependency check
+
+    ```
+
+
+    > **From a git clone?** Cloning for the `web/` dashboard or to contribute?
+    `./scripts/setup.sh` does the clone setu
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - claude-code
+    - cli
+    - coordination
+    - developer-tools
+    - multi-agent
+  url: https://github.com/ryanjkelly/harnery
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/ryanjkelly/harnery
+  github_url: https://github.com/ryanjkelly/harnery
+  license: MIT
+  install_command: npm install -g harnery
+  install_candidates:
+    - npm install -g harnery
+    - npm install harnery
+  skill_files:
+    - .claude/skills/harn-council/SKILL.md
+    - .claude/skills/harn-decide/SKILL.md
+    - .claude/skills/harn-end/SKILL.md
+    - .claude/skills/harn-team/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-02T14:30:23.804Z
+    lane: extract

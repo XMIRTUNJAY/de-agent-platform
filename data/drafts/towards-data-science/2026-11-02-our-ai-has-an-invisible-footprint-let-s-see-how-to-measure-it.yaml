@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-our-ai-has-an-invisible-footprint-let-s-see-how-to-measure-it
+  slug: our-ai-has-an-invisible-footprint-let-s-see-how-to-measure-it
+  type: reference
+  title: Our AI Has an Invisible Footprint — Let's see How to Measure It
+  description: The hardest part is no longer getting the numbers. It's deciding
+    what to do with them. The post Our AI Has an Invisible Footprint — Let's see
+    How to Measure It appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/our-ai-has-an-invisible-footprint-lets-see-how-to-measure-it/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/our-ai-has-an-invisible-footprint-lets-see-how-to-measure-it/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-02T14:26:12.973Z
+    published: Mon, 02 Nov 2026 12:30:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sensolab-w72-rack-plugin
+  slug: sensolab-w72-rack-plugin
+  type: reference
+  title: sensolab/w72-rack-plugin
+  description: "VCV Rack modules named in Milanese dialect: Brumista, a bridge
+    that lets Claude read and patch a running Rack, and Ghisa, a shift register
+    with a drawn tap shape."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/sensolab/w72-rack-plugin
+  publisher: GitHub topic — mcp-server
+  kind: blog
+  why: null
+  source_url: https://github.com/sensolab/w72-rack-plugin
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-02T14:27:44.885Z
+    published: 2026-11-02T14:27:10Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

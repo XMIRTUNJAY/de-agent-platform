@@ -1,0 +1,73 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-connormatthewdouglas-agent-work-stack-deals
+  slug: connormatthewdouglas-agent-work-stack-deals
+  type: skill
+  title: connormatthewdouglas/agent-work-stack-deals
+  description: >-
+    Agent work-stack deals page + query helpers (smoke test)
+
+
+    Install (from source README):
+
+    ```bash
+
+    uvx lantern-works-deals-mcp
+
+    ```
+
+
+    Quickstart: ask for `compare_gpu_prices(gpu="H100")`, then the next day call
+    `get_price_changes(since="<data_checked_at date>")` to see what moved.
+    Prices refresh daily at about 10:23 UTC; `compare_gpu_prices` and
+    `optimize_agent_stack` return `data_checked_at` and `next_refresh_utc`.
+
+
+    Claude Code:
+
+
+    ```bash
+
+    claude mcp add lantern-works-deals -- uvx lantern-works-deals-mcp
+
+    ```
+
+
+    Cursor (`.cursor/mcp.json`) and Cline (`cline_mcp_settings.json`, via MCP
+    Servers → Configure) use the same entry:
+
+
+    ```json
+
+    { "mcpServers": { "lantern-works-deals": { "command": "
+  category: cat-agentic
+  tags:
+    - claude-plugins
+    - claude-skills
+    - gpu-pricing
+    - mcp
+    - mcp-server
+  url: https://github.com/connormatthewdouglas/agent-work-stack-deals
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/connormatthewdouglas/agent-work-stack-deals
+  github_url: https://github.com/connormatthewdouglas/agent-work-stack-deals
+  license: MIT
+  install_command: pip install lantern-works-deals-mcp
+  install_candidates:
+    - pip install lantern-works-deals-mcp
+    - npx skills
+  skill_files:
+    - .agents/skills/lantern-works-deals/SKILL.md
+    - SKILL.md
+    - examples/cheapest-gpu/SKILL.md
+    - examples/free-agent-infra/SKILL.md
+    - examples/scraping-api-selection/SKILL.md
+    - plugins/lantern-works-deals/skills/lantern-works-deals/SKILL.md
+    - skills/lantern-works-deals/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-02T14:27:48.608Z
+    lane: extract

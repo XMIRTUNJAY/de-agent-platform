@@ -1,0 +1,73 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mahdi-mortazavi-angaros
+  slug: mahdi-mortazavi-angaros
+  type: skill
+  title: Mahdi-mortazavi/angaros
+  description: >-
+    Your phone, for your AI agents: SMS, OTP codes, contacts and call log for
+    Claude, Hermes, Codex and any MCP client. E2E encrypted, self-hosted relay.
+
+
+    Install (from source README):
+
+    You need an Android 8+ phone, a computer with Python 3.10+ and Node.js 22+,
+    and a free
+
+    Cloudflare account.
+
+
+    **1. Deploy your relay** (once):
+
+
+    ```sh
+
+    pip install angaros
+
+    git clone https://github.com/Mahdi-mortazavi/angaros && cd angaros/worker
+
+    npx wrangler@4 login
+
+    npx wrangler@4 d1 create angaros                  # paste the printed
+    database_id into wrangler.toml
+
+    npx wrangler@4 d1 migrations apply angaros --remote
+
+    angaros master | npx wrangler@4 secret put PAIR_MASTER
+
+    npx wrangler@4 deploy                             # prints
+    https://angaros.<you>.workers.dev
+
+    ```
+
+
+    **2. Install the app and pair:*
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - android
+    - call-log
+    - cloudflare-workers
+    - contacts
+    - jetpack-compose
+    - kotlin
+    - mcp
+  url: https://github.com/Mahdi-mortazavi/angaros
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/Mahdi-mortazavi/angaros
+  github_url: https://github.com/Mahdi-mortazavi/angaros
+  license: MIT
+  install_command: pip install angaros
+  install_candidates:
+    - pip install angaros
+    - npx wrangler@4
+    - pip install -e
+  skill_files:
+    - skills/angaros/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-02T14:28:22.591Z
+    lane: extract

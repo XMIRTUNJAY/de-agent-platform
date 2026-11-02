@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-ai-powered-search-works-a-guide-for-devs-on-ai-visibility
+  slug: how-ai-powered-search-works-a-guide-for-devs-on-ai-visibility
+  type: reference
+  title: "How AI-Powered Search Works: A Guide for Devs on AI Visibility"
+  description: "Searched worked in a familiar way for decades: you'd type in your
+    query, get back a list of pages, and choose one to click on. Behind the
+    scenes, Google would find the pages it thought you might want,"
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/ai-search-visibility/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/ai-search-visibility/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-02T14:26:11.593Z
+    published: Thu, 29 Oct 2026 21:53:51 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

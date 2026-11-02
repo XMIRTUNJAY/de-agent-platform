@@ -1,0 +1,53 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-emanuel-luis-mssql-cdc-pyspark
+  slug: emanuel-luis-mssql-cdc-pyspark
+  type: agent
+  title: emanuel-luis/mssql-cdc-pyspark
+  description: |-
+    Platform-agnostic PySpark streaming source for SQL Server CDC, with a partition-finalization (completeness) signal
+
+    Install (from source README):
+    On a Spark platform (Databricks, EMR, Dataproc, Fabric), which ships its own PySpark:
+
+    ```bash
+    pip install mssql-cdc-pyspark
+    ```
+
+    Locally, with PySpark and Delta: `pip install "mssql-cdc-pyspark[spark]"`. On Linux the
+    default driver needs system libraries that pip does not install; see
+    [Installation](https://emanuel-luis.github.io/mssql-cdc-pyspark/getting-started/installation/).
+
+
+    Requirements: Docker, [uv](https://docs.astral.sh/uv/), Java 17 (21 is untested); on Linux, the
+    driver's system libraries above.
+
+    ```bash
+    cp .env.example .env               # set MSSQL_SA_PASSWORD
+    docker compose up 
+  category: cat-spark
+  tags:
+    - apache-spark
+    - cdc
+    - change-data-capture
+    - data-engineering
+    - delta-lake
+    - pyspark
+    - python
+    - spark-structured-streaming
+  url: https://github.com/emanuel-luis/mssql-cdc-pyspark
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/emanuel-luis/mssql-cdc-pyspark
+  github_url: https://github.com/emanuel-luis/mssql-cdc-pyspark
+  license: MIT
+  install_command: pip install mssql-cdc-pyspark
+  install_candidates:
+    - pip install mssql-cdc-pyspark
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-02T14:29:02.751Z
+    lane: extract

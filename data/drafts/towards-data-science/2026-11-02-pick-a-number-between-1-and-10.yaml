@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-pick-a-number-between-1-and-10
+  slug: pick-a-number-between-1-and-10
+  type: reference
+  title: Pick a Number Between 1 and 10
+  description: A viral tweet says LLMs pick 7 because of gradient descent. The
+    math says it’s more interesting than that. The post Pick a Number Between 1
+    and 10 appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/pick-a-number-between-1-and-10/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/pick-a-number-between-1-and-10/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-02T14:26:12.975Z
+    published: Fri, 30 Oct 2026 15:30:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

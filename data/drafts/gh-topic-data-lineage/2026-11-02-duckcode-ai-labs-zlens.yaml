@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckcode-ai-labs-zlens
+  slug: duckcode-ai-labs-zlens
+  type: skill
+  title: duckcode-ai-labs/zlens
+  description: >-
+    Ask your data. Get answers your team has verified. Open-source analytics
+    workbench where every answer is labelled Certified, From Metrics or Needs
+    review. Works on your dbt project or straight on your database, with
+    lineage, Apps and an MCP server for Claude, Codex and Cursor.
+
+
+    Install (from source README):
+
+    Run ZLens on the Jaffle Shop sample dbt project. It takes about ten minutes
+
+    and needs Node.js 20, 22, 24 or 26 (26 LTS recommended), Python 3.9 to 3.14
+
+    and git. `./setup.sh` picks a supported Python for you. No warehouse account
+
+    is needed.
+
+
+    **1. Get the sample and set it up**
+
+
+    The sample is the Jaffle Shop dbt project on DuckDB, already set up as a
+
+    ZLens workspace. Clone it and run its setup script:
+
+
+    ```bash
+
+    git clone https://github.com/duckcode-ai/jaffle-shop-duckdb.git
+
+    cd jaffle-shop-duckdb
+
+    ./setup.sh
+
+    ```
+
+
+    `./setup.sh` builds the sample's DuckDB database with dbt, installs ZLens
+    and
+
+    the Duck
+  category: cat-agentic
+  tags:
+    - agentic
+    - agentic-ai
+    - analytics
+    - analytics-engineering
+    - business-intelligence
+    - certified-analytics
+    - data-lineage
+    - dbt
+  url: https://github.com/duckcode-ai-labs/zlens
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/duckcode-ai-labs/zlens
+  github_url: https://github.com/duckcode-ai-labs/zlens
+  license: Apache-2.0
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+    - |-
+      npm install
+      npm
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-02T14:29:46.178Z
+    lane: extract

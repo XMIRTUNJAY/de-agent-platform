@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-announcing-general-availability-of-real-time-mode-for-spark-decl
+  slug: announcing-general-availability-of-real-time-mode-for-spark-decl
+  type: reference
+  title: Announcing General Availability of Real-Time Mode for Spark Declarative
+    Pipelines on Databricks
+  description: We introduced Real-Time Mode (RTM) last year which enabled
+    customers to build low-latency, operational use cases...
+  category: cat-spark
+  tags: []
+  url: https://www.databricks.com/blog/announcing-general-availability-real-time-mode-spark-declarative-pipelines-databricks
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/announcing-general-availability-real-time-mode-spark-declarative-pipelines-databricks
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-02T14:25:56.358Z
+    published: Thu, 29 Oct 2026 22:30:04 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-spark
+      - cat-databricks
+    suggested_type: null

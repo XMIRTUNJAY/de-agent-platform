@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-googletest
+  slug: google-googletest
+  type: reference
+  title: google/googletest
+  description: |-
+    GoogleTest - Google Testing and Mocking Framework
+
+    Install (from source README):
+    See the [GoogleTest User's Guide](https://google.github.io/googletest/) for
+    documentation. We recommend starting with the
+    [GoogleTest Primer](https://google.github.io/googletest/primer.html).
+
+    More information about building GoogleTest can be found at
+    [googletest/README.md](googletest/README.md).
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google/googletest
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/googletest
+  github_url: https://github.com/google/googletest
+  license: BSD-3-Clause
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-02T14:26:48.296Z
+    lane: extract

@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ipsofacto-io-agent-plugins
+  slug: ipsofacto-io-agent-plugins
+  type: skill
+  title: ipsofacto-io/agent-plugins
+  description: Claude Code, Cursor, Copilot and Kiro plugins that keep AI coding
+    agents within ipso decisions.
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - ai-agents
+    - architecture-decision-records
+    - claude-code
+    - cursor
+    - mcp
+  url: https://github.com/ipsofacto-io/agent-plugins
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/ipsofacto-io/agent-plugins
+  github_url: https://github.com/ipsofacto-io/agent-plugins
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugins/ipso/skills/propose-decision/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-02T14:30:21.574Z
+    lane: extract

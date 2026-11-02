@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-building-intent-driven-ui-testing-with-amazon-nova-act
+  slug: building-intent-driven-ui-testing-with-amazon-nova-act
+  type: reference
+  title: Building intent-driven UI testing with Amazon Nova Act
+  description: Epsilon's Agentic Platform team delivers UI testing as a managed,
+    multi-tenant service built on Amazon Nova Act and Amazon Bedrock AgentCore
+    Browser Tool. Tests are written in plain English and run on browsers managed
+    by AWS, giving every product team resilient, intent-driven tes
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/building-intent-driven-ui-testing-with-amazon-nova-act/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/building-intent-driven-ui-testing-with-amazon-nova-act/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-02T14:25:53.211Z
+    published: Thu, 29 Oct 2026 18:20:27 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+      - cat-infrastructure
+    suggested_type: null

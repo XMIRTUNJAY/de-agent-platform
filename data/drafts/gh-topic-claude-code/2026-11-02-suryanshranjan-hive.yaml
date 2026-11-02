@@ -1,0 +1,70 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-suryanshranjan-hive
+  slug: suryanshranjan-hive
+  type: agent
+  title: suryanshranjan/hive
+  description: >-
+    A team of AI coding agents you direct by talking: it asks in plain words
+    (terminal or Telegram), never breaks a passing test, and hands back a tested
+    branch. Plus 35 pre-registered experiments on carrying an owner's intent
+    into code.
+
+
+    Install (from source README):
+
+    You need Python 3.10+, git and [Claude
+    Code](https://claude.com/claude-code), installed and logged in.
+
+
+    ```
+
+    pip install git+https://github.com/suryanshranjan/hive
+
+    hive setup             # first run: checks this machine, then offers your
+    phone, voice notes and a backup model
+
+    hive                   # "What are we building today?"
+
+    ```
+
+
+    Optional:
+
+
+    ```
+
+    hive telegram setup    # questions, reviews and status on your phone
+
+    pip install "hive-swarm[voice] @
+    git+https://github.com/suryanshranjan/hive"   # answer by voice note
+
+    hive llm setup         # a backup model (e.g. NVIDIA NIM) if Claude can't be
+    re
+  category: cat-agentic
+  tags:
+    - agent-swarm
+    - ai-agents
+    - claude-code
+    - coding-agents
+    - developer-tools
+    - llm
+    - multi-agent
+    - research
+  url: https://github.com/suryanshranjan/hive
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/suryanshranjan/hive
+  github_url: https://github.com/suryanshranjan/hive
+  license: MIT
+  install_command: pip install git+https://github.com/suryanshranjan/hive
+  install_candidates:
+    - pip install git+https://github.com/suryanshranjan/hive
+    - npm i -g @openai/codex
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-02T14:27:40.513Z
+    lane: extract

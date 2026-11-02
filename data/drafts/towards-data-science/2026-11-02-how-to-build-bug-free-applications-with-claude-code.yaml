@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-bug-free-applications-with-claude-code
+  slug: how-to-build-bug-free-applications-with-claude-code
+  type: reference
+  title: How to Build Bug-Free Applications with Claude Code
+  description: Use E2E tests to minimize bugs The post How to Build Bug-Free
+    Applications with Claude Code appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/how-to-build-bug-free-applications-with-claude-code/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-build-bug-free-applications-with-claude-code/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-02T14:26:12.974Z
+    published: Sat, 31 Oct 2026 16:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

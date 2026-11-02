@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-anyspeechrecognizer-and-anydecisionmodel-open-models
+  slug: introducing-anyspeechrecognizer-and-anydecisionmodel-open-models
+  type: reference
+  title: "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for
+    Speech and Decisions on Apple Platforms"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/anydecisionmodel
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/anydecisionmodel
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-02T14:26:07.167Z
+    published: Thu, 29 Oct 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

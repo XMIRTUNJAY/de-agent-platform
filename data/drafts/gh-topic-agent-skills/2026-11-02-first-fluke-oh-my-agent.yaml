@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-first-fluke-oh-my-agent
+  slug: first-fluke-oh-my-agent
+  type: skill
+  title: first-fluke/oh-my-agent
+  description: >-
+    Agent skills and specialist teams for Claude Code, Codex, Cursor and other
+    coding agents. Load one skill or install domain presets, project hooks and
+    parallel workflows with test gates.
+
+
+    Install (from source README):
+
+    The script installs [bun](https://bun.sh) if it is missing, installs the
+    `oma` command globally (`bun install --global oh-my-agent`, skipped when
+    `oma` is already on your PATH), then starts the interactive setup. The hooks
+    (keyword detection and the Stop gate) and several workflows call the
+    globally installed `oma` command. The hooks silently do nothing if they
+    cannot find it. If you skip the script, install it yourself with `bun
+    install --global oh-my-agent` (`npm install --global oh-my-agent` or `brew
+    install oh-my-agent` also work).
+
+
+    <details>
+
+    <summary>Windows, or without the install script
+  category: cat-agentic
+  tags:
+    - agent-harness
+    - agent-orchestration
+    - agent-skills
+    - ai-agents
+    - antigravity
+    - claude-code
+    - claude-code-hooks
+    - cli
+  url: https://github.com/first-fluke/oh-my-agent
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/first-fluke/oh-my-agent
+  github_url: https://github.com/first-fluke/oh-my-agent
+  license: MIT
+  install_command: npm install --global
+  install_candidates:
+    - npm install --global
+    - brew install oh-my-agent
+    - brew install cue
+  skill_files:
+    - .agents/skills/oma-academic-writing/SKILL.md
+    - .agents/skills/oma-architecture/SKILL.md
+    - .agents/skills/oma-backend/SKILL.md
+    - .agents/skills/oma-brainstorm/SKILL.md
+    - .agents/skills/oma-coordination/SKILL.md
+    - .agents/skills/oma-db/SKILL.md
+    - .agents/skills/oma-debug/SKILL.md
+    - .agents/skills/oma-design/SKILL.md
+    - .agents/skills/oma-dev-workflow/SKILL.md
+    - .agents/skills/oma-docs/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-02T14:27:55.823Z
+    lane: extract

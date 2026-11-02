@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-digital-disconnections-ltd-ghost-in-the-box
+  slug: digital-disconnections-ltd-ghost-in-the-box
+  type: agent
+  title: Digital-Disconnections-LTD/ghost-in-the-box
+  description: >-
+    Your accounts. Your voice. A local social engine for source-linked drafts,
+    conversations, and publishing with receipts.
+
+
+    Install (from source README):
+
+    You need Python 3.11 or newer (`python3 --version`) and Git.
+
+
+    ```sh
+
+    git clone https://github.com/Digital-Disconnections-LTD/ghost-in-the-box.git
+
+    cd ghost-in-the-box
+
+    python3 -m venv .venv
+
+    source .venv/bin/activate
+
+    python -m pip install -e '.[recommended]'
+
+    python -m playwright install chromium
+
+    ghost-in-the-box doctor
+
+    ```
+
+
+    `doctor` checks this machine and prints the exact command for anything
+    missing.
+
+    It reads local files only. `ghost-in-the-box --help` lists every command by
+
+    group, `ghost-in-the-box config` shows where your files live, and
+
+    `ghost-in-the-box --version` prints the installed versio
+  category: cat-agentic
+  tags:
+    - instagram
+    - local-first
+    - mcp
+    - python
+    - social-media
+    - substack
+    - threads
+  url: https://github.com/Digital-Disconnections-LTD/ghost-in-the-box
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/Digital-Disconnections-LTD/ghost-in-the-box
+  github_url: https://github.com/Digital-Disconnections-LTD/ghost-in-the-box
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-02T14:28:19.294Z
+    lane: extract

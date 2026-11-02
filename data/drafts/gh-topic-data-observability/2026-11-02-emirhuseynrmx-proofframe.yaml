@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-emirhuseynrmx-proofframe
+  slug: emirhuseynrmx-proofframe
+  type: agent
+  title: emirhuseynrmx/proofframe
+  description: "Ruff for data — Arrow-native data quality in Rust + Python:
+    contracts, canonical fingerprints, keyed diffs, PII & leakage scans, and
+    Ed25519 proof receipts"
+  category: cat-data-observability
+  tags:
+    - apache-arrow
+    - data-contracts
+    - data-diff
+    - data-engineering
+    - data-observability
+    - data-quality
+    - data-validation
+    - dataframe
+  url: https://github.com/emirhuseynrmx/proofframe
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/emirhuseynrmx/proofframe
+  github_url: https://github.com/emirhuseynrmx/proofframe
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-02T14:29:52.311Z
+    lane: extract

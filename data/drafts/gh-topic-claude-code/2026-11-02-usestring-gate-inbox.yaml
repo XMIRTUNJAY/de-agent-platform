@@ -1,0 +1,78 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-usestring-gate-inbox
+  slug: usestring-gate-inbox
+  type: skill
+  title: usestring/gate-inbox
+  description: >-
+    One terminal inbox for every coding-agent session waiting on you: Claude
+    Code, Codex and OpenCode in tmux.
+
+
+    Install (from source README):
+
+    Gate Inbox runs on Linux and macOS, and on Windows inside WSL2. It needs
+    **tmux 3.1+** and **git**
+
+    on `PATH`, plus at least one agent CLI. Building needs **Go 1.27.2+**.
+
+
+    ```bash
+
+    git clone https://github.com/usestring/gate-inbox.git
+
+    cd gate-inbox
+
+    go build -o gate-inbox .
+
+    ```
+
+
+    Or `go install github.com/usestring/gate-inbox@latest`, which puts
+    `gate-inbox` in
+
+    `$(go env GOPATH)/bin`. [`docs/install.md`](docs/install.md) covers optional
+    dependencies, WSL and
+
+    updating.
+
+
+
+    ```bash
+
+    gate-inbox
+
+    ```
+
+
+    1. `n` starts an agent in the group under the cursor and focuses it. Type
+    the task.
+
+    2. `ctrl+q` goes back
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - claude-code
+    - cli
+    - codex
+    - devx
+    - gate
+    - go
+    - inbox
+  url: https://github.com/usestring/gate-inbox
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/usestring/gate-inbox
+  github_url: https://github.com/usestring/gate-inbox
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - internal/claudeplugin/plugindir/skills/delegate-with-gate-inbox/SKILL.md
+    - internal/claudeplugin/plugindir/skills/relay-child-dialog/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-02T14:27:41.321Z
+    lane: extract

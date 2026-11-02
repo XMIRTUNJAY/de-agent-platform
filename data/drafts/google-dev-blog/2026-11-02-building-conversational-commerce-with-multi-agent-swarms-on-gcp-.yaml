@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-building-conversational-commerce-with-multi-agent-swarms-on-gcp-
+  slug: building-conversational-commerce-with-multi-agent-swarms-on-gcp-
+  type: reference
+  title: "Building Conversational Commerce with Multi-Agent Swarms on GCP: A
+    Working Prototype"
+  description: This document provides a publication template and metadata
+    structure for a technical blog post focused on building Conversational User
+    Interfaces (CUIs) using AI. It outlines key developer focus areas, product
+    stacks, and approval workflows required for publishing technical conte
+  category: cat-gcp
+  tags: []
+  url: https://developers.googleblog.com/building-conversational-commerce-with-multi-agent-swarms-on-gcp-a-working-prototype/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/building-conversational-commerce-with-multi-agent-swarms-on-gcp-a-working-prototype/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-02T14:25:55.741Z
+    published: null
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-gcp
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,50 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-teenxgrailed-needt-plugin
+  slug: teenxgrailed-needt-plugin
+  type: skill
+  title: teenxgrailed/needt-plugin
+  description: |-
+    Eight skills for your AI — partner, research, prompts, grill-me, critic, YouTube — plus /needt, your planner in every chat. Claude, Claude Code, Codex, MCP.
+
+    Install (from source README):
+    | Where | How |
+    |---|---|
+    | **Claude** (web, Desktop) | Download [`needt.plugin`](https://github.com/teenxgrailed/needt-plugin/releases/latest) → **Customize → Plugins → Add → Upload plugin** |
+    | **Claude Code** | `claude plugin marketplace add teenxgrailed/needt-plugin` then `claude plugin install needt@needt` |
+    | **Codex** | `codex plugin marketplace add teenxgrailed/needt-plugin` |
+    | **Single skills** | Download a skill zip from the [latest release](https://github.com/teenxgrailed/needt-plugin/releases/latest) → **Customize → Skills → Upload** |
+    | **Any MCP client** | Remote server `https:/
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude
+    - claude-code
+    - claude-plugin
+    - claude-skills
+    - codex
+    - mcp
+  url: https://github.com/teenxgrailed/needt-plugin
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/teenxgrailed/needt-plugin
+  github_url: https://github.com/teenxgrailed/needt-plugin
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugins/needt/skills/asking/SKILL.md
+    - plugins/needt/skills/critic/SKILL.md
+    - plugins/needt/skills/needt/SKILL.md
+    - plugins/needt/skills/partner/SKILL.md
+    - plugins/needt/skills/prompt/SKILL.md
+    - plugins/needt/skills/search/SKILL.md
+    - plugins/needt/skills/setup/SKILL.md
+    - plugins/needt/skills/youtube/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-02T14:30:33.209Z
+    lane: extract

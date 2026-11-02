@@ -1,0 +1,48 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-kengo006-alexandria-corpus-doctor
+  slug: kengo006-alexandria-corpus-doctor
+  type: reference
+  title: kengo006/alexandria-corpus-doctor
+  description: >-
+    Diagnose and repair the text layer of a PDF-derived corpus — because your
+    grep can lie. 診斷並修復由 PDF 抽出的語料文字層，因為你的 grep 可能會說謊。
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/kengo006/alexandria-corpus-doctor
+
+    cd alexandria-corpus-doctor
+  category: cat-data-quality
+  tags:
+    - academic-writing
+    - citation-integrity
+    - corpus-linguistics
+    - data-quality
+    - digital-humanities
+    - ocr
+    - pdf-extraction
+    - pdf-parsing
+  url: https://github.com/kengo006/alexandria-corpus-doctor
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/kengo006/alexandria-corpus-doctor
+  github_url: https://github.com/kengo006/alexandria-corpus-doctor
+  license: MIT
+  install_command: |-
+    pip install
+    pymupdf
+  install_candidates:
+    - |-
+      pip install
+      pymupdf
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-02T14:29:26.825Z
+    lane: extract

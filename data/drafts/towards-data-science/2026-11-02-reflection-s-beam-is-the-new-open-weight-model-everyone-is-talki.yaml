@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-reflection-s-beam-is-the-new-open-weight-model-everyone-is-talki
+  slug: reflection-s-beam-is-the-new-open-weight-model-everyone-is-talki
+  type: reference
+  title: Reflection's Beam Is the New Open-Weight Model Everyone Is Talking About
+  description: A 501B model that only activates 23B parameters per token sounds
+    like a bargain, until you look at what it takes to host. The post
+    Reflection's Beam Is the New Open-Weight Model Everyone Is Talking About
+    appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/reflections-beam-is-the-new-open-weight-model-everyone-is-talking-about/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/reflections-beam-is-the-new-open-weight-model-everyone-is-talking-about/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-02T14:26:12.972Z
+    published: Mon, 02 Nov 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

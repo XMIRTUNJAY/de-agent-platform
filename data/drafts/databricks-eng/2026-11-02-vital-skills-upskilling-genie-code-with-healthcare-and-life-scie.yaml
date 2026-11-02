@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-vital-skills-upskilling-genie-code-with-healthcare-and-life-scie
+  slug: vital-skills-upskilling-genie-code-with-healthcare-and-life-scie
+  type: reference
+  title: "Vital Skills: Upskilling Genie Code with Healthcare and Life Sciences
+    skills"
+  description: Code with AI on a unified, governed platformGenie Code, our coding
+    agent optimized...
+  category: cat-agentic
+  tags: []
+  url: https://www.databricks.com/blog/vital-skills-upskilling-genie-code-healthcare-and-life-sciences-skills
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/vital-skills-upskilling-genie-code-healthcare-and-life-sciences-skills
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-02T14:25:56.361Z
+    published: Tue, 27 Oct 2026 19:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

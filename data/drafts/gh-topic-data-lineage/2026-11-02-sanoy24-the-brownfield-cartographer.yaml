@@ -1,0 +1,50 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-sanoy24-the-brownfield-cartographer
+  slug: sanoy24-the-brownfield-cartographer
+  type: skill
+  title: Sanoy24/the-brownfield-cartographer
+  description: >-
+    Local-first repository analysis engine: code structure, dependency impact,
+    and data lineage via CLI, Python API, and a read-only MCP server.
+    Deterministic by default.
+
+
+    Install (from source README):
+
+    Requires Python 3.12+ and Git. Install the command-line tools from PyPI with
+
+    [uv](https://docs.astral.sh/uv/) or [pipx](https://pipx.pypa.io/):
+
+
+    ```sh
+
+    uv tool install brownfield-cartographer
+
+    cartographer --version
+  category: cat-data-observability
+  tags:
+    - code-intelligence
+    - data-lineage
+    - dbt
+    - developer-tools
+    - mcp
+    - mcp-server
+    - python
+    - sqlglot
+  url: https://github.com/Sanoy24/the-brownfield-cartographer
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/Sanoy24/the-brownfield-cartographer
+  github_url: https://github.com/Sanoy24/the-brownfield-cartographer
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugin/skills/data-impact/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-02T14:29:41.701Z
+    lane: extract

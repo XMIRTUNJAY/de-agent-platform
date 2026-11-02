@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-wealth-management-client-onboarding-needs-more-than-ai
+  slug: wealth-management-client-onboarding-needs-more-than-ai
+  type: reference
+  title: Wealth Management Client Onboarding Needs More Than AI
+  description: Wealth Management client onboarding can stall even when every
+    system has done its job. The document is collected...
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/wealth-management-client-onboarding-needs-more-ai
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/wealth-management-client-onboarding-needs-more-ai
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-02T14:25:56.356Z
+    published: Fri, 30 Oct 2026 19:40:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

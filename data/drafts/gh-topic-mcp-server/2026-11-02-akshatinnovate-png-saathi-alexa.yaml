@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-akshatinnovate-png-saathi-alexa
+  slug: akshatinnovate-png-saathi-alexa
+  type: agent
+  title: akshatinnovate-png/Saathi-Alexa
+  description: "Saathi: an Alexa+ MCP companion for elders and their families. It
+    handles medicines, visits, family messages, scam alerts and a Medical ID,
+    with end-to-end encryption, passkeys and a Windows installer and Android
+    app. It also includes Sahay, which runs a Windows PC for you: it reads the
+    screen locally and moves its own cursor."
+  category: cat-agentic
+  tags:
+    - alexa-plus
+    - amazon-bedrock
+    - amazon-bedrock-agentcore
+    - amazon-cognito
+    - amazon-polly
+    - aws
+    - aws-lambda
+    - cdk
+  url: https://github.com/akshatinnovate-png/Saathi-Alexa
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/akshatinnovate-png/Saathi-Alexa
+  github_url: https://github.com/akshatinnovate-png/Saathi-Alexa
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-02T14:27:43.534Z
+    lane: extract

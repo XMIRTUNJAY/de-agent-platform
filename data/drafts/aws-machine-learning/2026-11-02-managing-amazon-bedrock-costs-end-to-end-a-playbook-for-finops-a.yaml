@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-managing-amazon-bedrock-costs-end-to-end-a-playbook-for-finops-a
+  slug: managing-amazon-bedrock-costs-end-to-end-a-playbook-for-finops-a
+  type: reference
+  title: "Managing Amazon Bedrock costs end to end: A playbook for FinOps and
+    platform teams"
+  description: "This post presents a five-stage operating model for managing
+    Amazon Bedrock cost: attribute every dollar to an owner, make every request
+    observable, enforce budgets, optimize platform defaults, and operate a
+    review cadence. Written for FinOps and platform engineering teams."
+  category: cat-cost-engineering
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/managing-amazon-bedrock-costs-end-to-end-a-playbook-for-finops-and-platform-teams/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/managing-amazon-bedrock-costs-end-to-end-a-playbook-for-finops-and-platform-teams/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-02T14:25:53.207Z
+    published: Fri, 30 Oct 2026 22:42:24 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-cost-engineering
+      - cat-data-formats
+    suggested_type: tutorial

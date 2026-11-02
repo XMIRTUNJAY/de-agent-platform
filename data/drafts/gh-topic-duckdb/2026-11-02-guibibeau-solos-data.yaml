@@ -1,0 +1,30 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-guibibeau-solos-data
+  slug: guibibeau-solos-data
+  type: skill
+  title: GuiBibeau/solos-data
+  description: Collect Phoenix perpetuals transactions and decode them into
+    portable Parquet tables.
+  category: cat-data-formats
+  tags:
+    - duckdb
+    - parquet
+    - phoenix
+    - solana
+  url: https://github.com/GuiBibeau/solos-data
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/GuiBibeau/solos-data
+  github_url: https://github.com/GuiBibeau/solos-data
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .cursor/skills/verify-solos-data/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-02T14:29:07.378Z
+    lane: extract

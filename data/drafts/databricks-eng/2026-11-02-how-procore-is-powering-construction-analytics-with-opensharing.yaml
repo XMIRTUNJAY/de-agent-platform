@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-procore-is-powering-construction-analytics-with-opensharing
+  slug: how-procore-is-powering-construction-analytics-with-opensharing
+  type: reference
+  title: How Procore is powering construction analytics with OpenSharing
+  description: Connecting an industry built on disconnected dataConstruction runs
+    on data that rarely sits in one place...
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/how-procore-powering-construction-analytics-opensharing
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/how-procore-powering-construction-analytics-opensharing
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-02T14:25:56.359Z
+    published: Thu, 29 Oct 2026 00:29:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

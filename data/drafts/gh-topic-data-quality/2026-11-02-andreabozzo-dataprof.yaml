@@ -1,0 +1,50 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-andreabozzo-dataprof
+  slug: andreabozzo-dataprof
+  type: skill
+  title: AndreaBozzo/dataprof
+  description: >-
+    Data profiling and quality gates for CSV, JSON, Parquet and DataFrames. Rust
+    core, Python API.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install dataprof          # or: uv pip install dataprof
+
+    ```
+
+
+    Wheels for CPython 3.11 to 3.15 on Linux, macOS and Windows, with no Python
+    dependencies.
+  category: cat-data-quality
+  tags:
+    - apache-arrow
+    - csv
+    - data-engineering
+    - data-profiling
+    - data-quality
+    - json
+    - pandas
+    - parquet
+  url: https://github.com/AndreaBozzo/dataprof
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/AndreaBozzo/dataprof
+  github_url: https://github.com/AndreaBozzo/dataprof
+  license: MIT
+  install_command: pip install dataprof
+  install_candidates:
+    - pip install dataprof
+  skill_files:
+    - .claude/skills/dataprof/SKILL.md
+    - .github/skills/code-review/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-02T14:29:22.987Z
+    lane: extract

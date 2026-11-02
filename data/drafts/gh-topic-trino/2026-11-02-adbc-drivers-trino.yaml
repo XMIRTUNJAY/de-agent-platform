@@ -1,0 +1,51 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-adbc-drivers-trino
+  slug: adbc-drivers-trino
+  type: agent
+  title: adbc-drivers/trino
+  description: >-
+    ADBC driver for Trino
+
+
+    Install (from source README):
+
+    Pre-packaged builds of the drivers in this repo have been made available for
+
+    various platforms from the [Columnar](https://columnar.tech) CDN. These can
+    be
+
+    installed by any tool that supports [ADBC](https://arrow.apache.org/adbc/)
+
+    Driver Manifests, such as [dbc](https://columnar.tech/dbc):
+
+
+    ```sh
+
+    dbc install trino
+
+    ```
+
+
+    See [Building](#building) if you would rather build the drivers yourself.
+  category: cat-warehouses
+  tags:
+    - adbc
+    - arrow
+    - database
+    - trino
+  url: https://github.com/adbc-drivers/trino
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/adbc-drivers/trino
+  github_url: https://github.com/adbc-drivers/trino
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-02T14:29:20.298Z
+    lane: extract

@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-s-new-with-google-data-cloud
+  slug: what-s-new-with-google-data-cloud
+  type: reference
+  title: What’s new with Google Data Cloud
+  description: October 26 - October 30 Knowledge Catalog introduces self-learning
+    context enrichment and Knowledge Studio (Preview) Knowledge Catalog's
+    enrichment agent now learns from agent and user interactions and from
+    sources such as playbooks, code repositories, and business documents to f
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-02T14:25:54.979Z
+    published: Thu, 29 Oct 2026 16:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-warehouses
+      - cat-lakehouse
+    suggested_type: tutorial

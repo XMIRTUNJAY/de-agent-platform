@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-zordhalo-runs-on-dev
+  slug: zordhalo-runs-on-dev
+  type: reference
+  title: zordhalo/runs-on.dev
+  description: Grab your own cool 'runs-on.dev' subdomain to use for free forever.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/zordhalo/runs-on.dev
+  publisher: GitHub topic — mcp-server
+  kind: blog
+  why: null
+  source_url: https://github.com/zordhalo/runs-on.dev
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-02T14:27:43.836Z
+    published: 2026-11-02T14:27:21Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-zai-org-synapse
+  slug: zai-org-synapse
+  type: skill
+  title: zai-org/Synapse
+  description: Self-hosted AI workspace with shareable AI teammates, shared
+    conversations, memory, and governed access to plugins, MCP tools, and local
+    devices.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/zai-org/Synapse
+  publisher: GitHub org — Zhipu AI (GLM — moved to zai-org)
+  source_url: https://github.com/zai-org/Synapse
+  github_url: https://github.com/zai-org/Synapse
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/building-native-ui/SKILL.md
+    - .agents/skills/cc-nano-banana/SKILL.md
+    - .agents/skills/expo-api-routes/SKILL.md
+    - .agents/skills/expo-cicd-workflows/SKILL.md
+    - .agents/skills/expo-deployment/SKILL.md
+    - .agents/skills/expo-dev-client/SKILL.md
+    - .agents/skills/expo-tailwind-setup/SKILL.md
+    - .agents/skills/impeccable/SKILL.md
+    - .agents/skills/native-data-fetching/SKILL.md
+    - .agents/skills/seedance2-skill/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-zhipu
+    extracted_at: 2026-11-02T14:27:06.591Z
+    lane: extract

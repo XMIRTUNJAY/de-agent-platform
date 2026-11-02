@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-confluentinc-cp-ansible
+  slug: confluentinc-cp-ansible
+  type: agent
+  title: confluentinc/cp-ansible
+  description: >-
+    Ansible playbooks for the Confluent Platform
+
+
+    Install (from source README):
+
+    Red Hat customers can install this collection from Ansible Automation Hub.
+
+
+    Non Red Hat customers can install this collection from Ansible Galaxy.
+
+
+    For detailed instructions, follow [Download Ansible Playbooks for Confluent
+    Platform](https://docs.confluent.io/ansible/current/ansible-download.html).
+
+
+    As an alternative to the recommended methods above, non-RedHat customers can
+    also install the package directly from the source repository.
+
+
+    * Create a directory with the following structure:<br>
+
+    ```mkdir -p <path_to_cp-ansible>/ansible_collections/confluent/```
+
+      You can put <path_to_cp-ansible> a
+  category: cat-streaming
+  tags:
+    - ansible
+    - confluent
+    - kafka
+    - kafka-connect
+    - ksql
+    - playbook
+    - rest-proxy
+    - schema-registry
+  url: https://github.com/confluentinc/cp-ansible
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/confluentinc/cp-ansible
+  github_url: https://github.com/confluentinc/cp-ansible
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-02T14:29:55.933Z
+    lane: extract

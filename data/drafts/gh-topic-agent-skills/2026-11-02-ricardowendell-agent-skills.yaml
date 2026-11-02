@@ -1,0 +1,85 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ricardowendell-agent-skills
+  slug: ricardowendell-agent-skills
+  type: skill
+  title: ricardowendell/agent-skills
+  description: >-
+    Agent skills for a product-thinking pipeline: capture ideas, groom specs,
+    implement from prompts, audit docs — plus a project harness bootstrap.
+
+
+    Install (from source README):
+
+    Install with symlinks, so `git pull` updates the skills in place:
+
+
+    ```sh
+
+    git clone https://github.com/ricardowendell/agent-skills.git
+    ~/src/agent-skills
+
+
+    mkdir -p ~/.claude/skills
+
+    for s in ~/src/agent-skills/skills/*/; do
+      ln -sfn "$s" ~/.claude/skills/"$(basename "$s")"
+    done
+
+    ```
+
+
+    Other agents use the same pattern with a different directory — see
+
+    [Compatibility](#compatibility).
+
+
+    **New project**
+
+
+    ```sh
+
+    /bootstrap                      # docs tree, AGENTS.md, hooks, lint limits,
+    CI
+
+    /capture "users lose drafts when the tab closes"
+
+    ```
+
+
+    `/bootstrap` merges into existing config and reports collisi
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - codex
+    - developer-tools
+    - opencode
+    - prompt-engineering
+    - spec-driven-development
+  url: https://github.com/ricardowendell/agent-skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/ricardowendell/agent-skills
+  github_url: https://github.com/ricardowendell/agent-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/audit-docs/SKILL.md
+    - skills/bootstrap-project-harness/SKILL.md
+    - skills/capture-idea/SKILL.md
+    - skills/find-blind-spots/SKILL.md
+    - skills/groom-backlog/SKILL.md
+    - skills/implement-from-prompt/SKILL.md
+    - skills/process-inbox/SKILL.md
+    - skills/record-decision/SKILL.md
+    - skills/review-code/SKILL.md
+    - skills/tighten-harness/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-02T14:27:58.181Z
+    lane: extract

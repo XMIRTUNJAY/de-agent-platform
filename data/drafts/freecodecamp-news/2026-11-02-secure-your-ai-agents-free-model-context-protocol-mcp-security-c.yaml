@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-secure-your-ai-agents-free-model-context-protocol-mcp-security-c
+  slug: secure-your-ai-agents-free-model-context-protocol-mcp-security-c
+  type: reference
+  title: Secure Your AI Agents – Free Model Context Protocol (MCP) Security Course
+  description: The Model Context Protocol (MCP) helps connect LLMs to external
+    tools, databases, and APIs. But giving AI agents hands and feet to take
+    real-world actions introduces an entirely new attack surface. We
+  category: cat-agentic
+  tags: []
+  url: https://www.freecodecamp.org/news/secure-your-ai-agents-free-model-context-protocol-mcp-security-course/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/secure-your-ai-agents-free-model-context-protocol-mcp-security-course/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-02T14:26:11.596Z
+    published: Thu, 29 Oct 2026 20:48:09 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

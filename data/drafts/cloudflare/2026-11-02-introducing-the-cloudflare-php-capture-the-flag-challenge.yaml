@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-the-cloudflare-php-capture-the-flag-challenge
+  slug: introducing-the-cloudflare-php-capture-the-flag-challenge
+  type: reference
+  title: Introducing the Cloudflare PHP Capture the Flag challenge
+  description: We are launching a PHP Capture the Flag challenge integrated with
+    our Bug Bounty program to test our WAF protections. Security researchers are
+    invited to bypass our defenses and capture the flag to help make the
+    Internet safer.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/php-ctf/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/php-ctf/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-02T14:25:59.711Z
+    published: Tue, 27 Oct 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-mrektirir-snowflake-iceberg-production-pipelines
+  slug: mrektirir-snowflake-iceberg-production-pipelines
+  type: reference
+  title: MrEktirir/snowflake-iceberg-production-pipelines
+  description: End-to-end Apache Iceberg lakehouse pipelines with AWS Glue,
+    Snowflake Dynamic Tables, incremental processing, and Streamlit analytics.
+  category: cat-lakehouse
+  tags:
+    - amazon-s3
+    - apache-iceberg
+    - aws-glue
+    - aws-lake-formation
+    - data-engineering
+    - data-pipeline
+    - dynamic-tables
+    - etl-pipeline
+  url: https://github.com/MrEktirir/snowflake-iceberg-production-pipelines
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/MrEktirir/snowflake-iceberg-production-pipelines
+  github_url: https://github.com/MrEktirir/snowflake-iceberg-production-pipelines
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-02T14:28:51.776Z
+    lane: extract

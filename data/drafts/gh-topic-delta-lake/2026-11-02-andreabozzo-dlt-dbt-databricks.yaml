@@ -1,0 +1,54 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-andreabozzo-dlt-dbt-databricks
+  slug: andreabozzo-dlt-dbt-databricks
+  type: agent
+  title: AndreaBozzo/dlt-dbt-databricks
+  description: >-
+    Runnable dlt + dbt lakehouse examples on Databricks with Unity Catalog, dbt
+    marts, orchestration, and real analytics patterns.
+
+
+    Install (from source README):
+
+    Prereqs: [uv](https://docs.astral.sh/uv/), Python 3.12, a Databricks
+    workspace with Unity Catalog and
+
+    a running SQL warehouse, and the [Databricks
+    CLI](https://docs.databricks.com/dev-tools/cli/). Full
+
+    setup: [docs/setup-databricks.md](docs/setup-databricks.md).
+
+
+    ```bash
+
+    make setup                  # or: uv sync --extra postgres && (cd
+    transformation/dbt_databricks && uv run dbt deps)
+
+    make doctor                 # offline readiness check for env, dbt parse,
+    CLI, and bundle config
+  category: cat-databricks
+  tags:
+    - analytics-engineering
+    - data-engineering
+    - data-pipelines
+    - databricks
+    - databricks-asset-bundles
+    - dbt
+    - dbt-databricks
+    - delta-lake
+  url: https://github.com/AndreaBozzo/dlt-dbt-databricks
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/AndreaBozzo/dlt-dbt-databricks
+  github_url: https://github.com/AndreaBozzo/dlt-dbt-databricks
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-02T14:29:01.052Z
+    lane: extract

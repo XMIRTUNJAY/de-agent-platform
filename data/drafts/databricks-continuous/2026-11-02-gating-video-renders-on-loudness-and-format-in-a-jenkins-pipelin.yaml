@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-gating-video-renders-on-loudness-and-format-in-a-jenkins-pipelin
+  slug: gating-video-renders-on-loudness-and-format-in-a-jenkins-pipelin
+  type: reference
+  title: Gating Video Renders on Loudness and Format in a Jenkins Pipeline
+  description: "A video render can be wrong while the job that made it is green.
+    The encoder exits with status 0, the file plays, and nobody notices that the
+    audio sits 10 LU above the delivery target or that the teaser was exported
+    at 720p and 25 fps instead of 1080p and 30 fps. Those problems "
+  category: null
+  tags: []
+  url: https://www.jenkins.io/blog/2026/11/02/gating-video-renders-on-loudness-and-format/
+  publisher: Continuous Coalition (DE blog via Feedburner)
+  kind: blog
+  why: null
+  source_url: https://www.jenkins.io/blog/2026/11/02/gating-video-renders-on-loudness-and-format/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-continuous
+    extracted_at: 2026-11-02T14:26:05.447Z
+    published: 2026-11-02T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

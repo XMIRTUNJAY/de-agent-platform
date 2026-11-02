@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-percona-operator-for-mysql-1-3-0-autopilot-tuning-zero-data-loss
+  slug: percona-operator-for-mysql-1-3-0-autopilot-tuning-zero-data-loss
+  type: reference
+  title: "Percona Operator for MySQL 1.3.0: autopilot tuning, zero-data-loss async
+    failover, encrypted PITR"
+  description: "Percona Operator for MySQL 1.3.0 is out. This release moves three
+    things forward for teams running MySQL on Kubernetes: the operator now tunes
+    MySQL for you based on the pod resources, async clusters can fail over
+    without losing data in flight, and point-in-time recovery works on"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/percona-operator-for-mysql-1-3-0/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/percona-operator-for-mysql-1-3-0/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-02T14:26:24.347Z
+    published: Thu, 29 Oct 2026 14:24:47 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-infrastructure
+    suggested_type: runbook

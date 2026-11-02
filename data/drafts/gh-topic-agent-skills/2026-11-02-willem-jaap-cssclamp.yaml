@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-willem-jaap-cssclamp
+  slug: willem-jaap-cssclamp
+  type: skill
+  title: Willem-Jaap/cssclamp
+  description: Create easy clamping for margins, paddings and fonts with CSS &
+    Tailwind output
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-code-skill
+    - claude-skills
+    - css
+    - fluid-typography
+    - tailwindcss
+  url: https://github.com/Willem-Jaap/cssclamp
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/Willem-Jaap/cssclamp
+  github_url: https://github.com/Willem-Jaap/cssclamp
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+    - |-
+      npm install
+      pnpm
+  skill_files:
+    - skills/css-clamp/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-02T14:27:51.314Z
+    lane: extract

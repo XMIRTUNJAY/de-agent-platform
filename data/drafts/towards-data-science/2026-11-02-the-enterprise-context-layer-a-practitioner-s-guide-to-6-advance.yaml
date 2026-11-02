@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-enterprise-context-layer-a-practitioner-s-guide-to-6-advance
+  slug: the-enterprise-context-layer-a-practitioner-s-guide-to-6-advance
+  type: architecture
+  title: "The Enterprise Context Layer: A Practitioner's Guide to 6 Advanced
+    Architectural Patterns"
+  description: "Beyond RAG: How modern architectures engineer precise,
+    cost-efficient context for enterprise AI agents. The post The Enterprise
+    Context Layer: A Practitioner's Guide to 6 Advanced Architectural Patterns
+    appeared first on Towards Data Science ."
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/the-enterprise-context-layer-a-practitioners-guide-to-6-advanced-architectural-patterns/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/the-enterprise-context-layer-a-practitioners-guide-to-6-advanced-architectural-patterns/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-02T14:26:12.974Z
+    published: Sun, 01 Nov 2026 16:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-cost-engineering
+    suggested_type: architecture

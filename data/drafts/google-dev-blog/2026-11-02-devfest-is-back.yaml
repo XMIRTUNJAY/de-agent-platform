@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-devfest-is-back
+  slug: devfest-is-back
+  type: reference
+  title: DevFest is back!
+  description: 'DevFest 2026 runs from October 1 to December 31, bringing together
+    nearly a million developers across more than 800 global events centered on
+    the agentic AI era. Under the theme "Build, Secure, Scale," participants
+    gain hands-on experience with Google’s developer stack—including '
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/devfest-is-back/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/devfest-is-back/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-02T14:25:55.736Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-infrastructure
+    suggested_type: tutorial

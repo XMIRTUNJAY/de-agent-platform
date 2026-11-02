@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-0sansnom-holon
+  slug: 0sansnom-holon
+  type: agent
+  title: 0SansNom/holon
+  description: Holon is a knowledge and action layer on top of a company’s
+    existing data and systems. It brings information together into a unified
+    view and enables both humans and AI agents to work with the same information
+    and business rules.
+  category: cat-agentic
+  tags:
+    - apache-iceberg
+    - data-catalog
+    - data-governance
+    - data-lineage
+    - knowledge-graph
+    - lineage
+    - llm-agents
+    - ontology
+  url: https://github.com/0SansNom/holon
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/0SansNom/holon
+  github_url: https://github.com/0SansNom/holon
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-02T14:28:50.374Z
+    lane: extract

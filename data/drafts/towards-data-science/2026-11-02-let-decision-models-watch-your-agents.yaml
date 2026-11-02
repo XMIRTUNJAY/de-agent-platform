@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-let-decision-models-watch-your-agents
+  slug: let-decision-models-watch-your-agents
+  type: reference
+  title: Let Decision Models Watch Your Agents
+  description: A hands-on guide to detecting behavioral anomalies from an agent’s
+    evolving execution history The post Let Decision Models Watch Your Agents
+    appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/let-decision-models-watch-your-agents/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/let-decision-models-watch-your-agents/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-02T14:26:12.973Z
+    published: Mon, 02 Nov 2026 11:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

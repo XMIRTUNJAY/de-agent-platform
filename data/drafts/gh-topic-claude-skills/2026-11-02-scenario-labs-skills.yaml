@@ -1,0 +1,58 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-scenario-labs-skills
+  slug: scenario-labs-skills
+  type: skill
+  title: scenario-labs/skills
+  description: |-
+    Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
+
+    Install (from source README):
+    **Everything for Scenario.** Every Scenario skill, without the expert tools: the default for working
+    through the Scenario MCP.
+
+    ```bash
+    npx skills add scenario-labs/skills
+
+
+    Connect the Scenario MCP server and learn the core generation loop every other skill builds on.
+
+    | Skill                                | Use it for                                                                                                  |
+    | ------------------------------------ | ----------------------------------------------------------------------------------------------------------- |
+    | [scenario](skills/scenari
+  category: cat-agentic
+  tags:
+    - 3d-models
+    - agent-skills
+    - ai-agents
+    - ai-art
+    - blender
+    - claude-code
+    - claude-skills
+    - codex
+  url: https://github.com/scenario-labs/skills
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/scenario-labs/skills
+  github_url: https://github.com/scenario-labs/skills
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - .agents/skills/pr-handle-comments/SKILL.md
+    - .agents/skills/pr-squash-message/SKILL.md
+    - .agents/skills/pr-summary/SKILL.md
+    - .agents/skills/skill-creator/SKILL.md
+    - .agents/skills/skill-development/SKILL.md
+    - .agents/skills/skills-pr-handle/SKILL.md
+    - .agents/skills/skills-validate/SKILL.md
+    - skills/dcc/blender/scenario-blender-animation/SKILL.md
+    - skills/dcc/blender/scenario-blender-blockout/SKILL.md
+    - skills/dcc/blender/scenario-blender-expert/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-02T14:30:30.180Z
+    lane: extract

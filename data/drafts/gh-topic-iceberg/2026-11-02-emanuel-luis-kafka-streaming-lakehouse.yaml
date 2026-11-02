@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-emanuel-luis-kafka-streaming-lakehouse
+  slug: emanuel-luis-kafka-streaming-lakehouse
+  type: agent
+  title: emanuel-luis/kafka-streaming-lakehouse
+  description: >-
+    Kafka end to end into an Apache Iceberg lakehouse: Avro producers, a
+    consumer group with DLQ and idempotent bronze writes, Spark Structured
+    Streaming silver and gold, Trino
+
+
+    Install (from source README):
+
+    Prerequisites: Docker with Compose v2, `make` and `bash`. Give Docker about
+    8 GB of memory: the
+
+    long-running services take about 4.7 GB, and a Spark job adds 2 GB while it
+    runs. Host ports are
+
+    bound to 127.0.0.1 in the 1xxxx range (Trino on 18080); change them in
+    `.env` (copy
+
+    `.env.example`).
+
+
+    ```bash
+
+    git clone https://github.com/emanuel-luis/kafka-streaming-lakehouse.git
+
+    cd kafka-streaming-lakehouse
+
+    make demo
+
+    ```
+
+
+    `make demo` (`scripts/demo.sh`) starts from fresh volumes and runs:
+
+
+    1. `docker compose up --wait`: Kafka, Schema Registry, object storage, the
+    Iceberg REST catalog,
+       two consumer
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - avro
+    - data-engineering
+    - docker-compose
+    - kafka
+    - lakehouse
+    - medallion-architecture
+    - pyiceberg
+  url: https://github.com/emanuel-luis/kafka-streaming-lakehouse
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/emanuel-luis/kafka-streaming-lakehouse
+  github_url: https://github.com/emanuel-luis/kafka-streaming-lakehouse
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-02T14:28:50.995Z
+    lane: extract

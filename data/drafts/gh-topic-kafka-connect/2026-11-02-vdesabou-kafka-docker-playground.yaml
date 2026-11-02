@@ -1,0 +1,48 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-vdesabou-kafka-docker-playground
+  slug: vdesabou-kafka-docker-playground
+  type: skill
+  title: vdesabou/kafka-docker-playground
+  description: >-
+    🐳✨ Fully automated Apache Kafka® and Confluent Docker based examples //
+    👷‍♂️ Easily build examples or reproduction models
+
+
+    Install (from source README):
+
+    Check out the **[How to
+    Use](https://kafka-docker-playground.io/#/how-to-use.md)** section, then
+    select an example in the
+    **[Content](https://kafka-docker-playground.io/#/content)** section and run
+    it !
+  category: cat-streaming
+  tags:
+    - confluent
+    - confluent-cloud
+    - confluent-kafka
+    - confluent-platform
+    - kafka
+    - kafka-connect
+    - kafka-connectors
+  url: https://github.com/vdesabou/kafka-docker-playground
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/vdesabou/kafka-docker-playground
+  github_url: https://github.com/vdesabou/kafka-docker-playground
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/kdp-benchmark/SKILL.md
+    - .claude/skills/kdp-bump-cp-version/SKILL.md
+    - .claude/skills/kdp-new-example/SKILL.md
+    - .claude/skills/kdp-playground-cli/SKILL.md
+    - .claude/skills/kdp-pr-review/SKILL.md
+    - .claude/skills/kdp-xstream-report/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-02T14:29:55.254Z
+    lane: extract

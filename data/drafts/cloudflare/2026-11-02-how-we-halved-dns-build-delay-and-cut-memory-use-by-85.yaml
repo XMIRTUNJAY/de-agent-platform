@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-we-halved-dns-build-delay-and-cut-memory-use-by-85
+  slug: how-we-halved-dns-build-delay-and-cut-memory-use-by-85
+  type: architecture
+  title: How we halved DNS build delay and cut memory use by 85%
+  description: Zone setting changes used to rebuild entire DNS zones, even ones
+    with tens of millions of records. Here is how we built a planner that picks
+    the smallest safe build, cutting full builds by 40%, peak memory by 85%, and
+    halving build delay.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/dns-targeted-zone-builds/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/dns-targeted-zone-builds/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-02T14:25:59.710Z
+    published: Mon, 02 Nov 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: architecture

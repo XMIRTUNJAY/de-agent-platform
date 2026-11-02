@@ -1,0 +1,54 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-ahmetfurkandemir-trinoodbc
+  slug: ahmetfurkandemir-trinoodbc
+  type: reference
+  title: AhmetFurkanDEMIR/TrinoODBC
+  description: >-
+    Trino ODBC Driver
+
+
+    Install (from source README):
+
+    The packages above are built from this repository with the scripts in
+    [`packaging/`](packaging/).
+
+    Each script builds the driver, runs the unit tests and writes the package
+    into `dist/`. The build
+
+    steps below are only needed to rebuild a package; otherwise download it and
+    skip to the install
+
+    line. Replace `1.0.0` and the architecture in the file names below with the
+    release you use.
+
+
+    sudo apt-get install build-essential cmake ninja-build unixodbc unixodbc-dev
+    odbcinst \
+        libcurl4-openssl-dev libzstd-dev liblz4-dev libsimdjson-dev python3 tzdata
+    packaging/linux/build_packages.sh         # dis
+  category: cat-warehouses
+  tags:
+    - odbc
+    - odbc-driver
+    - power-bi
+    - powerbi
+    - trino
+    - trino-odbc
+    - trino-plugin
+    - trino-sql
+  url: https://github.com/AhmetFurkanDEMIR/TrinoODBC
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/AhmetFurkanDEMIR/TrinoODBC
+  github_url: https://github.com/AhmetFurkanDEMIR/TrinoODBC
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-02T14:29:17.787Z
+    lane: extract

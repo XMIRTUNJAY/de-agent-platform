@@ -1,0 +1,37 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-gemma
+  slug: google-deepmind-gemma
+  type: agent
+  title: google-deepmind/gemma
+  description: >-
+    Gemma open-weight LLM library, from Google DeepMind
+
+
+    Install (from source README):
+
+    1.  Install JAX for CPU, GPU or TPU. Follow the instructions on
+        [the JAX website](https://jax.readthedocs.io/en/latest/installation.html).
+    1.  Run
+
+        ```sh
+        pip install gemma
+        ```
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/gemma
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/gemma
+  github_url: https://github.com/google-deepmind/gemma
+  license: Apache-2.0
+  install_command: pip install gemma
+  install_candidates:
+    - pip install gemma
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-02T14:26:35.909Z
+    lane: extract

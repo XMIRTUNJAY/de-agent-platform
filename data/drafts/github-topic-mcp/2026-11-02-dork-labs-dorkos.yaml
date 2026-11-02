@@ -1,0 +1,83 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-dork-labs-dorkos
+  slug: dork-labs-dorkos
+  type: skill
+  title: dork-labs/dorkos
+  description: >-
+    You, multiplied. One place for every AI agent you run: Claude Code, Codex,
+    and OpenCode side by side. See every session, approve what your agents do,
+    and run them on a schedule. Self-hosted, MIT.
+
+
+    Install (from source README):
+
+    ```bash
+
+    npm install -g dorkos
+
+    ```
+
+
+    Needs Node.js 22.22.3 or later. Uses your existing [Claude
+    Code](https://docs.anthropic.com/en/docs/claude-code) sign-in, no separate
+    account needed.
+
+
+
+    ```bash
+
+    dorkos
+
+    ```
+
+
+    Already signed in to Claude Code? You're done. Your browser opens on #team,
+    where you and your agents talk. Your Claude Code chats from this folder,
+    wherever you started them, are on that agent's Chats page. Switch folders
+    from the sidebar to see your other projects.
+
+
+    No Claude Code yet, or paying per token instead of on a subscription? Set an
+    API key first:
+
+
+    ```bash
+
+    export ANTHROPIC_API_KE
+  category: cat-agentic
+  tags:
+    - agent-sdk
+    - ai-agents
+    - anthropic
+    - autonomous-agents
+    - claude
+    - claude-code
+    - cli
+    - codex
+  url: https://github.com/dork-labs/dorkos
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/dork-labs/dorkos
+  github_url: https://github.com/dork-labs/dorkos
+  license: MIT
+  install_command: npm install -g dorkos
+  install_candidates:
+    - npm install -g dorkos
+  skill_files:
+    - .agents/skills/auditing-ui/SKILL.md
+    - .agents/skills/browser-testing/SKILL.md
+    - .agents/skills/capturing-product-media/SKILL.md
+    - .agents/skills/ci-local-export/SKILL.md
+    - .agents/skills/ci-pulse/SKILL.md
+    - .agents/skills/ci-quarantine/SKILL.md
+    - .agents/skills/ci-status/SKILL.md
+    - .agents/skills/creating-pull-requests/SKILL.md
+    - .agents/skills/debugging-systematically/SKILL.md
+    - .agents/skills/debugging-test-failures/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-02T14:28:21.554Z
+    lane: extract

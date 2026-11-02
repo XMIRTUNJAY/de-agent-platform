@@ -1,0 +1,61 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-emanuel-luis-de-lakehouse-pipeline
+  slug: emanuel-luis-de-lakehouse-pipeline
+  type: agent
+  title: emanuel-luis/de-lakehouse-pipeline
+  description: >-
+    ELT on Olist-shaped e-commerce data (synthetic or the Kaggle dataset):
+    Polars ingestion with data contracts, dbt staging to marts on DuckDB,
+    Airflow 3 with Cosmos, Elementary reports.
+
+
+    Install (from source README):
+
+    Prerequisites: [uv](https://docs.astral.sh/uv/), `make` and bash (Linux,
+    macOS, or WSL on Windows).
+
+
+    ```bash
+
+    git clone https://github.com/emanuel-luis/de-lakehouse-pipeline && cd
+    de-lakehouse-pipeline
+
+    make demo
+
+    ```
+
+
+    `make demo` writes synthetic source CSVs, ingests them into landing Parquet,
+    installs the dbt packages, runs `dbt build` (models and tests), and prints
+    the last ingest run with the mart row counts. Everything lands under `data/`
+    (gitignored); the warehouse is `data/warehouse/lakehouse.duckdb`.
+
+
+    ![Sequence of make demo: make calls lakehouse source, which writes the
+    source CSVs; lake
+  category: cat-warehouses
+  tags:
+    - airflow
+    - astronomer-cosmos
+    - data-contracts
+    - data-engineering
+    - data-quality
+    - dbt
+    - duckdb
+    - elementary
+  url: https://github.com/emanuel-luis/de-lakehouse-pipeline
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/emanuel-luis/de-lakehouse-pipeline
+  github_url: https://github.com/emanuel-luis/de-lakehouse-pipeline
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-02T14:29:09.159Z
+    lane: extract

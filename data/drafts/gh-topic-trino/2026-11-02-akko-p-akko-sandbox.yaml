@@ -1,0 +1,30 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-akko-p-akko-sandbox
+  slug: akko-p-akko-sandbox
+  type: agent
+  title: AKKO-p/akko-sandbox
+  description: "Five-minute sandbox for akko-mcp-trino: Trino, Keycloak, OPA and
+    the MCP server. Two accounts, one question, two answers."
+  category: cat-agentic
+  tags:
+    - data-governance
+    - keycloak
+    - mcp
+    - opa
+    - trino
+  url: https://github.com/AKKO-p/akko-sandbox
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/AKKO-p/akko-sandbox
+  github_url: https://github.com/AKKO-p/akko-sandbox
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-02T14:29:21.184Z
+    lane: extract

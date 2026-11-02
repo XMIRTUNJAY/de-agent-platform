@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-cybernetic-agent-governance-engine
+  slug: google-cybernetic-agent-governance-engine
+  type: agent
+  title: google/cybernetic-agent-governance-engine
+  description: |-
+    Install (from source README):
+    pip install https://github.com/google/cybernetic-agent-governance-engine/releases/download/v3.2.0/cage_client-0.2.0-py3-none-any.whl
+    ```
+
+    Decorate any LangGraph node with `@cage_guard` to route tool execution through the CAGE Gateway:
+
+    ```python
+    from cage_client import CageClient
+    from cage_client.adapters.langgraph import cage_guard
+
+    cage = CageClient(gateway_url="http://localhost:8080")
+
+
+    @cage_guard(client=cage, action="execute_trade")
+    async def trade_execution_node(state: dict) -> dict:
+        # Executes only when CAGE Gateway issues a signed ALLOW envelope
+        return {"trade_status": "EXECUTE
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google/cybernetic-agent-governance-engine
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/cybernetic-agent-governance-engine
+  github_url: https://github.com/google/cybernetic-agent-governance-engine
+  license: Apache-2.0
+  install_command: pip install
+    https://github.com/google/cybernetic-agent-governance-engine/releases/download/v3.2.0/cage_client-0.2.0-py3-
+  install_candidates:
+    - pip install
+      https://github.com/google/cybernetic-agent-governance-engine/releases/download/v3.2.0/cage_client-0.2.0-py3-
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-02T14:26:42.265Z
+    lane: extract

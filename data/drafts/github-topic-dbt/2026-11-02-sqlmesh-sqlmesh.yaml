@@ -1,0 +1,73 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-sqlmesh-sqlmesh
+  slug: sqlmesh-sqlmesh
+  type: agent
+  title: SQLMesh/sqlmesh
+  description: >-
+    Scalable and efficient data transformation framework - backwards compatible
+    with dbt.
+
+
+    Install (from source README):
+
+    Install SQLMesh through [pypi](https://pypi.org/project/sqlmesh/) by
+    running:
+
+
+    ```bash
+
+    mkdir sqlmesh-example
+
+    cd sqlmesh-example
+
+    python -m venv .venv
+
+    source .venv/bin/activate
+
+    pip install 'sqlmesh[lsp]' # install the sqlmesh package with extensions to
+    work with VSCode
+
+    source .venv/bin/activate # reactivate the venv to ensure you're using the
+    right installation
+
+    sqlmesh init # follow the prompts to get started (choose DuckDB)
+
+    ```
+
+
+    </details>
+
+
+    > Note: You may need to run `python3` or `pip3` instead of `python` or
+    `pip`, depending on your python installation.
+
+
+    <details>
+
+    <summary><b>Windows Installa
+  category: cat-dbt
+  tags:
+    - dataengineering
+    - dataops
+    - dbt
+    - elt
+    - etl
+    - python
+    - sql
+    - transformation
+  url: https://github.com/SQLMesh/sqlmesh
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/SQLMesh/sqlmesh
+  github_url: https://github.com/SQLMesh/sqlmesh
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-02T14:28:28.968Z
+    lane: extract

@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-kharo23-isolated-italy
+  slug: kharo23-isolated-italy
+  type: agent
+  title: kharo23/isolated-italy
+  description: >-
+    Interactive map of access to essential services in Italy: open-data
+    pipeline, road-routing checks with Amazon Location Service, and site
+    planning.
+
+
+    Install (from source README):
+
+    Requirements: Python 3.11+, Node.js 20+, AWS CLI v2 for the AWS stages.
+
+
+    ```sh
+
+    make install          # Python virtual environment and web dependencies
+
+    make lint test        # ruff, cfn-lint, eslint, pytest, vitest
+
+    ```
+
+
+    Run the pipeline (`make data`, or the stages one by one with `python -m
+    isolated_italy.<stage>`):
+
+
+    | Stage | Module | Needs AWS credentials |
+
+    |-------|--------|-----------------------|
+
+    | Buildings per H3 cell (res 8 and 9) | `buildings` | no (public bucket) |
+
+    | Services from Overture | `places` | no |
+
+    | Province, region, locality per cell | `admin` | no |
+
+    | Pharmacy register mer
+  category: cat-lakehouse
+  tags:
+    - amazon-location-service
+    - apache-iceberg
+    - aws
+    - duckdb
+    - geospatial
+    - h3
+    - italy
+    - maplibre
+  url: https://github.com/kharo23/isolated-italy
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/kharo23/isolated-italy
+  github_url: https://github.com/kharo23/isolated-italy
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-02T14:28:54.743Z
+    lane: extract

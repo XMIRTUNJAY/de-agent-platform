@@ -1,0 +1,80 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-emanuel-luis-books-scraping
+  slug: emanuel-luis-books-scraping
+  type: agent
+  title: emanuel-luis/books-scraping
+  description: >-
+    Re-runnable ingestion pipeline for the Books to Scrape sandbox: raw HTML
+    landing with a manifest, validated Parquet and a DuckDB serving layer.
+    Offline tests on saved fixtures.
+
+
+    Install (from source README):
+
+    Needs [uv](https://docs.astral.sh/uv/) and make.
+
+
+    ```bash
+
+    git clone https://github.com/emanuel-luis/books-scraping && cd
+    books-scraping
+
+    make demo
+
+    ```
+
+
+    `make demo` crawls 40 books from two listing pages, loads them, adds FX
+    rates and prints the
+
+    table counts. Without make:
+
+
+    ```bash
+
+    uv sync --locked
+
+    uv run books-scraping run --limit 40 --max-pages 2 --fx
+
+    uv run books-scraping stats
+
+    ```
+
+
+    With Docker (data in a named volume):
+
+
+    ```bash
+
+    docker build -t books-scraping .
+
+    docker run --rm -v books-scraping-data:/data books-scraping run --limit 20
+    --fx
+
+    docker run --rm -v books-scraping-data:/data books-sc
+  category: cat-data-quality
+  tags:
+    - data-engineering
+    - data-ingestion
+    - data-quality
+    - duckdb
+    - httpx
+    - parquet
+    - pydantic
+    - python
+  url: https://github.com/emanuel-luis/books-scraping
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/emanuel-luis/books-scraping
+  github_url: https://github.com/emanuel-luis/books-scraping
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-02T14:29:25.375Z
+    lane: extract

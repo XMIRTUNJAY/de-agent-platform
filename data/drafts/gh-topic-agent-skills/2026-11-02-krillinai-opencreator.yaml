@@ -1,0 +1,46 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-krillinai-opencreator
+  slug: krillinai-opencreator
+  type: skill
+  title: krillinai/OpenCreator
+  description: Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+
+    Languages. Open-source AI workspace for creators, powered by Codex. Video
+    downloader, video translation, create videos, images, audios, and edits with
+    Agents in one place. For your Social Media like YouTube, TikTok, Instagram,
+    etc.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - codex-cli
+    - deskop-app
+    - dubbing
+    - image-generation
+    - localization
+    - skills
+    - tts
+  url: https://github.com/krillinai/OpenCreator
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/krillinai/OpenCreator
+  github_url: https://github.com/krillinai/OpenCreator
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - apps/daemon/runtime/opencreator-runtime/SKILL.md
+    - packages/writing-templates/templates/community/khazix-writer/skill/SKILL.md
+    - packages/writing-templates/templates/community/research-paper-writing/skill/SKILL.md
+    - packages/writing-templates/templates/community/sun-style-writing/skill/SKILL.md
+    - packages/writing-templates/templates/official/insight/skill/SKILL.md
+    - packages/writing-templates/templates/official/news-analysis/skill/SKILL.md
+    - packages/writing-templates/templates/official/story/skill/SKILL.md
+    - packages/writing-templates/templates/official/tutorial/skill/SKILL.md
+    - skills/krillinai-cli/SKILL.md
+    - skills/krillinai-cover/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-02T14:27:52.125Z
+    lane: extract

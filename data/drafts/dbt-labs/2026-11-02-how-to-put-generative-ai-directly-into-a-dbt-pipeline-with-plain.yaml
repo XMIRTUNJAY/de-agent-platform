@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-put-generative-ai-directly-into-a-dbt-pipeline-with-plain
+  slug: how-to-put-generative-ai-directly-into-a-dbt-pipeline-with-plain
+  type: reference
+  title: How to put generative AI directly into a dbt pipeline with plain SQL
+  description: Google Cloud on wiring BigQuery's AI SQL functions into dbt
+    pipelines, from sentiment scoring to LLM-generated product briefings.
+  category: cat-gcp
+  tags: []
+  url: https://www.getdbt.com/blog/bigquery-generative-ai-dbt-sql-functions
+  publisher: dbt Labs Blog
+  kind: blog
+  why: null
+  source_url: https://www.getdbt.com/blog/bigquery-generative-ai-dbt-sql-functions
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: dbt-labs
+    extracted_at: 2026-11-02T14:25:58.667Z
+    published: Tue, 27 Oct 2026 19:06:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-gcp
+      - cat-sql
+      - cat-warehouses
+    suggested_type: tutorial

@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-sayegh9-cryptonite
+  slug: sayegh9-cryptonite
+  type: agent
+  title: sayegh9/cryptonite
+  description: >-
+    Self-hosted crypto trading workstation: AI agents research, debate and
+    propose trades inside mandates you control; deterministic risk controls and
+    NautilusTrader execute (paper/testnet).
+
+
+    Install (from source README):
+
+    Requirements: Docker with Compose, Node 22 with pnpm 10, and a Google Gemini
+    API key. A local GPU and
+
+    Ollama are optional (without them, local roles fall back to Gemini).
+
+
+    Secrets live in a git-ignored `.env` at the repo root (`infra/.env` is a
+    symlink to it). It needs at
+
+    least `GEMINI_API_KEY`, `REDIS_PASSWORD` and `CRYPTONITE_TOTP_AES_KEY`
+    (encrypts TOTP secrets at
+
+    rest); Telegram approvals add the notifier keys listed in
+    [HANDOFF.md](HANDOFF.md).
+
+
+    ```bash
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - algorithmic-trading
+    - backtesting
+    - cryptocurrency
+    - duckdb
+    - fastapi
+    - gemini
+    - llm
+  url: https://github.com/sayegh9/cryptonite
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/sayegh9/cryptonite
+  github_url: https://github.com/sayegh9/cryptonite
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-02T14:29:06.566Z
+    lane: extract

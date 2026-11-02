@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-snazzygaz-creative-director
+  slug: snazzygaz-creative-director
+  type: skill
+  title: SnazzyGaz/creative-director
+  description: |-
+    Design judgement for AI agents: cited, checkable rules and a light-touch critique loop for illustration, 3D, UI and UX. Restraint and accuracy, not flair.
+
+    Install (from source README):
+    **Grok Bot.** One click: [Creative Director bot](https://x.ai/bot/XWBKgRnDOw7uR5SpKx3Af). Or point any bot at [`AGENTS.md`](AGENTS.md).
+
+    **Claude.** Download [`creative-director-skill.zip`](https://github.com/SnazzyGaz/creative-director/releases/latest/download/creative-director-skill.zip) (about 140 KB: `SKILL.md`, `core/`, `modules/`, `lite/`, `tools/`, the font catalogue; no images, font files or examples; built by [`tools/package_skill.py`](tools/package_skill.py)). The zip has the `creative-director/` folder at its top level, as Claude requires.
+    - **claude.ai:** first turn on *Code execut
+  category: cat-agentic
+  tags:
+    - accessibility
+    - agent-skills
+    - ai-agents
+    - claude-skills
+    - creative-director
+    - critique
+    - design
+    - illustration
+  url: https://github.com/SnazzyGaz/creative-director
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/SnazzyGaz/creative-director
+  github_url: https://github.com/SnazzyGaz/creative-director
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-02T14:30:28.571Z
+    lane: extract

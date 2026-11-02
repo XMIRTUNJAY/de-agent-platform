@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-h4ks-com-emerick
+  slug: h4ks-com-emerick
+  type: reference
+  title: h4ks-com/emerick
+  description: "A digital audio workstation that people and AI agents drive
+    through the same actions: the window, a command palette, Lua and MCP"
+  category: cat-agentic
+  tags: []
+  url: https://github.com/h4ks-com/emerick
+  publisher: GitHub topic — mcp
+  kind: blog
+  why: null
+  source_url: https://github.com/h4ks-com/emerick
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-02T14:28:21.884Z
+    published: 2026-11-02T14:27:59Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-streaming
+    suggested_type: null

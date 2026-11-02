@@ -1,0 +1,82 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-datarecce-recce
+  slug: datarecce-recce
+  type: skill
+  title: DataRecce/recce
+  description: >-
+    The data-validation toolkit for enhanced dbt (data build tool) PR review
+
+
+    Install (from source README):
+
+    Recce offers two packages to fit different use cases:
+
+
+    **For full local development and Recce Cloud features:**
+
+
+    ```bash
+
+    pip install -U recce
+
+    recce server
+
+    ```
+
+
+    **For CI/CD artifact uploads only (lightweight):**
+
+
+    ```bash
+
+    pip install -U recce-cloud
+
+    recce-cloud upload
+
+    ```
+
+
+    The `recce-cloud` package is a lightweight CLI tool designed specifically
+    for CI/CD environments where you only need to upload dbt artifacts to Recce
+    Cloud. It has minimal dependencies and installs faster than the full `recce`
+    package.
+
+
+
+    You can launch Recce in any dbt project in just two commands:
+
+
+    ```bash
+
+
+    1. **Clone the repo
+  category: cat-dbt
+  tags:
+    - analytics-engineering
+    - data
+    - data-engineering
+    - data-validation
+    - dataops
+    - dbt
+    - elt
+  url: https://github.com/DataRecce/recce
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/DataRecce/recce
+  github_url: https://github.com/DataRecce/recce
+  license: Apache-2.0
+  install_command: pip install -U
+  install_candidates:
+    - pip install -U
+    - pip install -e
+  skill_files:
+    - .claude/skills/linear-deep-dive/SKILL.md
+    - .claude/skills/recce-mcp-dev/SKILL.md
+    - .claude/skills/recce-mcp-e2e/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-02T14:28:31.059Z
+    lane: extract

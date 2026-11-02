@@ -1,0 +1,83 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-strandic-skills
+  slug: strandic-skills
+  type: skill
+  title: strandic/skills
+  description: >-
+    Skills from Strandic for building software with AI agents, deliberately.
+    Install via npx skills add strandic/skills or the Claude Code marketplace.
+
+
+    Install (from source README):
+
+    **With the [`skills`](https://github.com/vercel-labs/skills) CLI
+    (recommended) —
+
+    works across agents:**
+
+
+    ```bash
+
+    npx skills@latest add strandic/skills
+
+    ```
+
+
+    Pick the skills you want and the agents to install them on. They land as
+    normal
+
+    skills, invoked by name (e.g. `/shawarma plan`).
+
+
+    **As a Claude Code plugin (native marketplace):**
+
+
+    ```
+
+    /plugin marketplace add strandic/skills
+
+    /plugin install strandic@strandic
+
+    ```
+
+
+    A plugin install copies the whole repository into the plugin cache, evals
+    and docs
+
+    included; only `skills/` is loaded from it. Neither manifest has an exclude
+    field, so this
+
+    is acc
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - skills
+  url: https://github.com/strandic/skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/strandic/skills
+  github_url: https://github.com/strandic/skills
+  license: MIT
+  install_command: npx skills@latest
+  install_candidates:
+    - npx skills@latest
+  skill_files:
+    - evals/seven-steps-primer-defects/conditions/placebo/SKILL.md
+    - evals/seven-steps-primer-defects/conditions/run-oneliner/SKILL.md
+    - evals/seven-steps-primer-defects/conditions/treatment-no-recon/SKILL.md
+    - evals/seven-steps-primer-defects/conditions/treatment/SKILL.md
+    - evals/seven-steps-primer/conditions/oneliner/SKILL.md
+    - evals/seven-steps-primer/conditions/placebo/SKILL.md
+    - evals/seven-steps-primer/conditions/treatment-no-failure-modes/SKILL.md
+    - evals/seven-steps-primer/conditions/treatment-no-recon/SKILL.md
+    - evals/seven-steps-primer/conditions/treatment-no-setup/SKILL.md
+    - evals/seven-steps-primer/conditions/treatment-no-triage/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-02T14:27:59.916Z
+    lane: extract

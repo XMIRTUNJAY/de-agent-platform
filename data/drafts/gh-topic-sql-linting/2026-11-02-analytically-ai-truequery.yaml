@@ -1,0 +1,59 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-analytically-ai-truequery
+  slug: analytically-ai-truequery
+  type: skill
+  title: Analytically-ai/truequery
+  description: >-
+    The data standard that makes your AI coding agent better at data work.
+
+
+    Install (from source README):
+
+    TrueQuery needs [uv](https://docs.astral.sh/uv/) (Python 3.11+). Pick your
+
+    agent:
+
+
+    | Agent | What you get | Status |
+
+    |---|---|---|
+
+    | **Claude Code** | The full skill, all commands, checks on every edit and
+    at the end of each turn | Ready |
+
+    | **Codex**, **Muse Code** | Checks as the agent works, being verified live;
+    the full skill next | Early access |
+
+    | **Gemini CLI** | The full skill and checks | Coming next |
+
+    | **Cursor**, **GitHub Copilot** | The full skill and checks | Planned |
+
+    | **Any agent, terminal or CI** | The checker on its own: text, JSON or
+    SARIF | Ready |
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - analytics
+    - analytics-engineering
+    - claude-code
+    - claude-code-plugin
+    - data-engineering
+    - data-quality
+    - dbt
+  url: https://github.com/Analytically-ai/truequery
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/Analytically-ai/truequery
+  github_url: https://github.com/Analytically-ai/truequery
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugin/skills/truequery/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-11-02T14:30:38.249Z
+    lane: extract

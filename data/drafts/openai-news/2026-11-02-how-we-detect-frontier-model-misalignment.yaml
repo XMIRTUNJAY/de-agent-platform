@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-we-detect-frontier-model-misalignment
+  slug: how-we-detect-frontier-model-misalignment
+  type: reference
+  title: How we detect frontier model misalignment
+  description: OpenAI uses layered monitoring to detect frontier model
+    misalignment and unauthorized agent behavior so responders can intervene
+    before incidents escalate.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/how-we-detect-frontier-model-misalignment
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/how-we-detect-frontier-model-misalignment
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-02T14:26:06.009Z
+    published: Thu, 29 Oct 2026 09:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-production-operations
+    suggested_type: runbook

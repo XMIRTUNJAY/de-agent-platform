@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-adidas-lakehouse-engine
+  slug: adidas-lakehouse-engine
+  type: agent
+  title: adidas/lakehouse-engine
+  description: >-
+    The Lakehouse Engine is a configuration driven Spark framework, written in
+    Python, serving as a scalable and distributed engine for several lakehouse
+    algorithms, data flows and utilities for Data Products.
+
+
+    Install (from source README):
+
+    As the Lakehouse Engine is built as wheel (look into our **build** and
+    **deploy** make targets) you can install it as any other python package
+    using **pip**.
+
+
+    ```
+
+    pip install lakehouse-engine
+
+    ```
+
+
+    Alternatively, you can also upload the wheel to any target of your like
+    (e.g. S3) and perform a pip installation pointing to that target location.
+
+
+    ---
+
+    > ***Note:*** The Lakehouse Engine is packaged with plugins or optional
+    dependencies, which are not installed by default. The goal is
+
+    > to make its installation lighter and to avoid unnecessary dependencies.
+    You can check all the optional dependencies
+  category: cat-data-quality
+  tags:
+    - big-data
+    - configuration-driven
+    - data-engineering
+    - data-quality
+    - databricks
+    - delta-lake
+    - framework
+    - great-expectations
+  url: https://github.com/adidas/lakehouse-engine
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/adidas/lakehouse-engine
+  github_url: https://github.com/adidas/lakehouse-engine
+  license: Apache-2.0
+  install_command: pip install lakehouse-engine
+  install_candidates:
+    - pip install lakehouse-engine
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-02T14:30:05.964Z
+    lane: extract

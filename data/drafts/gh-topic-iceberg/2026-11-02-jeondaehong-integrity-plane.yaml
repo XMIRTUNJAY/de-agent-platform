@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jeondaehong-integrity-plane
+  slug: jeondaehong-integrity-plane
+  type: agent
+  title: JeonDaehong/integrity-plane
+  description: >-
+    Enforced PRIMARY KEY / UNIQUE / NOT NULL / FOREIGN KEY constraints for
+    Apache Iceberg, at commit time, for any engine. An Iceberg REST catalog
+    proxy in Rust with verifiable integrity certificates.
+
+
+    Install (from source README):
+
+    Needs Docker and Python 3.10+; nothing to build. Starts S3 storage, the
+    Iceberg reference REST
+
+    catalog and the Plane, then runs the demo above:
+
+
+    ```sh
+
+    git clone https://github.com/JeonDaehong/integrity-plane && cd
+    integrity-plane
+
+    docker compose -f deploy/docker-compose.yml up -d
+
+    pip install "pyiceberg[pyarrow]==0.12.0"
+
+    python demo/demo.py "docker exec integrity-plane integrity"
+
+    ```
+
+
+    Point any Iceberg client at `http://127.0.0.1:8181` as its REST catalog (S3
+    endpoint
+
+    `http://127.0.0.1:9000`, path-style, credentials `admin`/`password`) to try
+    your own commits.
+
+    `docker compose -f deploy/docker-co
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - constraints
+    - data-engineering
+    - data-integrity
+    - data-lake
+    - data-quality
+    - foreign-key
+    - iceberg
+  url: https://github.com/JeonDaehong/integrity-plane
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/JeonDaehong/integrity-plane
+  github_url: https://github.com/JeonDaehong/integrity-plane
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-02T14:28:52.533Z
+    lane: extract

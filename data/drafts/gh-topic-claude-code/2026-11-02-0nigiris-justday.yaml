@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-0nigiris-justday
+  slug: 0nigiris-justday
+  type: reference
+  title: 0nigiris/JustDay
+  description: "Your own JARVIS for Linux: a voice-and-keyboard AI agent for KDE
+    Plasma 6 that does things — apps, windows, music, mail, images, video.
+    Claude or free models, speech stays on your PC · Личный Джарвис "
+  category: cat-agentic
+  tags: []
+  url: https://github.com/0nigiris/JustDay
+  publisher: GitHub topic — claude-code
+  kind: blog
+  why: null
+  source_url: https://github.com/0nigiris/JustDay
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-02T14:27:33.812Z
+    published: 2026-11-02T14:27:24Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-streaming
+    suggested_type: null

@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mzulhaq-batchguard
+  slug: mzulhaq-batchguard
+  type: agent
+  title: Mzulhaq/batchguard
+  description: "Contract-checked Python CSV ingestion: quarantine, exact quality
+    gates, atomic SQLite publication, and audit lineage."
+  category: cat-data-quality
+  tags:
+    - backend
+    - csv
+    - data-engineering
+    - data-quality
+    - etl
+    - idempotency
+    - portfolio
+    - python
+  url: https://github.com/Mzulhaq/batchguard
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/Mzulhaq/batchguard
+  github_url: https://github.com/Mzulhaq/batchguard
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+    - pip install --no-deps
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-02T14:29:24.246Z
+    lane: extract

@@ -1,0 +1,48 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-moonshotai-kimi-code-zed-extension
+  slug: moonshotai-kimi-code-zed-extension
+  type: reference
+  title: MoonshotAI/kimi-code-zed-extension
+  description: >-
+    Kimi CLI Zed extension.
+
+
+    Install (from source README):
+
+    1. Open Zed editor
+
+    2. Go to Extensions (Cmd+Shift+X on macOS)
+
+    3. Search for "Kimi CLI"
+
+    4. Click Install
+
+
+
+    1. Open the agent panel with `Cmd+?` (macOS) or `Ctrl+?` (Windows/Linux)
+
+    2. Click the `+` button in the top right to start a new Kimi CLI thread
+
+    3. On first use, you'll be prompted to authenticate:
+       - Click "Setup LLM with /setup slash command"
+       - A terminal will open where you can run `/setup`
+       - Follow the prompts to select your LLM provider (Kimi, OpenAI, Anthropic, etc.) and enter your API key
+    4. Once configured, you can start using Kimi CLI directly in Zed!
+  category: cat-agentic
+  tags: []
+  url: https://github.com/MoonshotAI/kimi-code-zed-extension
+  publisher: GitHub org — MoonshotAI (Kimi)
+  source_url: https://github.com/MoonshotAI/kimi-code-zed-extension
+  github_url: https://github.com/MoonshotAI/kimi-code-zed-extension
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-kimi
+    extracted_at: 2026-11-02T14:27:02.274Z
+    lane: extract

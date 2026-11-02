@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-ziqing7226-bossloop
+  slug: ziqing7226-bossloop
+  type: reference
+  title: Ziqing7226/BossLoop
+  description: Portable agent-workflow protocols for idea validation and robust
+    engineering. Bounded AI-team loops that work for the boss — and report to
+    you. Strong models plan and review; cheap models build.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/Ziqing7226/BossLoop
+  publisher: GitHub topic — llm agents
+  kind: blog
+  why: null
+  source_url: https://github.com/Ziqing7226/BossLoop
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-02T14:28:02.653Z
+    published: 2026-11-02T14:26:57Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-production-operations
+      - cat-agentic
+    suggested_type: null

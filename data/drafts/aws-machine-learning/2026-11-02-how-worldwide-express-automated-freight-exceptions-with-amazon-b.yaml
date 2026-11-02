@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-worldwide-express-automated-freight-exceptions-with-amazon-b
+  slug: how-worldwide-express-automated-freight-exceptions-with-amazon-b
+  type: reference
+  title: How Worldwide Express automated freight exceptions with Amazon Bedrock
+  description: Worldwide Express automated its less-than-truckload freight
+    billing-exception process with a multi-agent solution built on Amazon
+    Bedrock. Six months after launch, the company cut active exceptions by 75%,
+    improved time-to-cash by four weeks, and unlocked $10 million in free cash
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/how-worldwide-express-automated-freight-exceptions-with-amazon-bedrock/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/how-worldwide-express-automated-freight-exceptions-with-amazon-bedrock/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-02T14:25:53.209Z
+    published: Fri, 30 Oct 2026 17:32:20 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

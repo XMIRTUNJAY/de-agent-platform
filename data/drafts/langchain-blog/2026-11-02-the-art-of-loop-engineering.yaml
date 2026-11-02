@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-art-of-loop-engineering
+  slug: the-art-of-loop-engineering
+  type: reference
+  title: The Art of Loop Engineering
+  description: Agents automate real-world work, but reliable performance requires
+    more than a good model, it requires a carefully designed harness built for
+    specific tasks. This post explores the core agent loop, how stacking and
+    extending loops builds more effective agents, and how to instrume
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/the-art-of-loop-engineering
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/the-art-of-loop-engineering
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-02T14:26:09.306Z
+    published: Thu, 29 Oct 2026 13:20:15 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

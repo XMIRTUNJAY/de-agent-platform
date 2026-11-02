@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-repowise-dev-repowise
+  slug: repowise-dev-repowise
+  type: reference
+  title: repowise-dev/repowise
+  description: "Codebase intelligence for AI and humans: code health scores,
+    auto-generated docs, git analytics, dead code detection, and architectural
+    decisions via MCP."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/repowise-dev/repowise
+  publisher: GitHub topic — mcp
+  kind: blog
+  why: null
+  source_url: https://github.com/repowise-dev/repowise
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-02T14:28:18.454Z
+    published: 2026-11-02T14:28:06Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

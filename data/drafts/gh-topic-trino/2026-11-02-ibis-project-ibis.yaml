@@ -1,0 +1,55 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ibis-project-ibis
+  slug: ibis-project-ibis
+  type: agent
+  title: ibis-project/ibis
+  description: |-
+    the portable Python dataframe library
+
+    Install (from source README):
+    You can `pip install` Ibis with a backend and example data:
+
+    ```bash
+    pip install 'ibis-framework[duckdb,examples]'
+    ```
+
+    > 💡 **Tip**
+    >
+    > See the [installation guide](https://ibis-project.org/install) for more installation options.
+
+    Then use Ibis:
+
+    ```python
+    >>> import ibis
+    >>> ibis.options.interactive = True
+    >>> t = ibis.examples.penguins.fetch()
+    >>> t
+    ┏━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┓
+    ┃ species ┃ island    ┃ bill_length_mm ┃ bill_depth_mm ┃ flipper_length_mm ┃ body_mass_g ┃ sex    ┃ year  ┃
+    ┡━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━
+  category: cat-python
+  tags:
+    - bigquery
+    - clickhouse
+    - database
+    - datafusion
+    - duckdb
+    - impala
+    - mssql
+    - mysql
+  url: https://github.com/ibis-project/ibis
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/ibis-project/ibis
+  github_url: https://github.com/ibis-project/ibis
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-02T14:29:17.132Z
+    lane: extract

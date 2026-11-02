@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-moonshotai-nano-kpu
+  slug: moonshotai-nano-kpu
+  type: plugin
+  title: MoonshotAI/nano-kpu
+  description: >-
+    Install (from source README):
+
+    Dependencies: Verilator 5, yosys (for synthesis), python3 + numpy.
+
+
+    ```bash
+
+    bash scripts/setup_env.sh                  # first time only: toolchain env
+    + cell library
+
+    source scripts/kpu-env.sh                  # put the toolchain env on PATH
+
+    python3 harness/evaluate.py --quick        # functional sim (short sequence,
+    minutes)
+
+    python3 harness/evaluate.py                # full evaluation (sim +
+    timing/area synthesis, hours)
+
+    python3 harness/evaluate.py --skip-synth   # functional + randreset +
+    latency, no synthesis
+
+    make synth                                 # area + timing flow only (no
+    sim)
+
+    make
+  category: cat-agentic
+  tags: []
+  url: https://github.com/MoonshotAI/nano-kpu
+  publisher: GitHub org — MoonshotAI (Kimi)
+  source_url: https://github.com/MoonshotAI/nano-kpu
+  github_url: https://github.com/MoonshotAI/nano-kpu
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-kimi
+    extracted_at: 2026-11-02T14:26:59.666Z
+    lane: extract

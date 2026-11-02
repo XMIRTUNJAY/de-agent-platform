@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-making-it-easier-for-websites-to-express-ai-training-preferences
+  slug: making-it-easier-for-websites-to-express-ai-training-preferences
+  type: reference
+  title: Making it easier for websites to express AI training preferences
+  description: OpenAI will honor a shared robots.txt signal to help website
+    operators communicate their AI training preferences to participating
+    providers.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/helping-websites-express-ai-training-preferences
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/helping-websites-express-ai-training-preferences
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-02T14:26:06.008Z
+    published: Fri, 30 Oct 2026 09:30:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

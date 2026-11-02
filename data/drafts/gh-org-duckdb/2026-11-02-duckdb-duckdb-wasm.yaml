@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckdb-duckdb-wasm
+  slug: duckdb-duckdb-wasm
+  type: agent
+  title: duckdb/duckdb-wasm
+  description: WebAssembly version of DuckDB
+  category: cat-databases
+  tags:
+    - analytics
+    - browser
+    - database
+    - javascript
+    - node
+    - olap
+    - sql
+    - typescript
+  url: https://github.com/duckdb/duckdb-wasm
+  publisher: GitHub org — DuckDB
+  source_url: https://github.com/duckdb/duckdb-wasm
+  github_url: https://github.com/duckdb/duckdb-wasm
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-11-02T14:31:22.123Z
+    lane: extract

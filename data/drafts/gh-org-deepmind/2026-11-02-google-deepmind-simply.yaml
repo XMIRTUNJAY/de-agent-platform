@@ -1,0 +1,37 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-simply
+  slug: google-deepmind-simply
+  type: skill
+  title: google-deepmind/simply
+  description: >-
+    Minimal and scalable research codebase in JAX, designed for rapid iteration
+    on frontier research in LLM and other autoregressive models.
+
+
+    Install (from source README):
+
+    pip install .
+
+    pip install ".[assets]"
+
+
+    uv sync
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/simply
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/simply
+  github_url: https://github.com/google-deepmind/simply
+  license: Apache-2.0
+  install_command: pip install .
+  install_candidates:
+    - pip install .
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-02T14:26:39.827Z
+    lane: extract

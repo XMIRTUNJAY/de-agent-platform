@@ -1,0 +1,60 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-github-gh-aw
+  slug: github-gh-aw
+  type: skill
+  title: github/gh-aw
+  description: >-
+    GitHub Agentic Workflows
+
+
+    Install (from source README):
+
+    Install the GitHub CLI extension:
+
+
+    ```bash
+
+    gh extension install github/gh-aw
+
+    ```
+
+
+    Then follow the [GitHub Agentic Workflows
+    quickstart](https://github.github.com/gh-aw/setup/quick-start/) to select an
+    AI engine, add a sample workflow, and run it through GitHub Actions.
+  category: cat-agentic
+  tags:
+    - actions
+    - cai
+    - ci
+    - claude-code
+    - codex
+    - copilot
+    - gh-extension
+    - github-actions
+  url: https://github.com/github/gh-aw
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/github/gh-aw
+  github_url: https://github.com/github/gh-aw
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/playwright-cli/SKILL.md
+    - .github/skills/agentic-workflows/SKILL.md
+    - .github/skills/awf-release-integrator/SKILL.md
+    - .github/skills/checkout-credential-review/SKILL.md
+    - .github/skills/console-rendering/SKILL.md
+    - .github/skills/copilot-review/SKILL.md
+    - .github/skills/create-canvas/SKILL.md
+    - .github/skills/custom-agents/SKILL.md
+    - .github/skills/custom-engine-implementation/SKILL.md
+    - .github/skills/debugging-workflows/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-02T14:27:37.069Z
+    lane: extract

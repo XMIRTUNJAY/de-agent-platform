@@ -1,0 +1,80 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mohith-akash-global-news-intel-platform
+  slug: mohith-akash-global-news-intel-platform
+  type: agent
+  title: Mohith-akash/Global-News-Intel-Platform
+  description: "Geopolitical news platform on GDELT: 30M+ events, about 100K added
+    daily. Polars, Dagster and Great Expectations load MotherDuck several times
+    a day, dbt builds tested marts weekly; AI chat answers with RAG and SQL.
+    Runs at $0/month.
+
+
+    Install (from source README):
+
+    Requires Python 3.10+, a free [MotherDuck](https://motherduck.com/) account,
+    and a free [Cerebras](https://cloud.cerebras.ai/) API key.\r
+
+    \r
+
+    ```bash\r
+
+    git clone https://github.com/Mohith-akash/Global-News-Intel-Platform.git\r
+
+    cd Global-News-Intel-Platform\r
+
+    \r
+
+    python -m venv venv\r
+
+    source venv/bin/activate        # Windows: .\\venv\\Scripts\\activate\r
+
+    pip install -r requirements.txt\r
+
+    ```\r
+
+    \r
+
+    Create a `.env` file in the project root:\r
+
+    \r
+
+    ```env\r
+
+    MOTHERDUCK_TOKEN=your_motherduck_token\r
+
+    CEREBRAS_API_KEY=your_cerebras_api_key\r
+
+    VOYAGE_API_KEY=your_voyage_api_key   # optional: enables RAG mode\r
+
+    ```\r
+
+    \r
+
+    Run the d"
+  category: cat-data-quality
+  tags:
+    - ai
+    - cerebras
+    - dagster
+    - data-analytics
+    - data-engineering
+    - data-pipeline
+    - dbt
+    - duckdb
+  url: https://github.com/Mohith-akash/Global-News-Intel-Platform
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/Mohith-akash/Global-News-Intel-Platform
+  github_url: https://github.com/Mohith-akash/Global-News-Intel-Platform
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-02T14:30:04.695Z
+    lane: extract

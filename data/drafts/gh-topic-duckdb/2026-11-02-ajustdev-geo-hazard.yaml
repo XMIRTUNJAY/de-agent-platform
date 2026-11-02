@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ajustdev-geo-hazard
+  slug: ajustdev-geo-hazard
+  type: agent
+  title: aJustDev/geo-hazard
+  description: "Natural-hazard spatial API for the Iberian Peninsula: EFFIS
+    wildfires, IGN earthquakes and AEMET warnings. FastAPI + PostGIS operational
+    plane, DuckDB/GeoParquet analytical plane."
+  category: cat-warehouses
+  tags:
+    - copernicus
+    - duckdb
+    - fastapi
+    - geoparquet
+    - geospatial
+    - natural-hazards
+    - postgis
+  url: https://github.com/aJustDev/geo-hazard
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/aJustDev/geo-hazard
+  github_url: https://github.com/aJustDev/geo-hazard
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-02T14:29:09.830Z
+    lane: extract

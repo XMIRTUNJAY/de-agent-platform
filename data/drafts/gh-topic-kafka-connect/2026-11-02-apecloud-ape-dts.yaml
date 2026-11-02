@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-apecloud-ape-dts
+  slug: apecloud-ape-dts
+  type: reference
+  title: apecloud/ape-dts
+  description: ApeCloud's Data Transfer Suite, written in Rust. Provides
+    ultra-fast data replication between MySQL, PostgreSQL, Redis, MongoDB, Kafka
+    and ClickHouse, ideal for disaster recovery (DR) and migration sc
+  category: cat-databases
+  tags: []
+  url: https://github.com/apecloud/ape-dts
+  publisher: GitHub topic — Kafka connectors
+  kind: blog
+  why: null
+  source_url: https://github.com/apecloud/ape-dts
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-02T14:29:59.548Z
+    published: 2026-11-02T06:18:19Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+      - cat-sql
+      - cat-kafka
+    suggested_type: runbook

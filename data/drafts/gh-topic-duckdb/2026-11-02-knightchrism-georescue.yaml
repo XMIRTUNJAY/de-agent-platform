@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-knightchrism-georescue
+  slug: knightchrism-georescue
+  type: reference
+  title: knightchrism/georescue
+  description: Audit-first GIS data-quality checks and logged, reviewable repairs
+    for parcel datasets, with deed/COGO verification and an MCP server for AI
+    agents.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/knightchrism/georescue
+  publisher: GitHub topic — DuckDB tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/knightchrism/georescue
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-02T14:29:11.400Z
+    published: 2026-11-02T14:24:35Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

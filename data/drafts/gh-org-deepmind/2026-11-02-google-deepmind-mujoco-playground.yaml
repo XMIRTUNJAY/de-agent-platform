@@ -1,0 +1,45 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-mujoco-playground
+  slug: google-deepmind-mujoco-playground
+  type: agent
+  title: google-deepmind/mujoco_playground
+  description: >-
+    An open-source library for sim and real robot demos on top of MuJoCo.
+
+
+    Install (from source README):
+
+    You can install MuJoCo Playground directly from PyPI:
+
+
+    ```sh
+
+    pip install playground
+
+    ```
+
+
+    > [!IMPORTANT]
+
+    > We recommend users to install [from source](#from-source) to get the
+    latest features and bug fixes from MuJoCo.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/mujoco_playground
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/mujoco_playground
+  github_url: https://github.com/google-deepmind/mujoco_playground
+  license: Apache-2.0
+  install_command: pip install playground
+  install_candidates:
+    - pip install playground
+    - pip install -U
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-02T14:26:36.904Z
+    lane: extract

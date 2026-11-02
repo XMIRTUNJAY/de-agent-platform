@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-benchmarking-vector-search-in-six-database-engines
+  slug: benchmarking-vector-search-in-six-database-engines
+  type: reference
+  title: Benchmarking Vector search in six database engines
+  description: "We loaded 990,000 OpenAI embeddings of 1,536 dimensions into six
+    databases that index vectors themselves, built an HNSW index in each, and
+    measured five things: time to a queryable index, storage and memory, recall
+    against throughput, throughput under concurrent clients, and what"
+  category: cat-agentic
+  tags: []
+  url: https://www.percona.com/blog/benchmarking-vector-search-in-six-database-engines/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/benchmarking-vector-search-in-six-database-engines/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-02T14:26:24.345Z
+    published: Thu, 29 Oct 2026 16:46:38 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-jagadeeshck-dataobs
+  slug: jagadeeshck-dataobs
+  type: reference
+  title: Jagadeeshck/DataObs
+  description: Cloud-agnostic data observability platform — OpenTelemetry-native
+    telemetry for infrastructure, pipelines, data quality, and business impact.
+    Elasticsearch/Kibana + Grafana Cloud + Kubernetes ready.
+  category: cat-data-observability
+  tags: []
+  url: https://github.com/Jagadeeshck/DataObs
+  publisher: GitHub topic — data observability
+  kind: blog
+  why: null
+  source_url: https://github.com/Jagadeeshck/DataObs
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-02T14:29:49.344Z
+    published: 2026-11-02T09:06:20Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-infrastructure
+      - cat-data-quality
+      - cat-data-observability
+    suggested_type: null

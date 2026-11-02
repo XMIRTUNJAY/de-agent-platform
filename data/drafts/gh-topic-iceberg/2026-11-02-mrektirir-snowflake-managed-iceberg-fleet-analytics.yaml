@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-mrektirir-snowflake-managed-iceberg-fleet-analytics
+  slug: mrektirir-snowflake-managed-iceberg-fleet-analytics
+  type: reference
+  title: MrEktirir/snowflake-managed-iceberg-fleet-analytics
+  description: End-to-end fleet analytics pipeline using Snowflake-managed Apache
+    Iceberg tables, Dynamic Tables, Python telemetry simulation, DuckDB, and
+    Apache Spark interoperability.
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/MrEktirir/snowflake-managed-iceberg-fleet-analytics
+  publisher: GitHub topic — Iceberg tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/MrEktirir/snowflake-managed-iceberg-fleet-analytics
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-02T14:28:56.631Z
+    published: 2026-11-02T10:33:38Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-python
+      - cat-databases
+      - cat-warehouses
+    suggested_type: tutorial

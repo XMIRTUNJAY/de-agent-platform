@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-multi-node-unused-index-verification
+  slug: multi-node-unused-index-verification
+  type: reference
+  title: Multi-Node Unused Index Verification
+  description: "Every MySQL schema that s been around for a few years collects
+    indexes nobody remembers adding. Some were for a report that was retired.
+    Some came from an ORM migration. A few were added just in case and never
+    used. They all cost something: extra writes on every INSERT and UPDATE"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/multi-node-unused-index-verification/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/multi-node-unused-index-verification/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-02T14:26:24.343Z
+    published: Sun, 01 Nov 2026 05:26:49 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-cost-engineering
+    suggested_type: null

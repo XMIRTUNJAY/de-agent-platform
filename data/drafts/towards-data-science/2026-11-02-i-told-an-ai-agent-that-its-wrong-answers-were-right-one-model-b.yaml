@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-i-told-an-ai-agent-that-its-wrong-answers-were-right-one-model-b
+  slug: i-told-an-ai-agent-that-its-wrong-answers-were-right-one-model-b
+  type: reference
+  title: I Told an AI Agent That Its Wrong Answers Were Right. One Model Believed Me.
+  description: "A research paper claims reward labels barely change how agents
+    learn. I tested that on three models, and one of them did exactly what the
+    wrong labels told it to. The post I Told an AI Agent That Its Wrong Answers
+    Were Right. One Model Believed Me. appeared first on Towards Data "
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/i-told-an-ai-agent-that-its-wrong-answers-were-right-one-model-believed-me/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/i-told-an-ai-agent-that-its-wrong-answers-were-right-one-model-believed-me/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-02T14:26:12.975Z
+    published: Sat, 31 Oct 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

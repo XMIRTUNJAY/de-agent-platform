@@ -1,0 +1,54 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-david2526ia-factorypulse-contracts
+  slug: david2526ia-factorypulse-contracts
+  type: agent
+  title: david2526IA/factorypulse-contracts
+  description: |-
+    Versioned event contracts for the FactoryPulse reference platform
+
+    Install (from source README):
+    ```bash
+    git clone https://github.com/david2526IA/factorypulse-contracts.git
+    cd factorypulse-contracts
+    python -m venv .venv
+    ```
+
+    Activate the environment, then:
+
+    ```bash
+    pip install -e ".[dev]"
+    factorypulse-contracts list
+    factorypulse-contracts validate telemetry.v1 examples/telemetry.valid.json
+    pytest -q
+    ```
+
+    The invalid example fails deliberately:
+
+    ```bash
+    factorypulse-contracts validate telemetry.v1 examples/telemetry.invalid.json
+    ```
+  category: cat-governance
+  tags:
+    - data-contracts
+    - event-driven
+    - factorypulse
+    - industrial-iot
+    - json-schema
+    - python
+  url: https://github.com/david2526IA/factorypulse-contracts
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/david2526IA/factorypulse-contracts
+  github_url: https://github.com/david2526IA/factorypulse-contracts
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-02T14:29:33.969Z
+    lane: extract

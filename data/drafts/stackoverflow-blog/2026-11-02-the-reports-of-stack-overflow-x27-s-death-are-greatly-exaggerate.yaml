@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-reports-of-stack-overflow-x27-s-death-are-greatly-exaggerate
+  slug: the-reports-of-stack-overflow-x27-s-death-are-greatly-exaggerate
+  type: reference
+  title: The reports of Stack Overflow&#x27;s death are greatly exaggerated
+  description: I’ve seen the recent predictions about Stack Overflow’s demise.
+    They make for compelling headlines, but they confuse a change in how people
+    access knowledge with the disappearance of the knowledge—and the
+    company—behind it.
+  category: null
+  tags: []
+  url: https://stackoverflow.blog/2026/10/29/the-reports-of-stack-overflow-s-death-are-greatly-exaggerated/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/10/29/the-reports-of-stack-overflow-s-death-are-greatly-exaggerated/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-02T14:26:10.044Z
+    published: Thu, 29 Oct 2026 22:30:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

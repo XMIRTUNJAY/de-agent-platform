@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-deepset-ai-deepset-n8n-nodes
+  slug: deepset-ai-deepset-n8n-nodes
+  type: agent
+  title: deepset-ai/deepset-n8n-nodes
+  description: "N8n community node package for integrating with the deepset's
+    Haystack Enterprise platform. "
+  category: cat-agentic
+  tags:
+    - ai
+    - deepset
+    - deepset-ai
+    - haystack
+    - haystack-ai
+    - haystack-enterprise
+    - mcp
+  url: https://github.com/deepset-ai/deepset-n8n-nodes
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/deepset-ai/deepset-n8n-nodes
+  github_url: https://github.com/deepset-ai/deepset-n8n-nodes
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-02T14:28:18.168Z
+    lane: extract

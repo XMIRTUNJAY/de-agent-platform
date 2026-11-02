@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-neural-network-learned-to-read-digits-from-pure-noise
+  slug: a-neural-network-learned-to-read-digits-from-pure-noise
+  type: reference
+  title: A Neural Network Learned to Read Digits From Pure Noise
+  description: A small NumPy reproduction of subliminal learning, and a short
+    argument for why it works The post A Neural Network Learned to Read Digits
+    From Pure Noise appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/a-neural-network-learned-to-read-digits-from-pure-noise/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/a-neural-network-learned-to-read-digits-from-pure-noise/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-02T14:26:12.974Z
+    published: Sun, 01 Nov 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

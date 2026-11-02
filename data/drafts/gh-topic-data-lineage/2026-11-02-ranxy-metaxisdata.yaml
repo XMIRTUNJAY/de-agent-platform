@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ranxy-metaxisdata
+  slug: ranxy-metaxisdata
+  type: skill
+  title: Ranxy/metaxisdata
+  description: >-
+    Self-hosted data governance and metadata platform: sync MySQL/TiDB and
+    PostgreSQL schemas into one searchable registry, and derive table- and
+    column-level lineage from SQL and OpenLineage.
+
+
+    Install (from source README):
+
+    You need Docker and a PostgreSQL database the container can reach. Images
+    are
+
+    published to GHCR for `linux/amd64` and `linux/arm64`:
+
+
+    ```bash
+
+    docker run -d --name metaxisdata \
+      -p 8083:8083 \
+      -e PG_URL='postgres://user:password@db-host:5432/metaxisdata?sslmode=disable' \
+      ghcr.io/ranxy/metaxisdata:latest
+    ```
+
+
+    Without Docker at hand, every release also publishes the same server as
+
+    static binaries for five platforms — download one from GitHub Releases and
+
+    run it directly; the deploy guide's *Get the server* section shows how.
+
+
+    Open `http://<host>:8083` and:
+
+
+    1. **Create the first account.**
+  category: cat-data-observability
+  tags:
+    - column-level-lineage
+    - data-governance
+    - data-lineage
+    - golang
+    - mcp
+    - metadata
+    - openlineage
+    - self-hosted
+  url: https://github.com/Ranxy/metaxisdata
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/Ranxy/metaxisdata
+  github_url: https://github.com/Ranxy/metaxisdata
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - cli/skill/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-02T14:29:43.011Z
+    lane: extract

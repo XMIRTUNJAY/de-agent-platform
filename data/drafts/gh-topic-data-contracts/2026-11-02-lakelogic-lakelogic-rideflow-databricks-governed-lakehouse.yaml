@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-lakelogic-lakelogic-rideflow-databricks-governed-lakehouse
+  slug: lakelogic-lakelogic-rideflow-databricks-governed-lakehouse
+  type: architecture
+  title: LakeLogic/lakelogic-rideflow-databricks-governed-lakehouse
+  description: A data platform architecture on Databricks built from data
+    contracts. RideFlow runs a data mesh with a Unity Catalog catalog per
+    domain, Bronze-to-Gold pipelines, quality checks and quarantine, using
+    LakeLogic.
+  category: cat-databricks
+  tags:
+    - data-architecture
+    - data-contracts
+    - data-governance
+    - data-mesh
+    - data-platform
+    - data-quality
+    - databricks
+    - lakehouse
+  url: https://github.com/LakeLogic/lakelogic-rideflow-databricks-governed-lakehouse
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/LakeLogic/lakelogic-rideflow-databricks-governed-lakehouse
+  github_url: https://github.com/LakeLogic/lakelogic-rideflow-databricks-governed-lakehouse
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-02T14:29:37.247Z
+    lane: extract

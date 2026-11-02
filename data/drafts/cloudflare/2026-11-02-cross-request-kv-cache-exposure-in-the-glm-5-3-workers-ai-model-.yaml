@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-cross-request-kv-cache-exposure-in-the-glm-5-3-workers-ai-model-
+  slug: cross-request-kv-cache-exposure-in-the-glm-5-3-workers-ai-model-
+  type: reference
+  title: Cross-request KV cache exposure in the GLM-5.3 Workers AI model, and our
+    remediation with SGLang
+  description: A configuration mismatch in GLM 5.3 on Workers AI triggered an
+    SGLang bug that exposed KV cache pages across requests. Here is how we
+    addressed the issue.
+  category: cat-agentic
+  tags: []
+  url: https://blog.cloudflare.com/kv-cache-exposure-remediation/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/kv-cache-exposure-remediation/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-02T14:25:59.712Z
+    published: Mon, 26 Oct 2026 22:01:23 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

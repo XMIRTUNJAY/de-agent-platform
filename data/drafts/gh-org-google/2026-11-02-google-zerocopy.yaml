@@ -1,0 +1,39 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-zerocopy
+  slug: google-zerocopy
+  type: skill
+  title: google/zerocopy
+  description: Zerocopy makes zero-cost memory manipulation effortless. We write
+    `unsafe` so you don’t have to.
+  category: cat-cost-engineering
+  tags:
+    - memory
+    - memory-safety
+    - performance
+    - rust
+    - zero-copy
+  url: https://github.com/google/zerocopy
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/zerocopy
+  github_url: https://github.com/google/zerocopy
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - evals/unsafe-rust/frozen-packages/072a5c9d1b0000d04986f92a62ecc0ee2c7ff60c931c3fcd500128739c06c106/SKILL.md
+    - evals/unsafe-rust/frozen-packages/40b4171cc9daf7e51ba032aef52157a85a49c4c12cea8696deadb948e0867897/SKILL.md
+    - evals/unsafe-rust/frozen-packages/668f70202c7bc8f23f7f894fb784a9629fd292c7f6fe69ede815b0e4c10137bf/SKILL.md
+    - evals/unsafe-rust/frozen-packages/6d7e197e431b82eb81dbe7eefc79fde811e0e238435d38c69460cc068e631abb/SKILL.md
+    - evals/unsafe-rust/frozen-packages/7ae4d42abd086720ed97bf1ef8b22f66b1d0ed33a0a5834b17eebfdc245c4d52/SKILL.md
+    - evals/unsafe-rust/frozen-packages/d97b9ace50109216614fbb7c975ac9c97508bfa928381d247869699593a2bcdd/SKILL.md
+    - skills/unsafe-rust/SKILL.md
+    - skills/zerocopy-development/SKILL.md
+    - skills/zerocopy-review/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-02T14:26:45.264Z
+    lane: extract

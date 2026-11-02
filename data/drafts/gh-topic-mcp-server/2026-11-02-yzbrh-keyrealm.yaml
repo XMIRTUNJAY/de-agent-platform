@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-yzbrh-keyrealm
+  slug: yzbrh-keyrealm
+  type: agent
+  title: YZBRH/keyrealm
+  description: Local-first credential manager & validator for red teams /
+    pentest：致力于 ALL IN ONE 的本地凭据管理与验证平台。 允许将红队渗透测试中获取的散落在各处的 API Key、云厂商
+    AK/SK、机器人 Token、邮箱授权码、登录态等集中加密保管、便捷验证与快速利用。多插件多类别，单条·批量·定时验证，内置 MCP
+    Server；AES-256-GCM 字段级加密，每凭据可选代理出口，加密/明文备份可跨库还原；数据只存本机、不联网同步，Windows / macOS
+    / Linux。
+  category: cat-agentic
+  tags:
+    - api-key
+    - api-key-validator
+    - cloud-security
+    - credential-manager
+    - credential-validation
+    - cybersecurity
+    - desktop-app
+    - encryption
+  url: https://github.com/YZBRH/keyrealm
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/YZBRH/keyrealm
+  github_url: https://github.com/YZBRH/keyrealm
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-02T14:27:46.347Z
+    lane: extract

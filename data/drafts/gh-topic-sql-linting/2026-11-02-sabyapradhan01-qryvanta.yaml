@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sabyapradhan01-qryvanta
+  slug: sabyapradhan01-qryvanta
+  type: reference
+  title: sabyapradhan01/QRYVanta
+  description: QRYVANTA (Query Intelligence Studio) is an offline-first desktop
+    SQL workbench for SQL linting, query performance analysis, database
+    exploration, and SQL learning across Oracle, MySQL, and PostgreSQL.
+  category: cat-databases
+  tags: []
+  url: https://github.com/sabyapradhan01/QRYVanta
+  publisher: GitHub topic — SQL linting & review
+  kind: blog
+  why: null
+  source_url: https://github.com/sabyapradhan01/QRYVanta
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-11-02T14:30:43.626Z
+    published: 2026-10-28T15:37:00Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+      - cat-sql
+    suggested_type: null

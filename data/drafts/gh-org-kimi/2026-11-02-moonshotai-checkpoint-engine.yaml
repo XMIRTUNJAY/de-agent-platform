@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-moonshotai-checkpoint-engine
+  slug: moonshotai-checkpoint-engine
+  type: agent
+  title: MoonshotAI/checkpoint-engine
+  description: |-
+    Checkpoint-engine is a simple middleware to update model weights in LLM inference engines
+
+    Install (from source README):
+    Use the fastest broadcast implementation
+
+    ```Bash
+    pip install checkpoint-engine
+    ```
+
+    Use the flexible P2P implementation, notice this will install `mooncake-transfer-engine` to support RDMA transfer between different ranks.
+
+    ```Bash
+    pip install 'checkpoint-engine[p2p]'
+    ```
+
+
+    Prepare an H800 or H20 machine with 8 GPUs with vLLM. Be sure to include [/collective_rpc API endpoint](https://github.com/vllm-project/vllm/commit/f7cf5b512ee41f36613deb2471a44de5f304f70d) commit (available in main branch) since checkpoint-engine will use this endpoint to update weights. vLLM version `v0.10.2` is fully te
+  category: cat-agentic
+  tags: []
+  url: https://github.com/MoonshotAI/checkpoint-engine
+  publisher: GitHub org — MoonshotAI (Kimi)
+  source_url: https://github.com/MoonshotAI/checkpoint-engine
+  github_url: https://github.com/MoonshotAI/checkpoint-engine
+  license: MIT
+  install_command: pip install checkpoint-engine
+  install_candidates:
+    - pip install checkpoint-engine
+    - pip install vllm==0.10.2
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-kimi
+    extracted_at: 2026-11-02T14:26:57.519Z
+    lane: extract

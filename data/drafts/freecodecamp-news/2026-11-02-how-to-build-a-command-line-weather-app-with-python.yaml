@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-a-command-line-weather-app-with-python
+  slug: how-to-build-a-command-line-weather-app-with-python
+  type: reference
+  title: How to Build a Command-Line Weather App with Python
+  description: After doing a few basic Python projects, I got a bit bored of
+    programs that just take input and print something back. I wanted to make
+    something that actually gets data from the internet. So, I built
+  category: cat-python
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-build-a-command-line-weather-app-with-python/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-build-a-command-line-weather-app-with-python/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-02T14:26:11.597Z
+    published: Wed, 28 Oct 2026 21:16:04 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

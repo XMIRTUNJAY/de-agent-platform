@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-accelerate-agentic-ai-with-nvidia-nemotron-models-on-amazon-eks-
+  slug: accelerate-agentic-ai-with-nvidia-nemotron-models-on-amazon-eks-
+  type: reference
+  title: Accelerate agentic AI with NVIDIA Nemotron models on Amazon EKS and
+    SageMaker HyperPod EKS
+  description: NVIDIA Nemotron 3.5 Super VL is a 120B-parameter mixture-of-experts
+    model that pairs reasoning and tool use with multimodal understanding. This
+    post explores its architecture and use cases, then shows how to deploy it on
+    Amazon EKS, EKS Auto Mode, and Amazon SageMaker HyperPod EK
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/accelerate-agentic-ai-with-nvidia-nemotron-models-on-amazon-eks-and-sagemaker-hyperpod-eks/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/accelerate-agentic-ai-with-nvidia-nemotron-models-on-amazon-eks-and-sagemaker-hyperpod-eks/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-02T14:25:53.215Z
+    published: Thu, 29 Oct 2026 16:11:08 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

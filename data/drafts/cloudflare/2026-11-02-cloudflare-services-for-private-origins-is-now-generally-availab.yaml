@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-cloudflare-services-for-private-origins-is-now-generally-availab
+  slug: cloudflare-services-for-private-origins-is-now-generally-availab
+  type: reference
+  title: Cloudflare services for private origins is now generally available
+  description: Public traffic to private origins, with WAF, bot management,
+    caching, and Workers, is now available to every customer with Cloudflare One
+    connectivity.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/private-origins-public-to-private/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/private-origins-public-to-private/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-02T14:25:59.711Z
+    published: Fri, 30 Oct 2026 14:23:43 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-we-taught-ai-to-answer-questions-who-taught-it-to-change-its-min
+  slug: we-taught-ai-to-answer-questions-who-taught-it-to-change-its-min
+  type: reference
+  title: We Taught AI to Answer Questions. Who Taught It to Change Its Mind?
+  description: When new evidence kills one conclusion, do the decisions built on
+    it change too? I tested six update strategies, then a local model. The post
+    We Taught AI to Answer Questions. Who Taught It to Change Its Mind? appeared
+    first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/we-taught-ai-to-answer-questions-who-taught-it-to-change-its-mind/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/we-taught-ai-to-answer-questions-who-taught-it-to-change-its-mind/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-02T14:26:12.975Z
+    published: Sat, 31 Oct 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

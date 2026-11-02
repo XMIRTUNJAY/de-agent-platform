@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-you-should-stop-using-arbiters-in-mongodb
+  slug: why-you-should-stop-using-arbiters-in-mongodb
+  type: reference
+  title: Why you should stop using ARBITERS in MongoDB
+  description: This blog post was born of a discussion with a colleague in Percona
+    Support, who also co-authored it with me here on the use of the ARBITER
+    feature in MongoDB installations nowadays. Turns out, after analyzing past
+    real cases we ve faced in support, maybe it s time to say goodbye
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/why-you-should-stop-using-arbiters-in-mongodb/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/why-you-should-stop-using-arbiters-in-mongodb/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-02T14:26:24.348Z
+    published: Wed, 28 Oct 2026 22:07:29 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

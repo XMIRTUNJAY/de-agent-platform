@@ -1,0 +1,83 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-cotal-ai-cotal
+  slug: cotal-ai-cotal
+  type: skill
+  title: Cotal-AI/Cotal
+  description: >-
+    The open standard for agent coordination
+
+
+    Install (from source README):
+
+    ```bash
+
+    curl -fsSL https://get.cotal.ai | sh
+
+    ```
+
+
+    The installer writes to your home directory without sudo and opens guided
+    setup. You can
+
+    [read the script](https://get.cotal.ai) first or preview it with `| sh -s --
+    --dry-run`.
+
+
+    On Windows, or with an existing Node 22.10+ installation:
+
+
+    ```bash
+
+    npm install -g cotal-ai
+
+    cotal setup
+
+    ```
+
+
+    Setup prepares a space, configures your chosen application and seeds a
+    `default` persona.
+
+    It asks separately whether to start. To prepare only, use `cotal setup
+    --configure-only`.
+
+    If you leave startup for later, run these from the project folder:
+
+
+    ```bash
+
+    cotal u
+  category: cat-agentic
+  tags:
+    - a2a
+    - agent-communication
+    - agent-mesh
+    - agent-orchestration
+    - agent-skills
+    - ai
+    - ai-agents
+    - claude-code
+  url: https://github.com/Cotal-AI/Cotal
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/Cotal-AI/Cotal
+  github_url: https://github.com/Cotal-AI/Cotal
+  license: Apache-2.0
+  install_command: npm install -g cotal-ai
+  install_candidates:
+    - npm install -g cotal-ai
+  skill_files:
+    - .claude/skills/cold-review/SKILL.md
+    - .claude/skills/parallel-feature-managers/SKILL.md
+    - .claude/skills/pixel-face/SKILL.md
+    - claude-plugin/cotal-skills/skills/team-topology/SKILL.md
+    - implementations/cli/cotal-skills/skills/team-topology/SKILL.md
+    - skills/cotal-mesh/SKILL.md
+    - website/public/.well-known/agent-skills/cotal-setup/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-02T14:27:59.038Z
+    lane: extract

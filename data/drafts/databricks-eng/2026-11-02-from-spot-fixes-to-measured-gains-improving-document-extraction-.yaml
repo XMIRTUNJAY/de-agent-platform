@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-spot-fixes-to-measured-gains-improving-document-extraction-
+  slug: from-spot-fixes-to-measured-gains-improving-document-extraction-
+  type: reference
+  title: "From spot fixes to measured gains: improving document extraction
+    accuracy with ai_extract and MLflow Prompt Registry"
+  description: "Document extraction often starts with a simple loop: spot an
+    incorrect field, adjust..."
+  category: cat-agentic
+  tags: []
+  url: https://www.databricks.com/blog/spot-fixes-measured-gains-improving-document-extraction-accuracy-aiextract-and-mlflow-prompt
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/spot-fixes-measured-gains-improving-document-extraction-accuracy-aiextract-and-mlflow-prompt
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-02T14:25:56.361Z
+    published: Tue, 27 Oct 2026 18:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-gitemre-reproduce
+  slug: gitemre-reproduce
+  type: skill
+  title: gitemre/reproduce
+  description: >-
+    Agent Skill: reproduce a mobile crash on Android/iOS and prove it with a
+    device run or a failing test.
+
+
+    Install (from source README):
+
+    With the Agent Skills CLI, add both skills:
+
+
+    ```bash
+
+    npx skills add gitemre/reproduce
+
+    npx skills add gitemre/reproduce --skill=fix-crash
+
+    ```
+
+
+    From a clone, the installer copies both skills into the agent folders:
+
+
+    ```bash
+
+    git clone https://github.com/gitemre/reproduce
+
+    cd reproduce
+
+    scripts/install-skill.sh
+
+    ```
+
+
+    - Default: `reproduce` and `fix-crash` in `~/.claude/skills` and
+    `~/.agents/skills` (the shared folder Codex,
+      OpenCode, Gemini CLI, Cursor and GitHub Copilot read). Existing copies in Antigravity's
+      `~/.gemini/config/skills` or OpenCode's `~/.config/opencode/skills` are refreshed too.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - android
+    - crash-reporting
+    - crashlytics
+    - flutter
+    - ios
+    - react-native
+    - sentry
+  url: https://github.com/gitemre/reproduce
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/gitemre/reproduce
+  github_url: https://github.com/gitemre/reproduce
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/fix-crash/SKILL.md
+    - skills/reproduce/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-02T14:27:56.529Z
+    lane: extract

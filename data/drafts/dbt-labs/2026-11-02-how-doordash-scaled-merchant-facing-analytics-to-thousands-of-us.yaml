@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-doordash-scaled-merchant-facing-analytics-to-thousands-of-us
+  slug: how-doordash-scaled-merchant-facing-analytics-to-thousands-of-us
+  type: reference
+  title: How DoorDash scaled merchant-facing analytics to thousands of users in
+    weeks, on dbt and ThoughtSpot
+  description: DoorDash used a dbt-defined semantic layer to scale analytics from
+    pilot to thousands of merchant users in weeks.
+  category: cat-dbt
+  tags: []
+  url: https://www.getdbt.com/blog/doordash-merchant-analytics-thoughtspot-self-serve
+  publisher: dbt Labs Blog
+  kind: blog
+  why: null
+  source_url: https://www.getdbt.com/blog/doordash-merchant-analytics-thoughtspot-self-serve
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: dbt-labs
+    extracted_at: 2026-11-02T14:25:58.670Z
+    published: Tue, 27 Oct 2026 18:38:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-dbt
+    suggested_type: null
