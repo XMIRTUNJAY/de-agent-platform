@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hytfjwr-dbtl
+  slug: hytfjwr-dbtl
+  type: agent
+  title: hytfjwr/dbtl
+  description: >-
+    A TUI tool for exploring dbt model lineage
+
+
+    Install (from source README):
+
+    ```console
+
+    $ brew install hytfjwr/tap/dbtl
+
+    ```
+
+
+    Homebrew works on macOS and Linux. Other options:
+
+
+    - **Prebuilt binaries.** Download a tarball for your platform from the
+    [releases page](https://github.com/hytfjwr/dbtl/releases). `checksums.txt`
+    is included.
+
+    - **From source** (Rust 1.92+):
+
+      ```console
+      $ git clone https://github.com/hytfjwr/dbtl.git
+      $ cd dbtl
+      $ cargo install --path .
+      ```
+
+
+    Run it at the root of any dbt project:
+
+
+    ```console
+
+    $ dbtl
+
+    ```
+
+
+    If `target/manifest.json` exists, `dbtl` uses it. Otherwise it parses the
+    project source directly.
+
+
+    Source mode infers lineage from the 
+  category: cat-data-observability
+  tags:
+    - analytics-engineering
+    - cli
+    - data-lineage
+    - dbt
+    - ratatui
+    - rust
+    - terminal
+    - tui
+  url: https://github.com/hytfjwr/dbtl
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/hytfjwr/dbtl
+  github_url: https://github.com/hytfjwr/dbtl
+  license: MIT
+  install_command: brew install hytfjwr/tap/dbtl
+  install_candidates:
+    - brew install hytfjwr/tap/dbtl
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-09T14:55:05.500Z
+    lane: extract

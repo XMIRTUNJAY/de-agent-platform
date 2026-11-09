@@ -1,0 +1,54 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mobsuccess-devops-aws-glue-schema-registry
+  slug: mobsuccess-devops-aws-glue-schema-registry
+  type: agent
+  title: mobsuccess-devops/aws-glue-schema-registry
+  description: |-
+    Kotlin/Gradle fork of awslabs/aws-glue-schema-registry: Avro, JSON Schema and Protobuf serdes for Kafka, Kafka Streams, Kafka Connect and Kinesis, on JVM 17.
+
+    Install (from source README):
+    You need an AWS account with the [Glue Schema Registry set up](https://docs.aws.amazon.com/glue/latest/dg/schema-registry-gs.html),
+    [credentials the AWS SDK can resolve](https://docs.aws.amazon.com/sdk-for-java/latest/developer-guide/home.html),
+    and JVM 17 or later.
+
+    Releases are on **Maven Central** under the `com.mobsuccess` group — no repository block, no
+    token:
+
+    ```kotlin
+    repositories {
+        mavenCentral()
+    }
+
+    dependencies {
+        implementation("com.mobsuccess:schema-registry-serde:<version>")
+    }
+    ```
+
+    The latest version is on
+    [Maven Central](https://central.sonatype.com/artifact/com.mobsuccess
+  category: cat-streaming
+  tags:
+    - avro
+    - aws-glue
+    - json-schema
+    - kafka
+    - kafka-connect
+    - kotlin
+    - protobuf
+    - schema-registry
+  url: https://github.com/mobsuccess-devops/aws-glue-schema-registry
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/mobsuccess-devops/aws-glue-schema-registry
+  github_url: https://github.com/mobsuccess-devops/aws-glue-schema-registry
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-09T14:55:29.326Z
+    lane: extract

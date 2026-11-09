@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-agent-distraction
+  slug: agent-distraction
+  type: reference
+  title: Agent Distraction
+  description: Analysis of over 913,000 coding agent sessions reveals that 13%
+    expose agents to inline TODO(b/...) comments. In 6% of encounters, agents
+    act on these comments, with 83% being entirely unprompted by the developer.
+    These detours result in significant overhead—adding 70% more steps
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/agent-distraction/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/agent-distraction/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-09T14:51:20.553Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

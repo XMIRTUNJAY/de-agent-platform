@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-agents-aren-t-humans-but-they-kinda-are
+  slug: agents-aren-t-humans-but-they-kinda-are
+  type: reference
+  title: Agents aren’t humans (but they kinda are)
+  description: AI agents act for millions, but servers see intermediaries that
+    strip user visibility. This post defines the problem space and introduces a
+    collaborative approach to safely identifying, allowing, and managing this
+    automated traffic.
+  category: cat-agentic
+  tags: []
+  url: https://blog.cloudflare.com/trusted-agent-delegation/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/trusted-agent-delegation/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-09T14:51:24.317Z
+    published: Thu, 05 Nov 2026 17:03:04 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

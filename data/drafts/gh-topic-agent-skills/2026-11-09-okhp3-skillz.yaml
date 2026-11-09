@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-okhp3-skillz
+  slug: okhp3-skillz
+  type: skill
+  title: OKHP3/skillz
+  description: Agent Skills (SKILL.md) by OverKill Hill for Claude, OpenClaw, and
+    Codex. BPMN-aware Mermaid diagramming, a LinkedIn voice-to-post pipeline,
+    and process-capture meta-skills for turning recurring work into reusable
+    agent skills. Gotta have the skillz to pay the bills.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-skills
+    - linkedin
+    - mermaid
+    - openclaw-skills
+    - skill-md
+    - skills-sh
+  url: https://github.com/OKHP3/skillz
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/OKHP3/skillz
+  github_url: https://github.com/OKHP3/skillz
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/architecture-decision-records/SKILL.md
+    - .agents/skills/catalog-integrity/SKILL.md
+    - .agents/skills/frontend-design/SKILL.md
+    - .agents/skills/okhp3-artifact-validation/SKILL.md
+    - .agents/skills/okhp3-as-is-process-capture/SKILL.md
+    - .agents/skills/okhp3-brand-style-registry/SKILL.md
+    - .agents/skills/okhp3-capture-intake/SKILL.md
+    - .agents/skills/okhp3-chatgpt-project-migration/SKILL.md
+    - .agents/skills/okhp3-custom-gpt-builder/SKILL.md
+    - .agents/skills/okhp3-custom-gpt-readiness/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-09T14:53:21.347Z
+    lane: extract

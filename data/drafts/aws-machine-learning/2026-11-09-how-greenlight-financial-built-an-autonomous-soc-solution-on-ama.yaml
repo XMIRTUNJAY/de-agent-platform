@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-greenlight-financial-built-an-autonomous-soc-solution-on-ama
+  slug: how-greenlight-financial-built-an-autonomous-soc-solution-on-ama
+  type: architecture
+  title: How Greenlight Financial built an autonomous SOC solution on Amazon
+    Bedrock AgentCore
+  description: Greenlight Financial resolves more than 90% of up to 4,000 monthly
+    security and risk cases without human intervention using Luna, a tiered
+    multi-agent system on Amazon Bedrock AgentCore. This post covers the
+    architecture, episodic memory for continuous learning, and the expansion
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/how-greenlight-financial-built-an-autonomous-soc-solution-on-amazon-bedrock-agentcore/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/how-greenlight-financial-built-an-autonomous-soc-solution-on-amazon-bedrock-agentcore/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-09T14:51:17.696Z
+    published: Fri, 06 Nov 2026 16:55:05 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: architecture

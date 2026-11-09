@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-saadkoker-agentic-mix-loop
+  slug: saadkoker-agentic-mix-loop
+  type: reference
+  title: saadkoker/agentic-mix-loop
+  description: >-
+    LLM agents mix raw multitracks in a code DAW: automation, buses, a tuner and
+    self-written plugins, hill-climbing on a neural audio judge with a
+    noise-aware re-test.
+
+
+    Install (from source README):
+
+    Needs Python 3.12 and an NVIDIA GPU (the judge runs about 1 s per 3.5-minute
+    song on an RTX 3090),
+
+    plus an [OpenRouter](https://openrouter.ai) key. All LLM calls go through
+    OpenRouter.
+
+
+    ```bash
+
+    python -m venv .venv
+
+    .venv/Scripts/activate            # Windows  (source .venv/bin/activate on
+    Linux/macOS)
+
+    pip install torch torchaudio --index-url
+    https://download.pytorch.org/whl/cu124
+
+    pip install -r requirements.txt
+
+    export OPENROUTER_API_KEY=sk-or-...   # PowerShell: $env:OPENROUTER_API_KEY
+    = "sk-or-..."
+
+    ```
+
+
+    ```bash
+  category: cat-agentic
+  tags:
+    - audio
+    - dsp
+    - llm-agents
+    - mixing
+    - multi-agent
+    - music-production
+    - python
+  url: https://github.com/saadkoker/agentic-mix-loop
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/saadkoker/agentic-mix-loop
+  github_url: https://github.com/saadkoker/agentic-mix-loop
+  license: MIT
+  install_command: pip install torch
+  install_candidates:
+    - pip install torch
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-09T14:53:26.109Z
+    lane: extract

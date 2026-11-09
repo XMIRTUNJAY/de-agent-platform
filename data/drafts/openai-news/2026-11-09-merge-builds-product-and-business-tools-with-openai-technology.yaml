@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-merge-builds-product-and-business-tools-with-openai-technology
+  slug: merge-builds-product-and-business-tools-with-openai-technology
+  type: reference
+  title: Merge builds product and business tools with OpenAI technology
+  description: Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code
+    and support marketing. Its teams also use AI to plan executive dinners and
+    prepare sales updates.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/merge-builds-with-openai
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/merge-builds-with-openai
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-09T14:51:30.546Z
+    published: Thu, 05 Nov 2026 08:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

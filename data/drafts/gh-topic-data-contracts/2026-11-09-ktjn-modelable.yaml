@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ktjn-modelable
+  slug: ktjn-modelable
+  type: skill
+  title: ktjn/modelable
+  description: |-
+    Compiler and language server for versioned, domain-owned data models
+
+    Install (from source README):
+    Modelable requires Python 3.14.
+
+    ```bash
+    uv tool install modelable
+    modelable --version
+    ```
+
+    For an isolated one-off command:
+
+    ```bash
+    uvx modelable --help
+    ```
+  category: cat-governance
+  tags:
+    - code-generation
+    - data-contracts
+    - data-modeling
+    - language-server
+    - lineage
+    - schema
+  url: https://github.com/ktjn/modelable
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/ktjn/modelable
+  github_url: https://github.com/ktjn/modelable
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - tools/system-spec/.github/skills/alloy/SKILL.md
+    - tools/system-spec/.github/skills/modelable/SKILL.md
+    - tools/system-spec/.github/skills/quint/SKILL.md
+    - tools/system-spec/.github/skills/tla/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-09T14:54:59.647Z
+    lane: extract

@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-dharma-field-extractor-any-document-in-structured-fields-in-json
+  slug: dharma-field-extractor-any-document-in-structured-fields-in-json
+  type: reference
+  title: "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/Dharma-AI/dharma-field-extractor
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/Dharma-AI/dharma-field-extractor
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-09T14:51:31.658Z
+    published: Wed, 04 Nov 2026 17:50:10 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

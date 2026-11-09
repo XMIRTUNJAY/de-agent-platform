@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-sergio11-portable-cdc-lakehouse-poc
+  slug: sergio11-portable-cdc-lakehouse-poc
+  type: reference
+  title: sergio11/portable_cdc_lakehouse_poc
+  description: "Open-source CDC lakehouse POC: PostgreSQL → Debezium → Kafka →
+    Apache Beam on Flink → append-only Iceberg log on MinIO. Flink SQL serves
+    current state, Dagster + Spark correct it, and Trino reads committed tables
+    only. Portable local stack on Podman."
+  category: cat-warehouses
+  tags:
+    - apache-beam
+    - apache-flink
+    - apache-iceberg
+    - apache-kafka
+    - apache-polaris
+    - apache-spark
+    - cdc
+    - change-data-capture
+  url: https://github.com/sergio11/portable_cdc_lakehouse_poc
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/sergio11/portable_cdc_lakehouse_poc
+  github_url: https://github.com/sergio11/portable_cdc_lakehouse_poc
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-09T14:54:43.314Z
+    lane: extract

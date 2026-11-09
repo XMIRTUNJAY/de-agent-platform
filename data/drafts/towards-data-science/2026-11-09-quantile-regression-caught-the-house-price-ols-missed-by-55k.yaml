@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-quantile-regression-caught-the-house-price-ols-missed-by-55k
+  slug: quantile-regression-caught-the-house-price-ols-missed-by-55k
+  type: reference
+  title: Quantile Regression Caught the House Price OLS Missed by $55K
+  description: On 88 house sales, OLS predicted $164K for a $219K home, while a
+    90% interval from 5th and 95th percentile models spanned $136K to $227K. The
+    post Quantile Regression Caught the House Price OLS Missed by $55K appeared
+    first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/quantile-regression-caught-the-house-price-ols-missed-by-55k/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/quantile-regression-caught-the-house-price-ols-missed-by-55k/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-09T14:51:37.022Z
+    published: Mon, 09 Nov 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

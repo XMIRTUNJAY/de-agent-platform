@@ -1,0 +1,70 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-material-design-icons
+  slug: google-material-design-icons
+  type: agent
+  title: google/material-design-icons
+  description: >-
+    Material Design icons by Google (Material Symbols)
+
+
+    Install (from source README):
+
+    - Only WOFF2 variable fonts and CSS for Material Symbols
+
+    - Includes outlined, rounded, and sharp icons and all variations of fill,
+    weight, grade, and optical size
+
+    - Supports Sass
+
+
+
+    - Only WOFF2, WOFF fonts and CSS
+
+    - Includes outlined, round, sharp and two-tone icons
+
+    - Supports Sass
+
+
+
+    - Only WOFF2 fonts and CSS
+
+    - Lighter version of `material-icons` package
+
+    - Doesn't support [older browsers](https://caniuse.com/woff2) such as
+    Internet Explorer because of dropping WOFF (v1)
+
+
+
+    - Only SVGs
+
+    - Optimizes SVGs using SVGO
+
+
+
+    Read the [developer
+    guide](https://developers.google.com/fonts/docs/material_ico
+  category: cat-agentic
+  tags:
+    - android
+    - icons
+    - ios
+    - material
+    - material-design
+    - sprites
+    - web
+  url: https://github.com/google/material-design-icons
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/material-design-icons
+  github_url: https://github.com/google/material-design-icons
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-09T14:52:08.695Z
+    lane: extract

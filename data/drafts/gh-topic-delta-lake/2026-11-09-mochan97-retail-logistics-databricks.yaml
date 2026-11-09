@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-mochan97-retail-logistics-databricks
+  slug: mochan97-retail-logistics-databricks
+  type: reference
+  title: mochan97/retail-logistics-databricks
+  description: End-to-end retail logistics data engineering project using
+    Databricks, PySpark, Spark SQL, Delta Lake, and automated CI/CD.
+  category: cat-lakehouse
+  tags:
+    - azure-databricks
+    - data-engineering
+    - databricks
+    - delta-lake
+    - etl-pipeline
+    - github-actions
+    - pyspark
+    - retail-analytics
+  url: https://github.com/mochan97/retail-logistics-databricks
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/mochan97/retail-logistics-databricks
+  github_url: https://github.com/mochan97/retail-logistics-databricks
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-09T14:54:21.921Z
+    lane: extract

@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-ziaul-akash-enterprise-mobility-data-engine-end-to-end-increment
+  slug: ziaul-akash-enterprise-mobility-data-engine-end-to-end-increment
+  type: reference
+  title: ziaul-akash/Enterprise-Mobility-Data-Engine-End-to-End-Incremental-ETL-with-Azure-Databricks
+  description: This azure databricks project implements a modern data engineering
+    pipeline on Azure using the Medallion Architecture (Bronze → Silver → Gold)
+    to process NYC taxi trip data.
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/ziaul-akash/Enterprise-Mobility-Data-Engine-End-to-End-Incremental-ETL-with-Azure-Databricks
+  publisher: GitHub topic — Delta Lake tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/ziaul-akash/Enterprise-Mobility-Data-Engine-End-to-End-Incremental-ETL-with-Azure-Databricks
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-09T14:54:22.193Z
+    published: 2026-11-09T14:39:08Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-azure
+      - cat-databricks
+    suggested_type: tutorial

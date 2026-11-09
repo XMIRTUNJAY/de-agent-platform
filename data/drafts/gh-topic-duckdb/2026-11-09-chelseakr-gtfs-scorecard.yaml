@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-chelseakr-gtfs-scorecard
+  slug: chelseakr-gtfs-scorecard
+  type: agent
+  title: ChelseaKR/gtfs-scorecard
+  description: >-
+    Daily, plain-language GTFS quality scorecards for small transit agencies:
+    the grade, the three fixes that matter most, and why. 2,600+ curated
+    Schedule and Realtime feed records (US, Canada, reviewed canaries), 2,100+
+    scorecards built on MobilityData's validator. Free CLI, read API, GitHub
+    Action gate, MCP server, alerts and open data.
+
+
+    Install (from source README):
+
+    Requires Python 3.12+, [uv](https://docs.astral.sh/uv/), and Java 17+
+
+    (the validator jar is downloaded automatically on first run).
+
+
+    ```sh
+
+    cd pipeline
+
+    uv sync
+
+    uv run scorecard run --all
+
+    ```
+
+
+    This fetches today's snapshot of every current configured feed, validates
+    and
+
+    scores it, and writes artifacts to `data/artifacts/<agency>/<date>.json`
+    plus a
+
+    `latest.json` and a cross-agency `index.json`. Retired aliases are excluded
+
+    from the batch; an explicit historical rescore writes a dated record without
+
+    recreating mutable current files. Re-running a day is idempotent. Checks
+    (from
+
+    the repo root; mirr
+  category: cat-agentic
+  tags:
+    - accessibility
+    - civic-tech
+    - data-quality
+    - duckdb
+    - github-actions
+    - gtfs
+    - gtfs-realtime
+    - gtfs-validator
+  url: https://github.com/ChelseaKR/gtfs-scorecard
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/ChelseaKR/gtfs-scorecard
+  github_url: https://github.com/ChelseaKR/gtfs-scorecard
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-09T14:54:31.951Z
+    lane: extract

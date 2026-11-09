@@ -1,0 +1,57 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-avivsinai-skills-marketplace
+  slug: avivsinai-skills-marketplace
+  type: skill
+  title: avivsinai/skills-marketplace
+  description: |-
+    Central plugin marketplace for Claude Code and Codex
+
+    Install (from source README):
+    ```bash
+    /plugin install amq-cli@avivsinai-marketplace
+    /plugin install amq-board@avivsinai-marketplace
+    /plugin install langfuse@avivsinai-marketplace
+    /plugin install sabx@avivsinai-marketplace
+    /plugin install bkt@avivsinai-marketplace
+    /plugin install jk@avivsinai-marketplace
+    /plugin install israel-services@avivsinai-marketplace
+    /plugin install shaon@avivsinai-marketplace
+    ```
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - codex
+    - developer-tools
+    - mcp
+    - plugin-marketplace
+    - plugins
+  url: https://github.com/avivsinai/skills-marketplace
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/avivsinai/skills-marketplace
+  github_url: https://github.com/avivsinai/skills-marketplace
+  license: MIT
+  install_command: npx skild
+  install_candidates:
+    - npx skild
+    - npx skills
+  skill_files:
+    - plugins/amq-cli/skills/amq-board/SKILL.md
+    - plugins/amq-cli/skills/amq-cli/SKILL.md
+    - plugins/amq-cli/skills/amq-remote/SKILL.md
+    - plugins/amq-cli/skills/amq-spec/SKILL.md
+    - plugins/bkt/skills/bkt/SKILL.md
+    - plugins/finding-unknowns/skills/finding-unknowns/SKILL.md
+    - plugins/jk/skills/jk/SKILL.md
+    - plugins/langfuse/skills/langfuse/SKILL.md
+    - plugins/sabx/skills/sabx/SKILL.md
+    - plugins/shaon/skills/shaon/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-09T14:53:03.231Z
+    lane: extract

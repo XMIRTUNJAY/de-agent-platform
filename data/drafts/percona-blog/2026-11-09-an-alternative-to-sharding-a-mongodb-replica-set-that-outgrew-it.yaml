@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-an-alternative-to-sharding-a-mongodb-replica-set-that-outgrew-it
+  slug: an-alternative-to-sharding-a-mongodb-replica-set-that-outgrew-it
+  type: reference
+  title: "An alternative to sharding a MongoDB replica set that outgrew its
+    memory: a proof of concept"
+  description: "An alternative to sharding a MongoDB replica set that outgrew its
+    memory: a proof of concept A replica set that no longer fits in memory Most
+    MongoDB replica sets start small. The working set fits in the WiredTiger
+    cache, reads come from memory, and nobody thinks about disks. The"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/an-alternative-to-sharding-a-mongodb-replica-set-that-outgrew-its-memory-a-proof-of-concept/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/an-alternative-to-sharding-a-mongodb-replica-set-that-outgrew-its-memory-a-proof-of-concept/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-09T14:51:46.471Z
+    published: Mon, 02 Nov 2026 17:34:07 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

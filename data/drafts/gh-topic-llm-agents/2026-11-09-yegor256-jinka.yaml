@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-yegor256-jinka
+  slug: yegor256-jinka
+  type: skill
+  title: yegor256/jinka
+  description: A genie you ask to make your wishes come true, with the help of
+    Claude Code, of course
+  category: cat-agentic
+  tags:
+    - ai
+    - coding-agent
+    - harness
+    - harness-ai
+    - harness-client
+    - llm
+    - llm-agents
+  url: https://github.com/yegor256/jinka
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/yegor256/jinka
+  github_url: https://github.com/yegor256/jinka
+  license: MIT
+  install_command: npm install -g @yegor256/jinka
+  install_candidates:
+    - npm install -g @yegor256/jinka
+  skill_files:
+    - plugin/skills/accept-pull-request/SKILL.md
+    - plugin/skills/check-ci-jobs/SKILL.md
+    - plugin/skills/clean-up-backlog/SKILL.md
+    - plugin/skills/find-new-bug/SKILL.md
+    - plugin/skills/fix-a-bug/SKILL.md
+    - plugin/skills/provide-code-review/SKILL.md
+    - plugin/skills/triage-an-issue/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-09T14:53:27.739Z
+    lane: extract

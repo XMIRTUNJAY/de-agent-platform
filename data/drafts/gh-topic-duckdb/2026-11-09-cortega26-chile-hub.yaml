@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-cortega26-chile-hub
+  slug: cortega26-chile-hub
+  type: skill
+  title: cortega26/chile-hub
+  description: "Datos públicos de Chile curados, normalizados y validados:
+    geografía, demografía, economía, salud, educación y distritos electorales.
+    Listos para consumir en una línea de código con Polars, DuckDB, SQLite y
+    Excel."
+  category: cat-warehouses
+  tags:
+    - chile
+    - data-engineering
+    - datasets
+    - datos
+    - datos-abiertos
+    - duckdb
+    - open-data
+    - parquet
+  url: https://github.com/cortega26/chile-hub
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/cortega26/chile-hub
+  github_url: https://github.com/cortega26/chile-hub
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/accessibility/SKILL.md
+    - .agents/skills/frontend-design/SKILL.md
+    - .agents/skills/pandas-data-analysis/SKILL.md
+    - .agents/skills/pandas-pro/SKILL.md
+    - .agents/skills/python-executor/SKILL.md
+    - .agents/skills/python-patterns/SKILL.md
+    - .agents/skills/python-testing-patterns/SKILL.md
+    - .agents/skills/seo/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-09T14:54:34.812Z
+    lane: extract

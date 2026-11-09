@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-f3-lightning-how-meta-accelerates-ads-ml-features-to-production-
+  slug: f3-lightning-how-meta-accelerates-ads-ml-features-to-production-
+  type: reference
+  title: "F3 Lightning: How Meta Accelerates Ads ML Features to Production at Scale"
+  description: Facebook Feature Framework (F3) is Meta s framework for authoring,
+    compiling, and serving the machine learning features underlying ads ranking
+    models, where a single request can require more than 20,000 features. We
+    first presented F3 at AI @ Scale 2020. F3 reduced execution comp
+  category: cat-cost-engineering
+  tags: []
+  url: https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/11/03/ml-applications/f3-lightning-how-meta-accelerates-ads-ml-features-to-production/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-11-09T14:51:26.041Z
+    published: Tue, 03 Nov 2026 17:00:35 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-cost-engineering
+    suggested_type: null

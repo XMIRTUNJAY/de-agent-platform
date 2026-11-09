@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-getting-started-with-web-answer-on-amazon-bedrock-agentcore
+  slug: getting-started-with-web-answer-on-amazon-bedrock-agentcore
+  type: reference
+  title: Getting started with Web Answer on Amazon Bedrock AgentCore
+  description: Web Answer on Amazon Bedrock AgentCore returns a synthesized,
+    source-cited answer to a natural-language question in a single tool call,
+    with no search, retrieve, synthesize, and citation pipeline to build. Learn
+    how it works and how to add it to an AgentCore Gateway and call it f
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/getting-started-with-web-answer-on-amazon-bedrock-agentcore/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/getting-started-with-web-answer-on-amazon-bedrock-agentcore/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-09T14:51:17.697Z
+    published: Thu, 05 Nov 2026 21:04:24 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

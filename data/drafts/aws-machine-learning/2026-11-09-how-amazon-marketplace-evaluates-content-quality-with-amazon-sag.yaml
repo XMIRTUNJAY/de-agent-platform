@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-amazon-marketplace-evaluates-content-quality-with-amazon-sag
+  slug: how-amazon-marketplace-evaluates-content-quality-with-amazon-sag
+  type: reference
+  title: How Amazon Marketplace evaluates content quality with Amazon SageMaker AI
+  description: Learn how Amazon Marketplace evaluates A+ Content quality at scale
+    on Amazon SageMaker AI by rendering each product page as a single snapshot,
+    scoring it with a vision-language model fused with OCR readability signals
+    in a CatBoost classifier, and using SHAP to turn each decision
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/how-amazon-marketplace-evaluates-content-quality-with-amazon-sagemaker-ai/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/how-amazon-marketplace-evaluates-content-quality-with-amazon-sagemaker-ai/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-09T14:51:17.698Z
+    published: Thu, 05 Nov 2026 18:06:43 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

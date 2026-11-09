@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-gbadedata-dockerfile-data-validation
+  slug: gbadedata-dockerfile-data-validation
+  type: agent
+  title: gbadedata/dockerfile-data-validation
+  description: Docker build that refuses to produce an image unless the dataset,
+    schema and model artefact pass validation, and labels every image with what
+    it contains, by hash
+  category: cat-infrastructure
+  tags:
+    - ci-cd
+    - data-contracts
+    - data-validation
+    - docker
+    - dockerfile
+    - github-actions
+    - mlops
+    - oci-labels
+  url: https://github.com/gbadedata/dockerfile-data-validation
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/gbadedata/dockerfile-data-validation
+  github_url: https://github.com/gbadedata/dockerfile-data-validation
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-09T14:55:00.312Z
+    lane: extract

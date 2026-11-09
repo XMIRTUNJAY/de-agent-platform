@@ -1,0 +1,30 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-crewaiinc-agent-control
+  slug: crewaiinc-agent-control
+  type: agent
+  title: crewAIInc/agent-control
+  description: |-
+    Install (from source README):
+    **Prerequisites**: 
+    * Python 3.12+ 
+    * Docker 
+
+    make sync
+  category: cat-agentic
+  tags: []
+  url: https://github.com/crewAIInc/agent-control
+  publisher: GitHub org — CrewAI
+  source_url: https://github.com/crewAIInc/agent-control
+  github_url: https://github.com/crewAIInc/agent-control
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-crewai
+    extracted_at: 2026-11-09T14:52:48.467Z
+    lane: extract

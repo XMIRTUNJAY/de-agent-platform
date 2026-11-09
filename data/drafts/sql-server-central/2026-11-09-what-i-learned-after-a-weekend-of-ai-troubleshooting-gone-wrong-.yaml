@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-i-learned-after-a-weekend-of-ai-troubleshooting-gone-wrong-
+  slug: what-i-learned-after-a-weekend-of-ai-troubleshooting-gone-wrong-
+  type: reference
+  title: What I learned after a weekend of AI troubleshooting gone wrong (8 key
+    lessons)
+  description: Grant Fritchey walks through a real troubleshooting saga – using
+    Wine, a shim DLL, a misconfigured registry entry, and a lot of trial and
+    error – to get a BridgeCom Maverick radio’s Windows CPS running on Linux
+    Mint. The post What I learned after a weekend of AI troubleshooting g
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/what-i-learned-after-a-weekend-of-ai-troubleshooting-gone-wrong-8-key-lessons
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/what-i-learned-after-a-weekend-of-ai-troubleshooting-gone-wrong-8-key-lessons
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-09T14:51:44.641Z
+    published: Mon, 02 Nov 2026 00:00:34 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-streaming
+    suggested_type: tutorial

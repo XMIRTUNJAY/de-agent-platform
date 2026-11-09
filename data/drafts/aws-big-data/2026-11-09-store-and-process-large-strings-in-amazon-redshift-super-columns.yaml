@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-store-and-process-large-strings-in-amazon-redshift-super-columns
+  slug: store-and-process-large-strings-in-amazon-redshift-super-columns
+  type: reference
+  title: Store and process large strings in Amazon Redshift SUPER columns
+  description: "Storing large semi-structured data such as JSON and arrays in a
+    data warehouse often means splitting or truncating your data. With PartiQL
+    and the SUPER data type, Amazon Redshift is now equipped to handle these
+    issues. In this post, we walk you through three key SUPER data type "
+  category: cat-warehouses
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/store-and-process-large-strings-in-amazon-redshift-super-columns/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/store-and-process-large-strings-in-amazon-redshift-super-columns/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-09T14:51:17.174Z
+    published: Fri, 06 Nov 2026 20:19:36 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-warehouses
+      - cat-aws
+    suggested_type: null

@@ -1,0 +1,45 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-three-live
+  slug: google-three-live
+  type: skill
+  title: google/three-live
+  description: >-
+    AI-first Native 3D, CAD & spatial computing. Runtime and JIT compiler for
+    Android (Filament & Jetpack XR), iOS/visionOS (RealityKit), and
+    WebGL2/WebXR.
+
+
+    Install (from source README):
+
+    *   **1. Android (JitPack, GitHub Packages Maven, prebuilt release AAR, or
+        source):**
+
+        *   **JitPack (`https://jitpac
+  category: cat-agentic
+  tags:
+    - android-xr
+    - cad
+    - csg
+    - gltf
+    - mcp
+    - spatial-computing
+    - threejs
+    - usdz
+  url: https://github.com/google/three-live
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/three-live
+  github_url: https://github.com/google/three-live
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/three-live-authoring/SKILL.md
+    - skills/xr-live-plugin-dev/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-09T14:52:12.458Z
+    lane: extract

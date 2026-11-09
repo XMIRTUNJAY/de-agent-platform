@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-henryzhangpku-gpu-price-index
+  slug: henryzhangpku-gpu-price-index
+  type: agent
+  title: henryzhangpku/gpu-price-index
+  description: >-
+    A daily GPU rental price benchmark built like a settlement index —
+    waterfall, robust estimation, publication gates, bitemporal audit trail
+
+
+    Install (from source README):
+
+    ```bash
+
+    uv sync
+
+    uv run gpuidx rebuild                        # restore the series from the
+    committed archive
+
+    uv run gpuidx explain GIX-H100 2026-09-07    # how one value was produced,
+    end to end
+
+    uv run gpuidx verify                         # prove every value reproduces
+    from its own inputs
+
+    ```
+
+
+    **Start with `explain`.** It walks a single fixing from the raw archived
+    file to
+
+    the published number: what each venue said, what was discarded and why, how
+    much
+
+    of the result rests on judgement rather than observation, which providers
+
+    survived the outlier screen, and which gates the remaining sample ha
+  category: cat-data-quality
+  tags:
+    - benchmarking
+    - data-quality
+    - derivatives
+    - gpu
+    - index
+    - market-data
+    - python
+    - quantitative-finance
+  url: https://github.com/henryzhangpku/gpu-price-index
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/henryzhangpku/gpu-price-index
+  github_url: https://github.com/henryzhangpku/gpu-price-index
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-09T14:54:55.382Z
+    lane: extract

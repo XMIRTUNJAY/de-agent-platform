@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mickeyyaya-evolve-loop
+  slug: mickeyyaya-evolve-loop
+  type: skill
+  title: mickeyyaya/evolve-loop
+  description: >-
+    CI/CD for AI-written code: a different model audits each change, and
+    deterministic gates decide if it ships. Works with Claude Code, Antigravity,
+    Codex and Ollama.
+
+
+    Install (from source README):
+
+    You need one supported CLI and a repository to improve. The supported
+    platforms are macOS and Linux, and Windows through WSL2.
+
+
+    ```bash
+
+    curl -fsSL https://mickeyyaya.github.io/evolve-loop/install.sh | sh
+
+    evolve doctor
+
+    ```
+
+
+    The installer verifies a checksum, and it installs one static binary. It
+    needs no account and sends no telemetry. You can [read the script
+    first](install.sh). If you use Claude Code, you can also run `/plugin
+    marketplace add mickeyyaya/evolve-loop`.
+
+
+    Then, in your AI CLI:
+
+
+    ```bash
+
+    /evo:loop "add dark mode"                        # a goal is enough
+
+    /evo:loop --cycles 3 harden
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - ai-code-review
+    - ai-pipeline
+    - autonomous-coding
+    - claude-code
+    - claude-code-plugin
+    - code-quality
+    - developer-tools
+  url: https://github.com/mickeyyaya/evolve-loop
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/mickeyyaya/evolve-loop
+  github_url: https://github.com/mickeyyaya/evolve-loop
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/adversarial-testing/SKILL.md
+    - skills/architecture-review/SKILL.md
+    - skills/audit/SKILL.md
+    - skills/build/SKILL.md
+    - skills/code-review-simplify/SKILL.md
+    - skills/commit/SKILL.md
+    - skills/diff-review/SKILL.md
+    - skills/docs-review/SKILL.md
+    - skills/docs-write/SKILL.md
+    - skills/engineering-craft/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-09T14:53:25.497Z
+    lane: extract

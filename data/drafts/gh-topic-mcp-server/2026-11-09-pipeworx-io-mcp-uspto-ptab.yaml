@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-pipeworx-io-mcp-uspto-ptab
+  slug: pipeworx-io-mcp-uspto-ptab
+  type: agent
+  title: pipeworx-io/mcp-uspto-ptab
+  description: >-
+    USPTO PTAB Trials MCP — wraps the USPTO Open Data Portal (ODP) PTAB Trials
+    API
+
+
+    Install (from source README):
+
+    Add to your MCP client (Claude Desktop, Cursor, Windsurf, etc.):
+
+
+    ```json
+
+    {
+      "mcpServers": {
+        "uspto-ptab": {
+          "url": "https://gateway.pipeworx.io/uspto-ptab/mcp"
+        }
+      }
+    }
+
+    ```
+  category: cat-agentic
+  tags:
+    - mcp
+    - mcp-server
+    - model-context-protocol
+    - pipeworx
+    - uspto-ptab
+  url: https://github.com/pipeworx-io/mcp-uspto-ptab
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/pipeworx-io/mcp-uspto-ptab
+  github_url: https://github.com/pipeworx-io/mcp-uspto-ptab
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-09T14:53:13.416Z
+    lane: extract

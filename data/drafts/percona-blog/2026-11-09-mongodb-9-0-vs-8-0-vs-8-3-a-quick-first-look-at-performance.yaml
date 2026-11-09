@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-mongodb-9-0-vs-8-0-vs-8-3-a-quick-first-look-at-performance
+  slug: mongodb-9-0-vs-8-0-vs-8-3-a-quick-first-look-at-performance
+  type: reference
+  title: "MongoDB 9.0 vs. 8.0 vs. 8.3: A Quick First Look at Performance"
+  description: "In my previous post I said that MongoDB published some impressive
+    numbers for 9.0, but I couldn t find any details about how the tests were
+    done. I ended with always run your own benchmarks . So I figured I should
+    follow my own advice. Let me be clear up front: this is a first, q"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/mongodb-9-0-vs-8-0-vs-8-3-a-quick-first-look-at-performance/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/mongodb-9-0-vs-8-0-vs-8-3-a-quick-first-look-at-performance/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-09T14:51:46.471Z
+    published: Fri, 06 Nov 2026 10:36:47 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

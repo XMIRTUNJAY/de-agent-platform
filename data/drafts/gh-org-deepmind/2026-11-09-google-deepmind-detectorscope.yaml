@@ -1,0 +1,61 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-deepmind-detectorscope
+  slug: google-deepmind-detectorscope
+  type: reference
+  title: google-deepmind/detectorscope
+  description: >-
+    Build AI text detectors whose decisions are mechanistically grounded and
+    human-auditable (EMNLP 2026)
+
+
+    Install (from source README):
+
+    From PyPI, in a fresh environment:
+
+
+    ```bash
+
+    python -m venv .venv && source .venv/bin/activate
+
+    pip install detectorscope
+
+    ```
+
+
+    From source, with the extras for the pipeline, the experiments and the demo:
+
+
+    ```bash
+
+    git clone https://github.com/google-deepmind/detectorscope && cd
+    detectorscope
+
+    pip install -e ".[all]"
+
+    ```
+  category: cat-agentic
+  tags:
+    - ai-text-detection
+    - explainable-ai
+    - interpretability
+    - mechanistic-interpretability
+    - sparse-autoencoders
+  url: https://github.com/google-deepmind/detectorscope
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/detectorscope
+  github_url: https://github.com/google-deepmind/detectorscope
+  license: Apache-2.0
+  install_command: pip install detectorscope
+  install_candidates:
+    - pip install detectorscope
+    - pip install -e
+    - pip install detectorscope</pre>
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-09T14:52:02.207Z
+    lane: extract

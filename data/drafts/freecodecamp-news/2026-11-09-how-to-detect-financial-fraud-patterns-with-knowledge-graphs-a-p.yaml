@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-detect-financial-fraud-patterns-with-knowledge-graphs-a-p
+  slug: how-to-detect-financial-fraud-patterns-with-knowledge-graphs-a-p
+  type: reference
+  title: |-
+    How to Detect Financial Fraud Patterns
+    with Knowledge Graphs: A Production
+    Guide
+  description: Most anti-fraud architectures in enterprise payment workflows
+    evaluate transactions in isolation. When an invoice arrives, an automated
+    rules engine checks it against static thresholds. It checks whet
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-detect-financial-fraud-patterns-with-knowledge-graphs-a-production-guide/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-detect-financial-fraud-patterns-with-knowledge-graphs-a-production-guide/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-09T14:51:35.663Z
+    published: Fri, 30 Oct 2026 13:57:52 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-pipeworx-io-mcp-vimeo
+  slug: pipeworx-io-mcp-vimeo
+  type: agent
+  title: pipeworx-io/mcp-vimeo
+  description: |-
+    Vimeo public video/user/channel/category lookups. Free personal token.
+
+    Install (from source README):
+    Add to your MCP client (Claude Desktop, Cursor, Windsurf, etc.):
+
+    ```json
+    {
+      "mcpServers": {
+        "vimeo": {
+          "url": "https://gateway.pipeworx.io/vimeo/mcp"
+        }
+      }
+    }
+    ```
+  category: cat-agentic
+  tags:
+    - mcp
+    - mcp-server
+    - model-context-protocol
+    - pipeworx
+    - vimeo
+  url: https://github.com/pipeworx-io/mcp-vimeo
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/pipeworx-io/mcp-vimeo
+  github_url: https://github.com/pipeworx-io/mcp-vimeo
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-09T14:53:41.977Z
+    lane: extract

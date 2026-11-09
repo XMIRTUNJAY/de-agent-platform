@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-orenlion1-investigation-skills
+  slug: orenlion1-investigation-skills
+  type: skill
+  title: orenlion1/investigation-skills
+  description: >-
+    Agent-driven root-cause investigation: correlate signals across Grafana,
+    AWS, Slack, and Atlassian on one timeline, then publish an evidence-pinned
+    report the team and the next lifecycle step build on.
+
+
+    Install (from source README):
+
+    1. **Open a draft.** Ask the agent:
+
+       ```text
+       open task
+       ```
+
+       It copies [templates/TASK.md](templates/TASK.md) to a `docs/tasks/TASK.md`
+       draft and opens it in a waiting editor. An existing draft is preserved, not
+       replaced.
+
+    2. **Fill it in.** Give the task a title, the problem, at least one
+    observable
+       acceptance test, and at least one real resource — repository, Slack channel,
+       AWS profile, Grafana context, or alert. Individual fields are optional;
+       placeholders and examples do not count as resources. The template also takes
+       a Publish parent page, which records the in
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - atlassian
+    - aws
+    - claude-code
+    - codex
+    - confluence
+    - diagrams
+  url: https://github.com/orenlion1/investigation-skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/orenlion1/investigation-skills
+  github_url: https://github.com/orenlion1/investigation-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/aws-architecture-diagrams/SKILL.md
+    - skills/aws-mcp/SKILL.md
+    - skills/diagramming-style/SKILL.md
+    - skills/gcx-cli/SKILL.md
+    - skills/open-edit-close-execute/SKILL.md
+    - skills/parallel-alert-investigation/SKILL.md
+    - skills/per-store-fan-out/SKILL.md
+    - skills/profile-manager/SKILL.md
+    - skills/publish-it/SKILL.md
+    - skills/release-it/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-09T14:53:16.060Z
+    lane: extract

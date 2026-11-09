@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-modernizing-the-video-playback-experience-at-discord
+  slug: modernizing-the-video-playback-experience-at-discord
+  type: reference
+  title: Modernizing the Video Playback Experience at Discord
+  description: This is the story of how we assessed and refactored two video
+    players into one, cut the player code each product maintained by up to 94%,
+    and swapped to the new player without disruption to any users.
+  category: null
+  tags: []
+  url: https://discord.com/blog/modernizing-the-video-playback-experience-at-discord
+  publisher: Discord Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://discord.com/blog/modernizing-the-video-playback-experience-at-discord
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: discord-eng
+    extracted_at: 2026-11-09T14:51:28.499Z
+    published: Mon, 02 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

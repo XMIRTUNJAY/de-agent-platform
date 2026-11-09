@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-importing-excel-files-into-sql-server-azure-edition
+  slug: importing-excel-files-into-sql-server-azure-edition
+  type: reference
+  title: Importing Excel files into SQL Server, Azure Edition
+  description: How to Use Azure Functions to insert Excel Files into an Azure SQL
+    Database. The post Importing Excel files into SQL Server, Azure Edition
+    appeared first on SQLServerCentral .
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/importing-excel-files-into-sql-server-azure-edition
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/importing-excel-files-into-sql-server-azure-edition
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-09T14:51:44.641Z
+    published: Wed, 04 Nov 2026 00:00:42 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-azure
+    suggested_type: tutorial

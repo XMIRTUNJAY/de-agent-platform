@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-build-generative-ui-apps-with-a2ui-copilotkit-agents
+  slug: build-generative-ui-apps-with-a2ui-copilotkit-agents
+  type: reference
+  title: Build Generative UI Apps with A2UI & CopilotKit Agents
+  description: See Google A2Ui in action! Learn how to natively render agentic UIs
+    across Langchain, AWS Strands, Microsoft agents, and Google ADK using
+    CopilotKit SDKs for A2UI.
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-09T14:51:20.555Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+    suggested_type: tutorial

@@ -1,0 +1,72 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-kodexlabsio-konstruct
+  slug: kodexlabsio-konstruct
+  type: skill
+  title: kodexlabsio/konstruct
+  description: >-
+    Column-level lineage for dbt, SQL, Airflow and Dagster: formulas composed to
+    sources, lineage checked against the data, business definitions, and pull
+    request review. CLI, Python API, MCP server and GitHub Action.
+
+
+    Install (from source README):
+
+    Konstruct is not on PyPI yet; install it from GitHub with
+    [uv](https://docs.astral.sh/uv/):
+
+
+    ```bash
+
+    uv tool install git+https://github.com/kodexlabsio/konstruct
+
+    ```
+
+
+    Then, in a repository with dbt models, SQL, DAGs or a warehouse:
+
+
+    ```bash
+
+    konstruct build                         # writes konstruct-out/: graph.json,
+    REPORT.md, graph.html
+
+    konstruct impact stg_payments.amount    # everything downstream of a column
+
+    konstruct explain orders.amount         # how a column is calculated, down
+    to its sources
+
+    konstruct open                          # the interactive graph in a browser
+
+    konstruct install
+  category: cat-airflow
+  tags:
+    - airflow
+    - column-lineage
+    - dagster
+    - data-catalog
+    - data-engineering
+    - data-lineage
+    - dbt
+    - mcp
+  url: https://github.com/kodexlabsio/konstruct
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/kodexlabsio/konstruct
+  github_url: https://github.com/kodexlabsio/konstruct
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/change/SKILL.md
+    - .claude/skills/docs/SKILL.md
+    - .claude/skills/lineage-fix/SKILL.md
+    - .claude/skills/new-input/SKILL.md
+    - .claude/skills/release/SKILL.md
+    - .claude/skills/viewer/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-09T14:55:06.301Z
+    lane: extract

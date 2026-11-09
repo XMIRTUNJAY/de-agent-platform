@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-we-optimized-browser-use-for-deep-agents
+  slug: how-we-optimized-browser-use-for-deep-agents
+  type: reference
+  title: How We Optimized Browser Use for Deep Agents
+  description: We compared seven browser toolsets for Deep Agents, picked
+    Stagehand from Browserbase, and tuned it with LangSmith traces and evals.
+    Here s what we learned.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-09T14:51:33.802Z
+    published: Fri, 06 Nov 2026 13:12:53 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

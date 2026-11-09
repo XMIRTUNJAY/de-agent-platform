@@ -1,0 +1,29 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-zai-org-cogvlm
+  slug: zai-org-cogvlm
+  type: reference
+  title: zai-org/CogVLM
+  description: a state-of-the-art-level open visual language model | 多模态预训练模型
+  category: cat-agentic
+  tags:
+    - cross-modality
+    - language-model
+    - multi-modal
+    - pretrained-models
+    - visual-language-models
+  url: https://github.com/zai-org/CogVLM
+  publisher: GitHub org — Zhipu AI (GLM — moved to zai-org)
+  source_url: https://github.com/zai-org/CogVLM
+  github_url: https://github.com/zai-org/CogVLM
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-zhipu
+    extracted_at: 2026-11-09T14:52:35.847Z
+    lane: extract

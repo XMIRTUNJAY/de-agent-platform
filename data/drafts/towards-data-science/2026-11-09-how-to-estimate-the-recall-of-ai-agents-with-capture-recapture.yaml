@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-estimate-the-recall-of-ai-agents-with-capture-recapture
+  slug: how-to-estimate-the-recall-of-ai-agents-with-capture-recapture
+  type: reference
+  title: How to Estimate the Recall of AI Agents with Capture-Recapture
+  description: A fisheries estimator from the 1890s, tested on 294 CUAD contracts,
+    landed within 2 points of true recall for most agents with a 10% hand audit.
+    The post How to Estimate the Recall of AI Agents with Capture-Recapture
+    appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/how-to-estimate-the-recall-of-ai-agents-with-capture-recapture/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-estimate-the-recall-of-ai-agents-with-capture-recapture/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-09T14:51:37.021Z
+    published: Mon, 09 Nov 2026 13:30:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

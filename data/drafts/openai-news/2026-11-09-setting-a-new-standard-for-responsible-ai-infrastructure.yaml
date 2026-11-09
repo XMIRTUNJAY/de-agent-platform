@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-setting-a-new-standard-for-responsible-ai-infrastructure
+  slug: setting-a-new-standard-for-responsible-ai-infrastructure
+  type: reference
+  title: Setting a new standard for responsible AI infrastructure
+  description: OpenAI introduces its National Community Compact and Compute Campus
+    Policy Blueprint to protect local resources, create jobs, and guide
+    responsible AI infrastructure development.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/setting-new-standard-responsible-ai-infrastructure
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/setting-new-standard-responsible-ai-infrastructure
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-09T14:51:30.546Z
+    published: Thu, 05 Nov 2026 02:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-agentic
+      - cat-infrastructure
+    suggested_type: null

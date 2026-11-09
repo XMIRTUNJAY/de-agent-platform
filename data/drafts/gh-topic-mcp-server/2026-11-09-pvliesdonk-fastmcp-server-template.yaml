@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-pvliesdonk-fastmcp-server-template
+  slug: pvliesdonk-fastmcp-server-template
+  type: skill
+  title: pvliesdonk/fastmcp-server-template
+  description: Production-ready FastMCP server scaffold — auth, CI, Docker,
+    release pipeline included
+  category: cat-agentic
+  tags:
+    - copier-template
+    - fastmcp
+    - mcp
+    - mcp-server
+    - model-context-protocol
+    - python
+  url: https://github.com/pvliesdonk/fastmcp-server-template
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/pvliesdonk/fastmcp-server-template
+  github_url: https://github.com/pvliesdonk/fastmcp-server-template
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/authoring-issues-prs/SKILL.md
+    - .agents/skills/designing-tool-outcomes/SKILL.md
+    - .agents/skills/researching-references/SKILL.md
+    - .agents/skills/roadmapping/SKILL.md
+    - .agents/skills/self-reviewing/SKILL.md
+    - .agents/skills/stacking-prs/SKILL.md
+    - .agents/skills/writing-documentation/SKILL.md
+    - .agents/skills/writing-model-facing-text/SKILL.md
+    - .agents/skills/writing-release-notes/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-09T14:53:10.662Z
+    lane: extract

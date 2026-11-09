@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-a-captcha-farm-attack-actually-looks-like
+  slug: what-a-captcha-farm-attack-actually-looks-like
+  type: reference
+  title: What a CAPTCHA Farm Attack Actually Looks Like
+  description: CAPTCHAs are something most of us have come across while browsing
+    the internet. Sometimes we're asked to identify traffic lights in pictures,
+    solve a small puzzle, or simply tick a box to confirm we'r
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/captcha-farm-attack/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/captcha-farm-attack/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-09T14:51:35.662Z
+    published: Wed, 04 Nov 2026 21:32:45 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

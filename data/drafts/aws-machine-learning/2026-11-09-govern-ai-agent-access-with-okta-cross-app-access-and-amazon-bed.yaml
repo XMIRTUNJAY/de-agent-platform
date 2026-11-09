@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bed
+  slug: govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bed
+  type: reference
+  title: Govern AI agent access with Okta Cross App Access and Amazon Bedrock
+    AgentCore – Part 2
+  description: "In Part 1 you built one governed agent. Part 2 scales the pattern
+    to an enterprise: Amazon Bedrock AgentCore Gateway becomes the single front
+    door and redeems Okta's grant, Cedar policies bind each tool to the agent, a
+    second agent runs on Amazon EKS, and AgentCore Observability "
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/govern-ai-agent-access-with-okta-cross-app-access-and-amazon-bedrock-agentcore-part-2/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-09T14:51:17.695Z
+    published: Fri, 06 Nov 2026 17:09:23 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-data-observability
+    suggested_type: null

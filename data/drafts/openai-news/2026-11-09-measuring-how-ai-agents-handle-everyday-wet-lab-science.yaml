@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-measuring-how-ai-agents-handle-everyday-wet-lab-science
+  slug: measuring-how-ai-agents-handle-everyday-wet-lab-science
+  type: reference
+  title: Measuring how AI agents handle everyday wet-lab science
+  description: OpenAI introduces BioBasicsBench, a 100-task benchmark measuring
+    how well AI agents interpret raw experimental data and handle everyday
+    wet-lab science.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-09T14:51:30.545Z
+    published: Fri, 06 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

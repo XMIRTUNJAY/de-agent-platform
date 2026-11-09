@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-8217-s-new-in-psmdb-sandbox-six-months-of-updates
+  slug: what-8217-s-new-in-psmdb-sandbox-six-months-of-updates
+  type: reference
+  title: "What&#8217;s New in PSMDB Sandbox: Six Months of Updates"
+  description: Earlier this year, we introduced PSMDB Sandbox, a lightweight web
+    UI that sits on top of our Terraform and Ansible automation for MongoDB.
+    Since then, the project has changed a lot. It has a new name and repository,
+    and it supports many more Percona products, MongoDB features and
+  category: cat-infrastructure
+  tags: []
+  url: https://www.percona.com/blog/whats-new-in-psmdb-sandbox-six-months-of-updates/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/whats-new-in-psmdb-sandbox-six-months-of-updates/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-09T14:51:46.472Z
+    published: Fri, 30 Oct 2026 11:14:05 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-infrastructure
+    suggested_type: tutorial

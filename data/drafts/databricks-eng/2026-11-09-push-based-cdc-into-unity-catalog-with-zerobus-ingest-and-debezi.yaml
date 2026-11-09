@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-push-based-cdc-into-unity-catalog-with-zerobus-ingest-and-debezi
+  slug: push-based-cdc-into-unity-catalog-with-zerobus-ingest-and-debezi
+  type: reference
+  title: Push-based CDC into Unity Catalog with Zerobus Ingest and Debezium
+  description: Data in operational databases drives business decisions, and much
+    of that analysis...
+  category: cat-cdc
+  tags: []
+  url: https://www.databricks.com/blog/push-based-cdc-unity-catalog-zerobus-ingest-and-debezium
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/push-based-cdc-unity-catalog-zerobus-ingest-and-debezium
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-09T14:51:21.164Z
+    published: Thu, 05 Nov 2026 12:48:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-cdc
+      - cat-databricks
+    suggested_type: null

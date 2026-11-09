@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-flipsnack-grows-product-signups-with-conversion-optimization
+  slug: flipsnack-grows-product-signups-with-conversion-optimization
+  type: reference
+  title: Flipsnack grows product signups with conversion optimization
+  description: Flipsnack focused its ChatGPT Ads campaigns on getting people to
+    try its product, growing registrations while lowering the cost per signup.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/ads/customers/flipsnack
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/ads/customers/flipsnack
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-09T14:51:30.546Z
+    published: Thu, 05 Nov 2026 00:45:15 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-cost-engineering
+      - cat-agentic
+    suggested_type: null

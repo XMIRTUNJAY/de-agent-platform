@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-xiechimon-cairn
+  slug: xiechimon-cairn
+  type: skill
+  title: xiechimon/cairn
+  description: >-
+    Self-hosted, open-source multi-agent workspace. You write the tickets,
+    agents build them on your machines, you gate what merges.
+
+
+    Install (from source README):
+
+    Requirements: Node.js 22 or 24. One command downloads, starts and serves
+    Cairn on **http://127.0.0.1:8787/app**; the first boot creates the database
+    under `~/.cairn` and seeds a default team.
+
+
+    ```sh
+
+    npx @xiechimon/cairn
+
+    ```
+
+
+    Register a machine when you want agents to build on it, or run the server in
+    Docker: [docs/getting-started.md](./docs/getting-started.md).
+  category: cat-agentic
+  tags:
+    - agent
+    - ai-agents
+    - ai-coding
+    - claude-code
+    - coding-agent
+    - developer-tools
+    - hono
+    - kanban
+  url: https://github.com/xiechimon/cairn
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/xiechimon/cairn
+  github_url: https://github.com/xiechimon/cairn
+  license: Apache-2.0
+  install_command: npx @xiechimon/cairn
+  install_candidates:
+    - npx @xiechimon/cairn
+  skill_files:
+    - .claude/skills/design-cairn/SKILL.md
+    - .claude/skills/maintain-verify-cairn/SKILL.md
+    - .claude/skills/pr-cairn/SKILL.md
+    - .claude/skills/retro-cairn/SKILL.md
+    - .claude/skills/verify-cairn/SKILL.md
+    - .claude/skills/verify-merge-gate/SKILL.md
+    - .claude/skills/verify-step-claim/SKILL.md
+    - .cursor/skills/verify-cairn/SKILL.md
+    - integration/eval/harbor/public/skills/cairn-worker/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-09T14:53:45.644Z
+    lane: extract

@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-cwe-bench-v2-more-coverage-quality-and-transparency
+  slug: cwe-bench-v2-more-coverage-quality-and-transparency
+  type: reference
+  title: "CWE-bench v2: More coverage, quality, and transparency"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/cwe-bench
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/cwe-bench
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-09T14:51:31.659Z
+    published: Tue, 03 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

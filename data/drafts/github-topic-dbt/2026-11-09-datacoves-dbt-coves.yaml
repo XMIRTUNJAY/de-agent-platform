@@ -1,0 +1,51 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-datacoves-dbt-coves
+  slug: datacoves-dbt-coves
+  type: agent
+  title: datacoves/dbt-coves
+  description: >-
+    CLI tool for dbt users to simplify creation of staging models (yml and sql)
+    files
+
+
+    Install (from source README):
+
+    ```console
+
+    pip install dbt-coves
+
+    ```
+
+
+    We recommend using [python
+
+    virtualenvs](https://docs.python.org/3/tutorial/venv.html) and create
+
+    one separate environment per project.
+  category: cat-dbt
+  tags:
+    - analytics
+    - bigquery
+    - datacoves
+    - dbt
+    - elt
+    - etl
+    - jinja
+    - python
+  url: https://github.com/datacoves/dbt-coves
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/datacoves/dbt-coves
+  github_url: https://github.com/datacoves/dbt-coves
+  license: Apache-2.0
+  install_command: pip install dbt-coves
+  install_candidates:
+    - pip install dbt-coves
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-09T14:53:50.765Z
+    lane: extract

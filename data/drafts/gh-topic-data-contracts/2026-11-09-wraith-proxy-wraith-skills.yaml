@@ -1,0 +1,100 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-wraith-proxy-wraith-skills
+  slug: wraith-proxy-wraith-skills
+  type: skill
+  title: wraith-proxy/wraith-skills
+  description: >-
+    Agents don't hesitate before prod. wraith is the ghost that does. Skills and
+    agents for data and infrastructure engineering on GCP: dbt, BigQuery, Cloud
+    Run, Terraform, ODCS data contracts and ontologies. Benchmarks below 👇
+
+
+    Install (from source README):
+
+    Claude Code or GitHub Copilot CLI, inside a session:
+
+
+    ```text
+
+    /plugin marketplace add wraith-proxy/wraith-skills
+
+    ```
+
+
+    ```text
+
+    /plugin install wraith@wraith-proxy
+
+    ```
+
+
+    That's it. There is nothing to configure.
+
+
+    <details>
+
+    <summary>From a terminal instead</summary>
+
+
+    ```bash
+
+    claude plugin marketplace add wraith-proxy/wraith-skills
+
+    claude plugin install wraith@wraith-proxy
+
+
+    copilot plugin marketplace add wraith-proxy/wraith-skills
+
+    copilot plugin install wraith@wraith-proxy
+
+    ```
+
+
+    </details>
+
+
+    In Claude Code, skills appear as `/wraith:<skill>` and agents as
+
+    `wraith:<agent>`.
+
+
+
+    ```bash
+
+    claude plugin uni
+  category: cat-governance
+  tags:
+    - agent-skills
+    - bigquery
+    - claude-code
+    - claude-code-plugin
+    - cloud-run
+    - data-contracts
+    - data-engineering
+    - dbt
+  url: https://github.com/wraith-proxy/wraith-skills
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/wraith-proxy/wraith-skills
+  github_url: https://github.com/wraith-proxy/wraith-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugin/skills/bigquery/SKILL.md
+    - plugin/skills/careful/SKILL.md
+    - plugin/skills/cloud-run/SKILL.md
+    - plugin/skills/context-layer/SKILL.md
+    - plugin/skills/dbt-bigquery/SKILL.md
+    - plugin/skills/deploy/SKILL.md
+    - plugin/skills/odcs-contracts/SKILL.md
+    - plugin/skills/ontology-modeling/SKILL.md
+    - plugin/skills/plan-data-review/SKILL.md
+    - plugin/skills/plan-infra-review/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-09T14:55:01.257Z
+    lane: extract

@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-babyfat012-multi-channel-data-ai-platform
+  slug: babyfat012-multi-channel-data-ai-platform
+  type: agent
+  title: Babyfat012/multi-channel-data-ai-platform
+  description: Multi-channel e-commerce data & AI platform on AWS
+  category: cat-aws
+  tags:
+    - airflow
+    - ansible
+    - apache-flink
+    - apache-iceberg
+    - apache-spark
+    - aws
+    - data-engineering
+    - datahub
+  url: https://github.com/Babyfat012/multi-channel-data-ai-platform
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/Babyfat012/multi-channel-data-ai-platform
+  github_url: https://github.com/Babyfat012/multi-channel-data-ai-platform
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-09T14:54:14.168Z
+    lane: extract

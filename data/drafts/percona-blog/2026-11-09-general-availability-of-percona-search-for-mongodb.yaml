@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-general-availability-of-percona-search-for-mongodb
+  slug: general-availability-of-percona-search-for-mongodb
+  type: reference
+  title: General Availability of Percona Search for MongoDB
+  description: Percona Search for MongoDB 1.70.5-3 is now Generally Available and
+    supported for production use. You can now easily run full-text, vector, and
+    hybrid searches with automatic embedding on production Percona Server for
+    MongoDB deployments. The release also adds the Hugging Face Inf
+  category: cat-agentic
+  tags: []
+  url: https://www.percona.com/blog/general-availability-of-percona-search-for-mongodb/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/general-availability-of-percona-search-for-mongodb/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-09T14:51:46.471Z
+    published: Tue, 03 Nov 2026 18:48:06 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

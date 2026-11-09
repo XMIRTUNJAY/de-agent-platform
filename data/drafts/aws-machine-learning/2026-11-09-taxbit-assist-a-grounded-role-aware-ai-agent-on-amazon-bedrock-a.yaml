@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-taxbit-assist-a-grounded-role-aware-ai-agent-on-amazon-bedrock-a
+  slug: taxbit-assist-a-grounded-role-aware-ai-agent-on-amazon-bedrock-a
+  type: reference
+  title: "Taxbit Assist: A grounded, role-aware AI agent on Amazon Bedrock AgentCore"
+  description: "Taxbit built Taxbit Assist, a cited, permission-aware AI assistant
+    embedded in its enterprise dashboard, on Amazon Bedrock AgentCore. This post
+    shows how they grounded answers in a curated knowledge base, enforced
+    role-aware and region-compliant safety, and continuously measured "
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/taxbit-assist-a-grounded-role-aware-ai-agent-on-amazon-bedrock-agentcore/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/taxbit-assist-a-grounded-role-aware-ai-agent-on-amazon-bedrock-agentcore/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-09T14:51:17.696Z
+    published: Fri, 06 Nov 2026 16:49:42 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-data-formats
+    suggested_type: null

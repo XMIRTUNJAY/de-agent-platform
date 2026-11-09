@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-coursera-and-udemy-bring-job-aligned-learning-to-workday-custome
+  slug: coursera-and-udemy-bring-job-aligned-learning-to-workday-custome
+  type: reference
+  title: Coursera and Udemy bring job-aligned learning to Workday customers with
+    certified integration
+  description: Today we’re excited to announce that Coursera and Udemy now offer a
+    certified integration with Workday, making it easier for Workday customers
+    to build the AI, technical, business, and leadership skills their
+    organizations need. The integration brings high-quality learning from l
+  category: null
+  tags: []
+  url: https://blog.coursera.org/workday-certified-integration/
+  publisher: Coursera Blog
+  kind: blog
+  why: null
+  source_url: https://blog.coursera.org/workday-certified-integration/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: coursera-blog
+    extracted_at: 2026-11-09T14:51:34.919Z
+    published: Wed, 04 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

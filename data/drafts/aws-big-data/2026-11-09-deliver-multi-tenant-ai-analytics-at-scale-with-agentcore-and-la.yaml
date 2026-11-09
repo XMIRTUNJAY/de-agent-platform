@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-deliver-multi-tenant-ai-analytics-at-scale-with-agentcore-and-la
+  slug: deliver-multi-tenant-ai-analytics-at-scale-with-agentcore-and-la
+  type: reference
+  title: Deliver multi-tenant AI analytics at scale with AgentCore and Lake Formation
+  description: Governed, multi-tenant data access is a key requirement for SaaS
+    and B2C products that embed AI-powered analytics. This post shows how to
+    combine Amazon Cognito and AWS Lake Formation on Amazon Bedrock AgentCore to
+    enforce row- and column-level data access for external users, wit
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/deliver-multi-tenant-ai-analytics-at-scale-with-agentcore-and-lake-formation/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/deliver-multi-tenant-ai-analytics-at-scale-with-agentcore-and-lake-formation/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-09T14:51:17.178Z
+    published: Thu, 05 Nov 2026 15:04:59 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+      - cat-data-formats
+      - cat-agentic
+    suggested_type: tutorial

@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-cult-fit-builds-operational-muscle-with-codex
+  slug: cult-fit-builds-operational-muscle-with-codex
+  type: reference
+  title: Cult.fit builds operational muscle with Codex
+  description: Cult.fit is using Codex to help teams across functions build tools,
+    move faster, and change how work gets done.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/cultfit-builds-with-codex
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/cultfit-builds-with-codex
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-09T14:51:30.546Z
+    published: Thu, 05 Nov 2026 20:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

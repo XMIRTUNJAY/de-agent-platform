@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-eddieye1004-overseas-program-dataset
+  slug: eddieye1004-overseas-program-dataset
+  type: agent
+  title: eddieye1004/overseas-program-dataset
+  description: Open dataset of working-holiday, internship & exchange programs for
+    students - with verified official sources only. Every program record cites
+    A-level government or program-owner sources; encyclopedia & self-media links
+    are blocked by CI. A bilingual static site ships with it.
+  category: cat-data-quality
+  tags:
+    - awesome-list
+    - data-quality
+    - dataset
+    - github-pages
+    - i18n
+    - internship
+    - open-data
+    - source-verification
+  url: https://github.com/eddieye1004/overseas-program-dataset
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/eddieye1004/overseas-program-dataset
+  github_url: https://github.com/eddieye1004/overseas-program-dataset
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-09T14:54:53.408Z
+    lane: extract

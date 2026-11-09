@@ -1,0 +1,51 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-armonia-topics-app
+  slug: armonia-topics-app
+  type: agent
+  title: armonia/topics-app
+  description: >-
+    A desktop workspace for CLI coding agents. Run Claude Code, Codex, OpenCode
+    and Gemini CLI side by side — each task in its own git worktree. MIT,
+    local-first.
+
+
+    Install (from source README):
+
+    Grab the [latest
+    release](https://github.com/armonia/topics-app/releases/latest):
+
+    `.dmg` for macOS, `.exe` or `.msi` for Windows, `.deb` or `.rpm` for Linux.
+
+    Updates install on restart, after you confirm.
+
+
+    > **First launch on macOS.** Builds are not notarized yet, so macOS blocks
+    them.
+
+    > Go to **System Settings → Privacy & Security → Open Anyway**. Once only.
+  category: cat-agentic
+  tags:
+    - agent-orchestration
+    - ai-agents
+    - bun
+    - claude-code
+    - codex
+    - coding-agents
+    - desktop-app
+    - developer-tools
+  url: https://github.com/armonia/topics-app
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/armonia/topics-app
+  github_url: https://github.com/armonia/topics-app
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-09T14:53:04.159Z
+    lane: extract

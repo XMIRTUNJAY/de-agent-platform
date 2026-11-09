@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-luciferdataengineer-elective-wait-metrics
+  slug: luciferdataengineer-elective-wait-metrics
+  type: reference
+  title: LuciferDataEngineer/elective-wait-metrics
+  description: "Australian public hospital elective surgery wait-time metrics
+    platform: dbt MetricFlow semantic layer, Great Expectations Data Docs,
+    DuckDB gold, Dagster, stakeholder GitHub Pages dashboard on free AI"
+  category: cat-dbt
+  tags: []
+  url: https://github.com/LuciferDataEngineer/elective-wait-metrics
+  publisher: GitHub topic — Great Expectations ecosystem
+  kind: blog
+  why: null
+  source_url: https://github.com/LuciferDataEngineer/elective-wait-metrics
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-09T14:55:34.807Z
+    published: 2026-11-07T22:55:58Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-dbt
+      - cat-data-quality
+      - cat-databases
+    suggested_type: null

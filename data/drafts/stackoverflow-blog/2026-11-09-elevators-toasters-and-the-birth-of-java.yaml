@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-elevators-toasters-and-the-birth-of-java
+  slug: elevators-toasters-and-the-birth-of-java
+  type: reference
+  title: Elevators, toasters, and the birth of Java
+  description: Ryan sits down with James Gosling, creator of Java at Sun
+    Microsystems, to talk about the early networking friction that drove the
+    need for interconnectedness, the stringent reliability requirements of
+    consumer electronics companies that inspired the Java virtual machine, and
+    the
+  category: cat-reliability
+  tags: []
+  url: https://stackoverflow.blog/2026/10/27/elevators-toasters-and-the-birth-of-java/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/10/27/elevators-toasters-and-the-birth-of-java/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-09T14:51:34.334Z
+    published: Tue, 27 Oct 2026 07:40:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-reliability
+    suggested_type: null

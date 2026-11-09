@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-measure-ai-adoption-performance-and-roi-with-12-kpis
+  slug: how-to-measure-ai-adoption-performance-and-roi-with-12-kpis
+  type: reference
+  title: How to Measure AI Adoption, Performance, and ROI With 12 KPIs
+  description: Includes a worked example with 50 users and $110,000 in first-year
+    cost, plus baselines, targets, and ownership rules for every AI initiative.
+    The post How to Measure AI Adoption, Performance, and ROI With 12 KPIs
+    appeared first on Towards Data Science .
+  category: cat-cost-engineering
+  tags: []
+  url: https://towardsdatascience.com/how-to-measure-ai-adoption-performance-and-roi-with-12-kpis/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-measure-ai-adoption-performance-and-roi-with-12-kpis/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-09T14:51:37.023Z
+    published: Fri, 06 Nov 2026 16:30:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-cost-engineering
+    suggested_type: tutorial

@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-real-time-fraud-detection-with-feature-views
+  slug: real-time-fraud-detection-with-feature-views
+  type: reference
+  title: Real-time fraud detection with Feature Views
+  description: "Real-time fraud detection depends on three kinds of features: what
+    a customer did..."
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/real-time-fraud-detection-feature-views
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/real-time-fraud-detection-feature-views
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-09T14:51:21.162Z
+    published: Thu, 05 Nov 2026 23:23:36 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

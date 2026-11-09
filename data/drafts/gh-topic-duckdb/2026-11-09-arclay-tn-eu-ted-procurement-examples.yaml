@@ -1,0 +1,84 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-arclay-tn-eu-ted-procurement-examples
+  slug: arclay-tn-eu-ted-procurement-examples
+  type: agent
+  title: Arclay-tn/eu-ted-procurement-examples
+  description: >-
+    Public examples for Arclay's EU data APIs: Apify Actors, TED procurement,
+    funding calls, product safety, industrial facilities, Python, pandas,
+    DuckDB, and CRM imports.
+
+
+    Install (from source README):
+
+    Install the Python examples' dependencies:
+
+
+    ```powershell
+
+    python -m pip install -r requirements.txt
+
+    ```
+
+
+    For the Node.js examples, install the pinned dependency:
+
+
+    ```powershell
+
+    npm install
+
+    ```
+
+
+    Set your Apify token in the environment. Never commit the token:
+
+
+    ```powershell
+
+    $env:APIFY_TOKEN = "your-apify-token"
+
+    ```
+
+
+    Run a catalog Actor with the generic API example:
+
+
+    ```powershell
+
+    python examples/run_catalog_actor.py `
+      arclay-tn/eu-funding-calls-intelligence `
+      '{"text":"digital","maxResults":10}'
+    ```
+
+
+    1. Open the Actor on Apify Store.
+
+    2. For TED searches, leave dates blank for the last seven
+  category: cat-python
+  tags:
+    - apify
+    - bid-intelligence
+    - crm
+    - duckdb
+    - eu
+    - eu-tenders
+    - funding-opportunities
+    - industrial-data
+  url: https://github.com/Arclay-tn/eu-ted-procurement-examples
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/Arclay-tn/eu-ted-procurement-examples
+  github_url: https://github.com/Arclay-tn/eu-ted-procurement-examples
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-09T14:54:32.552Z
+    lane: extract

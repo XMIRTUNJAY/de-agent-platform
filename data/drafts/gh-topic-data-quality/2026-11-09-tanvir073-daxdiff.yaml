@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-tanvir073-daxdiff
+  slug: tanvir073-daxdiff
+  type: agent
+  title: tanvir073/DAXDiff
+  description: "Compare the data two Power BI semantic models return: matches,
+    differences and one-sided rows, with an Excel audit workbook. Windows,
+    macOS, Linux and browser."
+  category: cat-streaming
+  tags:
+    - avalonia
+    - blazor-webassembly
+    - data-quality
+    - data-validation
+    - dax
+    - dotnet
+    - excel
+    - power-bi
+  url: https://github.com/tanvir073/DAXDiff
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/tanvir073/DAXDiff
+  github_url: https://github.com/tanvir073/DAXDiff
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-09T14:54:54.299Z
+    lane: extract

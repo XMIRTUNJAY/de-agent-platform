@@ -1,0 +1,60 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-magmalake-orca-mojo
+  slug: magmalake-orca-mojo
+  type: agent
+  title: magmalake/orca.mojo
+  description: >-
+    Orchestration for Mojo data pipelines: DAGs in Mojo, cron schedules, a web
+    UI
+
+
+    Install (from source README):
+
+    orca is the mojoshelf tin `orca-mojo`, built for Mojo 1.2:
+
+
+    ```sh
+
+    pixi init lake && cd lake
+
+    pixi shelf add orca-mojo
+
+    ```
+
+
+    A pipeline is a Mojo file ending in `orca_main[YourPipeline]()` (see
+
+    `examples/`), and the `orca` command (scheduler, UI, registration) is two
+
+    lines of your own (not in a file named `orca.mojo`, which would be the
+
+    module `orca` itself):
+
+
+    ```mojo
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - data-engineering
+    - data-pipelines
+    - etl
+    - magmalake
+    - mojo
+    - mojo-lang
+    - orchestration
+  url: https://github.com/magmalake/orca.mojo
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/magmalake/orca.mojo
+  github_url: https://github.com/magmalake/orca.mojo
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-09T14:54:17.727Z
+    lane: extract

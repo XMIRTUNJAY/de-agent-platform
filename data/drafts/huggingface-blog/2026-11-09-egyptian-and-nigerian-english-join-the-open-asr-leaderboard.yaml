@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-egyptian-and-nigerian-english-join-the-open-asr-leaderboard
+  slug: egyptian-and-nigerian-english-join-the-open-asr-leaderboard
+  type: reference
+  title: Egyptian and Nigerian English join the Open ASR Leaderboard
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/open-asr-leaderboard-liva
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/open-asr-leaderboard-liva
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-09T14:51:31.658Z
+    published: Fri, 06 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

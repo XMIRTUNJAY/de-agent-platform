@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-picoduck-wollipog
+  slug: picoduck-wollipog
+  type: skill
+  title: picoduck/wollipog
+  description: >-
+    All your coding agents, across all your machines, in a single pane of glass.
+    Self-hosted control plane for Claude Code, Codex, Pi & ACP agents.
+
+
+    Install (from source README):
+
+    Download installers from the [latest published
+    release](https://github.com/picoduck/wollipog/releases/latest) or use the
+    scripts below. Native releases support these platforms:
+
+
+    | Platform | Architectures | Desktop Bundles |
+
+    | --- | --- | --- |
+
+    | macOS | Apple Silicon and Intel | `.dmg`, `.app.tar.gz` |
+
+    | Windows | x64 and ARM64 | `.msi`, NSIS `.exe` |
+
+    | Linux | x64 and ARM64 | `.AppImage`, `.deb`, `.rpm` |
+
+
+    Current published releases have Developer ID signed and notarized macOS
+    bundles. Their Windows installers and executables, including standalone
+    runners and control planes, are Authenticode
+  category: cat-agentic
+  tags:
+    - agent-orchestration
+    - ai-agents
+    - claude-code
+    - codex
+    - coding-agents
+    - control-plane
+    - developer-tools
+    - self-hosted
+  url: https://github.com/picoduck/wollipog
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/picoduck/wollipog
+  github_url: https://github.com/picoduck/wollipog
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/codebase-maintenance/SKILL.md
+    - .agents/skills/log-github-issue/SKILL.md
+    - .agents/skills/review-contributor-pr/SKILL.md
+    - skills/orchestrate-issues/SKILL.md
+    - skills/using-wollipog/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-09T14:52:59.212Z
+    lane: extract

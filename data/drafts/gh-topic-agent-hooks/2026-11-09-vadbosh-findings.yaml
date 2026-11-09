@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-vadbosh-findings
+  slug: vadbosh-findings
+  type: skill
+  title: vadbosh/findings
+  description: >-
+    Your AI assistant notices bugs while doing something else. findings makes it
+    report them once, at the end of the reply, and keeps them until you decide.
+    Claude Code, Codex, Opencode.
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/vadbosh/findings
+
+    cd findings
+
+    ./install.sh --dry-run    # what it would write
+
+    ./install.sh
+
+    ```
+
+
+    Then restart the assistant: hooks, rules and plugins are read at start-up.
+
+
+    It installs into every assistant it finds (`~/.claude`, `~/.codex`,
+
+    `~/.config/opencode`). `--ide claude` limits it to one, `--no-rule` skips
+    the
+
+    rule file. Re-running changes nothing; a file it would overwrite with
+    different
+
+    content is backed up to `~/.local/state/findings/backups/` first.
+
+
+    Needs python 3.8+ and, for filing by repository, git. No packages.
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - ai-agents
+    - claude-code
+    - cli
+    - code-review
+    - codex
+    - developer-tools
+    - llm
+  url: https://github.com/vadbosh/findings
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/vadbosh/findings
+  github_url: https://github.com/vadbosh/findings
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/findings/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-09T14:55:45.151Z
+    lane: extract

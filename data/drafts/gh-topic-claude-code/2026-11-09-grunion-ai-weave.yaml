@@ -1,0 +1,81 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-grunion-ai-weave
+  slug: grunion-ai-weave
+  type: agent
+  title: grunion-ai/weave
+  description: >-
+    Open-source, self-hosted work database for people and AI agents, and an
+    alternative to Airtable, Fibery, Notion databases and ClickUp. Connected
+    tables, formulas, rollups, workflows, kanban boards, forms and documents on
+    every row, in one SQLite file. REST API, CLI and MCP server. Docker or one
+    Node process, zero dependencies, MIT.
+
+
+    Install (from source README):
+
+    Requires **Node ≥ 22.16** (Node 24 LTS recommended). There is nothing to
+    build
+
+    and nothing to install from npm.
+
+
+    ```bash
+
+    git clone https://github.com/grunion-ai/weave
+
+    cd weave
+
+    node bin/weave.js serve --port 4400 --data ./my-workspace.db
+
+    ```
+
+
+    Or start it in a container from the same checkout:
+
+
+    ```bash
+
+    docker compose up -d
+
+    ```
+
+
+    Or run the image each release publishes to the GitHub Container Registry.
+    Your
+
+    workspaces, attachments and keystore stay in the `weave-data` volume at
+    `/data`:
+
+
+    ```bash
+
+    docker run -d --name weave -p 127.0.0.1:4400:4400 -v weave-data:/data
+    ghcr.io/grunion-ai/weave:latest
+
+    `
+  category: cat-agentic
+  tags:
+    - agentic-ai
+    - ai-agents
+    - airtable-alternative
+    - claude-code
+    - clickup-alternative
+    - database
+    - fibery-alternative
+    - kanban
+  url: https://github.com/grunion-ai/weave
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/grunion-ai/weave
+  github_url: https://github.com/grunion-ai/weave
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-09T14:53:00.830Z
+    lane: extract

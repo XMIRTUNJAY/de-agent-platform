@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-edgarsocrates98-spark-forge-aws
+  slug: edgarsocrates98-spark-forge-aws
+  type: skill
+  title: EdgarSocrates98/spark-forge-aws
+  description: >-
+    Plataforma de engenharia agentic e orientada a evidências para análise,
+    diagnóstico e otimização de workloads Spark, cobrindo AWS Glue, EMR,
+    Databricks, Iceberg, streaming, performance, custos, governança e runtime.
+
+
+    Install (from source README):
+
+    `sparkforge-aws install` não instala só uma CLI — instala uma **equipe de
+
+    engenharia de dados** dentro do seu AI host. O perfil padrão `recommended`
+
+    instala as skills e o servidor MCP; a equipe de coordenadores e executores
+
+    entra com `--profile full`. Depois do install, abrir o Claude Code, o Codex,
+    o
+
+    Devin ou o Copilot CLI neste projeto (ou no escopo `workspace`/`user`) dá
+
+    acesso a:
+
+
+    - 14 coordenadores — especialistas com escopo fechado que orquestram a
+      investigação: `spark-performance-architect`, `pyspark-code-reviewer`,
+      `glue-infra-reviewer`, `emr-infra-reviewer`, `iceberg-performance-e
+  category: cat-data-observability
+  tags:
+    - agentic-engineering
+    - ai-agents
+    - amazon-emr
+    - apache-iceberg
+    - apache-spark
+    - aws-glue
+    - context-engineering
+    - data-engineering
+  url: https://github.com/EdgarSocrates98/spark-forge-aws
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/EdgarSocrates98/spark-forge-aws
+  github_url: https://github.com/EdgarSocrates98/spark-forge-aws
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/analyze-batch-loop/SKILL.md
+    - .agents/skills/analyze-flink-job/SKILL.md
+    - .agents/skills/analyze-functional-rules/SKILL.md
+    - .agents/skills/analyze-library-call-graph/SKILL.md
+    - .agents/skills/analyze-spark-plan/SKILL.md
+    - .agents/skills/analyze-spark-ui/SKILL.md
+    - .agents/skills/analyze-streaming-composition/SKILL.md
+    - .agents/skills/aws-billing-and-cost-management/SKILL.md
+    - .agents/skills/aws-database/SKILL.md
+    - .agents/skills/aws-iam/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-09T14:55:17.582Z
+    lane: extract

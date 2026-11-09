@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-taxonomy-of-agentic-primitives-in-amazon-quick
+  slug: taxonomy-of-agentic-primitives-in-amazon-quick
+  type: reference
+  title: Taxonomy of agentic primitives in Amazon Quick
+  description: As we built Amazon Quick, its agents grew from answering questions
+    to taking actions, and the same primitives kept getting rebuilt under
+    different names. This post shares the taxonomy we converged on — triggers,
+    agents, capabilities, and learned context — found by decomposing age
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/taxonomy-of-agentic-primitives-in-amazon-quick/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/taxonomy-of-agentic-primitives-in-amazon-quick/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-09T14:51:17.694Z
+    published: Fri, 06 Nov 2026 17:34:45 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

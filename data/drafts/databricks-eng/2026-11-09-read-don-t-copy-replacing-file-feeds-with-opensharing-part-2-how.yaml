@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-read-don-t-copy-replacing-file-feeds-with-opensharing-part-2-how
+  slug: read-don-t-copy-replacing-file-feeds-with-opensharing-part-2-how
+  type: reference
+  title: "Read, don't copy: replacing file feeds with OpenSharing - Part 2 (How to
+    Implement)"
+  description: "Many data-sharing architectures begin with a familiar pattern: A
+    provider exports..."
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/read-dont-copy-replacing-file-feeds-opensharing-part-2-how-implement
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/read-dont-copy-replacing-file-feeds-opensharing-part-2-how-implement
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-09T14:51:21.160Z
+    published: Fri, 06 Nov 2026 22:13:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

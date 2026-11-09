@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-give-your-python-ai-agent-persistent-memory-with-one-json-file
+  slug: give-your-python-ai-agent-persistent-memory-with-one-json-file
+  type: reference
+  title: Give Your Python AI Agent Persistent Memory with One JSON File
+  description: Three Python classes, an OpenRouter key, and gpt-4.1-mini give the
+    agent a calculator, a stub web search, and conversation recall that survives
+    restarts. The post Give Your Python AI Agent Persistent Memory with One JSON
+    File appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/give-your-python-ai-agent-persistent-memory-with-one-json-file/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/give-your-python-ai-agent-persistent-memory-with-one-json-file/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-09T14:51:37.023Z
+    published: Fri, 06 Nov 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-python
+    suggested_type: tutorial

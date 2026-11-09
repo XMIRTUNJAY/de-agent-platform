@@ -1,0 +1,61 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-dotnetcore-freesql
+  slug: dotnetcore-freesql
+  type: agent
+  title: dotnetcore/FreeSql
+  description: >-
+    .NET aot orm, VB.NET/C# orm, Mysql/PostgreSQL/SqlServer/Oracle orm,
+    Sqlite/Firebird/Clickhouse/DuckDB orm, 达梦/金仓/虚谷/翰高/高斯 orm, 神通 orm, 南大通用 orm,
+    国产 orm, TDengine orm, QuestDB orm, MsAccess orm.
+
+
+    Install (from source README):
+
+    > dotnet add package FreeSql.Provider.Sqlite
+
+
+    ```csharp
+
+    static IFreeSql fsql = new FreeSql.FreeSqlBuilder()
+      .UseConnectionString(FreeSql.DataType.Sqlite, @"Data Source=document.db")
+      .UseAutoSyncStructure(true) //automatically synchronize the entity structure to the database
+      .Build(); //be sure to define as singleton mode
+
+    class Song {
+      [Column(IsIdentity = true)]
+      public int Id { get; set; }
+      public string Title { get; set; }
+      public string Url { get; set; }
+      public DateTime CreateTime { get; set; }
+      
+      public ICollection<Tag> Tags { get; set; }
+    }
+
+    class Song_tag {
+      public int Song
+  category: cat-databases
+  tags:
+    - access
+    - clickhouse
+    - codefirst
+    - dameng
+    - duckdb
+    - firebird
+    - gbase
+    - hacktoberfest
+  url: https://github.com/dotnetcore/FreeSql
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/dotnetcore/FreeSql
+  github_url: https://github.com/dotnetcore/FreeSql
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-09T14:54:30.081Z
+    lane: extract

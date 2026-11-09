@@ -1,0 +1,64 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-bwdurst-agent-team
+  slug: bwdurst-agent-team
+  type: skill
+  title: bwdurst/agent-team
+  description: >-
+    Six shared Claude and Codex personas with portable host adapters and safe
+    local installer
+
+
+    Install (from source README):
+
+    Requires Node.js 18 or newer and a compatible Codex or Claude skill host. No
+    npm dependencies are needed. Clone or download this repository, then run
+    from its folder:
+
+
+    ```sh
+
+    node scripts/install.cjs --dry-run
+
+    node scripts/install.cjs
+
+    ```
+
+
+    The installer copies six persona folders into `~/.agents/skills/` and
+    creates directory links from `~/.claude/skills/` to them. On Windows these
+    are junctions; on macOS/Linux they are directory symlinks. Codex
+    installations that discover `~/.agents/skills` read the shared source
+    directly. Reload skills or start a fresh chat after installation. Some hosts
+    do n
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - claude-code-plugin
+    - claude-skills
+    - code-review
+    - codex
+  url: https://github.com/bwdurst/agent-team
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/bwdurst/agent-team
+  github_url: https://github.com/bwdurst/agent-team
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/cade/SKILL.md
+    - skills/kira/SKILL.md
+    - skills/rook/SKILL.md
+    - skills/sage/SKILL.md
+    - skills/tanis/SKILL.md
+    - skills/vex/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-09T14:56:01.642Z
+    lane: extract

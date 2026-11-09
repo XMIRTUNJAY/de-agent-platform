@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-bringing-conversational-analytics-to-gemini-with-agentic-data-cl
+  slug: bringing-conversational-analytics-to-gemini-with-agentic-data-cl
+  type: reference
+  title: Bringing conversational analytics to Gemini with Agentic Data Cloud
+    connectors
+  description: "Data Cloud connectors in Gemini for business, now in preview ,
+    give business users and analysts a direct way to query live enterprise data
+    in natural language. Across most organizations, data questions multiply
+    faster than analysts can answer them: Projects stall in ticket queues"
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/query-enterprise-data-in-gemini-with-data-cloud-connectors/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/query-enterprise-data-in-gemini-with-data-cloud-connectors/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-09T14:51:19.650Z
+    published: Thu, 05 Nov 2026 23:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-lakehouse
+      - cat-aws
+    suggested_type: tutorial

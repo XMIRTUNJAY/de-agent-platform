@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-bringing-local-analytics-to-the-quant-s-desktop
+  slug: bringing-local-analytics-to-the-quant-s-desktop
+  type: reference
+  title: Bringing Local Analytics to the Quant's Desktop
+  description: After years building kdb+-based data platforms for banks and hedge
+    funds, Ryan Hamilton wanted an analytical engine he could recommend to
+    smaller teams without specialized infrastructure or expensive licensing.
+    DuckDB gave him a small, embedded way to bring fast local analytics i
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/11/03/bringing-local-analytics-to-the-quants-desktop.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/11/03/bringing-local-analytics-to-the-quants-desktop.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-11-09T14:51:23.787Z
+    published: 2026-11-03T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databases
+      - cat-infrastructure
+    suggested_type: tutorial

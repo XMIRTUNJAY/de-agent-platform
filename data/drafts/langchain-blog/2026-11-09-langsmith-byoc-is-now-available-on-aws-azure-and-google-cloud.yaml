@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-langsmith-byoc-is-now-available-on-aws-azure-and-google-cloud
+  slug: langsmith-byoc-is-now-available-on-aws-azure-and-google-cloud
+  type: reference
+  title: LangSmith BYOC is now available on AWS, Azure, and Google Cloud
+  description: LangSmith BYOC now runs on AWS (GA), Azure and Google Cloud (Beta).
+    Your traces, evals, and agent deployments stay in your cloud account while
+    LangChain runs it.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/langsmith-byoc-aws-gc-azure
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/langsmith-byoc-aws-gc-azure
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-09T14:51:33.802Z
+    published: Thu, 05 Nov 2026 12:03:38 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-agentic
+      - cat-gcp
+      - cat-aws
+    suggested_type: null

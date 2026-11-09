@@ -1,0 +1,46 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-edgarsocrates98-spark-forge-azure
+  slug: edgarsocrates98-spark-forge-azure
+  type: skill
+  title: EdgarSocrates98/spark-forge-azure
+  description: Plataforma agentic para Engenharia de Dados no Azure, especializada
+    em Spark, Databricks, Fabric, OneLake, Event Hubs, Synapse e ADF, com foco
+    em diagnóstico, governança, performance, migração, contexto, evidências e
+    economia de tokens.
+  category: cat-azure
+  tags:
+    - agentic-engineering
+    - ai-agents
+    - apache-spark
+    - azure
+    - azure-data-factory
+    - azure-databricks
+    - azure-event-hubs
+    - azure-synapse
+  url: https://github.com/EdgarSocrates98/spark-forge-azure
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/EdgarSocrates98/spark-forge-azure
+  github_url: https://github.com/EdgarSocrates98/spark-forge-azure
+  license: MIT
+  install_command: pip install sparkforge-azure
+  install_candidates:
+    - pip install sparkforge-azure
+  skill_files:
+    - .agents/skills/sparkforge-azure-analyze-batch-loop/SKILL.md
+    - .agents/skills/sparkforge-azure-azure-adls/SKILL.md
+    - .agents/skills/sparkforge-azure-azure-bicep/SKILL.md
+    - .agents/skills/sparkforge-azure-azure-cosmos-db/SKILL.md
+    - .agents/skills/sparkforge-azure-azure-data-factory/SKILL.md
+    - .agents/skills/sparkforge-azure-azure-databricks/SKILL.md
+    - .agents/skills/sparkforge-azure-azure-entra/SKILL.md
+    - .agents/skills/sparkforge-azure-azure-event-hubs/SKILL.md
+    - .agents/skills/sparkforge-azure-azure-finops/SKILL.md
+    - .agents/skills/sparkforge-azure-azure-networking/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-09T14:55:19.940Z
+    lane: extract

@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-gouline-dbt-metabase
+  slug: gouline-dbt-metabase
+  type: agent
+  title: gouline/dbt-metabase
+  description: dbt + Metabase integration
+  category: cat-dbt
+  tags:
+    - analytics
+    - business-intelligence
+    - data
+    - data-modelling
+    - dbt
+    - elt
+    - metabase
+    - pypa
+  url: https://github.com/gouline/dbt-metabase
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/gouline/dbt-metabase
+  github_url: https://github.com/gouline/dbt-metabase
+  license: MIT
+  install_command: pip install dbt-metabase
+  install_candidates:
+    - pip install dbt-metabase
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-09T14:53:54.196Z
+    lane: extract

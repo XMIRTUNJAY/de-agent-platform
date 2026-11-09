@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-australian-universities-are-creating-ai-native-graduates
+  slug: australian-universities-are-creating-ai-native-graduates
+  type: reference
+  title: Australian universities are creating AI-native graduates
+  description: Australian universities are expanding access to ChatGPT and
+    bringing AI into teaching and learning to prepare students for an AI-enabled
+    workforce.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/australian-universities-ai-native-graduates
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/australian-universities-ai-native-graduates
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-09T14:51:30.545Z
+    published: Thu, 05 Nov 2026 17:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-agentic
+    suggested_type: null

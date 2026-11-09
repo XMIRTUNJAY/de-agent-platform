@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-duckdb-duckdb-install-scripts
+  slug: duckdb-duckdb-install-scripts
+  type: reference
+  title: duckdb/duckdb-install-scripts
+  description: Summary pending review — see the source.
+  category: cat-databases
+  tags: []
+  url: https://github.com/duckdb/duckdb-install-scripts
+  publisher: GitHub org — DuckDB
+  kind: blog
+  why: null
+  source_url: https://github.com/duckdb/duckdb-install-scripts
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-11-09T14:56:42.206Z
+    published: 2026-11-09T14:27:34Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+    suggested_type: null

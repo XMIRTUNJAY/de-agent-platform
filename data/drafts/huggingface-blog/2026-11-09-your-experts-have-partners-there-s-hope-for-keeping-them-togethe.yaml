@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-your-experts-have-partners-there-s-hope-for-keeping-them-togethe
+  slug: your-experts-have-partners-there-s-hope-for-keeping-them-togethe
+  type: reference
+  title: Your Experts Have Partners. There's HOPE for Keeping Them Together
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/amazon/higher-order-pruning-experts
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/amazon/higher-order-pruning-experts
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-09T14:51:31.657Z
+    published: Mon, 09 Nov 2026 12:34:29 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

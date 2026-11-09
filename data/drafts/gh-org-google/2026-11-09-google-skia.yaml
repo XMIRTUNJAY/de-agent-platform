@@ -1,0 +1,28 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-skia
+  slug: google-skia
+  type: skill
+  title: google/skia
+  description: Skia is a complete 2D graphic library for drawing Text, Geometries,
+    and Images.  See documentation for contribution instructions.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google/skia
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/skia
+  github_url: https://github.com/google/skia
+  license: BSD-3-Clause
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - _agents/skills/skia-add-test/SKILL.md
+    - _agents/skills/skia-gn-workflow/SKILL.md
+    - _agents/skills/skia-style-check/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-09T14:52:07.141Z
+    lane: extract

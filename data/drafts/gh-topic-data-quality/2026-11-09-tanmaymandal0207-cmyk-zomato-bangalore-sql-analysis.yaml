@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-tanmaymandal0207-cmyk-zomato-bangalore-sql-analysis
+  slug: tanmaymandal0207-cmyk-zomato-bangalore-sql-analysis
+  type: reference
+  title: tanmaymandal0207-cmyk/zomato-bangalore-sql-analysis
+  description: "BigQuery SQL case study: profiling and cleaning 51,717 Zomato
+    Bangalore listings, reconciling them to 12,453 restaurants, and answering 8
+    locality, rating, cuisine and online-ordering questions."
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/tanmaymandal0207-cmyk/zomato-bangalore-sql-analysis
+  publisher: GitHub topic — data quality frameworks
+  kind: blog
+  why: null
+  source_url: https://github.com/tanmaymandal0207-cmyk/zomato-bangalore-sql-analysis
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-09T14:54:52.587Z
+    published: 2026-11-09T14:51:20Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-warehouses
+      - cat-gcp
+    suggested_type: null

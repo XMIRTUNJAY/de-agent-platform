@@ -1,0 +1,50 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-android-env
+  slug: google-deepmind-android-env
+  type: agent
+  title: google-deepmind/android_env
+  description: |-
+    ML research on Android devices.
+
+    Install (from source README):
+    Install AndroidEnv from PyPI:
+
+    ```shell
+    $ python3 -m pip install android-env
+    ```
+
+    Or clone the repository from `main` and build/test with Bazel (ensure
+    `ANDROID_HOME` points to a local Android SDK installation):
+
+    ```shell
+    $ git clone https://github.com/google-deepmind/android_env/
+    $ cd android_env
+    $ bazel test //...
+    ```
+
+    To build the PyPI wheel locally using Bazel:
+
+    ```shell
+    $ bazel build //:android_env_wheel
+    ```
+  category: cat-agentic
+  tags:
+    - android
+    - reinforcement-learning
+  url: https://github.com/google-deepmind/android_env
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/android_env
+  github_url: https://github.com/google-deepmind/android_env
+  license: Apache-2.0
+  install_command: pip install android-env
+  install_candidates:
+    - pip install android-env
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-09T14:52:00.853Z
+    lane: extract

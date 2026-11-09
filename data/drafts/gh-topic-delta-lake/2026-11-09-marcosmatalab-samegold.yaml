@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-marcosmatalab-samegold
+  slug: marcosmatalab-samegold
+  type: reference
+  title: marcosmatalab/samegold
+  description: Month-end sales close on PySpark, Delta Lake and Databricks that
+    keeps every signed-off version and must agree to the cent with an
+    independent DuckDB engine.
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/marcosmatalab/samegold
+  publisher: GitHub topic — Delta Lake tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/marcosmatalab/samegold
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-09T14:54:26.382Z
+    published: 2026-11-09T13:19:50Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-spark
+      - cat-lakehouse
+      - cat-databases
+    suggested_type: null

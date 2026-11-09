@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-automate-docker-image-creation-for-postgres-using-shell-c
+  slug: how-to-automate-docker-image-creation-for-postgres-using-shell-c
+  type: reference
+  title: How to Automate Docker Image Creation for Postgres Using Shell Commands
+  description: "If you have certain lines of code that repeat over and over again
+    in a project, there's a pretty standard solution for it: using a function.
+    But what about when you have the same project file setup th"
+  category: cat-databases
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-automate-docker-image-creation-for-postgres-using-shell/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-automate-docker-image-creation-for-postgres-using-shell/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-09T14:51:35.663Z
+    published: Tue, 03 Nov 2026 18:40:47 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databases
+      - cat-infrastructure
+    suggested_type: tutorial

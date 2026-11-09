@@ -1,0 +1,52 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-gustavogutierrez-alisio
+  slug: gustavogutierrez-alisio
+  type: skill
+  title: GustavoGutierrez/alisio
+  description: |-
+    Alisio: your coding agent, on the model you choose. Connects any OpenAI-compatible model to your project, edits code behind explicit permissions and solves with code through Forja: isolated JavaScript, plus Python for data analysis, AI and dashboards. Terminal UI, web UI and headless, with plugins, MCP, subagents and persistent memory.
+
+    Install (from source README):
+    The main way to install Alisio is the **desktop app**. Download it from the
+    [Alisio 0.11.5 release](https://github.com/GustavoGutierrez/alisio/releases/tag/v0.11.5):
+
+    - Windows 10/11 (x64): [`Alisio-Setup-0.11.5-x64.exe`](https://github.com/GustavoGutierrez/alisio/releases/download/v0.11.5/Alisio-Setup-0.11.5-x64.exe)
+    - macOS Apple Silicon: [`Alisio-0.11.5-arm64.dmg`](https://github.com/GustavoGutierrez/alisio/releases/download/v0.11.5/Alisio-0.11.5-arm64.dmg) · Intel: [`Alisio-0.11.5-x64.dmg`](https://github.com/GustavoGutierrez/alisio/releases/download/v0.11.5/Alisio-0.11.5-x64.dmg)
+    - Linux:
+  category: cat-agentic
+  tags:
+    - agent-harness
+    - ai
+    - cli
+    - code-execution
+    - coding-agent
+    - data-analysis
+    - llm
+    - mcp
+  url: https://github.com/GustavoGutierrez/alisio
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/GustavoGutierrez/alisio
+  github_url: https://github.com/GustavoGutierrez/alisio
+  license: MIT
+  install_command: npm install -g @alisio/alisio-code
+  install_candidates:
+    - npm install -g @alisio/alisio-code
+  skill_files:
+    - .agents/skills/alisio-architecture/SKILL.md
+    - .agents/skills/alisio-coding-standards/SKILL.md
+    - .agents/skills/alisio-docs-screenshots/SKILL.md
+    - .agents/skills/alisio-pkg-cli-tui/SKILL.md
+    - .agents/skills/alisio-pkg-core/SKILL.md
+    - .agents/skills/alisio-pkg-sdk/SKILL.md
+    - .agents/skills/alisio-pkg-server/SKILL.md
+    - .agents/skills/alisio-pkg-web/SKILL.md
+    - .agents/skills/alisio-plugins/SKILL.md
+    - .agents/skills/alisio-publish/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-09T14:53:47.053Z
+    lane: extract

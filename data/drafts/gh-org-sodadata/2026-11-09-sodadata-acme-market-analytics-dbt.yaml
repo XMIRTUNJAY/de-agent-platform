@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sodadata-acme-market-analytics-dbt
+  slug: sodadata-acme-market-analytics-dbt
+  type: reference
+  title: sodadata/acme-market-analytics-dbt
+  description: Demo dbt project for RT financial services scenario (Acme Corp
+    market analytics)
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/sodadata/acme-market-analytics-dbt
+  publisher: GitHub org — Soda
+  kind: blog
+  why: null
+  source_url: https://github.com/sodadata/acme-market-analytics-dbt
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-sodadata
+    extracted_at: 2026-11-09T14:56:31.950Z
+    published: 2026-03-25T10:27:39Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-dbt
+      - cat-data-quality
+    suggested_type: tutorial

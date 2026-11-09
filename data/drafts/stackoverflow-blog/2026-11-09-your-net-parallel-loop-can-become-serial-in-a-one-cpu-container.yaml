@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-your-net-parallel-loop-can-become-serial-in-a-one-cpu-container
+  slug: your-net-parallel-loop-can-become-serial-in-a-one-cpu-container
+  type: reference
+  title: Your .NET parallel loop can become serial in a one-CPU container
+  description: CPU-based defaults can leave an I/O-heavy loop processing one
+    record at a time. Raising the limit helps, but each downstream service still
+    needs a concurrency budget it can handle.
+  category: null
+  tags: []
+  url: https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/04/your-net-parallel-loop-can-become-serial-in-a-one-cpu-container/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-09T14:51:34.332Z
+    published: Wed, 04 Nov 2026 16:34:13 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

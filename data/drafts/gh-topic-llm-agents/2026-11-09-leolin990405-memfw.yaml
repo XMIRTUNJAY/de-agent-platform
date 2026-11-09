@@ -1,0 +1,86 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-leolin990405-memfw
+  slug: leolin990405-memfw
+  type: agent
+  title: LeoLin990405/memfw
+  description: >-
+    Local-first, event-backed Markdown memory for long-lived AI agents · 面向长期 AI
+    Agent 的本地优先记忆库
+
+
+    Install (from source README):
+
+    **Requirements:** Python 3.11+.
+
+
+    ```sh
+
+    git clone <this-repository>
+
+    cd memfw
+
+    python -m venv .venv
+
+    . .venv/bin/activate
+
+    pip install -e .
+
+    ```
+
+
+    Create a small local vault and query it:
+
+
+    ```sh
+
+    memfw init localdata/demo-vault
+
+    memfw add --root localdata/demo-vault \
+      --id note-1 --title 'Local demo' --body 'The greenhouse sensor reports 18 degrees.'
+    memfw index rebuild --root localdata/demo-vault
+
+    memfw index search greenhouse --root localdata/demo-vault
+
+    memfw log verify --root localdata/demo-vault
+
+    ```
+
+
+    Run the local MCP server against that vault:
+
+
+    ```sh
+
+    memfw-mcp --root localdata/demo-vault
+
+    ```
+
+
+    Exa
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - fts5
+    - knowledge-management
+    - llm-agents
+    - local-first
+    - markdown
+    - mcp
+    - memory
+  url: https://github.com/LeoLin990405/memfw
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/LeoLin990405/memfw
+  github_url: https://github.com/LeoLin990405/memfw
+  license: Apache-2.0
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-09T14:53:30.298Z
+    lane: extract

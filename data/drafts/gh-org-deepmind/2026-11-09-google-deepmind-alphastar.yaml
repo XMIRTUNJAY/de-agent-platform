@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-deepmind-alphastar
+  slug: google-deepmind-alphastar
+  type: reference
+  title: google-deepmind/alphastar
+  description: |-
+    Install (from source README):
+    If you're interested in running the bleeding edge versions, you can do so by
+    cloning our GitHub repository and then executing the following command from the
+    main directory (where `setup.py` is located):
+
+    ```
+    pip install -e .  # For an editable version
+    pip install .     # For a non-editable version
+    ```
+
+    Note that this will also install all the dependencies of AlphaStar.
+
+
+    For quickstart instructions on how to run training and evaluation scripts in
+    *fully offline* settings, please refer to
+    [this README](https://github.com/deepmind/alphastar/blob/master/alphastar/unplugged/README.md). In
+    this rep
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/alphastar
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/alphastar
+  github_url: https://github.com/google-deepmind/alphastar
+  license: Apache-2.0
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+    - pip install .
+    - pip install --upgrade
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-09T14:51:59.468Z
+    lane: extract

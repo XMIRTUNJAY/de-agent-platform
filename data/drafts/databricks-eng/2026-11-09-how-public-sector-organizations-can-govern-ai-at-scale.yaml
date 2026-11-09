@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-public-sector-organizations-can-govern-ai-at-scale
+  slug: how-public-sector-organizations-can-govern-ai-at-scale
+  type: reference
+  title: How public sector organizations can govern AI at scale
+  description: "Every government CIO has the same mandate right now: adopt AI,
+    move faster, and do..."
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/how-public-sector-organizations-can-govern-ai-scale
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/how-public-sector-organizations-can-govern-ai-scale
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-09T14:51:21.161Z
+    published: Fri, 06 Nov 2026 15:14:29 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

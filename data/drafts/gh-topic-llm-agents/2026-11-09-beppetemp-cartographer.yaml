@@ -1,0 +1,75 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-beppetemp-cartographer
+  slug: beppetemp-cartographer
+  type: skill
+  title: BeppeTemp/cartographer
+  description: >-
+    A shared, git-backed wiki your team's AI agents maintain but can't break —
+    Claude Code, Codex, OpenCode and any MCP client.
+
+
+    Install (from source README):
+
+    You need **git** and an **empty git repository** you own (GitHub, Gitea, any
+    host) to hold your
+
+    first KB.
+
+
+    ```bash
+
+    brew install beppetemp/tap/cartographer   # macOS — Windows, Linux and
+    source: see Install
+
+    cartographer setup                        # server, first KB and your
+    agents, in one guided step
+
+    ```
+
+
+    `setup` shows its plan before touching anything, then installs the local
+    service, creates the KB,
+
+    connects every agent client it detects and verifies the result. Restart
+    already-open agent
+
+    sessions and ask your agent what it knows. Step by step:
+
+    [`docs/getting-started.md`](docs/getting-start
+  category: cat-agentic
+  tags:
+    - agent-memory
+    - ai-agents
+    - claude-code
+    - codex
+    - go
+    - knowledge-base
+    - knowledge-graph
+    - llm-agents
+  url: https://github.com/BeppeTemp/cartographer
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/BeppeTemp/cartographer
+  github_url: https://github.com/BeppeTemp/cartographer
+  license: Apache-2.0
+  install_command: brew install beppetemp/tap/cartographer
+  install_candidates:
+    - brew install beppetemp/tap/cartographer
+  skill_files:
+    - .claude/skills/cartographer-audit-clients/SKILL.md
+    - .claude/skills/cartographer-develop-live/SKILL.md
+    - .claude/skills/cartographer-implement-plan/SKILL.md
+    - .claude/skills/cartographer-propose-plan/SKILL.md
+    - .claude/skills/cartographer-review-pr/SKILL.md
+    - demo/astronomy/skills/identify-object/SKILL.md
+    - demo/astronomy/skills/plan-observing-night/SKILL.md
+    - internal/skillbundle/bundled/cartographer-cli/SKILL.md
+    - internal/skillbundle/bundled/cartographer-feedback/SKILL.md
+    - internal/skillbundle/bundled/cartographer-kb-conflict-resolve/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-09T14:53:26.949Z
+    lane: extract

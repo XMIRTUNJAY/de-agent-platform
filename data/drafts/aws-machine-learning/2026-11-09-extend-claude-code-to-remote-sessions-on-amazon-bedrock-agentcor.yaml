@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcor
+  slug: extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcor
+  type: reference
+  title: Extend Claude Code to remote sessions on Amazon Bedrock AgentCore with
+    security controls
+  description: Run Claude Code as a remote agent on Amazon Bedrock AgentCore. Each
+    coding task runs in its own isolated session in your AWS account, every
+    model call goes through Amazon Bedrock, and the result comes back as a
+    GitHub pull request you review and merge.
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcore-with-security-controls/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/extend-claude-code-to-remote-sessions-on-amazon-bedrock-agentcore-with-security-controls/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-09T14:51:17.697Z
+    published: Fri, 06 Nov 2026 16:45:58 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+    suggested_type: null

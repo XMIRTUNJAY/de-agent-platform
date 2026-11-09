@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-beyond-the-version-bump-running-postgresql-major-upgrades-in-per
+  slug: beyond-the-version-bump-running-postgresql-major-upgrades-in-per
+  type: reference
+  title: "Beyond the Version Bump: Running PostgreSQL Major Upgrades in Percona
+    Operator for PostgreSQL"
+  description: It was quite challenging to perform postgres major upgrade, e.g.,
+    v17 to v18, in a Percona operator/K8s environment. There was no convenient
+    approach to accomplish this task. The only viable solutions left were a
+    Manual Dump/Restore to a new environment or using Logical replicati
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/beyond-the-version-bump-running-postgresql-major-upgrades-in-percona-operator-for-postgresql/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/beyond-the-version-bump-running-postgresql-major-upgrades-in-percona-operator-for-postgresql/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-09T14:51:46.470Z
+    published: Mon, 09 Nov 2026 08:06:54 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+    suggested_type: null

@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-migrate-google-bigquery-to-an-open-lakehouse-on-aws-with-apache-
+  slug: migrate-google-bigquery-to-an-open-lakehouse-on-aws-with-apache-
+  type: reference
+  title: Migrate Google BigQuery to an open lakehouse on AWS with Apache Iceberg
+  description: "Learn how to migrate Google BigQuery workloads to an open
+    lakehouse on AWS built on Apache Iceberg and Amazon S3. This post explains
+    why an open lakehouse future-proofs your data, presents the target
+    architecture on AWS, and walks through a step-by-step migration: assess,
+    design,"
+  category: cat-lakehouse
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/migrate-google-bigquery-to-an-open-lakehouse-on-aws-with-apache-iceberg/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/migrate-google-bigquery-to-an-open-lakehouse-on-aws-with-apache-iceberg/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-09T14:51:17.178Z
+    published: Mon, 02 Nov 2026 17:21:17 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-lakehouse
+      - cat-aws
+      - cat-warehouses
+    suggested_type: tutorial

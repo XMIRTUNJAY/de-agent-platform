@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-deepseek-ai-dreamcraft3d
+  slug: deepseek-ai-dreamcraft3d
+  type: agent
+  title: deepseek-ai/DreamCraft3D
+  description: >-
+    [ICLR 2024] Official implementation of DreamCraft3D: Hierarchical 3D
+    Generation with Bootstrapped Diffusion Prior
+
+
+    Install (from source README):
+
+    **This part is the same as original threestudio. Skip it if you already have
+    installed the environment.**
+
+
+    See [installation.md](docs/installation.md) for additional information,
+    including installation via Docker.
+
+
+    - You must have an NVIDIA graphics card with at least 20GB VRAM and have
+    [CUDA](https://developer.nvidia.com/cuda-downloads) installed.
+
+    - Install `Python >= 3.8`.
+
+    - (Optional, Recommended) Create a virtual environment:
+
+
+    ```sh
+
+    python3 -m virtualenv venv
+
+    . venv/bin/activate
+
+
+    Preprocess the input image to move background and obtain its depth and
+    normal image.
+
+    ```sh
+
+    python preprocess_im
+  category: cat-agentic
+  tags:
+    - 3d-creation
+    - 3d-generation
+    - aigc
+    - diffusion-models
+    - generative-model
+    - image-to-3d
+  url: https://github.com/deepseek-ai/DreamCraft3D
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/DreamCraft3D
+  github_url: https://github.com/deepseek-ai/DreamCraft3D
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-11-09T14:52:18.972Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-franklin-templeton-uses-openai-to-support-investment-research
+  slug: franklin-templeton-uses-openai-to-support-investment-research
+  type: reference
+  title: Franklin Templeton uses OpenAI to support investment research
+  description: Starting with equity research, Franklin Templeton is developing AI
+    workflows to help portfolio managers compare research views and examine
+    investment risks.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/franklin-templeton
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/franklin-templeton
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-09T14:51:30.547Z
+    published: Thu, 05 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

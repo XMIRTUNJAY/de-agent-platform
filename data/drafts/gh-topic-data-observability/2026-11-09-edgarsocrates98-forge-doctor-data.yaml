@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-edgarsocrates98-forge-doctor-data
+  slug: edgarsocrates98-forge-doctor-data
+  type: agent
+  title: EdgarSocrates98/forge-doctor-data
+  description: |-
+    Plataforma determinística e orientada a evidências para diagnóstico e inteligência em engenharia de dados, cobrindo código, arquitetura, Spark, cloud, pipelines, qualidade, segurança, governança, runtime, performance e migrações.
+
+    Install (from source README):
+    ```bash
+    pipx install forge-doctor-data
+    ```
+
+    New here? Walk through [docs/getting-started.md](https://github.com/EdgarSocrates98/forge-doctor-data/blob/v1.0.0/docs/getting-started.md) —
+    install to a gated CI scan in five steps.
+
+    Or from source:
+
+    ```bash
+    git clone https://github.com/EdgarSocrates98/forge-doctor-data
+    cd forge-doctor-data
+    pipx install .
+    ```
+  category: cat-spark
+  tags:
+    - agentic-engineering
+    - apache-iceberg
+    - apache-spark
+    - aws-glue
+    - data-architecture
+    - data-engineering
+    - data-governance
+    - data-lineage
+  url: https://github.com/EdgarSocrates98/forge-doctor-data
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/EdgarSocrates98/forge-doctor-data
+  github_url: https://github.com/EdgarSocrates98/forge-doctor-data
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-09T14:55:21.225Z
+    lane: extract

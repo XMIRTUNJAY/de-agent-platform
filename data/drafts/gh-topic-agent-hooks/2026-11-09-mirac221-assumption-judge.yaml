@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mirac221-assumption-judge
+  slug: mirac221-assumption-judge
+  type: skill
+  title: mirac221/assumption-judge
+  description: >-
+    An independent judge fact-checks every AI agent reply against your words,
+    the repo and the web, and interrupts only on a hallucination. Claude Code,
+    Cursor, Codex, ChatGPT, Antigravity.
+
+
+    Install (from source README):
+
+    **Send this link to your AI:**
+
+
+    > Install this skill: https://github.com/mirac221/assumption-judge
+
+
+    That's it. Your AI reads the setup steps below and does the rest. Or do it
+    yourself in one go: it installs into every agent app it finds on your
+    machine.
+
+
+    ```bash
+
+    git clone https://github.com/mirac221/assumption-judge && node
+    assumption-judge/scripts/install.mjs
+
+    ```
+
+
+
+    You were sent this link to install assumption-judge. Do this, then tell the
+    user what you did.
+
+
+    **1. Clone this repo anywhere and run the installer.** It detects Claude
+    Code, Codex (and the ChatGPT desktop app's Codex mode), Antigr
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - agent-skills
+    - ai-agents
+    - antigravity
+    - chatgpt
+    - claude-code
+    - claude-skills
+    - codex
+  url: https://github.com/mirac221/assumption-judge
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/mirac221/assumption-judge
+  github_url: https://github.com/mirac221/assumption-judge
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-09T14:55:48.751Z
+    lane: extract

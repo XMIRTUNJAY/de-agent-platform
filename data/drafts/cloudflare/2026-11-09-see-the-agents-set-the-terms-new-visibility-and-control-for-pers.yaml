@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-see-the-agents-set-the-terms-new-visibility-and-control-for-pers
+  slug: see-the-agents-set-the-terms-new-visibility-and-control-for-pers
+  type: reference
+  title: "See the agents, set the terms: new visibility and control for personal
+    agents"
+  description: Personal AI agents have changed how users interact with the web,
+    blurring the lines between automated and human traffic. Learn how Cloudflare
+    gives site owners visibility and control to manage personal agent access.
+  category: cat-agentic
+  tags: []
+  url: https://blog.cloudflare.com/personal-agents-visibility-control/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/personal-agents-visibility-control/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-09T14:51:24.317Z
+    published: Wed, 04 Nov 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

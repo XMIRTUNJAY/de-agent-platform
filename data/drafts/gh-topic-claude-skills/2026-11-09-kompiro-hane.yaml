@@ -1,0 +1,80 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-kompiro-hane
+  slug: kompiro-hane
+  type: skill
+  title: kompiro/hane
+  description: >-
+    Reusable Claude Code skills for branch/worktree-based PR workflow, design
+    docs, acceptance tests, and doc maintenance.
+
+
+    Install (from source README):
+
+    ```
+
+    /plugin marketplace add kompiro/hane
+
+    /plugin install hane@kompiro-hane
+
+    ```
+
+
+    Skills are then invoked as `/hane:commit`, `/hane:ship`, etc.
+
+
+    The marketplace also lists
+    [tpl-tools](https://github.com/kompiro/tpl-tools), whose
+    `/tpl-tools:test-perspective` skill writes Test Perspective Library (TPL)
+    records. Install it if your repo uses `docs/test-perspectives/`:
+
+
+    ```
+
+    /plugin install tpl-tools@kompiro-hane
+
+    ```
+
+
+    If you added the marketplace before tpl-tools was listed, the install cannot
+    find it until you refresh the marketplace:
+
+
+    ```
+
+    /plugin marketplace update kompiro-hane
+
+    ```
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - claude-code
+    - claude-code-plugin
+    - claude-skills
+    - developer-tools
+    - git-worktree
+  url: https://github.com/kompiro/hane
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/kompiro/hane
+  github_url: https://github.com/kompiro/hane
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/acceptance-test/SKILL.md
+    - skills/commit/SKILL.md
+    - skills/dependabot/SKILL.md
+    - skills/design-doc/SKILL.md
+    - skills/init/SKILL.md
+    - skills/open-pr/SKILL.md
+    - skills/pick-issue/SKILL.md
+    - skills/qa/SKILL.md
+    - skills/review-docs/SKILL.md
+    - skills/security-alert/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-09T14:55:56.786Z
+    lane: extract

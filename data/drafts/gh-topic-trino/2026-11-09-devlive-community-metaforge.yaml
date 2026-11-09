@@ -1,0 +1,55 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-devlive-community-metaforge
+  slug: devlive-community-metaforge
+  type: agent
+  title: devlive-community/metaforge
+  description: >-
+    MetaForge is integrated software for data transformation, integration, and
+    visualization. Support a variety of data sources, file types, big data
+    related database, relational database, NoSQL database, etc. Through the
+    software can realize the management of multiple data sources, the data under
+    the source of various operations conversion, making dat
+
+
+    Install (from source README):
+
+    ---
+
+
+    > Must-read for users: be sure to execute the following command after
+    cloning the code locally
+
+
+    ```bash
+
+    cp configure/git-hook/* .git/hooks
+
+    chmod 700 .git/hooks/*
+
+    ```
+  category: cat-sql
+  tags:
+    - clickhouse
+    - database
+    - db2
+    - dremio
+    - druid
+    - elasticsearch
+    - h2
+    - hive
+  url: https://github.com/devlive-community/metaforge
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/devlive-community/metaforge
+  github_url: https://github.com/devlive-community/metaforge
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-09T14:54:38.892Z
+    lane: extract

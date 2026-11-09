@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jodevweb-cockpit
+  slug: jodevweb-cockpit
+  type: agent
+  title: jodevweb/cockpit
+  description: >-
+    Native macOS, Windows & Linux cockpit to run, watch and steer coding agents
+    (Claude Code, Codex, Gemini) across git worktrees. Tauri 2 · Rust · React.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pnpm install
+
+    pnpm dev          # development, hot reload
+
+    pnpm install:app  # builds and installs the app on this machine
+
+    pnpm build        # macOS: Cockpit.app + .dmg; Windows: NSIS installer
+                      # (in src-tauri/target/release/bundle)
+    ```
+
+
+    `pnpm install:app` is the everyday command. On macOS it installs the app in
+
+    `/Applications`, from where it launches like any other (Spotlight,
+    Launchpad,
+
+    Dock) without depending on an open terminal; it deliberately skips the
+    `.dmg`
+
+    target, whose bundling script waits for a Finder automation permission and
+
+    hangs without it. On Windows it
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - claude-code
+    - developer-tools
+    - git-worktree
+    - react
+    - rust
+    - tauri
+  url: https://github.com/jodevweb/cockpit
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/jodevweb/cockpit
+  github_url: https://github.com/jodevweb/cockpit
+  license: MIT
+  install_command: |-
+    npm install
+    pnpm
+  install_candidates:
+    - |-
+      npm install
+      pnpm
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-09T14:53:02.438Z
+    lane: extract

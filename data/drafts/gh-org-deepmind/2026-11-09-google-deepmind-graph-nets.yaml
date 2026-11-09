@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-deepmind-graph-nets
+  slug: google-deepmind-graph-nets
+  type: reference
+  title: google-deepmind/graph_nets
+  description: >-
+    Build Graph Nets in Tensorflow
+
+
+    Install (from source README):
+
+    The Graph Nets library can be installed from pip.
+
+
+    This installation is compatible with Linux/Mac OS X, and Python 2.7 and
+    3.4+.
+
+
+    The library will work with both the CPU and GPU version of TensorFlow, but
+    to
+
+    allow for that it does not list Tensorflow as a requirement, so you need to
+
+    install Tensorflow separately if you haven't already done so.
+
+
+    To install the Graph Nets library and use it with TensorFlow 1 and Sonnet 1,
+    run:
+
+
+    (CPU)
+
+    ```shell
+
+    $ pip install graph_nets "tensorflow>=1.15,<2" "dm-sonnet<2"
+    "tensorflow_probability<0.9"
+
+    ```
+
+
+    (GPU)
+
+    ```shell
+
+    $ pip install graph_nets "tensorflow_gpu>=1.1
+  category: cat-agentic
+  tags:
+    - artificial-intelligence
+    - deep-learning
+    - graph-networks
+    - graphs
+    - neural-networks
+    - sonnet
+    - tensorflow
+  url: https://github.com/google-deepmind/graph_nets
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/graph_nets
+  github_url: https://github.com/google-deepmind/graph_nets
+  license: Apache-2.0
+  install_command: pip install graph_nets
+  install_candidates:
+    - pip install graph_nets
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-09T14:52:00.123Z
+    lane: extract

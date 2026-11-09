@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-partner-with-design-studios-on-client-builds-a-freelance-
+  slug: how-to-partner-with-design-studios-on-client-builds-a-freelance-
+  type: reference
+  title: "How to Partner with Design Studios on Client Builds: A Freelance
+    Developer's Guide"
+  description: Let's say a design studio gets a new client project. The branding
+    is ready, the wireframes are approved, the Figma file is polished, and every
+    screen looks pretty much perfect. Then the developer join
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/freelance-developer-design-studios/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/freelance-developer-design-studios/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-09T14:51:35.663Z
+    published: Tue, 03 Nov 2026 16:49:36 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

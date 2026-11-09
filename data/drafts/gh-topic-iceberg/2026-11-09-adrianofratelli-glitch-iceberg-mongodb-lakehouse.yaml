@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-adrianofratelli-glitch-iceberg-mongodb-lakehouse
+  slug: adrianofratelli-glitch-iceberg-mongodb-lakehouse
+  type: reference
+  title: adrianofratelli-glitch/iceberg-mongodb-lakehouse
+  description: "Near-real-time CDC from MongoDB Atlas to Apache Iceberg on S3
+    using Atlas Stream Processing: inserts, updates, deletes, schema evolution,
+    time travel and measured propagation latency."
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - athena
+    - atlas
+    - aws-s3
+    - cdc
+    - lakehouse
+    - mongodb
+    - proof-of-value
+  url: https://github.com/adrianofratelli-glitch/iceberg-mongodb-lakehouse
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/adrianofratelli-glitch/iceberg-mongodb-lakehouse
+  github_url: https://github.com/adrianofratelli-glitch/iceberg-mongodb-lakehouse
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-09T14:54:13.426Z
+    lane: extract

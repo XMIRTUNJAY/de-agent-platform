@@ -1,0 +1,86 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-helius-labs-core-ai
+  slug: helius-labs-core-ai
+  type: skill
+  title: helius-labs/core-ai
+  description: >-
+    Official Helius AI tooling repository 
+
+
+    Install (from source README):
+
+    ```bash
+
+    npm install -g helius-cli
+
+
+
+    Each skill has its own `install.sh`. Clone this repo and run the installer
+    for whichever skills you want:
+
+
+    ```bash
+
+    git clone https://github.com/helius-labs/core-ai.git
+
+    cd core-ai
+
+
+    ./helius-skills/helius/install.sh          # Helius skill
+
+    ./helius-skills/svm/install.sh             # SVM architecture skill
+
+    ```
+
+
+    By default, skills install to `~/.claude/skills/` (personal, available in
+    all projects). Use `--project` to install to `.claude/skills/` in your
+    current project instead:
+
+
+    ```bash
+
+    ./helius-skills/helius/install.sh --project
+
+    ```
+
+
+
+    ```
+
+    /plugin marketplace 
+  category: cat-agentic
+  tags:
+    - ai-tools
+    - claude-skills
+    - cursor
+    - mcp
+    - solana
+  url: https://github.com/helius-labs/core-ai
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/helius-labs/core-ai
+  github_url: https://github.com/helius-labs/core-ai
+  license: MIT
+  install_command: npm install -g helius-cli
+  install_candidates:
+    - npm install -g helius-cli
+    - npx helius-mcp@latest
+  skill_files:
+    - .agents/skills/helius-dflow/SKILL.md
+    - .agents/skills/helius-jupiter/SKILL.md
+    - .agents/skills/helius-okx/SKILL.md
+    - .agents/skills/helius-phantom/SKILL.md
+    - .agents/skills/helius/SKILL.md
+    - .agents/skills/svm/SKILL.md
+    - helius-cursor/skills/build/SKILL.md
+    - helius-cursor/skills/dflow/SKILL.md
+    - helius-cursor/skills/jupiter/SKILL.md
+    - helius-cursor/skills/okx/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-09T14:55:55.315Z
+    lane: extract

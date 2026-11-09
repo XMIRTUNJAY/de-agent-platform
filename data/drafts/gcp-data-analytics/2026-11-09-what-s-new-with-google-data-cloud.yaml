@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-s-new-with-google-data-cloud
+  slug: what-s-new-with-google-data-cloud
+  type: reference
+  title: What’s new with Google Data Cloud
+  description: "November 2 - November 6 BigQuery observability for data agents is
+    now generally available : Data teams can now monitor the performance,
+    adoption, latency, and cost of BigQuery data agents and their multi-turn
+    conversations using Google Cloud Observability. This capability provide"
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-09T14:51:19.654Z
+    published: Thu, 05 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-warehouses
+      - cat-lakehouse
+    suggested_type: tutorial

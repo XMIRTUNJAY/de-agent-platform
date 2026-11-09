@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-agents-are-going-async
+  slug: agents-are-going-async
+  type: reference
+  title: Agents Are Going Async
+  description: Async subagents let an agent stay responsive while background
+    workers run long tasks. How the orchestrator, notifications and approvals
+    work in Deep Agents.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/agents-are-going-async
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/agents-are-going-async
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-09T14:51:33.802Z
+    published: Fri, 06 Nov 2026 13:12:53 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-data-formats
+    suggested_type: null

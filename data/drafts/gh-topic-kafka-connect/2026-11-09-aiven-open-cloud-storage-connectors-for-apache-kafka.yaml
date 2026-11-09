@@ -1,0 +1,26 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-aiven-open-cloud-storage-connectors-for-apache-kafka
+  slug: aiven-open-cloud-storage-connectors-for-apache-kafka
+  type: agent
+  title: Aiven-Open/cloud-storage-connectors-for-apache-kafka
+  description: Repository containing Cloud Storage Connectors for Apache Kafka®
+  category: cat-streaming
+  tags:
+    - kafka
+    - kafka-connect
+  url: https://github.com/Aiven-Open/cloud-storage-connectors-for-apache-kafka
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/Aiven-Open/cloud-storage-connectors-for-apache-kafka
+  github_url: https://github.com/Aiven-Open/cloud-storage-connectors-for-apache-kafka
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-09T14:55:24.658Z
+    lane: extract

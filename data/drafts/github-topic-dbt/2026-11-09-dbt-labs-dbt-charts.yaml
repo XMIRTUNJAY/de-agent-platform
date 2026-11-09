@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-dbt-labs-dbt-charts
+  slug: dbt-labs-dbt-charts
+  type: skill
+  title: dbt-labs/dbt-charts
+  description: >-
+    Declarative YAML around SQL for dbt-native dashboards: easy for agents to
+    write, easy for humans to audit.
+
+
+    Install (from source README):
+
+    > **Beta.** dbt Charts is pre-1.0. Requires Python 3.11 to 3.14.
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - analytics
+    - analytics-engineering
+    - business-intelligence
+    - charts
+    - dashboards
+    - dashboards-as-code
+    - data-visualization
+  url: https://github.com/dbt-labs/dbt-charts
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/dbt-labs/dbt-charts
+  github_url: https://github.com/dbt-labs/dbt-charts
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugins/dbt-charts/skills/board-migrate/SKILL.md
+    - plugins/dbt-charts/skills/chart-recipes/SKILL.md
+    - plugins/dbt-charts/skills/chart/SKILL.md
+    - plugins/dbt-charts/skills/custom-chart-build/SKILL.md
+    - plugins/dbt-charts/skills/report-design/SKILL.md
+    - plugins/dbt-charts/skills/semantic-query/SKILL.md
+    - plugins/dbt-charts/skills/styling/SKILL.md
+    - src/dbt_charts/agent_api/_skill_stub/SKILL.md
+    - src/dbt_charts/ai/skills/board-migrate/SKILL.md
+    - src/dbt_charts/ai/skills/chart-recipes/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-09T14:53:55.126Z
+    lane: extract

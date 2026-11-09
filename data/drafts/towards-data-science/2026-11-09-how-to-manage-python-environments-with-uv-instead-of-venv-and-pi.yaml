@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-manage-python-environments-with-uv-instead-of-venv-and-pi
+  slug: how-to-manage-python-environments-with-uv-instead-of-venv-and-pi
+  type: reference
+  title: How to Manage Python Environments with uv Instead of venv and pip
+  description: A side-by-side walkthrough of venv plus pip and uv init, uv add, uv
+    run, and uv sync, with a lockfile that recreates the project on another
+    machine. The post How to Manage Python Environments with uv Instead of venv
+    and pip appeared first on Towards Data Science .
+  category: cat-python
+  tags: []
+  url: https://towardsdatascience.com/how-to-manage-python-environments-with-uv-instead-of-venv-and-pip/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-manage-python-environments-with-uv-instead-of-venv-and-pip/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-09T14:51:37.023Z
+    published: Fri, 06 Nov 2026 15:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

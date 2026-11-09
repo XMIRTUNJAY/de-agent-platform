@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ec
+  slug: serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ec
+  type: reference
+  title: Serverless MCP server for AI agent data lake access on Amazon ECS Fargate
+  description: Learn how to build a serverless Model Context Protocol (MCP) server
+    on Amazon ECS with AWS Fargate that gives AI agents secure, metadata-driven
+    access to an enterprise data lake. Exposing a new dataset requires only a
+    JSON file, with no per-dataset integration code.
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/serverless-mcp-server-for-ai-agent-data-lake-access-on-amazon-ecs-fargate/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-09T14:51:17.694Z
+    published: Fri, 06 Nov 2026 17:13:13 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-lakes
+      - cat-aws
+    suggested_type: tutorial

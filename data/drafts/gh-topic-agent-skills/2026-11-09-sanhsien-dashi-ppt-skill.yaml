@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sanhsien-dashi-ppt-skill
+  slug: sanhsien-dashi-ppt-skill
+  type: reference
+  title: SanHsien/dashi-ppt-skill
+  description: AI Agent 的 PPT 技能：12 套主題、瀏覽器內編輯、匯出可編輯 PPTX｜Agent skill that
+    generates browser-editable decks, exportable to HTML/PDF/PPTX (SanHsien
+    maintenance fork)
+  category: cat-agentic
+  tags: []
+  url: https://github.com/SanHsien/dashi-ppt-skill
+  publisher: GitHub topic — agent-skills
+  kind: blog
+  why: null
+  source_url: https://github.com/SanHsien/dashi-ppt-skill
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-09T14:53:14.558Z
+    published: 2026-11-09T14:53:05Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

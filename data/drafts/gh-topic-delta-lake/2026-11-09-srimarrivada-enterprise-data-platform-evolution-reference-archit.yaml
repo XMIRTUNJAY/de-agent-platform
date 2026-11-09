@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-srimarrivada-enterprise-data-platform-evolution-reference-archit
+  slug: srimarrivada-enterprise-data-platform-evolution-reference-archit
+  type: architecture
+  title: srimarrivada/Enterprise-Data-Platform-Evolution-Reference-Architecture
+  description: "Reference architecture for modernizing an enterprise HR data
+    platform in 4 phases: On-prem batch lake (Spark, Hive, Airflow) →
+    Multi-source integration with identity resolution → Real-time Hybrid Lambda
+    architecture (Kafka, Spark Streaming) → Cloud-native Governed Azure
+    Lakehouse (Databricks, Delta Lake, Unity Catalog, domain data products)"
+  category: cat-lakehouse
+  tags:
+    - apache-airflow
+    - apache-spark
+    - architecture-decision-records
+    - azure
+    - azure-databricks
+    - data-architecture
+    - data-engineering
+    - data-governance
+  url: https://github.com/srimarrivada/Enterprise-Data-Platform-Evolution-Reference-Architecture
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/srimarrivada/Enterprise-Data-Platform-Evolution-Reference-Architecture
+  github_url: https://github.com/srimarrivada/Enterprise-Data-Platform-Evolution-Reference-Architecture
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-09T14:54:22.848Z
+    lane: extract

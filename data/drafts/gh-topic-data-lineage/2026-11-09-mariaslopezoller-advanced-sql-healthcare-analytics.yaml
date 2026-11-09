@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mariaslopezoller-advanced-sql-healthcare-analytics
+  slug: mariaslopezoller-advanced-sql-healthcare-analytics
+  type: agent
+  title: MariaSLopezOller/advanced-sql-healthcare-analytics
+  description: >-
+    Fourteen healthcare business questions answered with dbt + DuckDB models.
+    Synthetic data.
+
+
+    Install (from source README):
+
+    ```bash
+
+    python -m venv .venv
+
+    source .venv/bin/activate          # Windows: .venv\Scripts\activate
+
+    pip install -r requirements.txt
+
+
+    dbt build                          # loads seeds, builds 27 models, runs 52
+    tests
+
+    python scripts/preview.py          # prints the first rows of every mart
+
+    python scripts/preview.py readmission --rows 20
+
+    ```
+
+
+    `dbt build` writes everything to `clinic.duckdb`. You can open it with any
+    DuckDB client
+
+    (DBeaver, the `duckdb` CLI, or Python) and query the `marts` schema
+    directly.
+
+    `dbt docs generate && dbt docs serve` opens the lineage graph and column
+    documentation.
+  category: cat-data-observability
+  tags:
+    - advanced-sql
+    - analytics-engineering
+    - data-catalog
+    - data-governance
+    - data-lineage
+    - data-products
+    - data-quality
+    - dbt
+  url: https://github.com/MariaSLopezOller/advanced-sql-healthcare-analytics
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/MariaSLopezOller/advanced-sql-healthcare-analytics
+  github_url: https://github.com/MariaSLopezOller/advanced-sql-healthcare-analytics
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-09T14:55:06.962Z
+    lane: extract

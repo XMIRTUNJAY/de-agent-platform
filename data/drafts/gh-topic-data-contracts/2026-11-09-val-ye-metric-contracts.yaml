@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-val-ye-metric-contracts
+  slug: val-ye-metric-contracts
+  type: agent
+  title: val-ye/metric-contracts
+  description: >-
+    One governed metric contract, many consumers: validator CLI, MCP server,
+    chart meaning gate, decomposition check. Additivity made explicit.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install "metric-contracts[all]"          # CLI + MCP server + DuckDB
+    demo
+
+    git clone https://github.com/val-ye/metric-contracts && cd metric-contracts
+
+
+    metric-contracts validate examples/saas       # 0 errors
+
+    metric-contracts plan active_subscribers --grain month --dims plan -c
+    examples/saas
+
+    metric-contracts plan active_subscribers --grain month --dims plan --agg sum
+    -c examples/saas   # denied, P04
+
+    python demo/before_after.py                   # the before/after agent demo,
+    offline
+
+    ```
+
+
+    Python 3.11 or newer. The core package depends on pydantic, PyYAML and
+    jsonschema only. The
+
+    `mcp
+  category: cat-agentic
+  tags:
+    - additivity
+    - analytics-engineering
+    - data-contracts
+    - mcp
+    - metrics
+    - semantic-layer
+  url: https://github.com/val-ye/metric-contracts
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/val-ye/metric-contracts
+  github_url: https://github.com/val-ye/metric-contracts
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-09T14:55:02.240Z
+    lane: extract

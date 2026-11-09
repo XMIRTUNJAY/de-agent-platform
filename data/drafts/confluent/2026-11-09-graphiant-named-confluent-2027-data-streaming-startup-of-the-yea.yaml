@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-graphiant-named-confluent-2027-data-streaming-startup-of-the-yea
+  slug: graphiant-named-confluent-2027-data-streaming-startup-of-the-yea
+  type: reference
+  title: Graphiant Named Confluent 2027 Data Streaming Startup of the Year for the
+    Americas
+  description: Graphiant is Confluent's 2027 Americas Startup of the Year.
+    Discover how it uses Apache Kafka and real-time data streaming for network
+    observability.
+  category: cat-streaming
+  tags: []
+  url: https://www.confluent.io/blog/graphiant-named-confluent-2027-data-streaming-startup-of-the-year-for-the-americas/
+  publisher: Confluent Blog (Kafka/Flink/Streaming)
+  kind: blog
+  why: null
+  source_url: https://www.confluent.io/blog/graphiant-named-confluent-2027-data-streaming-startup-of-the-year-for-the-americas/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: confluent
+    extracted_at: 2026-11-09T14:51:22.439Z
+    published: Tue, 03 Nov 2026 21:29:59 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-kafka
+      - cat-streaming
+      - cat-data-observability
+    suggested_type: null

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-prioritize-product-feedback-by-revenue-at-risk
+  slug: how-to-prioritize-product-feedback-by-revenue-at-risk
+  type: reference
+  title: How to Prioritize Product Feedback by Revenue at Risk
+  description: Bellwether joins support tickets, store reviews, sales calls, and
+    NPS to CRM accounts, then stress-tests the ranking on 6,693 synthetic
+    signals. The post How to Prioritize Product Feedback by Revenue at Risk
+    appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/how-to-prioritize-product-feedback-by-revenue-at-risk/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-prioritize-product-feedback-by-revenue-at-risk/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-09T14:51:37.023Z
+    published: Sat, 07 Nov 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

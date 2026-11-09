@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-build-your-first-multi-tool-ai-agent-with-ollama-and-python
+  slug: build-your-first-multi-tool-ai-agent-with-ollama-and-python
+  type: reference
+  title: Build Your First Multi-Tool AI Agent with Ollama and Python
+  description: "AI Agents for Beginners, Part 2: The agent picks between three
+    database tools, uses each result to choose its next call, and stops at an
+    eight-turn circuit-breaker if it gets stuck. The post Build Your First
+    Multi-Tool AI Agent with Ollama and Python appeared first on Towards Dat"
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/build-your-first-multi-tool-ai-agent-with-ollama-and-python/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/build-your-first-multi-tool-ai-agent-with-ollama-and-python/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-09T14:51:37.023Z
+    published: Fri, 06 Nov 2026 13:30:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-python
+    suggested_type: tutorial

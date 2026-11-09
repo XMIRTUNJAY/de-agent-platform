@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-post-quantum-future-of-web-privacy
+  slug: the-post-quantum-future-of-web-privacy
+  type: reference
+  title: The post-quantum future of web privacy
+  description: Cryptographic protocols like Privacy Pass help keep web sites safe
+    from abuse while keeping their users private. This post looks at the quantum
+    threat to these protocols, and some new post-quantum cryptography that may
+    help close the gap.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/vole-mole/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/vole-mole/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-09T14:51:24.316Z
+    published: Fri, 06 Nov 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

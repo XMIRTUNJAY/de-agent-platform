@@ -1,0 +1,79 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-arvo-ai-aurora
+  slug: arvo-ai-aurora
+  type: skill
+  title: Arvo-AI/aurora
+  description: >-
+    Aurora — Open source AI-powered agentic incident management & root cause
+    analysis for SREs. LangGraph agents investigate across AWS, Azure, GCP,
+    Kubernetes. Integrates with PagerDuty, Datadog, Grafana, Slack and More.
+    Apache 2.0.
+
+
+    Install (from source README):
+
+    Get Aurora running locally in under 5 minutes:
+
+
+    ```bash
+
+    git clone https://github.com/arvo-ai/aurora.git && cd aurora
+
+
+    make init                # Generate secure secrets
+
+    nano .env                # Add your LLM API key (OpenRouter, OpenAI, etc.)
+
+    make prod-prebuilt       # Pull prebuilt images and start
+
+    ```
+
+
+    Open **http://localhost:3000**. The first user to register becomes admin.
+
+
+    > [!TIP]
+
+    > Aurora works without any cloud provider accounts. The LLM API key is the
+    only external requirement. Connectors are optional.
+
+
+    <details>
+
+    <summary><strong>Vault setup (required after first start)</strong></sum
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - aiops
+    - automation
+    - aws
+    - azure
+    - datadog
+    - devops
+    - gcp
+  url: https://github.com/Arvo-AI/aurora
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/Arvo-AI/aurora
+  github_url: https://github.com/Arvo-AI/aurora
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - server/chat/backend/agent/skills/integrations/bitbucket/SKILL.md
+    - server/chat/backend/agent/skills/integrations/cloudbees/SKILL.md
+    - server/chat/backend/agent/skills/integrations/cloudbees_oc/SKILL.md
+    - server/chat/backend/agent/skills/integrations/cloudflare/SKILL.md
+    - server/chat/backend/agent/skills/integrations/cloudwatch/SKILL.md
+    - server/chat/backend/agent/skills/integrations/confluence/SKILL.md
+    - server/chat/backend/agent/skills/integrations/coroot/SKILL.md
+    - server/chat/backend/agent/skills/integrations/datadog/SKILL.md
+    - server/chat/backend/agent/skills/integrations/dynatrace/SKILL.md
+    - server/chat/backend/agent/skills/integrations/elastic/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-09T14:53:23.854Z
+    lane: extract

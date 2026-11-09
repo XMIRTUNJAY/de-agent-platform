@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-partnering-with-hacktron-to-find-vulnerabilities-in-openai-s-sys
+  slug: partnering-with-hacktron-to-find-vulnerabilities-in-openai-s-sys
+  type: reference
+  title: Partnering with Hacktron to find vulnerabilities in OpenAI’s systems
+  description: OpenAI is partnering with Hacktron to find vulnerabilities, test
+    connections with third-party services, and strengthen defenses with frontier
+    AI.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/partnering-with-hacktron
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/partnering-with-hacktron
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-09T14:51:30.545Z
+    published: Fri, 06 Nov 2026 08:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

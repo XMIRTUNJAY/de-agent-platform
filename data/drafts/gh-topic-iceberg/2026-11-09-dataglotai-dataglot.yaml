@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-dataglotai-dataglot
+  slug: dataglotai-dataglot
+  type: skill
+  title: dataglotai/dataglot
+  description: >-
+    Rust-native federated SQL query engine with governance enforced in the query
+    plan. One PostgreSQL endpoint for all your databases.
+
+
+    Install (from source README):
+
+    Prebuilt everywhere — no toolchain, no compiling (full menu, including
+
+    tarballs and `cargo binstall`, in [docs/install.md](docs/install.md)).
+
+    Pick **one** channel:
+
+
+    Homebrew (macOS / Linux):
+
+
+    ```bash
+
+    brew install dataglotai/tap/dataglot
+
+    ```
+
+
+    Container image (published on loopback only — the default auth mode
+
+    trusts any local user):
+
+
+    ```bash
+
+    docker run --rm -p 127.0.0.1:5432:5432 ghcr.io/dataglotai/dataglot:latest
+
+    ```
+
+
+
+    **[QUICKSTART.md](QUICKSTART.md)** takes you from install to a governed,
+
+    federated query in about five minutes — sources, credentials, and
+
+    policies are all administered over `ps
+  category: cat-sql
+  tags:
+    - apache-arrow
+    - apache-iceberg
+    - data-governance
+    - datafusion
+    - federated-queries
+    - federation
+    - postgresql
+    - query-engine
+  url: https://github.com/dataglotai/dataglot
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/dataglotai/dataglot
+  github_url: https://github.com/dataglotai/dataglot
+  license: Apache-2.0
+  install_command: brew install dataglotai/tap/dataglot
+  install_candidates:
+    - brew install dataglotai/tap/dataglot
+  skill_files:
+    - .claude/skills/add-connector/SKILL.md
+    - .claude/skills/verify/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-09T14:54:16.871Z
+    lane: extract

@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-salismt-agent-pace
+  slug: salismt-agent-pace
+  type: skill
+  title: salismt/agent-pace
+  description: >-
+    Let your coding agents run. Get interrupted only when they break a promise
+    you made. Claims ledger, reply word cap and comprehension gate for Claude
+    Code, Codex, Gemini CLI, Cursor, Copilot CLI and Devin.
+
+
+    Install (from source README):
+
+    **Claude Code**, in the project you want it in:
+
+
+    ```bash
+
+    claude plugin marketplace add salismt/agent-pace --scope project
+
+    claude plugin install agent-pace@agent-pace --scope project
+
+    ```
+
+
+    Then tell Claude: **"turn on pace here"**. It copies a starting `pace.toml`
+    into the project root, in observe mode. Always pass `--scope project`; the
+    default is `user`, which means every project you open.
+
+
+    **Other agents:** copy three folders into `.agents/` and add one hook
+    config. See the guide for yours:
+
+
+    | Agent | Guide | Status |
+
+    |---|---|---|
+
+    | Claude Code | [docs/agents/claude-code.md](docs/agents/clau
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - ai-agents
+    - claude-code
+    - claude-code-plugin
+    - codex
+    - coding-agents
+    - cursor
+    - developer-tools
+  url: https://github.com/salismt/agent-pace
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/salismt/agent-pace
+  github_url: https://github.com/salismt/agent-pace
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugin/skills/claims/SKILL.md
+    - plugin/skills/comprehension-gate/SKILL.md
+    - plugin/skills/pace/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-09T14:55:44.313Z
+    lane: extract

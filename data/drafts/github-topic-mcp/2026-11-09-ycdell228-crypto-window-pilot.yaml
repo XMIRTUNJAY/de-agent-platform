@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ycdell228-crypto-window-pilot
+  slug: ycdell228-crypto-window-pilot
+  type: agent
+  title: ycdell228-crypto/window-pilot
+  description: 面向 DSH 与 Codex 的 Windows 窗口自动化
+    MCP：截图、UIA、后台鼠标与显式前台输入；支持恢复指引、外部输入让路、证据保留、可选启动限制及 wheel/pipx
+    安装。管理员模式信任同账户同会话进程。
+  category: cat-agentic
+  tags:
+    - codex
+    - desktop-automation
+    - mcp
+    - mcp-server
+    - python
+    - ui-automation
+    - windows
+  url: https://github.com/ycdell228-crypto/window-pilot
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/ycdell228-crypto/window-pilot
+  github_url: https://github.com/ycdell228-crypto/window-pilot
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-09T14:53:46.283Z
+    lane: extract

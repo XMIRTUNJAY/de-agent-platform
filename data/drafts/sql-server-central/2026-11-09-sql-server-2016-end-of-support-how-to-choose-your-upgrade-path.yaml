@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sql-server-2016-end-of-support-how-to-choose-your-upgrade-path
+  slug: sql-server-2016-end-of-support-how-to-choose-your-upgrade-path
+  type: reference
+  title: "SQL Server 2016 end of support: how to choose your upgrade path"
+  description: "SQL Server 2016 reached the end of extended support in July 2026,
+    which means it no longer receives regular security updates unless you pay
+    for Extended Security Updates (ESUs). The post SQL Server 2016 end of
+    support: how to choose your upgrade path appeared first on SQLServerCe"
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/sql-server-2016-end-of-support-how-to-choose-your-upgrade-path
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/sql-server-2016-end-of-support-how-to-choose-your-upgrade-path
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-09T14:51:44.641Z
+    published: Fri, 06 Nov 2026 00:00:17 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

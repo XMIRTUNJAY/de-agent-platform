@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-koho-built-a-claude-powered-self-serve-analytics-tool-on-yea
+  slug: how-koho-built-a-claude-powered-self-serve-analytics-tool-on-yea
+  type: reference
+  title: How KOHO built a Claude-powered self-serve analytics tool on years of dbt
+    governance
+  description: KOHO explains why AI self-serve analytics needs a strong data
+    culture and a governed dbt foundation first.
+  category: cat-dbt
+  tags: []
+  url: https://www.getdbt.com/blog/claude-self-serve-analytics-dbt-governance
+  publisher: dbt Labs Blog
+  kind: blog
+  why: null
+  source_url: https://www.getdbt.com/blog/claude-self-serve-analytics-dbt-governance
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: dbt-labs
+    extracted_at: 2026-11-09T14:51:23.094Z
+    published: Tue, 27 Oct 2026 18:44:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-dbt
+      - cat-governance
+      - cat-agentic
+    suggested_type: null

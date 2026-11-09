@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-socrates-and-the-new-freecodecamp-forum
+  slug: introducing-socrates-and-the-new-freecodecamp-forum
+  type: reference
+  title: Introducing Socrates and the New freeCodeCamp Forum
+  description: freeCodeCamp just turned 12 years old. And so did our beloved
+    forum. And today I'm thrilled to say that the forum is now focused on
+    discussions rather than Q&A. This is thanks to Socrates, a new tool
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/introducing-socrates-and-the-new-freecodecamp-forum/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/introducing-socrates-and-the-new-freecodecamp-forum/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-09T14:51:35.662Z
+    published: Wed, 04 Nov 2026 19:23:56 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

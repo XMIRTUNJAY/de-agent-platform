@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-we-built-our-design-agent
+  slug: how-we-built-our-design-agent
+  type: architecture
+  title: How We Built Our Design Agent
+  description: How LangChain built Content Studio, an open-source design agent in
+    Slack that makes on-brand videos, graphics and decks, and the harness that
+    powers it.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/design-agent
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/design-agent
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-09T14:51:33.803Z
+    published: Thu, 29 Oct 2026 13:20:15 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: architecture

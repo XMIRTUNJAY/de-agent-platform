@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-privacylib-privacy-controls-at-the-data-access-boundary
+  slug: privacylib-privacy-controls-at-the-data-access-boundary
+  type: reference
+  title: "PrivacyLib: Privacy Controls at the Data Access Boundary"
+  description: This latest deep dive into Meta’s Privacy Aware Infrastructure
+    (PAI) takes a look at PrivacyLib. A privacy requirement must hold as data
+    moves through Meta s diverse data and processing systems. Historically,
+    supporting a new requirement meant implementing the same enforcement lo
+  category: cat-data-formats
+  tags: []
+  url: https://engineering.fb.com/2026/10/27/security/privacylib/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/10/27/security/privacylib/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-11-09T14:51:26.044Z
+    published: Tue, 27 Oct 2026 16:00:12 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-infrastructure
+    suggested_type: null

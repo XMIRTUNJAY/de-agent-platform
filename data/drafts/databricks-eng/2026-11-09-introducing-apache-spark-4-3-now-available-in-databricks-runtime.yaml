@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-apache-spark-4-3-now-available-in-databricks-runtime
+  slug: introducing-apache-spark-4-3-now-available-in-databricks-runtime
+  type: reference
+  title: Introducing Apache Spark® 4.3 - Now available in Databricks Runtime 19
+  description: IntroductionApache Spark 4.3 brings stateful processing to
+    Real-Time Mode, achieving...
+  category: cat-spark
+  tags: []
+  url: https://www.databricks.com/blog/introducing-apache-spark-43-now-available-databricks-runtime-19
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/introducing-apache-spark-43-now-available-databricks-runtime-19
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-09T14:51:21.164Z
+    published: Thu, 05 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-spark
+      - cat-databricks
+    suggested_type: null

@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-phpmyadmin-sql-parser
+  slug: phpmyadmin-sql-parser
+  type: reference
+  title: phpmyadmin/sql-parser
+  description: A validating SQL lexer and parser with a focus on MySQL dialect.
+  category: cat-sql
+  tags: []
+  url: https://github.com/phpmyadmin/sql-parser
+  publisher: GitHub topic — SQL linting & review
+  kind: blog
+  why: null
+  source_url: https://github.com/phpmyadmin/sql-parser
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-11-09T14:56:09.981Z
+    published: 2026-11-06T03:51:25Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+    suggested_type: null

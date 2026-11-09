@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-obie-insurance-cut-its-month-end-close-from-25-hours-to-2-wi
+  slug: how-obie-insurance-cut-its-month-end-close-from-25-hours-to-2-wi
+  type: reference
+  title: How Obie Insurance cut its month-end close from 25 hours to 2 with dbt
+    State and a lake house rebuild
+  description: Obie Insurance rebuilt on dbt and Apache Iceberg, cutting a
+    critical monthly process from over 25 hours to 2 hours.
+  category: cat-dbt
+  tags: []
+  url: https://www.getdbt.com/blog/obie-insurance-month-end-close-dbt-state-lakehouse
+  publisher: dbt Labs Blog
+  kind: blog
+  why: null
+  source_url: https://www.getdbt.com/blog/obie-insurance-month-end-close-dbt-state-lakehouse
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: dbt-labs
+    extracted_at: 2026-11-09T14:51:23.092Z
+    published: Tue, 27 Oct 2026 20:03:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-dbt
+      - cat-lakehouse
+    suggested_type: null

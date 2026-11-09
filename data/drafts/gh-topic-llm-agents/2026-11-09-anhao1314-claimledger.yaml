@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-anhao1314-claimledger
+  slug: anhao1314-claimledger
+  type: skill
+  title: Anhao1314/ClaimLedger
+  description: >-
+    A Jev-first memory layer for AI agents — frozen typed questions,
+    deterministic policy, a sealed judgment log. Model proposes, the ledger
+    decides.
+
+
+    Install (from source README):
+
+    A live decision on a 10-record store — one command, no other steps:
+
+
+    ```text
+
+    $ python -m jev_first decide --store records.jsonl \
+        --task "Write a storage adapter for the analytics service"
+
+    selection: total 10 → lexical_hits 3 → selected 3, omitted 7
+
+    requests 7 (3 admit + 3 pair + 1 governing)   latency 3280 ms
+
+    conflicts: [["All storage must use PostgreSQL.",
+                 "PostgreSQL is banned for the analytics service."]]
+    record                    action   p(admit)  gov  cf   in
+
+    rec_f66f…  review  0.35  yes  yes  yes
+
+    rec_af79…  review  0.30  yes  yes  yes
+
+    rec_22b7…  review  0.10          
+  category: cat-agentic
+  tags:
+    - agent-memory
+    - ai-agents
+    - auditability
+    - hash-chain
+    - jev
+    - llm-agents
+    - local-first
+    - mcp
+  url: https://github.com/Anhao1314/ClaimLedger
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/Anhao1314/ClaimLedger
+  github_url: https://github.com/Anhao1314/ClaimLedger
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+    - chat_distiller/skills/chat-distiller/SKILL.md
+    - chat_distiller/skills/claim-ledger/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-09T14:53:23.086Z
+    lane: extract

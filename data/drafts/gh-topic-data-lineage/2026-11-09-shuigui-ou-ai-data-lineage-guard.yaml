@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-shuigui-ou-ai-data-lineage-guard
+  slug: shuigui-ou-ai-data-lineage-guard
+  type: skill
+  title: shuigui-ou/ai-data-lineage-guard
+  description: AI 统计数据核对：数字必须带出处，对不上的直接拦住
+  category: cat-data-lineage
+  tags:
+    - ai-data-check
+    - anti-laziness
+    - data-lineage
+    - data-verification
+    - python
+    - skillhub-skills
+    - statistics
+  url: https://github.com/shuigui-ou/ai-data-lineage-guard
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/shuigui-ou/ai-data-lineage-guard
+  github_url: https://github.com/shuigui-ou/ai-data-lineage-guard
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-09T14:55:12.060Z
+    lane: extract

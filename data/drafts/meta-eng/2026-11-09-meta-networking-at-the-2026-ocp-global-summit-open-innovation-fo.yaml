@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-meta-networking-at-the-2026-ocp-global-summit-open-innovation-fo
+  slug: meta-networking-at-the-2026-ocp-global-summit-open-innovation-fo
+  type: reference
+  title: "Meta Networking at the 2026 OCP Global Summit: Open Innovation for
+    Scale-Up, Scale-Out, and Scale-Across AI Networks"
+  description: "At the 2026 Open Compute Project (OCP) Global Summit, Meta shared
+    the networking innovations that are directly supporting our latest AI
+    models, including Muse Wonder and Muse Spark, and our gigawatt-scale
+    Prometheus cluster. Highlights IcePack IceCube: Meta s first liquid-cooled "
+  category: cat-spark
+  tags: []
+  url: https://engineering.fb.com/2026/10/26/open-source/ocp-summit-2026-meta-networking-talks/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/10/26/open-source/ocp-summit-2026-meta-networking-talks/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-11-09T14:51:26.047Z
+    published: Mon, 26 Oct 2026 16:00:07 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-spark
+    suggested_type: tutorial

@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-palette-teaching-a-small-model-to-build-decks-in-your-design-lan
+  slug: palette-teaching-a-small-model-to-build-decks-in-your-design-lan
+  type: reference
+  title: "Palette: teaching a small model to build decks in your design language"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/ibm-research/palette-deck-building
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/ibm-research/palette-deck-building
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-09T14:51:31.659Z
+    published: Tue, 03 Nov 2026 16:35:36 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

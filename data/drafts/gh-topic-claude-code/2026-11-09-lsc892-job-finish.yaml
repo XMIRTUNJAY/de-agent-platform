@@ -1,0 +1,70 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-lsc892-job-finish
+  slug: lsc892-job-finish
+  type: skill
+  title: lsc892/Job-Finish
+  description: >-
+    Stop babysitting your terminal. Get a Windows toast the moment Claude Code /
+    Codex finishes or asks for input — click to jump straight back to VS Code.
+
+
+    Install (from source README):
+
+    Requires **Windows x64, VS Code 1.99+, Node.js 22+, and a trusted local
+    workspace**. Install and sign in to the Codex or Claude Code VS Code
+    extension you use, then run:
+
+
+    ```powershell
+
+    npx job-finish@latest install
+
+    ```
+
+
+    The installer installs the bundled VS Code extension and backs up and
+    removes detected old PowerShell/C# installations. Run it from your project
+    folder to include that project's old installation. Reload VS Code if
+    prompted; Job-Finish starts automatically. No separate .NET installation is
+    needed.
+
+
+    To update:
+
+
+    ```powershell
+
+    npx job-finish@latest update
+
+    ```
+
+
+    Add `--dry-run` to pr
+  category: cat-agentic
+  tags:
+    - claude-code
+    - codex
+    - developer-tools
+    - notifications
+    - productivity
+    - vscode
+    - windows
+  url: https://github.com/lsc892/Job-Finish
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/lsc892/Job-Finish
+  github_url: https://github.com/lsc892/Job-Finish
+  license: MIT
+  install_command: npx job-finish@latest
+  install_candidates:
+    - npx job-finish@latest
+    - npm install -g job-finish@latest
+  skill_files:
+    - .agents/skills/job-finish-build-apply/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-09T14:53:01.496Z
+    lane: extract

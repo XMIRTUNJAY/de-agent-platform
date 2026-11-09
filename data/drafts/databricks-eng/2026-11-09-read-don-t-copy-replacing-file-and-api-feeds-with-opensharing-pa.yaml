@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-read-don-t-copy-replacing-file-and-api-feeds-with-opensharing-pa
+  slug: read-don-t-copy-replacing-file-and-api-feeds-with-opensharing-pa
+  type: reference
+  title: "Read, don't copy: replacing file and API feeds with OpenSharing - Part 1
+    (The Why)"
+  description: If you ingest data from your customers over SFTP or APIs, you have
+    probably asked...
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/read-dont-copy-replacing-file-and-api-feeds-opensharing-part-1-why
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/read-dont-copy-replacing-file-and-api-feeds-opensharing-part-1-why
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-09T14:51:21.161Z
+    published: Fri, 06 Nov 2026 22:10:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

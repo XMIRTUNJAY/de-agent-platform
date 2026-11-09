@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-browser-use-in-managed-deep-agents
+  slug: browser-use-in-managed-deep-agents
+  type: reference
+  title: Browser Use in Managed Deep Agents
+  description: Managed Deep Agents now runs a browser for your agent, with tools
+    tuned for context-efficient browser use and a handoff so you can sign in
+    yourself.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/browser-use-in-managed-deep-agents
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/browser-use-in-managed-deep-agents
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-09T14:51:33.802Z
+    published: Fri, 06 Nov 2026 13:12:53 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

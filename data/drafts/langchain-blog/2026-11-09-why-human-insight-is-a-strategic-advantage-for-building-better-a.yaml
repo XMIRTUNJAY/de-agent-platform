@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-human-insight-is-a-strategic-advantage-for-building-better-a
+  slug: why-human-insight-is-a-strategic-advantage-for-building-better-a
+  type: reference
+  title: Why human insight is a strategic advantage for building better agents
+  description: Explore 3 principles for effective human-in-the-loop workflows and
+    how human-review is a strategic imperative for production-ready agents.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/human-insight-strategic-advantage-agents
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/human-insight-strategic-advantage-agents
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-09T14:51:33.802Z
+    published: Wed, 04 Nov 2026 16:52:16 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

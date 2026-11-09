@@ -1,0 +1,41 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ub207-vault-sync
+  slug: ub207-vault-sync
+  type: skill
+  title: Ub207/vault-sync
+  description: >-
+    AI Employee - Platinum Tier | A Digital FTE that manages business operations
+    24/7 | Email, Social Media, Invoicing, WhatsApp - all automated with
+    human-in-the-loop approval
+
+
+    Install (from source README):
+
+    ```bash
+  category: cat-security
+  tags:
+    - ai-agent
+    - ai-automation
+    - automation
+    - claude-ai
+    - mcp
+    - obsidian
+    - python
+    - solo-founder
+  url: https://github.com/Ub207/vault-sync
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/Ub207/vault-sync
+  github_url: https://github.com/Ub207/vault-sync
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .qwen/skills/browsing-with-playwright/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-09T14:53:43.665Z
+    lane: extract

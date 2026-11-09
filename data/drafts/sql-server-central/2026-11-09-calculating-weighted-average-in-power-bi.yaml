@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-calculating-weighted-average-in-power-bi
+  slug: calculating-weighted-average-in-power-bi
+  type: reference
+  title: Calculating Weighted Average in Power BI
+  description: Learn how you can add a weighted average to your Power BI
+    Calculations, a function that is not built into DAX. The post Calculating
+    Weighted Average in Power BI appeared first on SQLServerCentral .
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/calculating-weighted-average-in-power-bi
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/calculating-weighted-average-in-power-bi
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-09T14:51:44.642Z
+    published: Fri, 30 Oct 2026 00:00:08 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-agentic
+    suggested_type: tutorial

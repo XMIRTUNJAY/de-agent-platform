@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-migrate-a-vldb-with-sql-server-log-shipping
+  slug: migrate-a-vldb-with-sql-server-log-shipping
+  type: reference
+  title: Migrate a VLDB with SQL Server Log Shipping
+  description: You just had a great weekend. You go grab your coffee and before
+    you take a sip a manager grabs you and says, “we need your help.” We need to
+    migrate a very large database to our new data center. We need to keep the
+    data in sync and have a short period of downtime when we cutover
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/migrate-a-vldb-with-sql-server-log-shipping
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/migrate-a-vldb-with-sql-server-log-shipping
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-09T14:51:44.641Z
+    published: Wed, 04 Nov 2026 00:00:52 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

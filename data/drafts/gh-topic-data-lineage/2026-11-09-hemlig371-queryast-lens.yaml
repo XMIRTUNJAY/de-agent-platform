@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hemlig371-queryast-lens
+  slug: hemlig371-queryast-lens
+  type: agent
+  title: Hemlig371/queryast-lens
+  description: Interactive SQL query visualizer, database client and analytical workbench
+  category: cat-sql
+  tags:
+    - analytics
+    - ast
+    - clickhouse
+    - data-lineage
+    - database-client
+    - duckdb
+    - etl
+    - etl-pipeline
+  url: https://github.com/Hemlig371/queryast-lens
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/Hemlig371/queryast-lens
+  github_url: https://github.com/Hemlig371/queryast-lens
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-09T14:55:07.628Z
+    lane: extract

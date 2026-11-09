@@ -1,0 +1,60 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-yuqingnicole-variant-design-skill
+  slug: yuqingnicole-variant-design-skill
+  type: skill
+  title: YuqingNicole/variant-design-skill
+  description: >-
+    Open-source agent skill for Codex and Claude Code that turns one design
+    brief into three comparable directions (A/B/C) inside your own project.
+
+
+    Install (from source README):
+
+    Install the **complete repository**, preserving `SKILL.md`, `skills/`,
+    `references/`, `scripts/`, `assets/`, and `VERSION` together. Copying only
+    `SKILL.md` is insufficient: it routes to sub-skills and executable helpers.
+
+
+    For Codex, clone into its skills directory (use your configured skills root
+    if different):
+
+
+    ```bash
+
+    git clone https://github.com/YuqingNicole/variant-design-skill.git
+    ~/.codex/skills/variant-design
+
+    ```
+
+
+    Or install into the current project for Claude Code and Codex with the
+    [skills CLI](https://github.com/vercel-labs/skills). It copies the complete
+    repository to `.agents/skil
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai
+    - claude-code
+    - codex
+    - design
+    - design-system
+    - generative-design
+    - skill
+  url: https://github.com/YuqingNicole/variant-design-skill
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/YuqingNicole/variant-design-skill
+  github_url: https://github.com/YuqingNicole/variant-design-skill
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-09T14:53:20.489Z
+    lane: extract

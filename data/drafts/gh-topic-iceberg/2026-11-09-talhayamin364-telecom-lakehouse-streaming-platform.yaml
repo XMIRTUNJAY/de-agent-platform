@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-talhayamin364-telecom-lakehouse-streaming-platform
+  slug: talhayamin364-telecom-lakehouse-streaming-platform
+  type: reference
+  title: TalhaYamin364/telecom-lakehouse-streaming-platform
+  description: "Telecom CDR lakehouse: Kafka, Spark Structured Streaming, Hadoop
+    (HDFS/YARN) and Iceberg, run locally in Docker"
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/TalhaYamin364/telecom-lakehouse-streaming-platform
+  publisher: GitHub topic — Iceberg tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/TalhaYamin364/telecom-lakehouse-streaming-platform
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-09T14:54:18.025Z
+    published: 2026-11-09T13:49:44Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-lakehouse
+      - cat-spark
+      - cat-kafka
+    suggested_type: null

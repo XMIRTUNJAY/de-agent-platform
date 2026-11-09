@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sagemaker-inference-now-supports-multi-instance-gpu-to-maximize-
+  slug: sagemaker-inference-now-supports-multi-instance-gpu-to-maximize-
+  type: reference
+  title: SageMaker Inference now supports Multi-Instance GPU to maximize GPU
+    utilization for model endpoints
+  description: "Amazon SageMaker Inference now supports GPU partitioning with
+    NVIDIA Multi-Instance GPU (MIG), which divides one GPU into
+    hardware-isolated partitions so you can run a different model in each or
+    take a right-sized fraction of a newer accelerator. This post shows how two
+    optional "
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/sagemaker-inference-now-supports-multi-instance-gpu-to-maximize-gpu-utilization-for-model-endpoints/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/sagemaker-inference-now-supports-multi-instance-gpu-to-maximize-gpu-utilization-for-model-endpoints/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-09T14:51:17.693Z
+    published: Fri, 06 Nov 2026 18:01:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

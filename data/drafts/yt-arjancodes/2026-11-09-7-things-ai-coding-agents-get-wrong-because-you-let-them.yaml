@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-7-things-ai-coding-agents-get-wrong-because-you-let-them
+  slug: 7-things-ai-coding-agents-get-wrong-because-you-let-them
+  type: reference
+  title: 7 Things AI Coding Agents Get Wrong (Because You Let Them)
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://www.youtube.com/watch?v=oFtTodDCbkE
+  publisher: ArjanCodes (software design, Python)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/watch?v=oFtTodDCbkE
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-arjancodes
+    extracted_at: 2026-11-09T14:51:46.939Z
+    published: 2026-11-06T16:00:29+00:00
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

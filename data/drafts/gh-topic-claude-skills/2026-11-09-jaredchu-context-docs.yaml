@@ -1,0 +1,83 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jaredchu-context-docs
+  slug: jaredchu-context-docs
+  type: skill
+  title: jaredchu/context-docs
+  description: >-
+    Agent skills for Codex and Claude Code that preserve project context,
+    decisions and next steps across AI sessions in plain Markdown.
+
+
+    Install (from source README):
+
+    Ask Codex:
+
+
+    ```text
+
+    Use $skill-installer to install both skills from jaredchu/context-docs
+
+    at the published tag v0.2.7:
+
+    - skills/context-docs
+
+    - skills/adopt-context-docs
+
+    Install them together in ~/.agents/skills/.
+
+    Preserve existing installations and local customizations; report version
+
+    mismatches before upgrading. Report the installed VERSION values:
+
+    context-docs 0.2.7 and adopt-context-docs 0.1.16.
+
+    ```
+
+
+    [Manual installation and project-only setup
+    →](docs/getting-started.md#install-in-codex)
+
+
+
+    For a first installation, run these commands in a terminal:
+
+
+    ```sh
+
+    git clone --branch v0.2.7 https://
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-coding
+    - claude-code
+    - claude-skills
+    - codex
+    - codex-skills
+    - context-engineering
+    - context-management
+  url: https://github.com/jaredchu/context-docs
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/jaredchu/context-docs
+  github_url: https://github.com/jaredchu/context-docs
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - evals/results/2026-09-28-global-v014/source/skills/adopt-context-docs/SKILL.md
+    - evals/results/2026-09-28-global-v014/source/skills/context-docs/SKILL.md
+    - evals/results/2026-09-28-journal-gap/claude-audit/.claude/skills/adopt-context-docs/SKILL.md
+    - evals/results/2026-09-28-journal-gap/claude-audit/.claude/skills/context-docs/SKILL.md
+    - evals/results/2026-09-28-journal-gap/claude-missing-helper/.claude/skills/adopt-context-docs/SKILL.md
+    - evals/results/2026-09-28-journal-gap/claude-missing-helper/.claude/skills/context-docs/SKILL.md
+    - evals/results/2026-09-28-journal-gap/claude-upgraded/.claude/skills/adopt-context-docs/SKILL.md
+    - evals/results/2026-09-28-journal-gap/claude-upgraded/.claude/skills/context-docs/SKILL.md
+    - evals/results/2026-09-28-journal-gap/codex-audit/.agents/skills/adopt-context-docs/SKILL.md
+    - evals/results/2026-09-28-journal-gap/codex-audit/.agents/skills/context-docs/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-09T14:55:54.560Z
+    lane: extract

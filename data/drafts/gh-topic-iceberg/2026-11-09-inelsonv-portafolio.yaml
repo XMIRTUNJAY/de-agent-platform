@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-inelsonv-portafolio
+  slug: inelsonv-portafolio
+  type: reference
+  title: inelsonv/Portafolio
+  description: Senior Data Engineer Portfolio — Streaming Lakehouses (Kafka,
+    PySpark, Iceberg), Kimball dbt modeling, and automated data quality
+    pipelines.
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/inelsonv/Portafolio
+  publisher: GitHub topic — Iceberg tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/inelsonv/Portafolio
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-09T14:54:14.419Z
+    published: 2026-11-09T14:38:51Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-lakehouse
+      - cat-spark
+      - cat-data-quality
+    suggested_type: null

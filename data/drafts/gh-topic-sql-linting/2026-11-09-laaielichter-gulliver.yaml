@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-laaielichter-gulliver
+  slug: laaielichter-gulliver
+  type: skill
+  title: laaielichter/Gulliver
+  description: >-
+    Test on tiny data before you run on giant data. MCP server + CLI that gives
+    AI agents a dress rehearsal for SQL: cost preflight, scale lint with
+    auto-fix, rehearse on 1% → 10%, predict 100%, run only within budget.
+    DuckDB, Postgres, BigQuery, Snowflake. Local-first, MIT.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install gulliver-mcp
+
+    gulliver demo                       # creates gulliver_demo.duckdb with 5M
+    events
+
+    export GULLIVER_DSN=gulliver_demo.duckdb
+
+
+    gulliver inspect
+
+    gulliver preflight "select country, count(*) from events e join users u on
+    e.user_id = u.user_id group by 1"
+
+    gulliver lint "select * from events e, users u"           # GV003: join
+    without a condition -> blocked
+
+    gulliver preflight "select * from read_csv('/etc/passwd')" # GS004: a file
+    outside the allowed folders -> blocked
+
+    gulliver rehearse "select a.event_id, b.event_id from events a join events b
+    on a.user_id = b.user_i
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - bigquery
+    - claude-code
+    - claude-plugin
+    - cost-optimization
+    - data-diff
+    - data-engineering
+    - data-lineage
+  url: https://github.com/laaielichter/Gulliver
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/laaielichter/Gulliver
+  github_url: https://github.com/laaielichter/Gulliver
+  license: MIT
+  install_command: pip install gulliver-mcp
+  install_candidates:
+    - pip install gulliver-mcp
+    - |-
+      npx
+      (which
+    - npx -y
+  skill_files:
+    - skills/gulliver/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-11-09T14:56:07.038Z
+    lane: extract

@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-arcturiontechnologies-arcturion-grounding-gates
+  slug: arcturiontechnologies-arcturion-grounding-gates
+  type: agent
+  title: ArcturionTechnologies/arcturion-grounding-gates
+  description: >-
+    Hooks that encourage verification and catch recurring agent-workflow
+    problems.
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone
+    https://github.com/ArcturionTechnologies/arcturion-grounding-gates.git
+
+    cd arcturion-grounding-gates
+
+    pip install .                      # puts `grounding-gates` on PATH
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - ai-agents
+    - context-engineering
+    - developer-tools
+    - python
+  url: https://github.com/ArcturionTechnologies/arcturion-grounding-gates
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/ArcturionTechnologies/arcturion-grounding-gates
+  github_url: https://github.com/ArcturionTechnologies/arcturion-grounding-gates
+  license: MIT
+  install_command: pip install .
+  install_candidates:
+    - pip install .
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-09T14:55:52.782Z
+    lane: extract

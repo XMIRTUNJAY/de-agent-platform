@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-pipeworx-io-mcp-vat
+  slug: pipeworx-io-mcp-vat
+  type: agent
+  title: pipeworx-io/mcp-vat
+  description: |-
+    VAT-number format validation MCP (EU + UK/CH/NO).
+
+    Install (from source README):
+    Add to your MCP client (Claude Desktop, Cursor, Windsurf, etc.):
+
+    ```json
+    {
+      "mcpServers": {
+        "vat": {
+          "url": "https://gateway.pipeworx.io/vat/mcp"
+        }
+      }
+    }
+    ```
+  category: cat-agentic
+  tags:
+    - mcp
+    - mcp-server
+    - model-context-protocol
+    - pipeworx
+    - vat
+  url: https://github.com/pipeworx-io/mcp-vat
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/pipeworx-io/mcp-vat
+  github_url: https://github.com/pipeworx-io/mcp-vat
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-09T14:53:06.895Z
+    lane: extract

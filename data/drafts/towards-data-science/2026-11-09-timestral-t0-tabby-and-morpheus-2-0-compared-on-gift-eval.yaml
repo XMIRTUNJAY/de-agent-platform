@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-timestral-t0-tabby-and-morpheus-2-0-compared-on-gift-eval
+  slug: timestral-t0-tabby-and-morpheus-2-0-compared-on-gift-eval
+  type: reference
+  title: Timestral, t0, Tabby, and Morpheus-2.0 Compared on GIFT-Eval
+  description: All four time-series foundation models scale, patch, and predict
+    quantiles; the real split is how series share information. The post
+    Timestral, t0, Tabby, and Morpheus-2.0 Compared on GIFT-Eval appeared first
+    on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/timestral-t0-tabby-and-morpheus-20-compared-on-gift-eval/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/timestral-t0-tabby-and-morpheus-20-compared-on-gift-eval/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-09T14:51:37.022Z
+    published: Sat, 07 Nov 2026 15:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial
