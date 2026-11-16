@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-artifact-explorer-a-modern-interactive-file-browser-
+  slug: introducing-artifact-explorer-a-modern-interactive-file-browser-
+  type: reference
+  title: "Introducing Artifact Explorer: A Modern Interactive File Browser for
+    Jenkins"
+  description: Archiving build artifacts is one of the most fundamental
+    capabilities of Jenkins. Whether you are generating test reports, code
+    coverage summaries, deployment manifests, release binaries, or packaging
+    distributions, inspecting what a build produced is a regular part of
+    everyday d
+  category: cat-agentic
+  tags: []
+  url: https://www.jenkins.io/blog/2026/11/13/introducing-artifact-explorer-plugin/
+  publisher: Continuous Coalition (DE blog via Feedburner)
+  kind: blog
+  why: null
+  source_url: https://www.jenkins.io/blog/2026/11/13/introducing-artifact-explorer-plugin/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-continuous
+    extracted_at: 2026-11-16T14:27:50.432Z
+    published: 2026-11-13T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

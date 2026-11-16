@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-milansta6-vet-clinics-lakehouse
+  slug: milansta6-vet-clinics-lakehouse
+  type: agent
+  title: milansta6/vet-clinics-lakehouse
+  description: Medallion lakehouse (Bronze/Silver/Gold) with PySpark + Delta Lake.
+    Runs locally and on Databricks.
+  category: cat-lakehouse
+  tags:
+    - azure
+    - data-engineering
+    - databricks
+    - delta-lake
+    - lakehouse
+    - medallion-architecture
+    - pyspark
+  url: https://github.com/milansta6/vet-clinics-lakehouse
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/milansta6/vet-clinics-lakehouse
+  github_url: https://github.com/milansta6/vet-clinics-lakehouse
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-16T14:31:04.538Z
+    lane: extract

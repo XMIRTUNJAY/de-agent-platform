@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-zero-shot-predictions-in-pandas-using-the-new-bigquery-accessor
+  slug: zero-shot-predictions-in-pandas-using-the-new-bigquery-accessor
+  type: reference
+  title: Zero-shot predictions in Pandas using the new BigQuery Accessor
+  description: Imagine running advanced machine learning workflows—from
+    forecasting and classification to high-dimensional embedding
+    generation—without ever leaving your familiar pandas DataFrame. With the new
+    .bigquery accessor from BigQuery DataFrames (BigFrames) , that vision is now
+    a realit
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/bigquery-ai-functions-in-pandas/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/bigquery-ai-functions-in-pandas/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-16T14:27:40.369Z
+    published: Fri, 06 Nov 2026 08:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-gcp
+      - cat-python
+    suggested_type: tutorial

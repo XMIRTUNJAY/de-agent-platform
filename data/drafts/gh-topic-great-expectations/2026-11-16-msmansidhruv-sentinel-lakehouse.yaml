@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-msmansidhruv-sentinel-lakehouse
+  slug: msmansidhruv-sentinel-lakehouse
+  type: reference
+  title: MsMansiDhruv/sentinel-lakehouse
+  description: Production Medallion Lakehouse on Databricks with Auto Loader,
+    Delta CDF, SCD1/SCD2, Great Expectations quarantine gates, and Unity
+    Catalog.
+  category: cat-databricks
+  tags: []
+  url: https://github.com/MsMansiDhruv/sentinel-lakehouse
+  publisher: GitHub topic — Great Expectations ecosystem
+  kind: blog
+  why: null
+  source_url: https://github.com/MsMansiDhruv/sentinel-lakehouse
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-16T14:32:11.776Z
+    published: 2026-11-16T12:25:40Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databricks
+      - cat-data-quality
+      - cat-lakehouse
+    suggested_type: null

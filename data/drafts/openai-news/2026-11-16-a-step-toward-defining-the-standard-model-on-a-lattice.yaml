@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-step-toward-defining-the-standard-model-on-a-lattice
+  slug: a-step-toward-defining-the-standard-model-on-a-lattice
+  type: reference
+  title: A step toward defining the Standard Model on a lattice
+  description: Explore a candidate nonperturbative lattice definition of the
+    Standard Model and how GPT-6 Astra helped turn the idea into a detailed
+    proof.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/step-toward-defining-the-standard-model
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/step-toward-defining-the-standard-model
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-16T14:27:51.371Z
+    published: Sun, 15 Nov 2026 22:00:01 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

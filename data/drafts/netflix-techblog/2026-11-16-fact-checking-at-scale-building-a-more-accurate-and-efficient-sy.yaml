@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-fact-checking-at-scale-building-a-more-accurate-and-efficient-sy
+  slug: fact-checking-at-scale-building-a-more-accurate-and-efficient-sy
+  type: reference
+  title: "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis
+    Factuality System"
+  description: Summary pending review — see the source.
+  category: null
+  tags: []
+  url: https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4
+  publisher: Netflix TechBlog (data platform posts)
+  kind: blog
+  why: null
+  source_url: https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: netflix-techblog
+    extracted_at: 2026-11-16T14:27:47.109Z
+    published: Mon, 09 Nov 2026 17:01:02 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

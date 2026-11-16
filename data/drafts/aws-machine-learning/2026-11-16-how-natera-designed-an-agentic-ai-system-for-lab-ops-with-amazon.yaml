@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-natera-designed-an-agentic-ai-system-for-lab-ops-with-amazon
+  slug: how-natera-designed-an-agentic-ai-system-for-lab-ops-with-amazon
+  type: architecture
+  title: How Natera designed an agentic AI system for lab ops with Amazon Bedrock
+    AgentCore
+  description: Natera built SWARM, an agentic AI system on Amazon Bedrock
+    AgentCore that captures institutional lab-operations knowledge and deploys
+    it at scale. This post walks through the full architecture, from knowledge
+    base construction to deployment and evaluation, delivering about 130x f
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/how-natera-designed-an-agentic-ai-system-for-lab-ops-with-amazon-bedrock-agentcore/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/how-natera-designed-an-agentic-ai-system-for-lab-ops-with-amazon-bedrock-agentcore/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-16T14:27:38.223Z
+    published: Thu, 12 Nov 2026 21:47:07 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: architecture

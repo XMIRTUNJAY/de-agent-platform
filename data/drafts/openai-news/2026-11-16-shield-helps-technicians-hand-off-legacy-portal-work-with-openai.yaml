@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-shield-helps-technicians-hand-off-legacy-portal-work-with-openai
+  slug: shield-helps-technicians-hand-off-legacy-portal-work-with-openai
+  type: reference
+  title: Shield helps technicians hand off legacy portal work with OpenAI
+  description: Shield uses OpenAI to help IT technicians hand off work in legacy
+    portals. Its Forge agents navigate systems so technicians can focus on
+    issues needing their judgment.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/shield
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/shield
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-16T14:27:51.372Z
+    published: Fri, 13 Nov 2026 08:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

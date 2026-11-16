@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mount9527-skill-paper-dual-reducer
+  slug: mount9527-skill-paper-dual-reducer
+  type: skill
+  title: mount9527/skill-paper-dual-reducer
+  description: 中文论文双降 skill：诊断 + 句法改写 + .docx 零漂移回填。零第三方依赖，DSH / Claude Code /
+    Codex / Cursor / WorkBuddy / 豆包 通用。
+  category: cat-agentic
+  tags:
+    - academic-writing
+    - agent-skills
+    - chinese
+    - de-ai
+    - docx
+    - python
+    - skill
+    - text-rewriting
+  url: https://github.com/mount9527/skill-paper-dual-reducer
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/mount9527/skill-paper-dual-reducer
+  github_url: https://github.com/mount9527/skill-paper-dual-reducer
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-16T14:29:44.936Z
+    lane: extract

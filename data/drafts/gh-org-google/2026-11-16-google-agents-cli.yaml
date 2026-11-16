@@ -1,0 +1,70 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-agents-cli
+  slug: google-agents-cli
+  type: skill
+  title: google/agents-cli
+  description: >-
+    The CLI and skills that turn any coding assistant into an expert at
+    creating, evaluating, and deploying AI agents on Google Cloud.
+
+
+    Install (from source README):
+
+    ```bash
+
+    uvx google-agents-cli setup
+
+    ```
+
+
+    <details>
+
+    <summary>Or just the skills — your coding agent will handle the
+    rest</summary>
+
+
+    ```bash
+
+    npx skills add google/agents-cli
+
+    ```
+
+
+    </details>
+  category: cat-agentic
+  tags:
+    - adk
+    - agent-development-kit
+    - agents
+    - coding-agent
+    - gemini
+    - gemini-enterprise-agent-platform
+    - generative-ai
+    - google-cloud
+  url: https://github.com/google/agents-cli
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/agents-cli
+  github_url: https://github.com/google/agents-cli
+  license: Apache-2.0
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - extensions/claude/template/.agents/skills/agents-cli-claude/SKILL.md
+    - extensions/langchain/template/.agents/skills/agents-cli-langchain/SKILL.md
+    - skills/google-agents-cli-adk-code/SKILL.md
+    - skills/google-agents-cli-deploy/SKILL.md
+    - skills/google-agents-cli-eval/SKILL.md
+    - skills/google-agents-cli-observability/SKILL.md
+    - skills/google-agents-cli-publish/SKILL.md
+    - skills/google-agents-cli-scaffold/SKILL.md
+    - skills/google-agents-cli-workflow/SKILL.md
+    - src/google/agents/cli/skills/data/google-agents-cli-adk-code/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-16T14:28:36.070Z
+    lane: extract

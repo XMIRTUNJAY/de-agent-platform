@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-jiahong-que-9527-sololakehouse
+  slug: jiahong-que-9527-sololakehouse
+  type: reference
+  title: Jiahong-Que-9527/SoloLakehouse
+  description: A Git-first Data & AI engineering initiative across Google Cloud,
+    Databricks, and self-hosted infrastructure. One source of truth for
+    independent projects, reproducible workflows, and automated delive
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/Jiahong-Que-9527/SoloLakehouse
+  publisher: GitHub topic — Iceberg tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/Jiahong-Que-9527/SoloLakehouse
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-16T14:30:53.640Z
+    published: 2026-11-16T12:07:57Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-gcp
+      - cat-lakehouse
+      - cat-databricks
+    suggested_type: tutorial

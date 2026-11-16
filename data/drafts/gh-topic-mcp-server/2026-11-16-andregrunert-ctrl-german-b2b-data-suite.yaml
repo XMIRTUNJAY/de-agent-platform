@@ -1,0 +1,39 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-andregrunert-ctrl-german-b2b-data-suite
+  slug: andregrunert-ctrl-german-b2b-data-suite
+  type: agent
+  title: andregrunert-ctrl/german-b2b-data-suite
+  description: |-
+    Official DACH & German B2B Data, Compliance & PropTech API Suite (Handelsregister KYB, § 5 DDG Impressum Enricher, ZVG Foreclosures, Bund.de Tenders, B2B Leads & ZUGFeRD XRechnung) – Ready for n8n, Make & AI Agents (MCP)
+
+    Install (from source README):
+    In Cursor (`Settings -> Features -> MCP -> Add New MCP Server`) or remote MCP clients, you can alternatively use Apify's hosted SSE endpoint:
+    ```
+    https://mcp.apify.com?actors=AGrunert/german-e-invoice-zugferd-xrechnung-suite,AGrunert/german-company-kyb-insolvency-scraper,AGrunert/german-real-estate-foreclosure-zvg-scraper,AGrunert/german-public-tenders-vergabe-scraper,AGrunert/german-impressum-b2b-lead-enricher,AGrunert/german-b2b-leads-directory-scraper&token=YOUR_APIFY_TOKEN
+    ```
+  category: cat-agentic
+  tags:
+    - apify
+    - b2b-leads
+    - dach
+    - germany
+    - handelsregister
+    - impressum
+    - lead-generation
+    - mcp-server
+  url: https://github.com/andregrunert-ctrl/german-b2b-data-suite
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/andregrunert-ctrl/german-b2b-data-suite
+  github_url: https://github.com/andregrunert-ctrl/german-b2b-data-suite
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-16T14:29:41.793Z
+    lane: extract

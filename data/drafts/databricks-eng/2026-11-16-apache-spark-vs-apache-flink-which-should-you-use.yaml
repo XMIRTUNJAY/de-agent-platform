@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-apache-spark-vs-apache-flink-which-should-you-use
+  slug: apache-spark-vs-apache-flink-which-should-you-use
+  type: reference
+  title: "Apache Spark vs Apache Flink: which should you use?"
+  description: For most teams, Apache Spark™ is the better choice. Spark runs
+    batch ETL, SQL analytics,...
+  category: cat-sql
+  tags: []
+  url: https://www.databricks.com/blog/spark-vs-flink
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/spark-vs-flink
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-16T14:27:41.732Z
+    published: Sat, 14 Nov 2026 07:02:42 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-spark
+      - cat-streaming
+    suggested_type: null

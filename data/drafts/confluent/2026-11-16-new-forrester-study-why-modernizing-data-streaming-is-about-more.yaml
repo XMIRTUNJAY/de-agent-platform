@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-new-forrester-study-why-modernizing-data-streaming-is-about-more
+  slug: new-forrester-study-why-modernizing-data-streaming-is-about-more
+  type: reference
+  title: "New Forrester study: Why modernizing data streaming is about more than
+    cost savings"
+  description: Confluent blog
+  category: cat-streaming
+  tags: []
+  url: https://www.confluent.io/blog/new-forrester-study-why-modernizing-data-streaming-is-about-more-than-cost-savings/
+  publisher: Confluent Blog (Kafka/Flink/Streaming)
+  kind: blog
+  why: null
+  source_url: https://www.confluent.io/blog/new-forrester-study-why-modernizing-data-streaming-is-about-more-than-cost-savings/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: confluent
+    extracted_at: 2026-11-16T14:27:42.952Z
+    published: Mon, 26 Oct 2026 17:33:56 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-streaming
+      - cat-cost-engineering
+    suggested_type: null

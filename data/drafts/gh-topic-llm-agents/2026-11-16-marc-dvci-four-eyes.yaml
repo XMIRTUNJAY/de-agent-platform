@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-marc-dvci-four-eyes
+  slug: marc-dvci-four-eyes
+  type: agent
+  title: Marc-Dvci/Four-Eyes
+  description: "Kernel-enforced limits for in-car AI agents on QNX 8.0: the model
+    may propose anything, but a door, window or trunk moves only if a
+    deterministic gate allows it, and the kernel keeps the model's process off
+    the CAN bus."
+  category: cat-agentic
+  tags:
+    - ai-safety
+    - automotive
+    - can-bus
+    - covesa-vss
+    - guardrails
+    - llama-cpp
+    - llm-agents
+    - prompt-injection
+  url: https://github.com/Marc-Dvci/Four-Eyes
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/Marc-Dvci/Four-Eyes
+  github_url: https://github.com/Marc-Dvci/Four-Eyes
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-16T14:29:58.882Z
+    lane: extract

@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-route-coding-agent-requests-to-the-right-model-on-amazon-bedrock
+  slug: route-coding-agent-requests-to-the-right-model-on-amazon-bedrock
+  type: reference
+  title: Route coding agent requests to the right model on Amazon Bedrock with
+    NVIDIA NeMo Switchyard
+  description: "Coding agents work in tasks, and the number that matters is cost
+    per solved task, not price per token. In this post, you use the AWS CDK to
+    deploy LiteLLM with the NVIDIA NeMo Switchyard routing plugin on Amazon
+    Bedrock, then measure cost per solved task for a routed model group "
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/route-coding-agent-requests-to-the-right-model-on-amazon-bedrock-with-nvidia-nemo-switchyard/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-16T14:27:38.219Z
+    published: Fri, 13 Nov 2026 22:30:12 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+      - cat-cost-engineering
+    suggested_type: null

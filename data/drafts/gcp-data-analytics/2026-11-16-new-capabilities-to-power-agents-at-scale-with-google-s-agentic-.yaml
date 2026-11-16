@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-new-capabilities-to-power-agents-at-scale-with-google-s-agentic-
+  slug: new-capabilities-to-power-agents-at-scale-with-google-s-agentic-
+  type: reference
+  title: New capabilities to power agents at scale with Google's Agentic Data Cloud
+  description: Not long ago, we were entering the agentic era; today,
+    organizations are deriving significant value from running agents in
+    production. The opportunity to capture new revenue streams, improve
+    efficiency, and manage risk makes reimagining operations with agents top of
+    mind for ente
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/databases/whats-new-across-googles-agentic-data-cloud/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/databases/whats-new-across-googles-agentic-data-cloud/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-16T14:27:40.372Z
+    published: Wed, 04 Nov 2026 14:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+      - cat-gcp
+    suggested_type: tutorial

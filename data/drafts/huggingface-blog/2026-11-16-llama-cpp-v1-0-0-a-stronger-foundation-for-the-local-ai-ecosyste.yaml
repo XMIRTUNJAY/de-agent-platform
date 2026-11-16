@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-llama-cpp-v1-0-0-a-stronger-foundation-for-the-local-ai-ecosyste
+  slug: llama-cpp-v1-0-0-a-stronger-foundation-for-the-local-ai-ecosyste
+  type: reference
+  title: "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/ggml-org/llama-cpp-v1
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/ggml-org/llama-cpp-v1
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-16T14:27:52.502Z
+    published: Fri, 13 Nov 2026 14:05:22 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

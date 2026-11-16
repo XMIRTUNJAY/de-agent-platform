@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-origami-design
+  slug: google-deepmind-origami-design
+  type: skill
+  title: google-deepmind/origami-design
+  description: >-
+    Install (from source README):
+
+    Requires **Python 3.14+**. Visualization dependencies (`matplotlib`,
+    `plotly`)
+
+    and the `bp-pipeline` CLI are installed by default to support the full
+    visual
+
+    design loop out of the box.
+
+
+    With [`uv`](https://docs.astral.sh/uv/) (automatically downloads a
+    standalone
+
+    Python 3.14 runtime if `python3.14` is not installed on your system):
+
+
+    ```bash
+
+    git clone https://github.com/google-deepmind/origami-design.git
+
+    cd origami-design
+
+    uv sync --python 3.14
+
+    uv run pytest
+
+    ```
+
+
+    Or with standard `venv` and `pip` (if your OS ships an older system Python,
+
+    install Python 3.14 first via `pyenv install 3.14`, Homebr
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/origami-design
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/origami-design
+  github_url: https://github.com/google-deepmind/origami-design
+  license: Apache-2.0
+  install_command: |-
+    brew install
+    python@3.14
+  install_candidates:
+    - |-
+      brew install
+      python@3.14
+    - pip install --upgrade
+    - pip install -e
+  skill_files:
+    - .agents/skills/origami-shaping/SKILL.md
+    - .agents/skills/origami-solving-pipeline/SKILL.md
+    - .agents/skills/stick-figure-design/SKILL.md
+    - .agents/skills/stick-figure-generation/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-16T14:28:26.422Z
+    lane: extract

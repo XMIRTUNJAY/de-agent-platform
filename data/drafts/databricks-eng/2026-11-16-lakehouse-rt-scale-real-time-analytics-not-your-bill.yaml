@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-lakehouse-rt-scale-real-time-analytics-not-your-bill
+  slug: lakehouse-rt-scale-real-time-analytics-not-your-bill
+  type: reference
+  title: "Lakehouse//RT: Scale real-time analytics, not your bill"
+  description: AI agents are pushing the limits of data warehouses. A human
+    analyst might run a...
+  category: cat-agentic
+  tags: []
+  url: https://www.databricks.com/blog/lakehousert-scale-real-time-analytics-not-your-bill
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/lakehousert-scale-real-time-analytics-not-your-bill
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-16T14:27:41.735Z
+    published: Thu, 12 Nov 2026 16:53:43 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-warehouses
+      - cat-lakehouse
+    suggested_type: null

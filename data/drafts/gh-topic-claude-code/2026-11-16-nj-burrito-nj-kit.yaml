@@ -1,0 +1,79 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-nj-burrito-nj-kit
+  slug: nj-burrito-nj-kit
+  type: skill
+  title: NJ-Burrito/NJ-Kit
+  description: >-
+    NJ-Kit by Nader Alzghoul (NJ-Burrito): free Claude Code plugin with 41
+    skills, each ending in a PASS or FAIL script. Arabic and English, MIT.
+
+
+    Install (from source README):
+
+    Needs: 🐍 Python 3.10+
+
+
+    ```bash
+
+    git clone https://github.com/NJ-Burrito/NJ-Kit
+
+    cd NJ-Kit
+
+    python nj-kit/scripts/install.py --check       # 👀 preview, changes nothing
+
+    python nj-kit/scripts/install.py               # ✅ install
+
+    python nj-kit/scripts/fetch_assets.py --all    # 📦 download NJ-Kit assets
+    v1
+
+    ```
+
+
+    <details>
+
+    <summary>📖 More: where skills go, the assets, options</summary>
+
+
+    - 📍 Skills land in `~/.claude/skills/` (every repo on this machine).
+
+    - 🎯 `--scope project` puts them in one repo instead.
+
+    - 📦 **NJ-Kit assets v1** is a GitHub release (tag `assets-v1`).
+
+    - It holds the heavy parts 
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - arabic
+    - bilingual
+    - claude-code
+    - claude-code-plugin
+    - claude-code-skills
+    - claude-skills
+  url: https://github.com/NJ-Burrito/NJ-Kit
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/NJ-Burrito/NJ-Kit
+  github_url: https://github.com/NJ-Burrito/NJ-Kit
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - nj-kit/SKILL.md
+    - nj-kit/bundled/nj-brandkit/SKILL.md
+    - nj-kit/bundled/nj-doc-verifier/SKILL.md
+    - nj-kit/bundled/nj-evidence/SKILL.md
+    - nj-kit/bundled/nj-hyperframes-studio/SKILL.md
+    - nj-kit/bundled/nj-knowledge-book/SKILL.md
+    - nj-kit/bundled/nj-laya/SKILL.md
+    - nj-kit/bundled/nj-minimalist-ui/SKILL.md
+    - nj-kit/bundled/nj-motion-deck/SKILL.md
+    - nj-kit/bundled/nj-multimedia/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-16T14:29:33.752Z
+    lane: extract

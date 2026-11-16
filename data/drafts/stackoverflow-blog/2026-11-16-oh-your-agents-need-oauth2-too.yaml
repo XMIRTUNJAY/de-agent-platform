@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-oh-your-agents-need-oauth2-too
+  slug: oh-your-agents-need-oauth2-too
+  type: reference
+  title: Oh, your agents need OAuth2, too
+  description: Recorded at LDX3 by LeadDev, Ryan chats with Dan Moore, Senior
+    Director of CIAM Strategy and Identity Standards at FusionAuth, about
+    adapting established OAuth2 protocols for the agentic era, the security
+    necessity of giving autonomous AI agents their own distinct identities, and
+  category: cat-agentic
+  tags: []
+  url: https://stackoverflow.blog/2026/11/03/oh-your-agents-need-oauth2-too/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/03/oh-your-agents-need-oauth2-too/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-16T14:27:55.210Z
+    published: Tue, 03 Nov 2026 08:40:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-security
+    suggested_type: null

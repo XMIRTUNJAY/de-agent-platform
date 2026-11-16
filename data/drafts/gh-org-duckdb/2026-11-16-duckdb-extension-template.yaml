@@ -1,0 +1,25 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckdb-extension-template
+  slug: duckdb-extension-template
+  type: agent
+  title: duckdb/extension-template
+  description: Template for DuckDB extensions to help you develop, test and deploy
+    a custom extension
+  category: cat-databases
+  tags: []
+  url: https://github.com/duckdb/extension-template
+  publisher: GitHub org — DuckDB
+  source_url: https://github.com/duckdb/extension-template
+  github_url: https://github.com/duckdb/extension-template
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-11-16T14:33:25.711Z
+    lane: extract

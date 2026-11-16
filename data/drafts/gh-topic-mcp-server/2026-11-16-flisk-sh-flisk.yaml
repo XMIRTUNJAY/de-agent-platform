@@ -1,0 +1,45 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-flisk-sh-flisk
+  slug: flisk-sh-flisk
+  type: skill
+  title: flisk-sh/flisk
+  description: The local runtime your AI coding agent can start, check and fix.
+    One command runs your multi-service app from a Compose file or plain
+    commands, and an MCP server gives Claude Code, Cursor and Codex its health,
+    logs and controls. MIT, no account. https://flisk.sh
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - claude-code
+    - developer-experience
+    - developer-tools
+    - docker-compose
+    - flisk
+    - local-development
+    - mcp
+  url: https://github.com/flisk-sh/flisk
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/flisk-sh/flisk
+  github_url: https://github.com/flisk-sh/flisk
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/flisk-agent-ops/SKILL.md
+    - .claude/skills/flisk-bug-hunter/SKILL.md
+    - .claude/skills/flisk-build/SKILL.md
+    - .claude/skills/flisk-convert/SKILL.md
+    - .claude/skills/flisk-doctor/SKILL.md
+    - .claude/skills/flisk-e2e-author/SKILL.md
+    - .claude/skills/flisk-recipe-ai-agent/SKILL.md
+    - .claude/skills/flisk-recipe-blog/SKILL.md
+    - .claude/skills/flisk-recipe-saas/SKILL.md
+    - .claude/skills/flisk-recipe-shop/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-16T14:29:42.578Z
+    lane: extract

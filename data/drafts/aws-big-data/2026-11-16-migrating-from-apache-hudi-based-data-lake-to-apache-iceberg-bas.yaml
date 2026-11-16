@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-migrating-from-apache-hudi-based-data-lake-to-apache-iceberg-bas
+  slug: migrating-from-apache-hudi-based-data-lake-to-apache-iceberg-bas
+  type: reference
+  title: Migrating from Apache Hudi-based data lake to Apache Iceberg-based data lake
+  description: Learn how to migrate transactional data lakes from Apache Hudi to
+    Apache Iceberg on AWS. This post walks through in-place migration with the
+    Iceberg add_files procedure and Apache XTable, plus full table migration
+    with CTAS and INSERT, using AWS Glue notebooks and Amazon S3 Table
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/migrating-from-apache-hudi-based-data-lake-to-apache-iceberg-based-data-lake/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/migrating-from-apache-hudi-based-data-lake-to-apache-iceberg-based-data-lake/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-16T14:27:37.719Z
+    published: Thu, 12 Nov 2026 15:50:48 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+      - cat-lakes
+      - cat-lakehouse
+    suggested_type: tutorial

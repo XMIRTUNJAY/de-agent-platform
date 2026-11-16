@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-just-because-you-can-doesn-8217-t-mean-you-should-re-evaluating-
+  slug: just-because-you-can-doesn-8217-t-mean-you-should-re-evaluating-
+  type: reference
+  title: "Just Because You Can, Doesn&#8217;t Mean You Should: Re-evaluating
+    Galera Node Weights"
+  description: We all know that when using a cluster based on Galera (Codership)
+    such as Percona XtraDB Cluster (PXC), it is recommended to deploy an odd
+    number of nodes. The generic answer to this recommendation is that otherwise
+    the risk of having an inconsistent cluster (like split-brain) is
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/just-because-you-can-doesnt-mean-you-should-re-evaluating-galera-node-weights/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/just-because-you-can-doesnt-mean-you-should-re-evaluating-galera-node-weights/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-16T14:28:07.881Z
+    published: Fri, 13 Nov 2026 14:01:47 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

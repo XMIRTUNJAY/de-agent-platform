@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-guisimas-lakehouse-compras-publicas
+  slug: guisimas-lakehouse-compras-publicas
+  type: reference
+  title: Guisimas/lakehouse-compras-publicas
+  description: "Lakehouse batch semanal sobre os dados abertos de compras públicas
+    federais (Compras.gov.br): PySpark, Delta Lake e Databricks Free Edition,
+    com Asset Bundles e CI/CD."
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/Guisimas/lakehouse-compras-publicas
+  publisher: GitHub topic — Delta Lake tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/Guisimas/lakehouse-compras-publicas
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-16T14:31:05.839Z
+    published: 2026-11-16T13:11:46Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-lakehouse
+      - cat-spark
+      - cat-databricks
+    suggested_type: null

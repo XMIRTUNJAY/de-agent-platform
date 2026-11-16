@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-edgetr-petal
+  slug: edgetr-petal
+  type: skill
+  title: edgetr/petal
+  description: >-
+    A dock for the Mac with your AI built in: sticky notes you can leave on
+    anything, and your own Claude Code or Codex to do what they ask.
+
+
+    Install (from source README):
+
+    Download **Petal for Mac** from [petal.codes](https://petal.codes) and open
+    it. Petal has no Apple
+
+    Developer ID, so the first time macOS won't open it: go to System Settings ›
+    Privacy & Security and
+
+    choose **Open Anyway**.
+
+
+    Or, in Terminal, which skips that step:
+
+
+    ```bash
+
+    curl -fsSL https://petal.codes/install.sh | bash
+
+    ```
+
+
+    Petal asks for Accessibility (to see your windows, and to use apps when you
+    ask it to) and Screen
+
+    Recording (for window previews).
+
+
+    **Updates are automatic:** Petal checks [GitHub
+    Releases](https://github.com/edgetr/petal/releases)
+
+    now and then. The mark in the menu bar tu
+  category: cat-agentic
+  tags:
+    - claude-code
+    - codex
+    - dock
+    - macos
+    - mcp
+    - sticky-notes
+    - swift
+    - swiftui
+  url: https://github.com/edgetr/petal
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/edgetr/petal
+  github_url: https://github.com/edgetr/petal
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - macos/Resources/skill/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-16T14:30:11.333Z
+    lane: extract

@@ -1,0 +1,47 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-datazip-inc-olake-go
+  slug: datazip-inc-olake-go
+  type: agent
+  title: datazip-inc/olake-go
+  description: |-
+    OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.
+
+    Install (from source README):
+    OLake UI is a web-based interface for managing OLake Go jobs, sources, destinations and configurations. You can run the entire OLake Go stack (UI, Backend, and all dependencies) using Docker Compose. This is the recommended way to get started.
+    Run the UI, connect your source DB, and start syncing in minutes. 
+
+    ```sh
+    curl -sSL https://raw.githubusercontent.com/datazip-inc/olake-ui/master/docker-compose.yml | docker compose -f - up -d
+    ```
+
+    **Access the UI:**
+    - **OLake UI:** [http://localhost:8000](http://localhost:8000)
+    - Log in with default credentials: `admin` / `password`
+
+    Detailed getting st
+  category: cat-databases
+  tags:
+    - apache-iceberg
+    - cdc
+    - change-data-capture
+    - data-ingestion
+    - data-pipeline
+    - database
+    - elt
+    - etl
+  url: https://github.com/datazip-inc/olake-go
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/datazip-inc/olake-go
+  github_url: https://github.com/datazip-inc/olake-go
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-16T14:30:51.501Z
+    lane: extract

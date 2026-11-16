@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-exmergo-dex
+  slug: exmergo-dex
+  type: skill
+  title: exmergo/dex
+  description: |-
+    Dex lets your agent build your analytics.
+
+    Install (from source README):
+    **Any agent** (run in your terminal):
+
+    ```bash
+    npx skills add exmergo/dex
+    ```
+
+    **Claude Code** (run these inside Claude Code, one at a time):
+
+    ```
+    /plugin marketplace add exmergo/exmergo-agent-plugins
+    ```
+
+    ```
+    /plugin install dex@exmergo
+    ```
+
+    **Codex**:
+
+    ```bash
+    npx skills add exmergo/dex --agent codex
+    ```
+  category: cat-agentic
+  tags:
+    - agent
+    - agent-skills
+    - analytics
+    - analytics-engineering
+    - bigquery
+    - claude-code
+    - claude-code-plugin
+    - claude-code-skill
+  url: https://github.com/exmergo/dex
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/exmergo/dex
+  github_url: https://github.com/exmergo/dex
+  license: Apache-2.0
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - claude/skills/explore/SKILL.md
+    - claude/skills/maintain/SKILL.md
+    - claude/skills/transform/SKILL.md
+    - skills/explore/SKILL.md
+    - skills/maintain/SKILL.md
+    - skills/transform/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-16T14:30:17.805Z
+    lane: extract

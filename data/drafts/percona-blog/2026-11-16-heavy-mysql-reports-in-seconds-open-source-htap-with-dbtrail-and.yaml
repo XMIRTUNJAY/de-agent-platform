@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-heavy-mysql-reports-in-seconds-open-source-htap-with-dbtrail-and
+  slug: heavy-mysql-reports-in-seconds-open-source-htap-with-dbtrail-and
+  type: reference
+  title: "Heavy MySQL Reports in Seconds: Open Source HTAP with DBTrail and
+    Percona Server for MySQL"
+  description: "In Part 1 we ran analytical reports in DuckDB on a DBTrail copy
+    instead of on MySQL. This time I want to look at a different question: what
+    if the application does not need to know the copy exists? Most MySQL servers
+    have a few queries that make someone wait. The monthly report t"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/heavy-mysql-reports-in-seconds-open-source-htap-with-dbtrail-and-percona-server-for-mysql/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/heavy-mysql-reports-in-seconds-open-source-htap-with-dbtrail-and-percona-server-for-mysql/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-16T14:28:07.882Z
+    published: Tue, 10 Nov 2026 21:04:03 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+      - cat-sql
+      - cat-dbt
+    suggested_type: null

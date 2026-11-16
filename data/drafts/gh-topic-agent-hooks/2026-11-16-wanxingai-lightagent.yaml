@@ -1,0 +1,41 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-wanxingai-lightagent
+  slug: wanxingai-lightagent
+  type: skill
+  title: wanxingai/LightAgent
+  description: "LightAgent: Lightweight Python framework for OpenAI-compatible
+    agents with tools, memory, guardrails, tracing, lifecycle hooks, multi-agent
+    collaboration, and workflows."
+  category: cat-agentic
+  tags:
+    - agent-framework
+    - agent-hooks
+    - agents
+    - ai-agent
+    - lifecycle-hooks
+    - llm
+    - mcp
+    - multi-agent
+  url: https://github.com/wanxingai/LightAgent
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/wanxingai/LightAgent
+  github_url: https://github.com/wanxingai/LightAgent
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - example/connectors/local_research/skills/local-research/SKILL.md
+    - skills/comparable-company-analysis/SKILL.md
+    - skills/front-tech-map/SKILL.md
+    - skills/frontend-design/SKILL.md
+    - skills/gupiaozhushou/SKILL.md
+    - skills/pdf/SKILL.md
+    - skills/xlsx/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-16T14:32:27.204Z
+    lane: extract

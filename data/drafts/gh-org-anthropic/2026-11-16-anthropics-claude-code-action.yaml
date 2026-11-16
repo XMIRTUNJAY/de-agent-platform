@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-anthropics-claude-code-action
+  slug: anthropics-claude-code-action
+  type: agent
+  title: anthropics/claude-code-action
+  description: >-
+    Install (from source README):
+
+    The easiest way to set up this action is through [Claude
+    Code](https://claude.ai/code) in the terminal. Just open `claude` and run
+    `/install-github-app`.
+
+
+    This command will guide you through setting up the GitHub app and required
+    secrets.
+
+
+    **Note**:
+
+
+    - You must be a repository admin to install the GitHub app and add secrets
+
+    - This quickstart method is only available for direct Anthropic API users.
+    For AWS Bedrock, Google Vertex AI, or Microsoft Foundry setup, see
+    [docs/cloud-providers.md](./docs/cloud-providers.md).
+  category: cat-agentic
+  tags: []
+  url: https://github.com/anthropics/claude-code-action
+  publisher: GitHub org — Anthropic (claude, agents, skills)
+  source_url: https://github.com/anthropics/claude-code-action
+  github_url: https://github.com/anthropics/claude-code-action
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-anthropic
+    extracted_at: 2026-11-16T14:28:16.361Z
+    lane: extract

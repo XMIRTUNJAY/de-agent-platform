@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-your-business-always-current-streamhouse-the-data-architecture-f
+  slug: your-business-always-current-streamhouse-the-data-architecture-f
+  type: architecture
+  title: Your Business, Always Current. Streamhouse - The Data Architecture for
+    the Age of AI.
+  description: A Streamhouse is a data architecture that continuously captures,
+    processes, governs and serves current business state and context across
+    distributed systems, making them available to applications, AI agents, and
+    analytics.
+  category: cat-agentic
+  tags: []
+  url: https://www.confluent.io/blog/streamhouse-your-business-always-current/
+  publisher: Confluent Blog (Kafka/Flink/Streaming)
+  kind: blog
+  why: null
+  source_url: https://www.confluent.io/blog/streamhouse-your-business-always-current/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: confluent
+    extracted_at: 2026-11-16T14:27:42.950Z
+    published: Wed, 04 Nov 2026 15:52:47 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: architecture

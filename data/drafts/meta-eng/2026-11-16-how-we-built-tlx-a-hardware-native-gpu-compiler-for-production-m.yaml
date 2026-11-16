@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-we-built-tlx-a-hardware-native-gpu-compiler-for-production-m
+  slug: how-we-built-tlx-a-hardware-native-gpu-compiler-for-production-m
+  type: architecture
+  title: "How We Built TLX: A Hardware-Native GPU Compiler for Production ML at Scale"
+  description: Triton Low-Level Extensions (TLX), is an extension to Triton that
+    helps engineers optimize GPU performance while preserving Triton s
+    productive programming model. TLX introduces explicit warp-group and
+    cluster-level orchestration, letting developers adopt new hardware
+    capabilitie
+  category: cat-data-formats
+  tags: []
+  url: https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/11/10/open-source/tlx-a-hardware-native-gpu-compiler-for-production-ml/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-11-16T14:27:46.391Z
+    published: Tue, 10 Nov 2026 16:59:31 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-airflow
+      - cat-agentic
+    suggested_type: architecture

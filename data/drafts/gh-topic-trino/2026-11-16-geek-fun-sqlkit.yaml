@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-geek-fun-sqlkit
+  slug: geek-fun-sqlkit
+  type: agent
+  title: geek-fun/sqlkit
+  description: >-
+    Agentic SQL database manager for 40+ databases — PostgreSQL, MySQL, SQL
+    Server, SQLite, DuckDB, ClickHouse, Oracle and more. Lightweight,
+    privacy-first, AI-powered, cross-platform. Built with Tauri (Rust).
+
+
+    Install (from source README):
+
+    <a href="https://www.geekfun.club/download">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Download-macOS_|_Windows_|_Linux-orange?logo=download&logoColor=white">
+        <img src="https://img.shields.io/badge/Download-macOS_|_Windows_|_Linux-orange?logo=download&logoColor=white" alt="Download">
+      </picture>
+    </a>
+
+    &nbsp;
+
+    <a href="https://github.com/geek-fun/sqlkit/releases">
+      <img src="https://img.shields.io/badge/Releases-GitHub-lightgrey?logo=github" alt="Releases">
+    </a>
+
+    &nbsp;
+
+    <a href="https://www.geekfun.club/products/sqlkit/">
+      <img src="ht
+  category: cat-databases
+  tags:
+    - bigquery
+    - clickhouse
+    - cockroachdb
+    - cross-platform
+    - database-gui
+    - database-manager
+    - databricks
+    - db2
+  url: https://github.com/geek-fun/sqlkit
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/geek-fun/sqlkit
+  github_url: https://github.com/geek-fun/sqlkit
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-16T14:31:22.176Z
+    lane: extract

@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-bakdata-kpops
+  slug: bakdata-kpops
+  type: skill
+  title: bakdata/kpops
+  description: |-
+    Deploy Kafka pipelines to Kubernetes
+
+    Install (from source README):
+    KPOps comes as a [PyPI package](https://pypi.org/project/kpops/).
+    You can install it with [uv](https://docs.astral.sh/uv/):
+
+    ```sh
+    uv tool install kpops
+    ```
+  category: cat-streaming
+  tags:
+    - kafka
+    - kafka-connect
+    - kafka-streams
+    - kubernetes
+    - pipelines
+    - stream-processing
+  url: https://github.com/bakdata/kpops
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/bakdata/kpops
+  github_url: https://github.com/bakdata/kpops
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/code-review/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-16T14:32:08.855Z
+    lane: extract

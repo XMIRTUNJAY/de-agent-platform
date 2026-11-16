@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-eclipse-aerospace-simplifies-flight-data-ingestion-with-databric
+  slug: eclipse-aerospace-simplifies-flight-data-ingestion-with-databric
+  type: reference
+  title: Eclipse Aerospace simplifies flight-data ingestion with Databricks
+  description: As organizations in aerospace, manufacturing, life sciences, and
+    other data-intensive...
+  category: cat-ingestion
+  tags: []
+  url: https://www.databricks.com/blog/eclipse-aerospace-simplifies-flight-data-ingestion-databricks
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/eclipse-aerospace-simplifies-flight-data-ingestion-databricks
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-16T14:27:41.734Z
+    published: Thu, 12 Nov 2026 19:20:48 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-ingestion
+      - cat-databricks
+    suggested_type: null

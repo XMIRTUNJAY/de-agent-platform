@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-build-a-data-foundation-for-agentic-ai-on-aws-from-lakehouse-to-
+  slug: build-a-data-foundation-for-agentic-ai-on-aws-from-lakehouse-to-
+  type: reference
+  title: "Build a data foundation for agentic AI on AWS: From lakehouse to MCP"
+  description: "Building a data foundation ready for agentic AI relies on a
+    unified lakehouse and interoperability protocols like Model Context Protocol
+    (MCP). This post walks through four pillars for building an agentic AI data
+    foundation on AWS: a unified lakehouse, context engineering, multi-"
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/build-a-data-foundation-for-agentic-ai-on-aws-from-lakehouse-to-mcp/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/build-a-data-foundation-for-agentic-ai-on-aws-from-lakehouse-to-mcp/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-16T14:27:37.721Z
+    published: Wed, 11 Nov 2026 21:03:43 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-lakehouse
+      - cat-aws
+    suggested_type: null

@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-holiday-extras-is-rethinking-what-it-can-build-with-codex
+  slug: holiday-extras-is-rethinking-what-it-can-build-with-codex
+  type: reference
+  title: Holiday Extras is rethinking what it can build with Codex
+  description: With Codex, Holiday Extras is turning customer expertise into
+    better apps, higher booking conversion and new possibilities for growth.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/holidays-extras-codex
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/holidays-extras-codex
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-16T14:27:51.372Z
+    published: Thu, 12 Nov 2026 09:30:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

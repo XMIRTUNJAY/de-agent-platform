@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-yoh5-intelligent-data-cleaner
+  slug: yoh5-intelligent-data-cleaner
+  type: agent
+  title: Yoh5/intelligent_data_cleaner
+  description: "A gate before your database: each file gets a data contract for
+    its intended use, is repaired within a budget, and is checked by a verifier
+    that never trusts the cleaner. Says what it refused to invent. CSV, Excel,
+    Zeek logs."
+  category: cat-data-contracts
+  tags:
+    - data-cleaning
+    - data-contracts
+    - data-quality
+    - data-validation
+    - docker
+    - etl
+    - fastapi
+    - nextjs
+  url: https://github.com/Yoh5/intelligent_data_cleaner
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/Yoh5/intelligent_data_cleaner
+  github_url: https://github.com/Yoh5/intelligent_data_cleaner
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-16T14:31:44.688Z
+    lane: extract

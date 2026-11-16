@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-anthropics-claude-ai-mcp
+  slug: anthropics-claude-ai-mcp
+  type: reference
+  title: anthropics/claude-ai-mcp
+  description: Report issues related to MCP integration with Claude here.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/anthropics/claude-ai-mcp
+  publisher: GitHub org — Anthropic (claude, agents, skills)
+  kind: blog
+  why: null
+  source_url: https://github.com/anthropics/claude-ai-mcp
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-anthropic
+    extracted_at: 2026-11-16T14:28:17.435Z
+    published: 2026-06-08T08:48:05Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

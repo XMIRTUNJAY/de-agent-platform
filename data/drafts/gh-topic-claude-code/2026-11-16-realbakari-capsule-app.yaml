@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-realbakari-capsule-app
+  slug: realbakari-capsule-app
+  type: skill
+  title: realbakari/Capsule-App
+  description: >-
+    Local-first macOS desktop workspace for autonomous AI agents, coding
+    harnesses (Claude Code, Codex, Grok), and multi-agent workflows
+
+
+    Install (from source README):
+
+    Download the Apple Silicon DMG or Windows 10/11 x64 installer from GitHub
+    Releases:
+
+
+    **[Download the latest
+    release](https://github.com/realbakari/Capsule-App/releases/latest)**
+
+
+    1. Open the downloaded `.dmg`.
+
+    2. Drag **Capsule** into your **Applications** folder.
+
+    3. Launch Capsule.
+
+
+    On Windows, run the `Capsule-<version>-x64-setup.exe` installer. This first
+
+    Windows preview is **unsigned**: Windows may show an unknown-publisher or
+
+    SmartScreen warning. Download only from this repository's releases and
+    review
+
+    the release notes. Do not disable system security protections. Windows ARM
+    and
+
+    WSL-host
+  category: cat-agentic
+  tags:
+    - agentic-coding
+    - ai-agents
+    - claude-code
+    - codex
+    - coding-assistant
+    - developer-tools
+    - electron
+    - macos
+  url: https://github.com/realbakari/Capsule-App
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/realbakari/Capsule-App
+  github_url: https://github.com/realbakari/Capsule-App
+  license: MIT
+  install_command: |-
+    npm install
+    <div
+  install_candidates:
+    - |-
+      npm install
+      <div
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-16T14:29:28.937Z
+    lane: extract

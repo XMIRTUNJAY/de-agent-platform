@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-packing-and-decoding-device-status-codes-with-left-shift-and-rig
+  slug: packing-and-decoding-device-status-codes-with-left-shift-and-rig
+  type: reference
+  title: Packing and Decoding Device Status Codes with LEFT_SHIFT() and
+    RIGHT_SHIFT() in SQL Server
+  description: Some systems store several small status values through a single
+    packed integer. For example, a device integration may require tracking
+    operating mode, alert level, and zone information as one status code rather
+    than separate values in different columns. That creates a practical r
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/packing-and-decoding-device-status-codes-with-left_shift-and-right_shift-in-sql-server
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/packing-and-decoding-device-status-codes-with-left_shift-and-right_shift-in-sql-server
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-16T14:28:05.660Z
+    published: Fri, 06 Nov 2026 00:00:49 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

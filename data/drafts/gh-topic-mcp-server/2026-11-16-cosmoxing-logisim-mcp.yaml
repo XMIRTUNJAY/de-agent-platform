@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-cosmoxing-logisim-mcp
+  slug: cosmoxing-logisim-mcp
+  type: skill
+  title: CosmoXing/logisim-mcp
+  description: Logisim-evolution 的 MCP 插件：声明式生成 .circ、静态体检、多拍网表仿真，让 AI
+    帮你画数字电路并自证正确。内置可复用技能（5.0 几何表 / DSL / 38 条踩坑实录 / 13 进制计数器完整复盘）。
+  category: cat-agentic
+  tags:
+    - ai-agent
+    - circuit-design
+    - digital-circuit
+    - eda
+    - logisim
+    - logisim-evolution
+    - mcp
+    - mcp-server
+  url: https://github.com/CosmoXing/logisim-mcp
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/CosmoXing/logisim-mcp
+  github_url: https://github.com/CosmoXing/logisim-mcp
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/logisim-circuit-design/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-16T14:29:37.025Z
+    lane: extract

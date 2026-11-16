@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-gondola-doubles-revenue-as-its-team-builds-more-with-codex
+  slug: gondola-doubles-revenue-as-its-team-builds-more-with-codex
+  type: reference
+  title: Gondola doubles revenue as its team builds more with Codex
+  description: Gondola helps creatives get credit and get hired, with Codex
+    raising its lead engineer’s output by 50% and ChatGPT simplifying daily
+    work.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/gondola
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/gondola
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-16T14:27:51.372Z
+    published: Thu, 12 Nov 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

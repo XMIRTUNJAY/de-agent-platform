@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-king-s-trust-and-openai-launch-1m-partnership
+  slug: the-king-s-trust-and-openai-launch-1m-partnership
+  type: reference
+  title: The King’s Trust and OpenAI launch £1m partnership
+  description: The King’s Trust and OpenAI launch a £1m partnership to help up to
+    25,000 young people across the UK build practical AI skills for work.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/the-kings-trust-and-openai
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/the-kings-trust-and-openai
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-16T14:27:51.371Z
+    published: Mon, 16 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

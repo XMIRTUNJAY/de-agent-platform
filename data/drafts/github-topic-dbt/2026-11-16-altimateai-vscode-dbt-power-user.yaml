@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-altimateai-vscode-dbt-power-user
+  slug: altimateai-vscode-dbt-power-user
+  type: skill
+  title: AltimateAI/vscode-dbt-power-user
+  description: "This extension makes vscode seamlessly work with dbt™:
+    Auto-complete, preview, column lineage, AI docs generation, health checks,
+    cost estimation etc"
+  category: cat-dbt
+  tags:
+    - ai
+    - dbt
+    - dbt-cloud
+    - dbt-core
+    - genai
+    - vscode
+    - vscode-extension
+  url: https://github.com/AltimateAI/vscode-dbt-power-user
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/AltimateAI/vscode-dbt-power-user
+  github_url: https://github.com/AltimateAI/vscode-dbt-power-user
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/dev-workflow/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-16T14:30:26.263Z
+    lane: extract

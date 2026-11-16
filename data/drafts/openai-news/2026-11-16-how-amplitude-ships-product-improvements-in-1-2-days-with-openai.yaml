@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-amplitude-ships-product-improvements-in-1-2-days-with-openai
+  slug: how-amplitude-ships-product-improvements-in-1-2-days-with-openai
+  type: reference
+  title: How Amplitude ships product improvements in 1–2 days with OpenAI
+  description: Built primarily on OpenAI models, Amplitude’s proactive product
+    agent, Wave, identifies what to build, helps teams ship changes with coding
+    agents, and measures the impact.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/amplitude
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/amplitude
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-16T14:27:51.372Z
+    published: Thu, 12 Nov 2026 20:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

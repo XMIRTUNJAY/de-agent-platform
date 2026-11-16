@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-enhancv-mcp-server
+  slug: enhancv-mcp-server
+  type: reference
+  title: enhancv/mcp-server
+  description: "Enhancv's official remote MCP server: let Claude, ChatGPT, Cursor
+    and other AI apps edit your resumes, write cover letters, search jobs and
+    track applications."
+  category: cat-agentic
+  tags:
+    - chatgpt
+    - claude
+    - job-search
+    - mcp
+    - mcp-server
+    - model-context-protocol
+    - remote-mcp
+    - resume
+  url: https://github.com/enhancv/mcp-server
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/enhancv/mcp-server
+  github_url: https://github.com/enhancv/mcp-server
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-16T14:30:12.855Z
+    lane: extract

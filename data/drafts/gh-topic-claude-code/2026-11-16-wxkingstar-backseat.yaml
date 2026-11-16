@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-wxkingstar-backseat
+  slug: wxkingstar-backseat
+  type: reference
+  title: wxkingstar/Backseat
+  description: "Backseat: steer the AI coding agent on your Mac from an iPhone or
+    Apple Watch. Hold to talk, trackpad, approvals."
+  category: cat-agentic
+  tags:
+    - ai-coding
+    - apple-watch
+    - claude-code
+    - developer-tools
+    - ios
+    - macos
+    - remote-control
+    - swift
+  url: https://github.com/wxkingstar/Backseat
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/wxkingstar/Backseat
+  github_url: https://github.com/wxkingstar/Backseat
+  license: MIT
+  install_command: brew install xcodegen
+  install_candidates:
+    - brew install xcodegen
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-16T14:29:34.367Z
+    lane: extract

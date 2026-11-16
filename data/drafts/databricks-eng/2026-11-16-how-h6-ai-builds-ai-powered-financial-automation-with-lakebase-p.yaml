@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-h6-ai-builds-ai-powered-financial-automation-with-lakebase-p
+  slug: how-h6-ai-builds-ai-powered-financial-automation-with-lakebase-p
+  type: reference
+  title: How H6.ai builds AI-powered financial automation with Lakebase Postgres
+  description: Traditional accounts payable and invoice processing tools often
+    force companies into a trade-off...
+  category: cat-data-formats
+  tags: []
+  url: https://www.databricks.com/blog/how-h6ai-builds-ai-powered-financial-automation-lakebase-postgres
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/how-h6ai-builds-ai-powered-financial-automation-lakebase-postgres
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-16T14:27:41.734Z
+    published: Thu, 12 Nov 2026 16:56:52 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-databases
+    suggested_type: null

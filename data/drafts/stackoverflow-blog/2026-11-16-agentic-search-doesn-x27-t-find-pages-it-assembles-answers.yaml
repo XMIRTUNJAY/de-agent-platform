@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-agentic-search-doesn-x27-t-find-pages-it-assembles-answers
+  slug: agentic-search-doesn-x27-t-find-pages-it-assembles-answers
+  type: reference
+  title: Agentic search doesn&#x27;t find pages, it assembles answers
+  description: Ryan sits down with Jeff Wang, co-founder at EXA, to talk about the
+    huge scale required to support trillions of agentic searches, the technical
+    complexities of building custom embeddings and performant vector databases
+    from scratch, and the need to dedupe the massive amounts of r
+  category: cat-agentic
+  tags: []
+  url: https://stackoverflow.blog/2026/11/13/agentic-doesn-t-find-pages-it-assembles-answers/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/13/agentic-doesn-t-find-pages-it-assembles-answers/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-16T14:27:55.209Z
+    published: Fri, 13 Nov 2026 08:40:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

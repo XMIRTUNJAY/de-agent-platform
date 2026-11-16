@@ -1,0 +1,80 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-tech-pw-cryo
+  slug: tech-pw-cryo
+  type: skill
+  title: tech-pw/cryo
+  description: >-
+    Self-hosted Apache Iceberg maintenance and health platform — scans, grades
+    A-F, and runs compaction, snapshot expiry, and orphan cleanup on Trino or
+    Spark.
+
+
+    Install (from source README):
+
+    You need Docker, Python 3.12+, Node 22+ and curl.
+
+
+    ```bash
+
+    git clone https://github.com/tech-pw/cryo.git
+
+    cd cryo
+
+    ./start-local.sh start
+
+    ```
+
+
+    Open **http://localhost:5173** and sign in with a role (`viewer`, `operator`
+    or `admin`).
+
+    `./start-local.sh` runs the database migrations; `make up` on its own does
+    not.
+
+
+    ```bash
+
+    curl -s http://localhost:8000/healthz   # liveness only; does not touch
+    Postgres
+
+    ```
+
+
+    The UI starts empty. To see a graded table and a finished maintenance run,
+    run `make demo`: it
+
+    seeds fragmented tables (Spark runs in a container), scans the `local-rest`
+    source, assigns the
+
+    `lo
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - apache-spark
+    - data-engineering
+    - data-lake
+    - iceberg
+    - lakehouse
+    - self-hosted
+    - spark
+  url: https://github.com/tech-pw/cryo
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/tech-pw/cryo
+  github_url: https://github.com/tech-pw/cryo
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - docs/operator/cryo-config-explain/SKILL.md
+    - docs/operator/cryo-install/SKILL.md
+    - docs/operator/cryo-queue-stuck/SKILL.md
+    - docs/operator/cryo-run-triage/SKILL.md
+    - docs/operator/cryo-scan-health/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-16T14:30:53.124Z
+    lane: extract

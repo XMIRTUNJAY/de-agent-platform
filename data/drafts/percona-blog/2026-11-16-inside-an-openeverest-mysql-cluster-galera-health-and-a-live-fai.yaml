@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-inside-an-openeverest-mysql-cluster-galera-health-and-a-live-fai
+  slug: inside-an-openeverest-mysql-cluster-galera-health-and-a-live-fai
+  type: reference
+  title: "Inside an OpenEverest MySQL Cluster: Galera Health and a Live Failover Test"
+  description: "Part 2 of 2: Reading wsrep status, killing the writer, and proving
+    zero data loss In Part 1 we built a 3-node K3s cluster, installed
+    OpenEverest, and created a 3-node Percona XtraDB Cluster (PXC) named
+    mysql-vjg. In this post we look inside that cluster. Section A explains how
+    to"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/inside-an-openeverest-mysql-cluster-galera-health-and-a-live-failover-test/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/inside-an-openeverest-mysql-cluster-galera-health-and-a-live-failover-test/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-16T14:28:07.882Z
+    published: Thu, 12 Nov 2026 03:51:17 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+    suggested_type: tutorial

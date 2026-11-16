@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-support-transcripts-to-trusted-ai-agents-building-a-knowled
+  slug: from-support-transcripts-to-trusted-ai-agents-building-a-knowled
+  type: architecture
+  title: "From Support Transcripts to Trusted AI Agents: Building a Knowledge
+    Architecture with Snowflake…"
+  description: "Enterprise support systems already contain years of
+    troubleshooting knowledge. The challenge is transforming that history into
+    structured Continue reading on Snowflake Builders Blog: Data Engineers, App
+    Developers, AI, Data Science »"
+  category: cat-agentic
+  tags: []
+  url: https://medium.com/snowflake/from-support-transcripts-to-trusted-ai-agents-building-a-knowledge-architecture-with-snowflake-4569fe0ebd5a?source=rss----34b6daafc07---4
+  publisher: Snowflake Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://medium.com/snowflake/from-support-transcripts-to-trusted-ai-agents-building-a-knowledge-architecture-with-snowflake-4569fe0ebd5a?source=rss----34b6daafc07---4
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: snowflake-eng
+    extracted_at: 2026-11-16T14:27:42.339Z
+    published: Tue, 10 Nov 2026 17:44:52 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-warehouses
+      - cat-snowflake
+    suggested_type: architecture

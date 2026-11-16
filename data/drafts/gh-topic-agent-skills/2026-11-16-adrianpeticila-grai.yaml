@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-adrianpeticila-grai
+  slug: adrianpeticila-grai
+  type: reference
+  title: adrianpeticila/grai
+  description: The gatekeeper and proof engine for human voice. Deterministic
+    8-rule gate, ECDSA signed audit cards, Starter Pass ($19), Agency Protocol
+    ($99/mo), public proof registry at grai.page/proof, and free A
+  category: cat-agentic
+  tags: []
+  url: https://github.com/adrianpeticila/grai
+  publisher: GitHub topic — agent-skills
+  kind: blog
+  why: null
+  source_url: https://github.com/adrianpeticila/grai
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-16T14:29:46.059Z
+    published: 2026-11-16T14:29:03Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-four-amazon-bedrock-inference-choices-that-affect-cost
+  slug: four-amazon-bedrock-inference-choices-that-affect-cost
+  type: reference
+  title: Four Amazon Bedrock inference choices that affect cost
+  description: Your Amazon Bedrock inference bill can keep climbing even after you
+    tune prompts and application logic. Four request-level choices (cache
+    duration, service tier, reasoning effort, and maxTokens) change how many
+    tokens the service processes and the rate applied. We show how we tes
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/four-amazon-bedrock-inference-choices-that-affect-cost/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/four-amazon-bedrock-inference-choices-that-affect-cost/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-16T14:27:38.224Z
+    published: Thu, 12 Nov 2026 20:51:55 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-cost-engineering
+      - cat-agentic
+    suggested_type: tutorial

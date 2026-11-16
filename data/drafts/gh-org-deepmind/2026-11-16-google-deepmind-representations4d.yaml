@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-deepmind-representations4d
+  slug: google-deepmind-representations4d
+  type: reference
+  title: google-deepmind/representations4d
+  description: |-
+    Foundation models for 4D spatial and temporal vision tasks.
+
+    Install (from source README):
+    ```bash
+    git clone https://github.com/google-deepmind/representations4d.git
+    cd representations4d
+
+    python3 -m venv representations4d_env
+    source representations4d_env/bin/activate
+    pip install .
+    ```
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/representations4d
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/representations4d
+  github_url: https://github.com/google-deepmind/representations4d
+  license: Apache-2.0
+  install_command: pip install .
+  install_candidates:
+    - pip install .
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-16T14:28:25.694Z
+    lane: extract

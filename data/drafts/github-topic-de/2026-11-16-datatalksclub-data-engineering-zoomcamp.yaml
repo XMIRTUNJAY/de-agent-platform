@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-datatalksclub-data-engineering-zoomcamp
+  slug: datatalksclub-data-engineering-zoomcamp
+  type: reference
+  title: DataTalksClub/data-engineering-zoomcamp
+  description: Data Engineering Zoomcamp is a free 9-week course on building
+    production-ready data pipelines. Join the course here 👇🏼
+  category: null
+  tags: []
+  url: https://github.com/DataTalksClub/data-engineering-zoomcamp
+  publisher: GitHub topic — data-engineering
+  kind: blog
+  why: null
+  source_url: https://github.com/DataTalksClub/data-engineering-zoomcamp
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-de
+    extracted_at: 2026-11-16T14:30:03.940Z
+    published: 2026-11-16T13:53:36Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

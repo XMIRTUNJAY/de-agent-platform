@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-kigeamutethia-retail-analytics-engineering-platform
+  slug: kigeamutethia-retail-analytics-engineering-platform
+  type: reference
+  title: Kigeamutethia/retail-analytics-engineering-platform
+  description: >-
+    End-to-end open-source retail data platform: dlt ingestion, MinIO +
+    PostgreSQL medallion lakehouse, dbt models and tests, Great Expectations,
+    Airflow orchestration, Streamlit dashboards and FastAPI — all in Docker, on
+    AdventureWorks data.
+
+
+    Install (from source README):
+
+    Requirements: Docker with Compose v2. On Windows, run the commands inside
+    **WSL** (Ubuntu) if Docker Desktop is not running.
+
+
+    ```bash
+
+    cp .env.example .env            # optional: change passwords
+
+    docker compose up -d --build    # first build compiles MinIO from source (a
+    few minutes)
+
+    ```
+
+
+    | Service | URL | Login |
+
+    |---|---|---|
+
+    | **Dashboards (Streamlit)** | http://localhost:8501 | none |
+
+    | Airflow | http://localhost:8080 | none (local admin mode) |
+
+    | MinIO console | http://localhost:9001 | `minioadmin` / `minioadmin` |
+
+    | FastAPI docs | http://localhost:8000/docs | none |
+
+    | PostgreSQL | `localh
+  category: cat-data-quality
+  tags:
+    - adventureworks
+    - airflow
+    - analytics-engineering
+    - data-engineering
+    - dbt
+    - dlt
+    - docker
+    - fastapi
+  url: https://github.com/Kigeamutethia/retail-analytics-engineering-platform
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/Kigeamutethia/retail-analytics-engineering-platform
+  github_url: https://github.com/Kigeamutethia/retail-analytics-engineering-platform
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-16T14:32:16.533Z
+    lane: extract

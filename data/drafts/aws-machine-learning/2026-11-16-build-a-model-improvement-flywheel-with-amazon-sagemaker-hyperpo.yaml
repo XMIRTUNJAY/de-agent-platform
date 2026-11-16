@@ -1,0 +1,35 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-build-a-model-improvement-flywheel-with-amazon-sagemaker-hyperpo
+  slug: build-a-model-improvement-flywheel-with-amazon-sagemaker-hyperpo
+  type: reference
+  title: Build a model improvement flywheel with Amazon SageMaker HyperPod Data
+    Capture
+  description: "Amazon SageMaker HyperPod Data Capture records live inference
+    inputs and outputs to Amazon S3. This post walks through one end-to-end
+    example: capturing a support router's production traffic, surfacing a
+    new-product blind spot with Amazon Athena, fine-tuning on the captured data
+    "
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/build-a-model-improvement-flywheel-with-amazon-sagemaker-hyperpod-data-capture/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/build-a-model-improvement-flywheel-with-amazon-sagemaker-hyperpod-data-capture/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-16T14:27:38.222Z
+    published: Fri, 13 Nov 2026 18:01:15 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+      - cat-lakes
+      - cat-agentic
+    suggested_type: tutorial

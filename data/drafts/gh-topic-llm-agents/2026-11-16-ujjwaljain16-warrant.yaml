@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ujjwaljain16-warrant
+  slug: ujjwaljain16-warrant
+  type: agent
+  title: Ujjwaljain16/Warrant
+  description: "Evidence-gated execution for AI agents: a task succeeds only when
+    the host verifies it. Hash-chained logs, a fault-injection benchmark, and a
+    hidden-test study of LLM 'done' claims."
+  category: cat-agentic
+  tags:
+    - agent-evaluation
+    - ai-agents
+    - docker-sandbox
+    - fault-injection
+    - llm-agents
+    - mcp
+    - model-context-protocol
+    - nodejs
+  url: https://github.com/Ujjwaljain16/Warrant
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/Ujjwaljain16/Warrant
+  github_url: https://github.com/Ujjwaljain16/Warrant
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-16T14:29:54.672Z
+    lane: extract

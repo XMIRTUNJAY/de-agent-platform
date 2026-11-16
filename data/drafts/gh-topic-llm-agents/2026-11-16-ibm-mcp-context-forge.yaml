@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ibm-mcp-context-forge
+  slug: ibm-mcp-context-forge
+  type: agent
+  title: IBM/mcp-context-forge
+  description: >-
+    An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or
+    REST/gRPC APIs, exposing a unified endpoint with centralized discovery,
+    guardrails and management. Optimizes Agent & Tool calling, and supports
+    plugins.
+
+
+    Install (from source README):
+
+    ContextForge is published on
+    [PyPI](https://pypi.org/project/mcp-contextforge-gateway/) as
+    `mcp-contextforge-gateway`.
+
+
+    ---
+
+
+    > ⚠️ **`JWT_SECRET_KEY` and `AUTH_ENCRYPTION_SECRET` are required in every
+    environment — including local development.** The gateway will not start
+    without them. Generate real secrets with `python3 -m
+    mcpgateway.scripts.init_secrets` before first run.
+
+
+    **TLDR** — single command using [uv](https://docs.astral.sh/uv/):
+
+
+    ```bash
+
+
+    ```bash
+
+    mkdir mcpgateway && cd mcpgateway
+
+    python3 -m venv .venv && source .venv/bin/activate
+
+    pip install --upgrade pip
+
+    pip install mcp-contextforge
+  category: cat-agentic
+  tags:
+    - agents
+    - ai
+    - api-gateway
+    - asyncio
+    - authentication-middleware
+    - devops
+    - docker
+    - fastapi
+  url: https://github.com/IBM/mcp-context-forge
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/IBM/mcp-context-forge
+  github_url: https://github.com/IBM/mcp-context-forge
+  license: Apache-2.0
+  install_command: pip install --upgrade
+  install_candidates:
+    - pip install --upgrade
+    - pip install mcp-contextforge-gateway
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-16T14:29:59.681Z
+    lane: extract

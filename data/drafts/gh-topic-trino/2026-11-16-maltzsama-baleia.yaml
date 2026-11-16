@@ -1,0 +1,53 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-maltzsama-baleia
+  slug: maltzsama-baleia
+  type: agent
+  title: maltzsama/baleia
+  description: >-
+    Write SQL, browse Iceberg catalogs, keep your lakehouse healthy. Self-hosted
+    and Trino-native.
+
+
+    Install (from source README):
+
+    Each release publishes multi-arch container images and a Helm chart:
+
+
+    ```bash
+
+    helm install baleia oci://ghcr.io/maltzsama/charts/baleia --version 0.9.2 #
+    x-release-please-version
+
+    ```
+
+
+    [Install](docs/install.md) covers the chart's values,
+    [configuration](docs/configuration.md) lists every setting, and
+    [operations](docs/operations.md) covers upgrades, metrics, alerts and
+    runbooks. Read the upgrade notes there before moving between minor versions.
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - data-catalog
+    - golang
+    - lakehouse
+    - mcp-server
+    - self-hosted
+    - sql-editor
+    - sveltekit
+  url: https://github.com/maltzsama/baleia
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/maltzsama/baleia
+  github_url: https://github.com/maltzsama/baleia
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-16T14:31:22.837Z
+    lane: extract

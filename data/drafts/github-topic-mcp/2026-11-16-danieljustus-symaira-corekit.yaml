@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-danieljustus-symaira-corekit
+  slug: danieljustus-symaira-corekit
+  type: agent
+  title: danieljustus/symaira-corekit
+  description: >-
+    Shared Rust crates and Swift package for Symaira tools and native clients
+
+
+    Install (from source README):
+
+    **Swift (AppKit):** add the package as an exact-pinned SwiftPM dependency
+    and
+
+    reference products with `package: "symaira-corekit"`; see
+
+    [`swift/README.md`](swift/README.md).
+
+
+    ```swift
+
+    .package(url: "https://github.com/danieljustus/symaira-corekit.git", exact:
+    "0.23.0")
+
+    ```
+
+
+    **Rust:** pin an exact revision in the consumer's `Cargo.toml` and commit
+    `Cargo.lock`:
+
+
+    ```toml
+
+    [dependencies]
+
+    symaira-core-log = { git =
+    "https://github.com/danieljustus/symaira-corekit", rev = "<40-hex revision>"
+    }
+
+    ```
+  category: cat-agentic
+  tags:
+    - library
+    - mcp
+    - rust
+    - swift
+    - symaira
+  url: https://github.com/danieljustus/symaira-corekit
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/danieljustus/symaira-corekit
+  github_url: https://github.com/danieljustus/symaira-corekit
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-16T14:30:10.399Z
+    lane: extract

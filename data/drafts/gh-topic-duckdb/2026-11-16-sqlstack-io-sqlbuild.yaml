@@ -1,0 +1,58 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-sqlstack-io-sqlbuild
+  slug: sqlstack-io-sqlbuild
+  type: skill
+  title: sqlstack-io/sqlbuild
+  description: >-
+    SQL transformation framework with custom compile-time checks, end-to-end
+    testing and safe renames that keep your table history.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install sqlbuild
+
+    sqb playground waffle-shop
+
+    cd waffle-shop
+
+    sqb plan
+
+    sqb build
+
+    sqb test
+
+    ```
+
+
+    The playground runs on local DuckDB, with no warehouse credentials.
+  category: cat-sql
+  tags:
+    - analytics-engineering
+    - bigquery
+    - cli
+    - data-engineering
+    - data-testing
+    - data-transformation
+    - data-warehouse
+    - databricks
+  url: https://github.com/sqlstack-io/sqlbuild
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/sqlstack-io/sqlbuild
+  github_url: https://github.com/sqlstack-io/sqlbuild
+  license: Apache-2.0
+  install_command: pip install sqlbuild
+  install_candidates:
+    - pip install sqlbuild
+  skill_files:
+    - src/sqlbuild/.agents/skills/sqlbuild/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-16T14:31:09.935Z
+    lane: extract

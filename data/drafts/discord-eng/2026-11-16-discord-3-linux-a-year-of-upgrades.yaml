@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-discord-3-linux-a-year-of-upgrades
+  slug: discord-3-linux-a-year-of-upgrades
+  type: reference
+  title: "Discord <3 Linux: A Year of Upgrades"
+  description: "Discord on Linux got a glow-up: a new Rust updater, hardware
+    encoding, Wayland screen share, Steam Deck support, and global keybinds. And
+    we’re not done yet!"
+  category: null
+  tags: []
+  url: https://discord.com/blog/discord-linux-a-year-of-upgrades
+  publisher: Discord Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://discord.com/blog/discord-linux-a-year-of-upgrades
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: discord-eng
+    extracted_at: 2026-11-16T14:27:48.962Z
+    published: Thu, 12 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

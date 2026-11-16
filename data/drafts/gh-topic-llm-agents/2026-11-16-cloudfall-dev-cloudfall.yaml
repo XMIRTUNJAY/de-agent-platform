@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-cloudfall-dev-cloudfall
+  slug: cloudfall-dev-cloudfall
+  type: reference
+  title: cloudfall-dev/cloudfall
+  description: The operator's record for self-hosted servers run by an AI agent.
+    The agent decides, Ansible executes, Cloudfall gates every action, verifies
+    the result and keeps the receipt. Plain Debian, no Kuberne
+  category: cat-agentic
+  tags: []
+  url: https://github.com/cloudfall-dev/cloudfall
+  publisher: GitHub topic — llm agents
+  kind: blog
+  why: null
+  source_url: https://github.com/cloudfall-dev/cloudfall
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-16T14:29:55.081Z
+    published: 2026-11-16T14:19:37Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-infrastructure
+    suggested_type: null

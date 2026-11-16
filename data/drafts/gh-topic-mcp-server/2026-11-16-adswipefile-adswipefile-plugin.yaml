@@ -1,0 +1,81 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-adswipefile-adswipefile-plugin
+  slug: adswipefile-adswipefile-plugin
+  type: skill
+  title: adswipefile/adswipefile-plugin
+  description: >-
+    Winning Facebook and Instagram ads, competitor ads, hooks and angles in
+    Claude, ChatGPT, Codex, Cursor and Grok: the AdSwipeFile ad library as a
+    plugin and remote MCP server.
+
+
+    Install (from source README):
+
+    **ChatGPT**: use the root `plugin.json` and `mcp.json`.
+
+
+    **Claude Code**
+
+
+    ```bash
+
+    claude plugin marketplace add adswipefile/adswipefile-plugin
+
+    claude plugin install adswipefile@adswipefile
+
+    ```
+
+
+    **Codex**: install from this repository; it reads
+    `.codex-plugin/plugin.json`.
+
+
+    **Any MCP client, without the skills**
+
+
+    ```bash
+
+    claude mcp add --transport http adswipefile https://adswipefile.com/api/mcp
+
+    ```
+
+
+    On claude.ai or ChatGPT, add `https://adswipefile.com/api/mcp` as a custom
+
+    connector. Setup for other clients: https://adswipefile.com/docs/mcp.
+  category: cat-agentic
+  tags:
+    - ad-library
+    - agent-skills
+    - claude-code-plugin
+    - codex-plugin
+    - competitor-research
+    - creative-research
+    - cursor-plugin
+    - facebook-ads
+  url: https://github.com/adswipefile/adswipefile-plugin
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/adswipefile/adswipefile-plugin
+  github_url: https://github.com/adswipefile/adswipefile-plugin
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/audit-ad-creative/SKILL.md
+    - skills/competitor-ads/SKILL.md
+    - skills/creative-strategy/SKILL.md
+    - skills/find-winning-ads/SKILL.md
+    - skills/generate-ad-concepts/SKILL.md
+    - skills/get-started/SKILL.md
+    - skills/map-competitors/SKILL.md
+    - skills/map-personas/SKILL.md
+    - skills/pick-creative-mechanic/SKILL.md
+    - skills/record-creative-learning/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-16T14:29:39.605Z
+    lane: extract

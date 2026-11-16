@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-cihatcoban-keystone
+  slug: cihatcoban-keystone
+  type: architecture
+  title: cihatcoban/keystone
+  description: >-
+    Engineering skills for AI coding agents: architecture-first, stack-agnostic,
+    with a written quality bar enforced by runtime hooks. Works with Claude
+    Code, Gemini CLI, Codex, Cursor, opencode and GitHub Copilot.
+
+
+    Install (from source README):
+
+    One repository, six agents. Skills, the operating contract and the subagents
+
+    are shared; each agent gets the manifest or install layout its own loader
+
+    expects. The scripts and runtime hooks need Python 3.9 or later and nothing
+
+    else; without Python the skills still work and the hooks stay silent.
+
+
+    Upgrading? 3.0.0 changes what fourteen skills produce — evidence maps in
+    TDD,
+
+    lock timeouts in migrations, briefs in plans, stack lenses in reviews; see
+
+    [Upgrading](CHANGELOG.md#300--2026-10-23). From 1.x, read
+
+    [Upgrading from 1.x](CHANGELOG.md#200--2026-10-22) first.
+
+
+    **Claude Code** — from the marke
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - claude-code-plugin
+    - code-quality
+    - code-review
+    - cursor
+  url: https://github.com/cihatcoban/keystone
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/cihatcoban/keystone
+  github_url: https://github.com/cihatcoban/keystone
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - examples/domain-pack/skills/matching-and-scoring/SKILL.md
+    - examples/domain-pack/skills/tender-source-onboarding/SKILL.md
+    - skills/agent-and-toolchain-security/SKILL.md
+    - skills/agent-orchestration/SKILL.md
+    - skills/ai-integration-guardrails/SKILL.md
+    - skills/api-and-contract-design/SKILL.md
+    - skills/architecture-decisions/SKILL.md
+    - skills/boundaries-and-dependencies/SKILL.md
+    - skills/code-review-and-quality/SKILL.md
+    - skills/concurrency-and-consistency/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-16T14:32:32.254Z
+    lane: extract

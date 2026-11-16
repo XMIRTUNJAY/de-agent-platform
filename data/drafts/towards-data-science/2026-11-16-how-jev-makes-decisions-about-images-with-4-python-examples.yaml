@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-jev-makes-decisions-about-images-with-4-python-examples
+  slug: how-jev-makes-decisions-about-images-with-4-python-examples
+  type: reference
+  title: How Jev Makes Decisions About Images, With 4 Python Examples
+  description: Practical code for classifying fabric against reference photos,
+    scoring product sharpness, cropping shipping labels, and spotting subtle car
+    damage. The post How Jev Makes Decisions About Images, With 4 Python
+    Examples appeared first on Towards Data Science .
+  category: cat-python
+  tags: []
+  url: https://towardsdatascience.com/how-jev-makes-decisions-about-images-with-4-python-examples/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-jev-makes-decisions-about-images-with-4-python-examples/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-16T14:27:57.778Z
+    published: Fri, 13 Nov 2026 15:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-python
+      - cat-azure
+    suggested_type: tutorial

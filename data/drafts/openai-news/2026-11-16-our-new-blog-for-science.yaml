@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-our-new-blog-for-science
+  slug: our-new-blog-for-science
+  type: reference
+  title: Our new blog for science
+  description: The OpenAI science blog shares new findings, practical methods, and
+    firsthand accounts from researchers using AI to advance scientific
+    discovery.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/our-new-blog-for-science
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/our-new-blog-for-science
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-16T14:27:51.371Z
+    published: Sun, 15 Nov 2026 22:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

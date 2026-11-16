@@ -1,0 +1,77 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-nexu-io-openmotion
+  slug: nexu-io-openmotion
+  type: skill
+  title: nexu-io/openmotion
+  description: >-
+    The open-source Claude Motion & CapCut alternative. Turn a reference video
+    into editable motion graphics with your brand kit. Export MP4s for YouTube,
+    YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video
+    studio with 300+ Motion.md guides and support for 22 agents, including
+    Claude Code, Codex, DSH, and WorkBuddy.
+
+
+    Install (from source README):
+
+    **One-click installation. No manual configuration required.** Once
+    installed, create motion videos from scratch, recreate reference videos, or
+    start from a template—all in your conversation.
+
+
+    **[Install OpenMotion in ChatGPT
+    →](https://chatgpt.com/plugins/plugins_6a742d13e88481919b42002864b1bb26)**
+
+
+    <a id="start-in-codex"></a>
+
+
+
+    Copy this instruction into your local agent to set up OpenMotion from
+    source:
+
+
+    ```text
+
+    Read https://github.com/nexu-io/openmotion/blob/main/install.md and follow
+    the instructions to install and connect OpenMotion in the current agent.
+
+    ```
+
+
+    After setup, the agent opens 
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai
+    - ai-agents
+    - animation
+    - claude-code
+    - codex
+    - deepseek-harness
+    - dsh
+  url: https://github.com/nexu-io/openmotion
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/nexu-io/openmotion
+  github_url: https://github.com/nexu-io/openmotion
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/add-byok-provider/SKILL.md
+    - .codex-plugin/onboarding/SKILL.md
+    - library/skills/openmotion-brandkit/SKILL.md
+    - library/skills/openmotion-design-remix/SKILL.md
+    - library/skills/openmotion-presenter-story/SKILL.md
+    - packages/motion-package/examples/product-story/SKILL.md
+    - skills/openmotion-director/SKILL.md
+    - skills/openmotion-media/SKILL.md
+    - skills/openmotion-production/SKILL.md
+    - skills/openmotion-recreate/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-16T14:29:50.197Z
+    lane: extract

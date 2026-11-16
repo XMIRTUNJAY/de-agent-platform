@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-teach-genie-one-your-workflows-the-ultimate-guide-for-skills-in-
+  slug: teach-genie-one-your-workflows-the-ultimate-guide-for-skills-in-
+  type: reference
+  title: "Teach Genie One your workflows: The ultimate guide for skills in Genie One"
+  description: Every team has “recipes” that govern how they work. The way finance
+    puts together...
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/teach-genie-one-your-workflows-ultimate-guide-skills-genie-one
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/teach-genie-one-your-workflows-ultimate-guide-skills-genie-one
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-16T14:27:41.731Z
+    published: Mon, 16 Nov 2026 17:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-stxrmik-antigravity-plus
+  slug: stxrmik-antigravity-plus
+  type: skill
+  title: stxrmik/antigravity-plus
+  description: "Claude Code-style workflow for Google Antigravity agents: memory,
+    a safety guard, several agents on one project, checks of every edit,
+    autonomy. macOS, Linux, Windows."
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - ai-agents
+    - antigravity
+    - claude-code
+    - developer-tools
+    - google-antigravity
+    - plugin
+  url: https://github.com/stxrmik/antigravity-plus
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/stxrmik/antigravity-plus
+  github_url: https://github.com/stxrmik/antigravity-plus
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - antigravity-plus/skills/ci/SKILL.md
+    - antigravity-plus/skills/commit/SKILL.md
+    - antigravity-plus/skills/deploy/SKILL.md
+    - antigravity-plus/skills/doctor/SKILL.md
+    - antigravity-plus/skills/export/SKILL.md
+    - antigravity-plus/skills/fix-issue/SKILL.md
+    - antigravity-plus/skills/git-init/SKILL.md
+    - antigravity-plus/skills/git/SKILL.md
+    - antigravity-plus/skills/handoff/SKILL.md
+    - antigravity-plus/skills/hooks/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-16T14:32:25.423Z
+    lane: extract

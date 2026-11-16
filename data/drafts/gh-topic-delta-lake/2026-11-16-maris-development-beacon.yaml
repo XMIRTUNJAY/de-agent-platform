@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-maris-development-beacon
+  slug: maris-development-beacon
+  type: reference
+  title: maris-development/beacon
+  description: A high-performance climate data lake query engine supporting
+    subsetting for zarr, netcdf, parquet, arrow ipc, csv, delta and iceberg
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/maris-development/beacon
+  publisher: GitHub topic — Delta Lake tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/maris-development/beacon
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-16T14:31:06.508Z
+    published: 2026-11-16T13:05:55Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-lakes
+      - cat-data-formats
+      - cat-lakehouse
+    suggested_type: null

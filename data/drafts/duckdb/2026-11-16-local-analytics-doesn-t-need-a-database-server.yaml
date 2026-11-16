@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-local-analytics-doesn-t-need-a-database-server
+  slug: local-analytics-doesn-t-need-a-database-server
+  type: reference
+  title: Local Analytics Doesn’t Need a Database Server
+  description: From interactive maps to graph exploration, DuckDB makes it
+    possible to analyze data without a database server. Ilya Boyandin shares how
+    this approach led to SQLRooms, a toolkit for building analytics applications
+    that bring data, visualizations, and AI-assisted analysis together
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/11/12/local-analytics-without-a-database-server.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/11/12/local-analytics-without-a-database-server.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-11-16T14:27:44.094Z
+    published: 2026-11-12T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+    suggested_type: null

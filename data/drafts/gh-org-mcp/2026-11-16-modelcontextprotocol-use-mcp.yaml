@@ -1,0 +1,46 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-modelcontextprotocol-use-mcp
+  slug: modelcontextprotocol-use-mcp
+  type: agent
+  title: modelcontextprotocol/use-mcp
+  description: >-
+    Install (from source README):
+
+    ```bash
+
+    npm install use-mcp
+
+
+    ```tsx
+
+    import { useMcp } from 'use-mcp/react'
+
+
+    function MyAIComponent() {
+      const {
+        state,          // Connection state: 'discovering' | 'pending_auth' | 'authenticating' | 'connecting' | 'loading' | 'ready' | 'failed'
+        tools,          // Available tools from MCP server
+        resources,      // Available resources from MCP server
+        prompts,        // Available prompts from MCP server
+        error,          // Error message if connection failed
+        callTool,       // Function to call tools on the MCP server
+        readResource,   // Function to read resource conten
+  category: cat-agentic
+  tags: []
+  url: https://github.com/modelcontextprotocol/use-mcp
+  publisher: GitHub org — Model Context Protocol
+  source_url: https://github.com/modelcontextprotocol/use-mcp
+  github_url: https://github.com/modelcontextprotocol/use-mcp
+  license: MIT
+  install_command: npm install use-mcp
+  install_candidates:
+    - npm install use-mcp
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-mcp
+    extracted_at: 2026-11-16T14:29:25.763Z
+    lane: extract

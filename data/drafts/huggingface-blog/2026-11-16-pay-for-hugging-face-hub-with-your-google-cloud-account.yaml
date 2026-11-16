@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-pay-for-hugging-face-hub-with-your-google-cloud-account
+  slug: pay-for-hugging-face-hub-with-your-google-cloud-account
+  type: reference
+  title: Pay for Hugging Face Hub with your Google Cloud Account
+  description: Summary pending review — see the source.
+  category: cat-gcp
+  tags: []
+  url: https://huggingface.co/blog/hub-gcp-marketplace
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/hub-gcp-marketplace
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-16T14:27:52.502Z
+    published: Tue, 10 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-gcp
+    suggested_type: null

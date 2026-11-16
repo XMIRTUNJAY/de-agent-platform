@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-spend-management-spending-limits-and-alerts-for-clou
+  slug: introducing-spend-management-spending-limits-and-alerts-for-clou
+  type: architecture
+  title: "Introducing Spend Management: Spending limits and alerts for Cloudflare"
+  description: Spend Management adds opt-in spending caps for Cloudflare Workers
+    and Durable Objects, and more products soon. Here is how we built the
+    metering pipeline that turns usage into runtime decisions.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/spend-management/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/spend-management/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-16T14:27:44.621Z
+    published: Fri, 13 Nov 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: architecture

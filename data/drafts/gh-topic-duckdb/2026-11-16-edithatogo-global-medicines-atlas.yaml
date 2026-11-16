@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-edithatogo-global-medicines-atlas
+  slug: edithatogo-global-medicines-atlas
+  type: skill
+  title: edithatogo/global-medicines-atlas
+  description: Evidence-first global comparison of medicine regulatory approval
+    and public funding status
+  category: cat-warehouses
+  tags:
+    - duckdb
+    - fhir
+    - medicines
+    - mojo
+    - polars
+    - python
+    - regulatory
+    - reimbursement
+  url: https://github.com/edithatogo/global-medicines-atlas
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/edithatogo/global-medicines-atlas
+  github_url: https://github.com/edithatogo/global-medicines-atlas
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/conductor-implement/SKILL.md
+    - .agents/skills/conductor-new-track/SKILL.md
+    - .agents/skills/conductor-revert/SKILL.md
+    - .agents/skills/conductor-review/SKILL.md
+    - .agents/skills/conductor-setup/SKILL.md
+    - .agents/skills/conductor-status/SKILL.md
+    - .cursor/skills/conductor-implement/SKILL.md
+    - .cursor/skills/conductor-new-track/SKILL.md
+    - .cursor/skills/conductor-revert/SKILL.md
+    - .cursor/skills/conductor-review/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-16T14:31:14.345Z
+    lane: extract

@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-agenticstiger-flux-engine
+  slug: agenticstiger-flux-engine
+  type: agent
+  title: Agenticstiger/flux-engine
+  description: "Deterministic, governed synthetic data: the runtime for FLUX
+    bundles under a referenced FLUID data contract."
+  category: cat-governance
+  tags:
+    - data-contracts
+    - deterministic
+    - fluid
+    - python
+    - simulation
+    - synthetic-data
+  url: https://github.com/Agenticstiger/flux-engine
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/Agenticstiger/flux-engine
+  github_url: https://github.com/Agenticstiger/flux-engine
+  license: Apache-2.0
+  install_command: pip install flux-sim-engine
+  install_candidates:
+    - pip install flux-sim-engine
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-16T14:31:40.711Z
+    lane: extract

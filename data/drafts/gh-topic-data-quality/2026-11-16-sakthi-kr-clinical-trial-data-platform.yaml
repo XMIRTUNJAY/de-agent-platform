@@ -1,0 +1,77 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-sakthi-kr-clinical-trial-data-platform
+  slug: sakthi-kr-clinical-trial-data-platform
+  type: agent
+  title: sakthi-kr/clinical-trial-data-platform
+  description: >-
+    Synthetic clinical study data platform with DuckDB ingestion, configurable
+    quality checks, reproducible fault injection and a Streamlit review
+    dashboard.
+
+
+    Install (from source README):
+
+    **Requirements:** Python 3.11+ and Git. The application runs locally on
+    Windows, Linux or macOS. DuckDB is installed as a Python dependency; no
+    database server or cloud account is needed.
+
+
+    From the project root, on Windows using **Git Bash**:
+
+
+    ```bash
+
+    py -3.11 -m venv .venv
+
+    source .venv/Scripts/activate
+
+    python -m pip install -e '.[dev]'
+
+    ```
+
+
+    Generate and verify the study data:
+
+
+    ```bash
+
+    python -m clinical_trial.generate --output-dir data/generated
+
+    python -m clinical_trial.verify --input-dir data/generated
+
+    ```
+
+
+    Load the dataset and inspect its ingestion history:
+
+
+    ```bash
+
+    python -m clinical_trial
+  category: cat-data-quality
+  tags:
+    - clinical-trials
+    - data-engineering
+    - data-quality
+    - duckdb
+    - pytest
+    - python
+    - quality-assurance
+    - streamlit
+  url: https://github.com/sakthi-kr/clinical-trial-data-platform
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/sakthi-kr/clinical-trial-data-platform
+  github_url: https://github.com/sakthi-kr/clinical-trial-data-platform
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-16T14:31:34.051Z
+    lane: extract

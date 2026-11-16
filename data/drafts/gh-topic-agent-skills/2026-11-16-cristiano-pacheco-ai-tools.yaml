@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-cristiano-pacheco-ai-tools
+  slug: cristiano-pacheco-ai-tools
+  type: skill
+  title: cristiano-pacheco/ai-tools
+  description: Reusable AI agent skills, workflows, and reference guides for
+    software engineering—from planning and implementation to code review and Go
+    backend development.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - ai-assisted-development
+    - code-review
+    - developer-tools
+    - golang
+    - software-engineering
+    - workflow-automation
+  url: https://github.com/cristiano-pacheco/ai-tools
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/cristiano-pacheco/ai-tools
+  github_url: https://github.com/cristiano-pacheco/ai-tools
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/deprecated/ai-brag-document/SKILL.md
+    - skills/deprecated/ai-codebase-review/SKILL.md
+    - skills/deprecated/ai-create-plan/SKILL.md
+    - skills/deprecated/ai-create-prd/SKILL.md
+    - skills/deprecated/ai-create-tasks/SKILL.md
+    - skills/deprecated/ai-create-techspec/SKILL.md
+    - skills/deprecated/ai-execute-plan/SKILL.md
+    - skills/deprecated/ai-execute-task/SKILL.md
+    - skills/deprecated/ai-full-code-review/SKILL.md
+    - skills/deprecated/ai-low-hanging-fruit/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-16T14:29:47.613Z
+    lane: extract

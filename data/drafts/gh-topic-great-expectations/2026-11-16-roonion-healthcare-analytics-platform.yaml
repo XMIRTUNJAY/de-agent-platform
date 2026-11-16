@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-roonion-healthcare-analytics-platform
+  slug: roonion-healthcare-analytics-platform
+  type: reference
+  title: roonion/HealthCare_Analytics_Platform
+  description: Healthcare analytics with Snowflake, dbt, and S3 — ELT from raw
+    hospital data through staging and intermediate models to a star-schema mart.
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/roonion/HealthCare_Analytics_Platform
+  publisher: GitHub topic — Great Expectations ecosystem
+  kind: blog
+  why: null
+  source_url: https://github.com/roonion/HealthCare_Analytics_Platform
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-16T14:32:12.577Z
+    published: 2026-11-15T19:54:57Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-warehouses
+      - cat-dbt
+      - cat-lakes
+    suggested_type: null

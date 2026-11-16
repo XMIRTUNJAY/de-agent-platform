@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sql-drop-column-without-breaking-code
+  slug: sql-drop-column-without-breaking-code
+  type: reference
+  title: SQL DROP COLUMN Without Breaking Code
+  description: Adding a column is relatively easy, since the applications can just
+    ignore it in most cases. But taking a column away can be a little bit more
+    work, as you may have to trick the applications into believing the column is
+    still there. I often see systems where deprecated columns ha
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/sql-drop-column-without-breaking-code
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/sql-drop-column-without-breaking-code
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-16T14:28:05.659Z
+    published: Mon, 09 Nov 2026 00:00:55 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

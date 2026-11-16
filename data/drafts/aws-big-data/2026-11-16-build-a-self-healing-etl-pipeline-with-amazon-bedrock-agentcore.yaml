@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-build-a-self-healing-etl-pipeline-with-amazon-bedrock-agentcore
+  slug: build-a-self-healing-etl-pipeline-with-amazon-bedrock-agentcore
+  type: reference
+  title: Build a self-healing ETL pipeline with Amazon Bedrock AgentCore
+  description: Build a self-healing ETL pipeline on AWS Glue and Amazon Bedrock
+    AgentCore that automatically corrects bad records using domain knowledge,
+    writes the fixes back to the data lake, and can open pull requests to
+    prevent the same errors from recurring.
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/build-a-self-healing-etl-pipeline-with-amazon-bedrock-agentcore/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/build-a-self-healing-etl-pipeline-with-amazon-bedrock-agentcore/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-16T14:27:37.718Z
+    published: Fri, 13 Nov 2026 19:08:10 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-aws
+      - cat-lakes
+      - cat-agentic
+    suggested_type: null

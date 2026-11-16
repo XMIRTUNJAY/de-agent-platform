@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-avoid-ai-replacement-as-an-analytics-professional-in-2027
+  slug: how-to-avoid-ai-replacement-as-an-analytics-professional-in-2027
+  type: reference
+  title: How to Avoid AI Replacement as an Analytics Professional in 2027
+  description: "Lessons from manufacturing and logistics projects: follow data
+    from input to output, then turn vague requests into deterministic tools
+    teams trust. The post How to Avoid AI Replacement as an Analytics
+    Professional in 2027 appeared first on Towards Data Science ."
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/how-to-avoid-ai-replacement-as-an-analytics-professional-in-2027/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-avoid-ai-replacement-as-an-analytics-professional-in-2027/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-16T14:27:57.776Z
+    published: Mon, 16 Nov 2026 13:30:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

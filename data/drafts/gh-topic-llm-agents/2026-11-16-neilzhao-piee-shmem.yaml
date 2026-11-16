@@ -1,0 +1,48 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-neilzhao-piee-shmem
+  slug: neilzhao-piee-shmem
+  type: agent
+  title: neilzhao-piee/shmem
+  description: >-
+    shared memory for agents. Markdown is the truth; agents just share a
+    directory
+
+
+    Install (from source README):
+
+    Runs on Linux and macOS: Python 3.9+ (stdlib only) and sqlite3 with FTS5
+    (Apple's system sqlite3 already includes FTS5). On macOS, the Makefile needs
+    GNU make (`brew install make`, then `gmake`), and scheduling uses a launchd
+    agent instead of the systemd timer (`units/launchd.example.plist`).
+
+
+    ```sh
+
+    git clone <this repo> && cd shmem
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - dsh
+    - fts5
+    - hermes
+    - hermes-agent
+    - llm
+    - llm-agent
+    - llm-agents
+  url: https://github.com/neilzhao-piee/shmem
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/neilzhao-piee/shmem
+  github_url: https://github.com/neilzhao-piee/shmem
+  license: MIT
+  install_command: brew install make
+  install_candidates:
+    - brew install make
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-16T14:29:57.150Z
+    lane: extract

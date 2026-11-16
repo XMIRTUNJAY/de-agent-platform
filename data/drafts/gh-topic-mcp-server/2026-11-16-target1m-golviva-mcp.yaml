@@ -1,0 +1,38 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-target1m-golviva-mcp
+  slug: target1m-golviva-mcp
+  type: skill
+  title: target1m/golviva-mcp
+  description: Football match predictions, player valuations, live scores, league
+    tables, stat leaders and transfer news for Claude, ChatGPT and any MCP
+    client.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - chatgpt
+    - claude
+    - claude-code-plugin
+    - football
+    - football-analytics
+    - football-data
+    - football-predictions
+  url: https://github.com/target1m/golviva-mcp
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/target1m/golviva-mcp
+  github_url: https://github.com/target1m/golviva-mcp
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/follow-matches-and-tables/SKILL.md
+    - skills/scout-and-rank-players/SKILL.md
+    - skills/stats-and-transfer-news/SKILL.md
+    - skills/value-and-compare-players/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-16T14:29:40.335Z
+    lane: extract

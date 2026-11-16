@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-xnygggg-arcgis-pro-mcp-optimized
+  slug: xnygggg-arcgis-pro-mcp-optimized
+  type: reference
+  title: XNYGggg/arcgis-pro-mcp-optimized
+  description: ArcGIS Pro MCP 优化版：稳定版 v1.1.4（113 工具，推荐）；2.0.x 为测试版（优化未完成，不推荐，Release 已移除）。
+  category: cat-agentic
+  tags: []
+  url: https://github.com/XNYGggg/arcgis-pro-mcp-optimized
+  publisher: GitHub topic — mcp
+  kind: blog
+  why: null
+  source_url: https://github.com/XNYGggg/arcgis-pro-mcp-optimized
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-16T14:30:15.600Z
+    published: 2026-11-16T14:28:52Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

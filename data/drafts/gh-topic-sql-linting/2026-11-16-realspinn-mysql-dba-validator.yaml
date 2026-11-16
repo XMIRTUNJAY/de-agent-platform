@@ -1,0 +1,52 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-realspinn-mysql-dba-validator
+  slug: realspinn-mysql-dba-validator
+  type: agent
+  title: realspinn/mysql-dba-validator
+  description: >-
+    Deterministic SQL risk review for MySQL ticket SQL, with an optional local
+    connector for read-only evidence.
+
+
+    Install (from source README):
+
+    1. Open the app and paste the SQL from the ticket.
+
+    2. Choose **Validate SQL**.
+
+    3. Review the risk and confidence, then inspect each statement's findings,
+    evidence and checklist.
+
+    4. Verify the change independently before running it.
+
+
+    Without a database login, analysis is based on SQL text only. Optional
+    database evidence uses read-only connections. Company databases are accessed
+    through the local connector and operator-approved targets; see
+    [connector/README.md](connector/README.md).
+  category: cat-sql
+  tags:
+    - database
+    - database-administration
+    - database-engineering
+    - database-tools
+    - devops-tools
+    - fastapi
+    - frontend
+    - mysql
+  url: https://github.com/realspinn/mysql-dba-validator
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/realspinn/mysql-dba-validator
+  github_url: https://github.com/realspinn/mysql-dba-validator
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-11-16T14:32:47.067Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-openai-and-databricks-enterprise-ai-on-your-governed-data
+  slug: openai-and-databricks-enterprise-ai-on-your-governed-data
+  type: reference
+  title: "OpenAI and Databricks: Enterprise AI on your governed data"
+  description: Greg Brockman, co-founder and President of OpenAI, has a simple way
+    to describe AI...
+  category: cat-databricks
+  tags: []
+  url: https://www.databricks.com/blog/openai-and-databricks-enterprise-ai-your-governed-data
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/openai-and-databricks-enterprise-ai-your-governed-data
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-16T14:27:41.733Z
+    published: Fri, 13 Nov 2026 15:30:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databricks
+      - cat-agentic
+    suggested_type: null

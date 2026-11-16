@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-yourconscience-tackroom
+  slug: yourconscience-tackroom
+  type: skill
+  title: yourconscience/tackroom
+  description: >-
+    Dotfiles for your AI agents: one ~/.agents repo for skills, MCP servers,
+    hooks, agent roles and memory, synced natively into 15 coding agents (Claude
+    Code, Codex, Antigravity CLI, Cursor, Pi, OpenCode and more). Commit-pinned,
+    audited externals.
+
+
+    Install (from source README):
+
+    ```bash
+
+    brew install yourconscience/tap/tackroom && tackroom setup
+
+    ```
+
+
+    With npm: `npm install -g tackroom && tackroom setup`. Both install the same
+    checksum-verified binary for macOS or Linux, arm64 or x86-64.
+
+
+    `setup` asks nothing. It creates `~/.agents`, finds the agents you have,
+    copies in their skills, MCP servers and roles, runs the first sync and
+    prints a short summary. A native file that differs from the shared copy is
+    backed up before it is replaced. `tackroom setup --review` asks before each
+    step instead. On another machine, run `tackroom setup --from <your config
+    repo url>`.
+
+
+    After 
+  category: cat-agentic
+  tags:
+    - agent-plugins
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - cli
+    - codex
+    - developer-tools
+    - dotfiles
+  url: https://github.com/yourconscience/tackroom
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/yourconscience/tackroom
+  github_url: https://github.com/yourconscience/tackroom
+  license: MIT
+  install_command: brew install yourconscience/tap/tackroom
+  install_candidates:
+    - brew install yourconscience/tap/tackroom
+    - npm install -g tackroom
+  skill_files:
+    - skills/tackroom/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-16T14:29:48.364Z
+    lane: extract

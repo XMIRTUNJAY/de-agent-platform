@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-discord-gift-cards-the-easiest-holiday-gift-on-your-list
+  slug: discord-gift-cards-the-easiest-holiday-gift-on-your-list
+  type: reference
+  title: "Discord Gift Cards: The Easiest Holiday Gift on Your List"
+  description: Discord gift cards are now available in stores and online at select
+    retailers, making it easy to buy things on Discord like Nitro, new looks in
+    the Shop, and more.
+  category: null
+  tags: []
+  url: https://discord.com/blog/discord-gift-cards-the-easiest-holiday-gift-on-your-list
+  publisher: Discord Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://discord.com/blog/discord-gift-cards-the-easiest-holiday-gift-on-your-list
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: discord-eng
+    extracted_at: 2026-11-16T14:27:48.963Z
+    published: Tue, 03 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

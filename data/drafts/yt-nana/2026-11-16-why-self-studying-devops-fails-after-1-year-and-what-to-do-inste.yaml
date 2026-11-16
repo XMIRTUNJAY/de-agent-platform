@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-self-studying-devops-fails-after-1-year-and-what-to-do-inste
+  slug: why-self-studying-devops-fails-after-1-year-and-what-to-do-inste
+  type: reference
+  title: Why Self-Studying DevOps Fails After 1 Year (And What to Do Instead)
+  description: Summary pending review — see the source.
+  category: cat-infrastructure
+  tags: []
+  url: https://www.youtube.com/shorts/gU5lK9yeiog
+  publisher: TechWorld with Nana (devops/data infra)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/shorts/gU5lK9yeiog
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-nana
+    extracted_at: 2026-11-16T14:28:09.682Z
+    published: 2026-10-26T16:00:06+00:00
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-infrastructure
+    suggested_type: tutorial

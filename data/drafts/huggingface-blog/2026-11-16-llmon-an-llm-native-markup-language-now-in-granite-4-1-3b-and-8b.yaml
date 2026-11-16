@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-llmon-an-llm-native-markup-language-now-in-granite-4-1-3b-and-8b
+  slug: llmon-an-llm-native-markup-language-now-in-granite-4-1-3b-and-8b
+  type: reference
+  title: "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-16T14:27:52.502Z
+    published: Thu, 12 Nov 2026 19:07:35 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

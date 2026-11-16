@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-sunzhongding-schema-impact-map
+  slug: sunzhongding-schema-impact-map
+  type: skill
+  title: sunzhongding/schema-impact-map
+  description: >-
+    Impact map for relational schemas: readable context before an agent writes,
+    evidence before the change lands.
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/sunzhongding/schema-impact-map.git
+
+    cd schema-impact-map
+
+
+    python -m venv .venv
+
+    source .venv/bin/activate
+
+    pip install -e ".[dev]"
+
+
+    schema-impact-map demo
+
+    open site/index.html
+
+    ```
+
+
+    No database is needed. The demo is generated from the synthetic files in
+
+    [`examples/shop`](examples/shop).
+  category: cat-agentic
+  tags:
+    - data-lineage
+    - database
+    - impact-analysis
+    - schema
+    - sql
+    - visualization
+  url: https://github.com/sunzhongding/schema-impact-map
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/sunzhongding/schema-impact-map
+  github_url: https://github.com/sunzhongding/schema-impact-map
+  license: Apache-2.0
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files:
+    - plugins/schema-impact-map/skills/schema-impact-map/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-16T14:31:53.041Z
+    lane: extract

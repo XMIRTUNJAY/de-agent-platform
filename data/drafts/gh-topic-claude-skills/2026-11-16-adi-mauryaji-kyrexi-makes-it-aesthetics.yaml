@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-adi-mauryaji-kyrexi-makes-it-aesthetics
+  slug: adi-mauryaji-kyrexi-makes-it-aesthetics
+  type: skill
+  title: adi-mauryaji/Kyrexi-makes-it-aesthetics
+  description: >-
+    Agent Skill for studio-level websites that tell the truth, built first for
+    Indian brands: three design directions, GSAP motion, Hindi and RTL, WCAG 2.2
+    AA and dark-pattern checks.
+
+
+    Install (from source README):
+
+    **Any agent, one command** (Claude Code, Codex, Cursor, Gemini CLI, GitHub
+    Copilot and [many more](https://skills.sh)); needs Node.js:
+
+    ```bash
+
+    npx skills add adi-mauryaji/Kyrexi-makes-it-aesthetics      # asks which
+    agents; add -g to install for all your projects
+
+    ```
+
+    **Claude Code (plugin):**
+
+    ```
+
+    /plugin marketplace add adi-mauryaji/Kyrexi-makes-it-aesthetics
+
+    /plugin install kyrexi-aesthetics@kyrexi
+
+    ```
+
+    **By hand:** copy `skill/kyrexi-aesthetics/` into your agent's skills
+    folder.
+
+    ```bash
+
+    git clone https://github.com/adi-mauryaji/Kyrexi-makes-it-aesthetics
+
+    cp -r Kyrexi-makes-it-aesthetics/skill
+  category: cat-agentic
+  tags:
+    - accessibility
+    - agent-skills
+    - awwwards
+    - claude-code
+    - claude-skills
+    - gsap
+    - landing-page
+    - web-design
+  url: https://github.com/adi-mauryaji/Kyrexi-makes-it-aesthetics
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/adi-mauryaji/Kyrexi-makes-it-aesthetics
+  github_url: https://github.com/adi-mauryaji/Kyrexi-makes-it-aesthetics
+  license: Apache-2.0
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skill/kyrexi-aesthetics/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-16T14:32:36.923Z
+    lane: extract

@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-a-pdf-storyboard-generator-using-javascript
+  slug: how-to-build-a-pdf-storyboard-generator-using-javascript
+  type: reference
+  title: How to Build a PDF Storyboard Generator Using JavaScript
+  description: PDF files are commonly used to share presentations, scripts,
+    reports, lesson materials, comic pages, and other visual documents. But
+    reviewing a long PDF page by page can take time, especially when so
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/build-pdf-storyboard-generator-javascript/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/build-pdf-storyboard-generator-javascript/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-16T14:27:56.544Z
+    published: Fri, 06 Nov 2026 19:41:34 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-muhammad-amjad-da-nyc-taxi-databricks-pipeline
+  slug: muhammad-amjad-da-nyc-taxi-databricks-pipeline
+  type: reference
+  title: Muhammad-Amjad-DA/nyc-taxi-databricks-pipeline
+  description: "Medallion (Bronze-Silver-Gold) data pipeline and SQL analysis of
+    NYC taxi trips in Databricks: data quality checks, window functions,
+    scheduled job"
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/Muhammad-Amjad-DA/nyc-taxi-databricks-pipeline
+  publisher: GitHub topic — Delta Lake tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/Muhammad-Amjad-DA/nyc-taxi-databricks-pipeline
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-16T14:31:03.869Z
+    published: 2026-11-16T13:28:01Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-quality
+      - cat-sql
+      - cat-streaming
+    suggested_type: null

@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-functional-programming-will-make-you-a-better-python-developer
+  slug: functional-programming-will-make-you-a-better-python-developer
+  type: reference
+  title: Functional Programming Will Make You a Better Python Developer
+  description: Summary pending review — see the source.
+  category: cat-python
+  tags: []
+  url: https://www.youtube.com/watch?v=bcdZlYPn3BA
+  publisher: ArjanCodes (software design, Python)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/watch?v=bcdZlYPn3BA
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-arjancodes
+    extracted_at: 2026-11-16T14:28:08.574Z
+    published: 2026-11-13T16:00:38+00:00
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

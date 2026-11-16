@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-learn-agentic-coding-with-codex-ai-coding-agents
+  slug: learn-agentic-coding-with-codex-ai-coding-agents
+  type: reference
+  title: Learn Agentic Coding with Codex & AI Coding Agents
+  description: AI coding agents such as Codex read your codebase, edit multiple
+    files, and run commands and tests while they work through larger tasks with
+    you. In Codex, an AGENTS.md file holds persistent instructi
+  category: cat-agentic
+  tags: []
+  url: https://www.freecodecamp.org/news/learn-agentic-coding-with-codex-ai-coding-agents/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/learn-agentic-coding-with-codex-ai-coding-agents/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-16T14:27:56.544Z
+    published: Tue, 10 Nov 2026 16:01:58 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

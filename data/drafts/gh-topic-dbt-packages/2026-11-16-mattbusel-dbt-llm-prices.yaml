@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mattbusel-dbt-llm-prices
+  slug: mattbusel-dbt-llm-prices
+  type: agent
+  title: Mattbusel/dbt_llm_prices
+  description: >-
+    LLM API prices (OpenAI, Anthropic, Gemini, DeepSeek and 6 more providers) as
+    a dbt package: a dated, source-cited price seed and a cost() macro for token
+    usage tables.
+
+
+    Install (from source README):
+
+    ```yaml
+  category: cat-agentic
+  tags:
+    - analytics-engineering
+    - anthropic
+    - dbt
+    - dbt-package
+    - dbt-packages
+    - finops
+    - llm
+    - llm-cost
+  url: https://github.com/Mattbusel/dbt_llm_prices
+  publisher: GitHub topic — dbt packages
+  source_url: https://github.com/Mattbusel/dbt_llm_prices
+  github_url: https://github.com/Mattbusel/dbt_llm_prices
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-dbt-packages
+    extracted_at: 2026-11-16T14:30:33.108Z
+    lane: extract

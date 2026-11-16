@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-a-markov-chain-in-python-with-numpy
+  slug: how-to-build-a-markov-chain-in-python-with-numpy
+  type: reference
+  title: How to Build a Markov Chain in Python With NumPy
+  description: A step-by-step guide to transition matrices, the Chapman–Kolmogorov
+    equation, and stationary distributions, built around a three-state writing
+    example. The post How to Build a Markov Chain in Python With NumPy appeared
+    first on Towards Data Science .
+  category: cat-python
+  tags: []
+  url: https://towardsdatascience.com/how-to-build-a-markov-chain-in-python-with-numpy/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-build-a-markov-chain-in-python-with-numpy/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-16T14:27:57.777Z
+    published: Sat, 14 Nov 2026 15:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

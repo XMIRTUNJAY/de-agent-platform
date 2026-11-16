@@ -1,0 +1,30 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-open-spiel
+  slug: google-deepmind-open-spiel
+  type: agent
+  title: google-deepmind/open_spiel
+  description: OpenSpiel is a collection of environments and algorithms for
+    research in general reinforcement learning and search/planning in games.
+  category: cat-data-formats
+  tags:
+    - cpp
+    - games
+    - multiagent
+    - python
+    - reinforcement-learning
+  url: https://github.com/google-deepmind/open_spiel
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/open_spiel
+  github_url: https://github.com/google-deepmind/open_spiel
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-16T14:28:23.207Z
+    lane: extract

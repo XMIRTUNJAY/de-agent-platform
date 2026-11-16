@@ -1,0 +1,54 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jetbrains-thinkrail
+  slug: jetbrains-thinkrail
+  type: skill
+  title: JetBrains/thinkrail
+  description: >-
+    ThinkRail is the agentic IDE that gets better every time you use it
+
+
+    Install (from source README):
+
+    ThinkRail ships in two forms: a native desktop installer and the
+    self-contained `thinkrail` CLI. You can install them from out [Landing
+    page](https://thinkrail.ai/#install).
+
+
+    For latest version, see the [Releases
+    page](https://github.com/JetBrains/thinkrail/releases).
+  category: cat-agentic
+  tags:
+    - agent
+    - agent-skills
+    - agentic-ai
+    - agentic-workflow
+    - ai-coding
+    - ai-tools
+    - pi-agent
+    - pi-agent-extension
+  url: https://github.com/JetBrains/thinkrail
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/JetBrains/thinkrail
+  github_url: https://github.com/JetBrains/thinkrail
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - packages/pi-thinkrail-workflow/skills/asking-user-questions/SKILL.md
+    - packages/pi-thinkrail-workflow/skills/brainstorming/SKILL.md
+    - packages/pi-thinkrail-workflow/skills/choosing-a-workflow/SKILL.md
+    - packages/pi-thinkrail-workflow/skills/importing-a-codebase/SKILL.md
+    - packages/pi-thinkrail-workflow/skills/setting-up-a-project/SKILL.md
+    - packages/pi-thinkrail-workflow/skills/shipping-a-pr/SKILL.md
+    - packages/pi-thinkrail-workflow/skills/starting-a-new-project/SKILL.md
+    - packages/pi-thinkrail-workflow/skills/writing-specs/SKILL.md
+    - packages/pi-thinkrail-workflow/skills/writing-workflow-skills/SKILL.md
+    - packages/pi-todos/skills/todos/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-16T14:29:46.885Z
+    lane: extract

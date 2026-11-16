@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-local-llms-handle-textbook-rag-but-fail-on-new-research-papers
+  slug: local-llms-handle-textbook-rag-but-fail-on-new-research-papers
+  type: reference
+  title: Local LLMs Handle Textbook RAG but Fail on New Research Papers
+  description: "Five setups, one blind grading pack: textbook scores ran 12 to 20
+    of 20, but a paper published this year dropped them to 0 to 9 of 15. The
+    post Local LLMs Handle Textbook RAG but Fail on New Research Papers appeared
+    first on Towards Data Science ."
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/local-llms-handle-textbook-rag-but-fail-on-new-research-papers/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/local-llms-handle-textbook-rag-but-fail-on-new-research-papers/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-16T14:27:57.777Z
+    published: Mon, 16 Nov 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

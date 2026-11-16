@@ -1,0 +1,52 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-sofiapetushok-autobrands
+  slug: sofiapetushok-autobrands
+  type: reference
+  title: sofiapetushok/autobrands
+  description: >-
+    Python pipeline for vehicle make and model entity resolution using
+    multilingual normalization, fuzzy matching and catalog-aware validation.
+
+
+    Install (from source README):
+
+    Python 3.11 or later is recommended. RapidFuzz is the only runtime
+    dependency.
+
+
+    ```powershell
+
+    python -m venv .venv
+
+    .\.venv\Scripts\Activate.ps1
+
+    python -m pip install -r requirements.txt
+
+    ```
+  category: cat-python
+  tags:
+    - data-cleaning
+    - data-quality
+    - entity-resolution
+    - fuzzy-matching
+    - multilingual-nlp
+    - python
+    - rapidfuzz
+    - record-linkage
+  url: https://github.com/sofiapetushok/autobrands
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/sofiapetushok/autobrands
+  github_url: https://github.com/sofiapetushok/autobrands
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-16T14:31:35.672Z
+    lane: extract

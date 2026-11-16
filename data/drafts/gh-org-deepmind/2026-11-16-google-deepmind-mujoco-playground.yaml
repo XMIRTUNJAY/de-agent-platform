@@ -1,0 +1,51 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-mujoco-playground
+  slug: google-deepmind-mujoco-playground
+  type: agent
+  title: google-deepmind/mujoco_playground
+  description: >-
+    An open-source library for sim and real robot demos on top of MuJoCo.
+
+
+    Install (from source README):
+
+    First [install
+    `uv`](https://docs.astral.sh/uv/getting-started/installation/) if you don't
+    have it yet. Install [`playground`](https://pypi.org/project/playground/)
+    (Python 3.12–3.13) from PyPI with `uv pip` (or skip installation and run
+    directly with `uvx` in [Getting Started](#getting-started)):
+
+
+    ```bash
+
+    uv venv --python 3.13 && source .venv/bin/activate
+
+    uv pip install --default-index https://pypi.org/simple "playground>=1.0"
+
+    ```
+
+
+    > [!NOTE]
+
+    > On Linux with CUDA 12 drivers, install with `--index
+    https://download.pytorch.org/whl/cu129 -f
+    https://github.com/NVIDIA/warp/releases/expanded_assets/
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/mujoco_playground
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/mujoco_playground
+  github_url: https://github.com/google-deepmind/mujoco_playground
+  license: Apache-2.0
+  install_command: pip install --default-index
+  install_candidates:
+    - pip install --default-index
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-16T14:28:22.405Z
+    lane: extract

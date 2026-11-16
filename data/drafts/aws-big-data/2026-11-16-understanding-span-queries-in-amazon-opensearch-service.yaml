@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-understanding-span-queries-in-amazon-opensearch-service
+  slug: understanding-span-queries-in-amazon-opensearch-service
+  type: reference
+  title: Understanding span queries in Amazon OpenSearch Service
+  description: Among OpenSearch query types, span queries give you precise control
+    over where terms appear in a document and how they relate to one another.
+    Learn how span queries work, when to use them instead of phrase queries, and
+    how to compose them to enforce exact term order, position, an
+  category: cat-data-formats
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/understanding-span-queries-in-amazon-opensearch-service/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/understanding-span-queries-in-amazon-opensearch-service/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-16T14:27:37.714Z
+    published: Fri, 13 Nov 2026 22:00:29 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-data-formats
+    suggested_type: tutorial

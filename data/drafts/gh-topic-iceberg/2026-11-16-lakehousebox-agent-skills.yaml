@@ -1,0 +1,61 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-lakehousebox-agent-skills
+  slug: lakehousebox-agent-skills
+  type: skill
+  title: LakehouseBox/agent-skills
+  description: >-
+    LakehouseBox for agents: the MCP connector and Agent Skills for Claude,
+    Cowork, Codex, ChatGPT, Gemini CLI and any agent that reads skills
+
+
+    Install (from source README):
+
+    | agent | install |
+
+    |---|---|
+
+    | Claude Code | `/plugin marketplace add lakehousebox/agent-skills`, then
+    `/plugin install lakehousebox@lakehousebox` |
+
+    | Claude (claude.ai, Desktop) and Cowork | upload `lakehousebox.zip` and
+    `lakehousebox-portolan.zip` from the [`dist`
+    branch](https://github.com/lakehousebox/agent-skills/tree/dist) as custom
+    skills; add `https://mcp.lakehousebox.com/mcp` as a custom connector |
+
+    | Codex | `codex plugin marketplace add lakehousebox/agent-skills`, then
+    `codex plugin add lakehousebox@lakehousebox` |
+
+    | Gemini CLI | `gemini extensions install https://github.com/lakeho
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - apache-iceberg
+    - claude-plugin
+    - duckdb
+    - gemini-cli-extension
+    - geospatial
+    - lakehouse
+    - mcp
+  url: https://github.com/LakehouseBox/agent-skills
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/LakehouseBox/agent-skills
+  github_url: https://github.com/LakehouseBox/agent-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/lakehousebox-home-assistant/SKILL.md
+    - skills/lakehousebox-hosted-agents/SKILL.md
+    - skills/lakehousebox-keep-fresh/SKILL.md
+    - skills/lakehousebox-load-data/SKILL.md
+    - skills/lakehousebox-portolan/SKILL.md
+    - skills/lakehousebox-share/SKILL.md
+    - skills/lakehousebox/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-16T14:30:55.945Z
+    lane: extract

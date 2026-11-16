@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jarui555-skill-router
+  slug: jarui555-skill-router
+  type: agent
+  title: jarui555/skill-router
+  description: 按需调取 GitHub 上 agent skills 的 MCP server —— 649 skill + 864 条实战经验，检索
+    1.5ms，无 embedding 依赖 · 交流群 QQ 606140489
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - claude-code
+    - codex
+    - llm-tools
+    - mcp
+    - mcp-server
+    - pentest
+    - reverse-engineering
+  url: https://github.com/jarui555/skill-router
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/jarui555/skill-router
+  github_url: https://github.com/jarui555/skill-router
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-16T14:29:28.303Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-lvmh-s-media-division-announces-strategic-partnership-with-opena
+  slug: lvmh-s-media-division-announces-strategic-partnership-with-opena
+  type: reference
+  title: LVMH’s Media Division announces strategic partnership with OpenAI
+  description: LVMH’s Media Division and OpenAI announce a partnership to support
+    journalism with AI and make its publications more accessible through
+    ChatGPT.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/lvmh-media-division-partnership
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/lvmh-media-division-partnership
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-16T14:27:51.371Z
+    published: Mon, 16 Nov 2026 09:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

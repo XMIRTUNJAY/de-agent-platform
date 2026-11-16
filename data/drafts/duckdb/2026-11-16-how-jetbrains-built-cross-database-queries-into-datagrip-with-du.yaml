@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-jetbrains-built-cross-database-queries-into-datagrip-with-du
+  slug: how-jetbrains-built-cross-database-queries-into-datagrip-with-du
+  type: reference
+  title: How JetBrains Built Cross-Database Queries into DataGrip with DuckDB
+  description: JetBrains users had long asked to join data across different
+    database connections in a single query. Rather than build its own
+    cross-database query engine, JetBrains embedded DuckDB in DataGrip, using
+    DuckDB’s custom table functions to connect it to the IDE’s existing query
+    execu
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/11/05/jetbrains-datagrip.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/11/05/jetbrains-datagrip.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-11-16T14:27:44.094Z
+    published: 2026-11-05T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+    suggested_type: null

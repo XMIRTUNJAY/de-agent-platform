@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-nitro-s-biggest-year-yet-a-look-back-at-2026
+  slug: nitro-s-biggest-year-yet-a-look-back-at-2026
+  type: reference
+  title: "Nitro’s Biggest Year Yet: A Look Back at 2026"
+  description: Nitro had a big year. Catch up on everything Nitro added in 2026,
+    from new in-app perks like 1GB file uploads and Display Name Styles, to
+    partner rewards like access to 50 games with XBOX Game Pass.
+  category: null
+  tags: []
+  url: https://discord.com/blog/nitros-biggest-year-yet-a-look-back-at-2026
+  publisher: Discord Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://discord.com/blog/nitros-biggest-year-yet-a-look-back-at-2026
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: discord-eng
+    extracted_at: 2026-11-16T14:27:48.963Z
+    published: Thu, 05 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

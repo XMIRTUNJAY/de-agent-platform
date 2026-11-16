@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-stripe-built-kai-on-deep-agents-in-1-week
+  slug: how-stripe-built-kai-on-deep-agents-in-1-week
+  type: reference
+  title: How Stripe Built Kai on Deep Agents in 1 Week
+  description: Learn how Stripe built Kai, a company-wide AI agent on LangChain,
+    LangGraph, and Deep Agents, reaching 5,000 users in roughly 4 weeks.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/how-stripe-built-their-knowledge-ai-platform-on-deep-agents
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/how-stripe-built-their-knowledge-ai-platform-on-deep-agents
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-16T14:27:54.679Z
+    published: Tue, 10 Nov 2026 12:31:02 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

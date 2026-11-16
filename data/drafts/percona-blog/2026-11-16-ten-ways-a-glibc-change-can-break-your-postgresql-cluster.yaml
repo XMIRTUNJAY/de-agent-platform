@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-ten-ways-a-glibc-change-can-break-your-postgresql-cluster
+  slug: ten-ways-a-glibc-change-can-break-your-postgresql-cluster
+  type: reference
+  title: Ten ways a glibc change can break your PostgreSQL cluster
+  description: Between any two glibc versions, locales can change, and those
+    changes alter the order of character string comparison
+    (text/varchar/char/citext). It may also happen that locales are removed,
+    such as en_US@ampm, present in RHEL8 and removed in RHEL9, and aa_ER@saaho,
+    present in RHE
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/ten-ways-a-glibc-change-can-break-your-postgresql-cluster/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/ten-ways-a-glibc-change-can-break-your-postgresql-cluster/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-16T14:28:07.882Z
+    published: Wed, 11 Nov 2026 20:46:25 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+    suggested_type: null

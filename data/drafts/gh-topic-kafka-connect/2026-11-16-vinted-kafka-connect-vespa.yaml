@@ -1,0 +1,41 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-vinted-kafka-connect-vespa
+  slug: vinted-kafka-connect-vespa
+  type: agent
+  title: vinted/kafka-connect-vespa
+  description: |-
+    Kafka Connect Vespa sink connector
+
+    Install (from source README):
+    This connector has not yet been published to Confluent Hub. To install it, download the latest component package and
+    install it using `confluent-hub` command line tool.
+
+    ```sh
+    wget https://github.com/vinted/kafka-connect-vespa/releases/download/v1.2.1/vinted-kafka-connect-vespa-1.2.1.zip -O /tmp/vinted-kafka-connect-vespa-1.2.1.zip -q
+    ```
+
+    ```sh
+    confluent-hub install --no-prompt /tmp/vinted-kafka-connect-vespa-1.2.1.zip
+    ```
+  category: cat-kafka
+  tags:
+    - kafka
+    - kafka-connect
+    - vespa
+    - vinted
+  url: https://github.com/vinted/kafka-connect-vespa
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/vinted/kafka-connect-vespa
+  github_url: https://github.com/vinted/kafka-connect-vespa
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-16T14:32:02.615Z
+    lane: extract

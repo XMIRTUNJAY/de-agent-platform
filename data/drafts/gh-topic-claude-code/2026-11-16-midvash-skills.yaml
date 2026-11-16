@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-midvash-skills
+  slug: midvash-skills
+  type: skill
+  title: midvash/skills
+  description: Agent skills for Bible study, by Midvash. Every verse fetched and
+    linked, no API key.
+  category: cat-agentic
+  tags:
+    - agent-skill
+    - agent-skills
+    - bible
+    - bible-study
+    - claude-code
+    - claude-code-plugin
+    - claude-skills
+    - mcp
+  url: https://github.com/midvash/skills
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/midvash/skills
+  github_url: https://github.com/midvash/skills
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/bible-study/SKILL.md
+    - skills/sermon-prep/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-16T14:29:32.908Z
+    lane: extract

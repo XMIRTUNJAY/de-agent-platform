@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-multi-statement-transactions-for-apache-iceberg-tables-in-amazon
+  slug: multi-statement-transactions-for-apache-iceberg-tables-in-amazon
+  type: reference
+  title: Multi-statement transactions for Apache Iceberg tables in Amazon Redshift
+  description: Amazon Redshift now supports multi-statement transactions for
+    Apache Iceberg tables, so you can run several DML statements against one
+    Iceberg table inside a single BEGIN…COMMIT and publish them as one atomic
+    Iceberg snapshot. This post explains why one commit per statement makes
+  category: cat-warehouses
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/multi-statement-transactions-for-apache-iceberg-tables-in-amazon-redshift/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/multi-statement-transactions-for-apache-iceberg-tables-in-amazon-redshift/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-16T14:27:37.718Z
+    published: Fri, 13 Nov 2026 19:32:46 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-warehouses
+      - cat-lakehouse
+      - cat-aws
+    suggested_type: null

@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-computing-effective-dimension-for-quantum-ml-models-in-pytorch
+  slug: computing-effective-dimension-for-quantum-ml-models-in-pytorch
+  type: reference
+  title: Computing Effective Dimension for Quantum ML Models in PyTorch
+  description: Local and global variants, Fisher estimation, epsilon-ball
+    sampling, and log-space stability, with PennyLane code and a time-series
+    experiment. The post Computing Effective Dimension for Quantum ML Models in
+    PyTorch appeared first on Towards Data Science .
+  category: cat-data-formats
+  tags: []
+  url: https://towardsdatascience.com/computing-effective-dimension-for-quantum-ml-models-in-pytorch/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/computing-effective-dimension-for-quantum-ml-models-in-pytorch/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-16T14:27:57.777Z
+    published: Sun, 15 Nov 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-data-formats
+    suggested_type: tutorial

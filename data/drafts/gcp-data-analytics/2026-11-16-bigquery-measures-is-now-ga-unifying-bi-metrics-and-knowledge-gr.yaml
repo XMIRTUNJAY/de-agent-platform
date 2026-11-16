@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-bigquery-measures-is-now-ga-unifying-bi-metrics-and-knowledge-gr
+  slug: bigquery-measures-is-now-ga-unifying-bi-metrics-and-knowledge-gr
+  type: reference
+  title: "BigQuery measures is now GA: Unifying BI metrics and knowledge graphs
+    for AI accuracy"
+  description: "To answer a complex business question, an AI agent must understand
+    two things: what happened, and why . The what is a governed metric, like
+    revenue at risk; the why is the network of relationships that produced it.
+    Because metric definitions, a.k.a. measures, traditionally live i"
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/bigquery-measures-ga-unifying-bi-metrics-and-knowledge-graphs/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/bigquery-measures-ga-unifying-bi-metrics-and-knowledge-graphs/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-16T14:27:40.368Z
+    published: Tue, 10 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-gcp
+      - cat-dbt
+    suggested_type: tutorial

@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-agent-anomaly-detection-scores-on-benchmarks-we-didn-t-write
+  slug: how-agent-anomaly-detection-scores-on-benchmarks-we-didn-t-write
+  type: reference
+  title: How Agent Anomaly Detection scores on benchmarks we didn't write
+  description: Agent Anomaly Detection (AAD) provides asynchronous, low-latency
+    monitoring for AI agents by analyzing OpenTelemetry traces and logs to flag
+    goal hijacks and tool misuse. Tested across five public security benchmarks,
+    AAD successfully caught 87% of harmful instructions carried ou
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-16T14:27:41.159Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-governance
+    suggested_type: null

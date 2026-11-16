@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-eikelandin-benchkeeper
+  slug: eikelandin-benchkeeper
+  type: skill
+  title: eikelandin/BenchKeeper
+  description: >-
+    BenchKeeper keeps your AI coding agents' workbench in order: Claude Code or
+    Codex runs its skills to install and check rules, skills and tools at pinned
+    versions, machine-wide and per repository.
+
+
+    Install (from source README):
+
+    In a Claude Code session, add the marketplace on its `stable` branch, which
+    moves to each release, then install the bundle:
+
+
+    ```text
+
+    /plugin marketplace add CedarLoom/cedarloom#stable
+
+    /plugin install cedarloom@cedarloom
+
+    ```
+
+
+    The install dialog asks for a scope: user scope enables the plugins in every
+    project on the machine. Run `/reload-plugins`, or start a new session, and
+    type `/cl-workflow:` to see the commands.
+
+
+    The same from a shell:
+
+
+    ```sh
+
+    claude plugin marketplace add CedarLoom/cedarloom#stable
+
+    claude plugin install cedarloom@cedarloom
+
+    ```
+
+
+    To install one plugin instead of the bundle, n
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - codex
+  url: https://github.com/eikelandin/BenchKeeper
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/eikelandin/BenchKeeper
+  github_url: https://github.com/eikelandin/BenchKeeper
+  license: ISC
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugins/cl-orchestration/skills/orchestrating-projects/SKILL.md
+    - plugins/cl-setup/skills/audit/SKILL.md
+    - plugins/cl-setup/skills/debloat/SKILL.md
+    - plugins/cl-setup/skills/improve/SKILL.md
+    - plugins/cl-setup/skills/maintaining-repos/SKILL.md
+    - plugins/cl-setup/skills/reviewing-rules/SKILL.md
+    - plugins/cl-setup/skills/setting-up-projects/SKILL.md
+    - plugins/cl-workflow/skills/ask/SKILL.md
+    - plugins/cl-workflow/skills/plan/SKILL.md
+    - plugins/cl-workflow/skills/questions/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-16T14:29:49.170Z
+    lane: extract

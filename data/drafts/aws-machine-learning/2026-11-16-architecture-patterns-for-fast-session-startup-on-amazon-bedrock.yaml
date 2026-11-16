@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-architecture-patterns-for-fast-session-startup-on-amazon-bedrock
+  slug: architecture-patterns-for-fast-session-startup-on-amazon-bedrock
+  type: reference
+  title: Architecture patterns for fast session startup on Amazon Bedrock
+    AgentCore runtime
+  description: Amazon Bedrock AgentCore runtime V2 snapshots your initialized
+    environment and restores it for each new session, so session start no longer
+    grows with image size. This post explains how V2 starts a session, how to
+    measure session start time, and four patterns to keep work off the
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/architecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/architecture-patterns-for-fast-session-startup-on-amazon-bedrock-agentcore-runtime/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-16T14:27:38.220Z
+    published: Fri, 13 Nov 2026 22:02:39 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

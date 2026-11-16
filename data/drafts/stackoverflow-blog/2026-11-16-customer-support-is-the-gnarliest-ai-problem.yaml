@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-customer-support-is-the-gnarliest-ai-problem
+  slug: customer-support-is-the-gnarliest-ai-problem
+  type: reference
+  title: Customer support is the gnarliest AI problem
+  description: Ryan chats with Ahmad Al-Dahle, CTO at Airbnb, about deploying
+    multi-party AI agents to tackle the uniquely gnarly problem of customer
+    support, how a moving target of rigorous evaluations helps engineers balance
+    latency against accuracy, and the ways in which AI coding tools dema
+  category: cat-agentic
+  tags: []
+  url: https://stackoverflow.blog/2026/11/10/customer-support-is-the-gnarliest-ai-problem/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/10/customer-support-is-the-gnarliest-ai-problem/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-16T14:27:55.209Z
+    published: Tue, 10 Nov 2026 08:40:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

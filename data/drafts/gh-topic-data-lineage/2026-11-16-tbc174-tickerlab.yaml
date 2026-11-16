@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-tbc174-tickerlab
+  slug: tbc174-tickerlab
+  type: reference
+  title: tbc174/tickerlab
+  description: "Dados auditáveis para quem analisa empresas no Brasil, em fase de
+    testes: base por CNPJ feita de fontes públicas, API e CLI de dados, app de
+    análise e backtest. Fonte, data e original com hash em cada"
+  category: cat-data-observability
+  tags: []
+  url: https://github.com/tbc174/tickerlab
+  publisher: GitHub topic — data lineage
+  kind: blog
+  why: null
+  source_url: https://github.com/tbc174/tickerlab
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-16T14:31:46.714Z
+    published: 2026-11-16T14:07:40Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

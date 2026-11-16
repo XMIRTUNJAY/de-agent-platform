@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-check-local-llm-output-with-ollama-gemma-4-and-nimble
+  slug: how-to-check-local-llm-output-with-ollama-gemma-4-and-nimble
+  type: reference
+  title: How to Check Local LLM Output with Ollama, Gemma 4, and Nimble
+  description: Gemma 4 E2B drafts the replies, Bespoke Labs' Nimble 9B picks
+    accept, revise, or human review, and only flagged questions get a focused
+    retry. The post How to Check Local LLM Output with Ollama, Gemma 4, and
+    Nimble appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/how-to-check-local-llm-output-with-ollama-gemma-4-and-nimble/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-check-local-llm-output-with-ollama-gemma-4-and-nimble/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-16T14:27:57.778Z
+    published: Fri, 13 Nov 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-reliability
+    suggested_type: tutorial

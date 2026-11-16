@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-morca-dev-morca
+  slug: morca-dev-morca
+  type: agent
+  title: morca-dev/morca
+  description: >-
+    Orchestration for Mojo data pipelines: DAGs in Mojo, cron schedules, a web
+    UI
+
+
+    Install (from source README):
+
+    morca is the mojoshelf tin `morca-mojo`, built for Mojo 1.2:
+
+
+    ```sh
+
+    pixi init lake && cd lake
+
+    pixi shelf add morca-mojo
+
+    ```
+
+
+    A pipeline is a Mojo file ending in `morca_main[YourPipeline]()` (see
+
+    `examples/`). The `morca` command (scheduler, UI, registration) and
+
+    `morca_maintain` come prebuilt in the package's `bin/`, on the
+
+    environment's `PATH`, so a project compiles only its own code
+
+    ([docs/binaries.md](docs/binaries.md)):
+
+
+    ```sh
+
+    mojo build pipelines/daily.mojo -o build/daily
+
+    pixi run morca locate build/daily --root . && pixi run morca register
+    ./build/daily
+
+    ```
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - data-engineering
+    - data-pipelines
+    - etl
+    - magmalake
+    - mojo
+    - mojo-lang
+    - orchestration
+  url: https://github.com/morca-dev/morca
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/morca-dev/morca
+  github_url: https://github.com/morca-dev/morca
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-16T14:30:54.427Z
+    lane: extract

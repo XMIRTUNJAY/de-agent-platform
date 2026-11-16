@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-we-re-bringing-adobe-s-creative-and-productivity-tools-closer-to
+  slug: we-re-bringing-adobe-s-creative-and-productivity-tools-closer-to
+  type: reference
+  title: We’re bringing Adobe’s creative and productivity tools closer to your
+    everyday Google apps.
+  description: Google and Adobe are integrating creative and productivity tools.
+    Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this
+    partnership.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-11-16T14:27:53.333Z
+    published: Tue, 10 Nov 2026 14:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

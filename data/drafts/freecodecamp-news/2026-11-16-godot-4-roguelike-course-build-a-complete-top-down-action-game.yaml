@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-godot-4-roguelike-course-build-a-complete-top-down-action-game
+  slug: godot-4-roguelike-course-build-a-complete-top-down-action-game
+  type: reference
+  title: Godot 4 Roguelike Course – Build a Complete Top-Down Action Game
+  description: A top-down action roguelite only works when combat feels sharp,
+    rooms feel connected, and every run asks you to trade power for risk. Godot
+    4 has the tools for that, but most tutorials stop before tho
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/godot-4-roguelike-course-build-a-complete-top-down-action-game/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/godot-4-roguelike-course-build-a-complete-top-down-action-game/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-16T14:27:56.544Z
+    published: Fri, 06 Nov 2026 16:06:33 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

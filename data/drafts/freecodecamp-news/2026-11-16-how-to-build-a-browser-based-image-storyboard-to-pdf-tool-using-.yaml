@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-a-browser-based-image-storyboard-to-pdf-tool-using-
+  slug: how-to-build-a-browser-based-image-storyboard-to-pdf-tool-using-
+  type: reference
+  title: How to Build a Browser-Based Image Storyboard to PDF Tool Using JavaScript
+  description: "Before anyone films a video, shoots an ad or draws the final pages
+    of a comic, someone usually sketches the plan as a storyboard: one picture
+    per shot, in order, with a short note about what happens a"
+  category: cat-aws
+  tags: []
+  url: https://www.freecodecamp.org/news/build-image-storyboard-to-pdf-tool-javascript/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/build-image-storyboard-to-pdf-tool-javascript/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-16T14:27:56.544Z
+    published: Fri, 13 Nov 2026 10:44:43 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+    suggested_type: tutorial

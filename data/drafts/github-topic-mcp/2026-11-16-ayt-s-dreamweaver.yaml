@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ayt-s-dreamweaver
+  slug: ayt-s-dreamweaver
+  type: mcp
+  title: ayt-s/DreamWeaver
+  description: AI 短视频创作 Agent：LangGraph 编排 + 质检自愈 + MCP 工具层，Python/Java/React 三端
+  category: cat-agentic
+  tags:
+    - ai-agent
+    - fastapi
+    - langgraph
+    - langgraph-python
+    - mcp
+    - react
+    - spring-boot-3
+    - text-to-video-generation
+  url: https://github.com/ayt-s/DreamWeaver
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/ayt-s/DreamWeaver
+  github_url: https://github.com/ayt-s/DreamWeaver
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+    - |-
+      npm install
+      npm
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-16T14:30:14.296Z
+    lane: extract

@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-percona-database-service-pds-an-experiment-in-simpli
+  slug: introducing-percona-database-service-pds-an-experiment-in-simpli
+  type: reference
+  title: "Introducing Percona Database Service (PDS): An Experiment in Simplifying
+    Database Management"
+  description: It’s Thursday afternoon, and a developer has an idea. Nothing
+    complicated. They are working on a new application feature and want to test
+    an idea before committing to a larger implementation. A quick prototype is
+    already running locally. So far, so good. Next, they want to deploy
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/percona-database-service-pds/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/percona-database-service-pds/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-16T14:28:07.882Z
+    published: Thu, 12 Nov 2026 16:43:13 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

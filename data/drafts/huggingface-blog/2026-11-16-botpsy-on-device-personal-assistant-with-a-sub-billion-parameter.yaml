@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-botpsy-on-device-personal-assistant-with-a-sub-billion-parameter
+  slug: botpsy-on-device-personal-assistant-with-a-sub-billion-parameter
+  type: reference
+  title: "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter
+    Agentic Language Model"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/qvac/botpsy
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/qvac/botpsy
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-16T14:27:52.502Z
+    published: Wed, 11 Nov 2026 05:01:16 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

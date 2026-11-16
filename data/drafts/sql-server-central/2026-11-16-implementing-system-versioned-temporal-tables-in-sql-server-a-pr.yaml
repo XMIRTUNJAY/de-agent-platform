@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-implementing-system-versioned-temporal-tables-in-sql-server-a-pr
+  slug: implementing-system-versioned-temporal-tables-in-sql-server-a-pr
+  type: reference
+  title: "Implementing System-Versioned Temporal Tables in SQL Server: A Practical
+    Guide"
+  description: "This article discusses the basics of System Versioned (Temporal)
+    tables and how inserts, updates, and deletes are handled. The post
+    Implementing System-Versioned Temporal Tables in SQL Server: A Practical
+    Guide appeared first on SQLServerCentral ."
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/implementing-system-versioned-temporal-tables-in-sql-server-a-practical-guide
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/implementing-system-versioned-temporal-tables-in-sql-server-a-practical-guide
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-16T14:28:05.658Z
+    published: Fri, 13 Nov 2026 00:00:18 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

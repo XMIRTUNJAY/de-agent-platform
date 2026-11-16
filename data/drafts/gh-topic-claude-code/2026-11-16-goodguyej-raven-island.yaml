@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-goodguyej-raven-island
+  slug: goodguyej-raven-island
+  type: skill
+  title: goodguyEJ/raven-island
+  description: >-
+    A dynamic island for Claude Code in your MacBook's notch, kept by a flock of
+    smart 8-bit ravens.
+
+
+    Install (from source README):
+
+    In the app: **Settings → Integrations → Uninstall**, then quit and drag the
+    app to the Bin.
+
+
+    Or from a clone of this repository:
+
+
+    ```sh
+
+    ./scripts/uninstall.sh
+
+    ```
+
+
+    This removes the hooks, gives back a status line an older version borrowed,
+    removes the login item, and
+
+    deletes the app, `~/.ravenisland`, and the app's preferences, and resets its
+    Calendar and
+
+    Automation permissions. Settings backups in `~/.claude`
+
+    are left for you to delete; they are copies of your settings from before
+    each change.
+  category: cat-agentic
+  tags:
+    - claude-code
+    - dynamic-island
+    - macos
+    - notch
+    - pixel-art
+    - raven
+    - swift
+    - swiftui
+  url: https://github.com/goodguyEJ/raven-island
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/goodguyEJ/raven-island
+  github_url: https://github.com/goodguyEJ/raven-island
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/hig-foundations/SKILL.md
+    - .claude/skills/hig-inputs/SKILL.md
+    - .claude/skills/hig-patterns/SKILL.md
+    - .claude/skills/hig-platforms/SKILL.md
+    - .claude/skills/swiftui-microinteractions/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-16T14:29:29.685Z
+    lane: extract

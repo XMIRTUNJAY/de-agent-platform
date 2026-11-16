@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-keyword-search-tied-an-8b-embedding-model-at-picking-agent-tools
+  slug: keyword-search-tied-an-8b-embedding-model-at-picking-agent-tools
+  type: reference
+  title: Keyword Search Tied an 8B Embedding Model at Picking Agent Tools
+  description: On 200 ToolRet questions and up to 3,794 tools, BM25 ran about 40x
+    faster than BGE-large on just a CPU, and full tool docs made it the best
+    setup tested. The post Keyword Search Tied an 8B Embedding Model at Picking
+    Agent Tools appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/keyword-search-tied-an-8b-embedding-model-at-picking-agent-tools/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/keyword-search-tied-an-8b-embedding-model-at-picking-agent-tools/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-16T14:27:57.778Z
+    published: Fri, 13 Nov 2026 16:30:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

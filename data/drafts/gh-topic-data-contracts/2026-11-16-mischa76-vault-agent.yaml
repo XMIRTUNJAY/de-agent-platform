@@ -1,0 +1,47 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mischa76-vault-agent
+  slug: mischa76-vault-agent
+  type: skill
+  title: mischa76/vault-agent
+  description: >-
+    Agentic AI for Data Vault 2.0 — requirements to contract-backed dbt code
+
+
+    Install (from source README):
+
+    The pipeline runs end-to-end today: a requirements document in; generated
+    AutomateDV/dbt models,
+
+    metadata, data contracts, and an ADR out.
+
+
+
+    **On Windows, start with the installer below** — it sets up everything the
+    rest of this guide assumes.
+  category: cat-agentic
+  tags:
+    - agentic-ai
+    - automatedv
+    - claude
+    - data-contracts
+    - data-engineering
+    - data-modeling
+    - data-vault
+    - data-vault-2-0
+  url: https://github.com/mischa76/vault-agent
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/mischa76/vault-agent
+  github_url: https://github.com/mischa76/vault-agent
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/project-docs/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-16T14:31:42.867Z
+    lane: extract

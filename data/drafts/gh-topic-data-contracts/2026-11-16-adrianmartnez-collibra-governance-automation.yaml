@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-adrianmartnez-collibra-governance-automation
+  slug: adrianmartnez-collibra-governance-automation
+  type: agent
+  title: adrianmartnez/collibra-governance-automation
+  description: >-
+    Governance-as-Code in Python with a public Provider SDK: provenance,
+    authority, lineage, impact, drift, extensibility, and safe Collibra
+    reconciliation.
+
+
+    Install (from source README):
+
+    No Collibra tenant is required.
+  category: cat-governance
+  tags:
+    - automation
+    - collibra
+    - data-catalog
+    - data-contracts
+    - data-engineering
+    - data-governance
+    - data-lineage
+    - dbt
+  url: https://github.com/adrianmartnez/collibra-governance-automation
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/adrianmartnez/collibra-governance-automation
+  github_url: https://github.com/adrianmartnez/collibra-governance-automation
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-16T14:31:38.835Z
+    lane: extract

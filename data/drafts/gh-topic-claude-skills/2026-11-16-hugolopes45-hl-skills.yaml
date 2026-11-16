@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hugolopes45-hl-skills
+  slug: hugolopes45-hl-skills
+  type: skill
+  title: HugoLopes45/hl-skills
+  description: >-
+    50 evidence-first skills that give your coding agent an engineering team and
+    a growth team: plan, TDD, debug, review, ship, then positioning, SEO, copy,
+    CRO, analytics. Works with Claude Code, Codex, Cursor, Gemini CLI, Copilot,
+    OpenCode, Pi.
+
+
+    Install (from source README):
+
+    ```bash
+
+    npx skills add HugoLopes45/hl-skills
+
+    ```
+
+
+    Run it in your project and follow the installer. Requires Node.js 22.20+ and
+    npm. No config, no server, no API key.
+
+
+    Add `--global` for a user-level install. Want only one side? Pick skills
+    with `-s`, such as `-s hl-debug -s hl-tdd` or `-s hl-positioning -s
+    hl-copywriting`.
+
+
+    Then open a fresh agent session and ask:
+
+
+    > Use hl-debug to find why this test fails only in the full suite.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - agentic-coding
+    - ai-agents
+    - claude-code
+    - claude-skills
+    - code-review
+    - codex
+    - coding-agent
+  url: https://github.com/HugoLopes45/hl-skills
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/HugoLopes45/hl-skills
+  github_url: https://github.com/HugoLopes45/hl-skills
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - evals/writing-for-agents/files/skill-new/skills/commit/SKILL.md
+    - evals/writing-for-agents/files/skill-overlap/skills/commit/SKILL.md
+    - skills/hl-ab-test-plan/SKILL.md
+    - skills/hl-adr/SKILL.md
+    - skills/hl-ai-search-visibility/SKILL.md
+    - skills/hl-ambitious/SKILL.md
+    - skills/hl-article-writing/SKILL.md
+    - skills/hl-challenge/SKILL.md
+    - skills/hl-checkpoint/SKILL.md
+    - skills/hl-ci-fix/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-16T14:32:38.816Z
+    lane: extract

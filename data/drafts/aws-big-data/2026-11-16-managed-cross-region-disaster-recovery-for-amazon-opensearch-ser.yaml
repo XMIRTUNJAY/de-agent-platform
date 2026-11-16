@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-managed-cross-region-disaster-recovery-for-amazon-opensearch-ser
+  slug: managed-cross-region-disaster-recovery-for-amazon-opensearch-ser
+  type: reference
+  title: Managed cross-Region disaster recovery for Amazon OpenSearch Service
+  description: Amazon OpenSearch Service now offers managed cross-Region disaster
+    recovery for domains on OpenSearch 3.7 or later. It replicates data from a
+    primary domain to a secondary domain in another Region with API-driven
+    switchover and failover, providing an RPO under 1 minute and an RTO
+  category: null
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/managed-cross-region-disaster-recovery-for-amazon-opensearch-service/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/managed-cross-region-disaster-recovery-for-amazon-opensearch-service/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-16T14:27:37.720Z
+    published: Thu, 12 Nov 2026 00:45:45 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: runbook

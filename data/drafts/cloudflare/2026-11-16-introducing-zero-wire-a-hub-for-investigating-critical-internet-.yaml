@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-zero-wire-a-hub-for-investigating-critical-internet-
+  slug: introducing-zero-wire-a-hub-for-investigating-critical-internet-
+  type: reference
+  title: Introducing Zero Wire, a hub for investigating critical Internet
+    vulnerabilities
+  description: Zero Wire on Cloudflare Radar pairs plain-language briefings with
+    global attack telemetry and remediation steps. Triage critical CVEs faster
+    and decide how to protect your infrastructure.
+  category: cat-infrastructure
+  tags: []
+  url: https://blog.cloudflare.com/zero-wire/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/zero-wire/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-16T14:27:44.622Z
+    published: Tue, 03 Nov 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-infrastructure
+    suggested_type: tutorial

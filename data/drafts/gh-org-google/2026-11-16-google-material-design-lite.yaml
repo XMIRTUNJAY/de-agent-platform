@@ -1,0 +1,29 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-material-design-lite
+  slug: google-material-design-lite
+  type: reference
+  title: google/material-design-lite
+  description: Material Design Components in HTML/CSS/JS
+  category: cat-agentic
+  tags:
+    - material
+    - material-components
+    - material-design
+    - material-design-lite
+    - mdl
+  url: https://github.com/google/material-design-lite
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/material-design-lite
+  github_url: https://github.com/google/material-design-lite
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-16T14:28:30.448Z
+    lane: extract

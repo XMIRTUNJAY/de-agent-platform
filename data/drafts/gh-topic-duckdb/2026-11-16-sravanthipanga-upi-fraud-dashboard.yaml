@@ -1,0 +1,52 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-sravanthipanga-upi-fraud-dashboard
+  slug: sravanthipanga-upi-fraud-dashboard
+  type: reference
+  title: Sravanthipanga/upi-fraud-dashboard
+  description: >-
+    UPI fraud detection dashboard — 40,000 synthetic transactions, explainable
+    rule-based risk scoring, Streamlit + DuckDB
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install -r requirements.txt
+
+    python -m src.generate_data     # writes data/transactions.csv (40,000 rows)
+
+    streamlit run app.py            # dashboard on http://localhost:8501
+
+    pytest                          # 18 tests
+
+    ```
+
+
+    If `data/transactions.csv` is missing, the app generates it on first load —
+
+    that is what makes the one-click Streamlit Cloud deploy work.
+  category: cat-databases
+  tags:
+    - data-visualization
+    - duckdb
+    - fraud-detection
+    - python
+    - streamlit
+  url: https://github.com/Sravanthipanga/upi-fraud-dashboard
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/Sravanthipanga/upi-fraud-dashboard
+  github_url: https://github.com/Sravanthipanga/upi-fraud-dashboard
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-16T14:31:08.137Z
+    lane: extract

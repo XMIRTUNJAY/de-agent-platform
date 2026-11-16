@@ -1,0 +1,51 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mistralai-vllm
+  slug: mistralai-vllm
+  type: skill
+  title: mistralai/vllm
+  description: |-
+    A high-throughput and memory-efficient inference and serving engine for LLMs
+
+    Install (from source README):
+    Install vLLM with [`uv`](https://docs.astral.sh/uv/) (recommended) or `pip`:
+
+    ```bash
+    uv pip install vllm
+    vllm download-kernels  # precompiled kernels for faster startup
+    ```
+
+    Or [build from source](https://docs.vllm.ai/en/latest/getting_started/installation/gpu/index.html#build-wheel-from-source) for development.
+
+    Visit our [documentation](https://docs.vllm.ai/en/latest/) to learn more.
+
+    - [Installation](https://docs.vllm.ai/en/latest/getting_started/installation.html)
+    - [Quickstart](https://docs.vllm.ai/en/latest/getting_started/quickstart.html)
+    - [List of Supported Models](https://docs.vllm.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/mistralai/vllm
+  publisher: GitHub org — Mistral AI
+  source_url: https://github.com/mistralai/vllm
+  github_url: https://github.com/mistralai/vllm
+  license: Apache-2.0
+  install_command: pip install vllm
+  install_candidates:
+    - pip install vllm
+  skill_files:
+    - .agents/skills/check-api-compat/SKILL.md
+    - .agents/skills/ci-fails-buildkite/SKILL.md
+    - .agents/skills/debug-ima/SKILL.md
+    - .agents/skills/kernel-microbenchmark/SKILL.md
+    - .agents/skills/model-microbenchmark/SKILL.md
+    - .agents/skills/model-recipes/SKILL.md
+    - .agents/skills/pr-checklist/SKILL.md
+    - .agents/skills/transformers-upgrade/SKILL.md
+    - .agents/skills/triton-kernel-writing/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-mistral
+    extracted_at: 2026-11-16T14:29:07.598Z
+    lane: extract

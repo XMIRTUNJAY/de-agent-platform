@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-workday-built-an-enterprise-scale-ai-agent-platform-with-lan
+  slug: how-workday-built-an-enterprise-scale-ai-agent-platform-with-lan
+  type: reference
+  title: How Workday Built an Enterprise-Scale AI Agent Platform with LangGraph
+    and LangSmith
+  description: See how Workday used LangGraph and LangSmith to build an internal
+    AI agent platform that cut prototype time from months to less than a day and
+    compliance needs.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/how-workday-built-an-enterprise-scale-ai-agent-platform-with-langgraph-and-langsmith
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-16T14:27:54.679Z
+    published: Tue, 10 Nov 2026 17:22:14 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

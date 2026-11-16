@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-dbt-labs-dbt-mcp
+  slug: dbt-labs-dbt-mcp
+  type: skill
+  title: dbt-labs/dbt-mcp
+  description: A MCP (Model Context Protocol) server for interacting with dbt.
+  category: cat-agentic
+  tags:
+    - data-analytics
+    - data-engineering
+    - dbt
+    - llm
+    - mcp
+    - mcp-server
+    - model-context-protocol
+  url: https://github.com/dbt-labs/dbt-mcp
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/dbt-labs/dbt-mcp
+  github_url: https://github.com/dbt-labs/dbt-mcp
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/release-dbt-mcp/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-16T14:30:19.227Z
+    lane: extract

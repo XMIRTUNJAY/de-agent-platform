@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-benchmarking-duckdb-2-0-dev-on-nvidia-vera
+  slug: benchmarking-duckdb-2-0-dev-on-nvidia-vera
+  type: reference
+  title: Benchmarking DuckDB 2.0-dev on NVIDIA Vera
+  description: We put NVIDIA's new Vera CPU through its paces and compared it to
+    an x86 baseline using a workload derived from TPC-H on scale factor 1,000.
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/10/16/nvidia-vera-benchmark.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/10/16/nvidia-vera-benchmark.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-11-16T14:27:44.096Z
+    published: 2026-10-16T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+    suggested_type: null

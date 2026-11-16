@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-deepseek-ai-chat-demo
+  slug: deepseek-ai-chat-demo
+  type: agent
+  title: deepseek-ai/chat-demo
+  description: >-
+    Chat Demo
+
+
+    Install (from source README):
+
+    Install Node.js 22.12+ and pnpm, then run:
+
+
+    ```sh
+
+    git clone https://github.com/deepseek-ai/chat-demo.git
+
+    cd chat-demo
+
+    pnpm install
+
+    pnpm dev
+
+    ```
+
+
+    Open http://localhost:8090.
+
+
+    To build the static site:
+
+
+    ```sh
+
+    pnpm build
+
+    ```
+
+
+    The output is written to `dist/`. Deploy it to a static web server or open
+    `dist/index.html` directly. Opening the file directly requires browser
+    support for storage on `file://` pages and an API service that permits their
+    cross-origin requests.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/deepseek-ai/chat-demo
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/chat-demo
+  github_url: https://github.com/deepseek-ai/chat-demo
+  license: MIT
+  install_command: |-
+    npm install
+    pnpm
+  install_candidates:
+    - |-
+      npm install
+      pnpm
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-11-16T14:28:39.290Z
+    lane: extract

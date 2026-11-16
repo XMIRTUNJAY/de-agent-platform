@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-catching-bugs-before-they-land-jittesting-s-human-on-the-loop-ap
+  slug: catching-bugs-before-they-land-jittesting-s-human-on-the-loop-ap
+  type: reference
+  title: "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach
+    at Full Scale"
+  description: Over the last year we ve been sharing our work leveraging large
+    language models to catch bugs on the fly — a novel approach we call Catching
+    Just-in-Time Tests (JiTTests). Now, we re sharing the results and positive
+    impact we ve seen with Catching JiTTests deployed into productio
+  category: cat-agentic
+  tags: []
+  url: https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-11-16T14:27:46.393Z
+    published: Thu, 29 Oct 2026 16:00:12 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

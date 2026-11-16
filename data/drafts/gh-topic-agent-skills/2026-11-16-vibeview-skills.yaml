@@ -1,0 +1,87 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-vibeview-skills
+  slug: vibeview-skills
+  type: skill
+  title: vibeview/skills
+  description: >-
+    Agent skills and MCP server for driving live iOS, Android, Apple TV, Android
+    TV and Roku devices in the cloud with VibeView
+
+
+    Install (from source README):
+
+    You need the `vibeview` CLI, logged in:
+
+
+    ```bash
+
+    npm install -g vibeview
+
+    vibeview login
+
+    ```
+
+
+    Then pick whichever fits your agent.
+
+
+    **Any agent that reads skills** (Claude Code, Cursor, Codex, and others via
+    the `skills` CLI):
+
+
+    ```bash
+
+    npx skills add vibeview/skills
+
+    ```
+
+
+    **Claude Code, as a plugin** (installs the skill and registers the MCP
+    server in one step):
+
+
+    ```text
+
+    /plugin marketplace add vibeview/skills
+
+    /plugin install vibeview@vibeview
+
+    ```
+
+
+    **Claude Code, from the CLI you already installed** (copies the skill into
+    `~/.claude/skills/` and offers to register the MCP server):
+
+
+    ```bash
+
+    vibev
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - android-emulator
+    - android-tv
+    - apple-tv
+    - claude-code
+    - codex
+    - coding-agents
+    - cursor
+  url: https://github.com/vibeview/skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/vibeview/skills
+  github_url: https://github.com/vibeview/skills
+  license: MIT
+  install_command: npm install -g vibeview
+  install_candidates:
+    - npm install -g vibeview
+    - npx skills
+  skill_files:
+    - skills/vibeview-agent/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-16T14:29:51.852Z
+    lane: extract

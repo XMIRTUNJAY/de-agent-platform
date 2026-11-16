@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-liam-machine-erd-studio
+  slug: liam-machine-erd-studio
+  type: reference
+  title: liam-machine/erd-studio
+  description: Logical data modeling in Git, stored as DBML, an open format. Draw
+    ERDs in VS Code as files your AI assistant reads and writes. Import DBML,
+    SQL or Power BI; compare with dbt.
+  category: cat-dbt
+  tags: []
+  url: https://github.com/liam-machine/erd-studio
+  publisher: GitHub topic — dbt
+  kind: blog
+  why: null
+  source_url: https://github.com/liam-machine/erd-studio
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-16T14:30:22.989Z
+    published: 2026-11-16T11:07:26Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-dbt
+      - cat-security
+    suggested_type: null

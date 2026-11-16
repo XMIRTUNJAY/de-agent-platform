@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-str
+  slug: openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-str
+  type: reference
+  title: "OpenFold3 on Amazon SageMaker JumpStart: Predict biomolecular structures"
+  description: Deploy OpenFold3-preview from Amazon SageMaker JumpStart to predict
+    3D structures of proteins, DNA, RNA, and ligand complexes in your own AWS
+    account. The post covers asynchronous inference, multi-GPU parallelism,
+    bringing your own MSAs for accuracy and privacy, and scaling to ze
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/openfold3-on-amazon-sagemaker-jumpstart-predict-biomolecular-structures/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-16T14:27:38.221Z
+    published: Fri, 13 Nov 2026 21:53:40 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-aws
+      - cat-cost-engineering
+    suggested_type: null

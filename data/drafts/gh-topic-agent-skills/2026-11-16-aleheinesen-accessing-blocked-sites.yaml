@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-aleheinesen-accessing-blocked-sites
+  slug: aleheinesen-accessing-blocked-sites
+  type: skill
+  title: AleHeinesen/accessing-blocked-sites
+  description: >-
+    Agent skill: read pages other clients cannot. Per-URL egress selection, real
+    Chromium over CDP, honest coverage.
+
+
+    Install (from source README):
+
+    Requires Python 3.10+ and an installed Chrome, Edge or Chromium. `uv` is
+    used when present, otherwise `python -m venv`.
+
+
+    ```bash
+
+    git clone https://github.com/AleHeinesen/accessing-blocked-sites && cd
+    accessing-blocked-sites
+
+    python install.py                # detects ~/.dsh, ~/.claude, ~/.cursor or
+    ~/.agents
+
+    ```
+
+
+    ```bash
+
+    python install.py --target claude        # or dsh | cursor | agents
+
+    python install.py --dir /path/to/skills  # explicit destination
+
+    python install.py --dry-run
+
+    python install.py --no-venv              # bring your own interpreter
+
+    ```
+
+
+    The installer copies the skill, provisions 
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - browser-automation
+    - cli
+    - cloudflare
+    - playwright
+    - web-scraping
+  url: https://github.com/AleHeinesen/accessing-blocked-sites
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/AleHeinesen/accessing-blocked-sites
+  github_url: https://github.com/AleHeinesen/accessing-blocked-sites
+  license: MIT
+  install_command: pip install playwright
+  install_candidates:
+    - pip install playwright
+  skill_files:
+    - skills/accessing-blocked-sites/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-16T14:29:45.765Z
+    lane: extract

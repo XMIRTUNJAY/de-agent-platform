@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-langsmith-byoc-on-aws-is-generally-available
+  slug: langsmith-byoc-on-aws-is-generally-available
+  type: reference
+  title: LangSmith BYOC on AWS is generally available
+  description: LangSmith Bring Your Own Cloud is now generally available on AWS,
+    giving Enterprise teams managed observability, evaluation, and deployment
+    inside their own VPC.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/langsmith-byoc-is-now-generally-available-on-aws
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/langsmith-byoc-is-now-generally-available-on-aws
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-16T14:27:54.679Z
+    published: Mon, 09 Nov 2026 18:57:45 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-aws
+      - cat-data-observability
+    suggested_type: null

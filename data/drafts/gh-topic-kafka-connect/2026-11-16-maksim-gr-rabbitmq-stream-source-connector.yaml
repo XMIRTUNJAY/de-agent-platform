@@ -1,0 +1,48 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-maksim-gr-rabbitmq-stream-source-connector
+  slug: maksim-gr-rabbitmq-stream-source-connector
+  type: agent
+  title: Maksim-Gr/rabbitmq-stream-source-connector
+  description: |-
+    Kafka Connect source connector for RabbitMQ Streams
+
+    Install (from source README):
+    Requires **Java 17+**, **Kafka Connect 4.x**, and **RabbitMQ 3.9+** with the
+    `rabbitmq_stream` plugin enabled. The connector uses the Streams protocol on port
+    `5552`.
+
+    Download `maksimgr-rabbitmq-stream-source-connector-<version>.zip` from
+    [GitHub Releases](https://github.com/Maksim-Gr/rabbitmq-stream-source-connector/releases),
+    unpack it into a directory listed in your Connect worker's `plugin.path`, and restart the worker:
+
+    ```bash
+    unzip maksimgr-rabbitmq-stream-source-connector-<version>.zip -d /opt/connect-plugins
+    ```
+
+    See [installation options](docs/quickstart.md#installation-options) for
+  category: cat-kafka
+  tags:
+    - data-integration
+    - event-streaming
+    - kafka-connect
+    - kafka-connect-source
+    - kafka-connector
+    - kotlin
+    - rabbitmq
+    - rabbitmq-streams
+  url: https://github.com/Maksim-Gr/rabbitmq-stream-source-connector
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/Maksim-Gr/rabbitmq-stream-source-connector
+  github_url: https://github.com/Maksim-Gr/rabbitmq-stream-source-connector
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-16T14:32:06.283Z
+    lane: extract

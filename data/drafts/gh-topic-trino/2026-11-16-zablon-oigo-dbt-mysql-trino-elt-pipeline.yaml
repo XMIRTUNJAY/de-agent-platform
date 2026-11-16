@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-zablon-oigo-dbt-mysql-trino-elt-pipeline
+  slug: zablon-oigo-dbt-mysql-trino-elt-pipeline
+  type: reference
+  title: zablon-oigo/dbt-mysql-trino-elt-pipeline
+  description: An end-to-end ELT pipeline that transforms e-commerce sales data
+    using MySQL, Trino, dbt, and Soda, with Apache Superset providing the data
+    visualization layer.
+  category: cat-warehouses
+  tags: []
+  url: https://github.com/zablon-oigo/dbt-mysql-trino-elt-pipeline
+  publisher: GitHub topic — Trino tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/zablon-oigo/dbt-mysql-trino-elt-pipeline
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-16T14:31:21.247Z
+    published: 2026-11-16T10:50:39Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-dbt
+    suggested_type: tutorial

@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-zjykzj-dataflow-cv
+  slug: zjykzj-dataflow-cv
+  type: agent
+  title: zjykzj/DataFlow-CV
+  description: >-
+    🌊 Everything your model doesn't do. Analyse, convert, visualize, evaluate —
+    a single CLI for all CV data.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install dataflow-cv               # from PyPI
+
+    pip install dataflow-cv[coco]         # optional: COCO RLE + evaluation
+
+    ```
+
+
+    Or from source:
+
+
+    ```bash
+
+    git clone https://github.com/zjykzj/DataFlow-CV.git
+
+    cd DataFlow-CV && pip install .
+
+    ```
+
+
+    ---
+  category: cat-gcp
+  tags:
+    - ai-agents
+    - claude-skills
+    - claudecode
+    - cli
+    - coco
+    - computer-vision
+    - data-conversion
+    - data-visualization
+  url: https://github.com/zjykzj/DataFlow-CV
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/zjykzj/DataFlow-CV
+  github_url: https://github.com/zjykzj/DataFlow-CV
+  license: MIT
+  install_command: pip install dataflow-cv
+  install_candidates:
+    - pip install dataflow-cv
+    - pip install dataflow-cv[coco]
+    - pip install .
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-16T14:32:40.251Z
+    lane: extract

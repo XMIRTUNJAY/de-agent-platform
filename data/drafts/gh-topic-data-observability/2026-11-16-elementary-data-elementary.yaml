@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-elementary-data-elementary
+  slug: elementary-data-elementary
+  type: agent
+  title: elementary-data/elementary
+  description: >-
+    The dbt-native data observability solution for data & analytics engineers.
+    Monitor your data pipelines in minutes. Available as self-hosted or cloud
+    service with premium features.
+
+
+    Install (from source README):
+
+    Follow the quickstart guide to install and configure the Elementary dbt
+    package and CLI:
+
+
+    👉 https://docs.elementary-data.com/oss/quickstart
+  category: cat-data-observability
+  tags:
+    - analytics-engineer
+    - bigquery
+    - data-analysis
+    - data-governance
+    - data-lineage
+    - data-observability
+    - data-pipeline
+    - data-pipelines
+  url: https://github.com/elementary-data/elementary
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/elementary-data/elementary
+  github_url: https://github.com/elementary-data/elementary
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-16T14:31:58.538Z
+    lane: extract

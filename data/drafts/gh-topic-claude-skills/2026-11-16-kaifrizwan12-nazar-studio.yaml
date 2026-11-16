@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-kaifrizwan12-nazar-studio
+  slug: kaifrizwan12-nazar-studio
+  type: reference
+  title: Kaifrizwan12/nazar-studio
+  description: "A whole design studio, in folders: Claude Code skills for
+    strategy, logos, brand books, packaging, social, OOH, motion, web & more.
+    Asks first, researches archives, nitpicks everything. 👁️👁️"
+  category: cat-agentic
+  tags: []
+  url: https://github.com/Kaifrizwan12/nazar-studio
+  publisher: GitHub topic — Claude skills
+  kind: blog
+  why: null
+  source_url: https://github.com/Kaifrizwan12/nazar-studio
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-16T14:32:35.939Z
+    published: 2026-11-16T14:20:53Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

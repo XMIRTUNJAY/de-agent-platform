@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-build-and-train-a-glm-5-3-flash-model-from-scratch-with-python
+  slug: build-and-train-a-glm-5-3-flash-model-from-scratch-with-python
+  type: reference
+  title: Build and Train a GLM-5.3-Flash Model From Scratch with Python
+  description: GLM-5.3-Flash combines linear and sparse attention, a
+    mixture-of-experts design, and manifold constrained hyperconnections. A
+    scaled-down version with 25 million parameters can be built in Python and
+  category: cat-python
+  tags: []
+  url: https://www.freecodecamp.org/news/build-and-train-a-glm-53-flash-model-from-scratch-with-python/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/build-and-train-a-glm-53-flash-model-from-scratch-with-python/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-16T14:27:56.543Z
+    published: Sat, 14 Nov 2026 16:02:56 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-python
+      - cat-agentic
+    suggested_type: tutorial

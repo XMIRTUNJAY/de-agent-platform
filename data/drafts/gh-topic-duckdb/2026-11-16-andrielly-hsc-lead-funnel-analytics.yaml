@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-andrielly-hsc-lead-funnel-analytics
+  slug: andrielly-hsc-lead-funnel-analytics
+  type: agent
+  title: Andrielly-hsc/lead-funnel-analytics
+  description: "Does a faster first response increase lead conversion? End-to-end
+    analytics: synthetic CRM data, dbt + DuckDB star schema, statistical
+    inference, KPI dashboard.
+
+
+    Install (from source README):
+
+    Requirements: Python 3.11+, Git.
+
+
+    ```bash
+
+    git clone https://github.com/Andrielly-hsc/lead-funnel-analytics.git
+
+    cd lead-funnel-analytics
+
+    py -3.11 -m venv .venv                 # macOS/Linux: python3.11 -m venv
+    .venv
+
+    .venv\\Scripts\activate                 # macOS/Linux: source
+    .venv/bin/activate
+
+    pip install -r requirements-lock.txt   # exact, pinned versions
+
+    pip install -e . --no-deps             # the package itself, in editable
+    mode
+
+    lead-funnel --version
+
+    ```
+
+
+    <details>
+
+    <summary>Windows: folder path with accents (e.g.
+    <code>Portifólio</code>)</summary>
+
+
+    Python 3.11 on Windows reads the editable-"
+  category: cat-warehouses
+  tags:
+    - data-analytics
+    - dbt
+    - duckdb
+    - portfolio
+    - python
+    - sql
+    - statistics
+  url: https://github.com/Andrielly-hsc/lead-funnel-analytics
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/Andrielly-hsc/lead-funnel-analytics
+  github_url: https://github.com/Andrielly-hsc/lead-funnel-analytics
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-16T14:31:10.593Z
+    lane: extract

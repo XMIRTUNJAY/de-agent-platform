@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-oyalivn-skills
+  slug: oyalivn-skills
+  type: skill
+  title: OYAlivn/skills
+  description: 个人工作知识库起步 skill：kos-starter——30 分钟完成骨架与种子访谈，直接搭出完整结构，日常入库记账、养护体检，长到
+    AI 分身（通用骨架包，零组织内容；可搭配团队/组织预置内容包使用）
+  category: cat-agentic
+  tags:
+    - ai-agent
+    - ai-agents
+    - chinese
+    - claude-code
+    - cursor
+    - knowledge-base
+    - opencode
+    - personal-knowledge
+  url: https://github.com/OYAlivn/skills
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/OYAlivn/skills
+  github_url: https://github.com/OYAlivn/skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - kos-starter/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-16T14:29:27.604Z
+    lane: extract

@@ -1,0 +1,60 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-opengeos-geolibre
+  slug: opengeos-geolibre
+  type: skill
+  title: opengeos/GeoLibre
+  description: >-
+    A lightweight, cloud-native GIS platform for visualizing, exploring, and
+    analyzing geospatial data. It runs in the web browser, on the desktop, on
+    mobile, and inside Jupyter notebooks.
+
+
+    Install (from source README):
+
+    | Where | How |
+
+    | --- | --- |
+
+    | Web browser | Open [web.geolibre.app](https://web.geolibre.app/). Nothing
+    to install. |
+
+    | Windows, macOS, Linux | Installers and package managers on the
+    [Downloads](https://geolibre.app/downloads/) page, or the Microsoft Store,
+    Mac App Store, AUR, and Flatpak links above. |
+
+    | Android and iOS | Google Play and the App Store (links above). |
+
+    | Python and Jupyter | `pip install geolibre` or `conda install -c
+    conda-forge geolibre`; optional extras such as `geolibre[all]` are described
+    in the [Python guide](https://geolibre.app/python/). |
+
+    | R | See the [R package](h
+  category: cat-warehouses
+  tags:
+    - cesium
+    - data-science
+    - duckdb
+    - geolibre
+    - geospatial
+    - gis
+    - mapbox
+    - maplibre
+  url: https://github.com/opengeos/GeoLibre
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/opengeos/GeoLibre
+  github_url: https://github.com/opengeos/GeoLibre
+  license: MIT
+  install_command: pip install geolibre
+  install_candidates:
+    - pip install geolibre
+    - npm install &&
+  skill_files:
+    - skills/geolibre/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-16T14:31:17.647Z
+    lane: extract

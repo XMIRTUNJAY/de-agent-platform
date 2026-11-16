@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-secure-temporary-objects-metadata-visibility-and-audit-as
+  slug: how-to-secure-temporary-objects-metadata-visibility-and-audit-as
+  type: reference
+  title: How to secure temporary objects, metadata visibility, and audit assurance
+    in SQL Server
+  description: This article, part of Fabiano Amorim’s complete guide to SQL Server
+    security, explains and demonstrates where these three features commonly go
+    wrong. Learn the the exact signs and queries to check for exposure – and the
+    practical fixes that turn a theoretical risk into a closed g
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/how-to-secure-temporary-objects-metadata-visibility-and-audit-assurance-in-sql-server
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/how-to-secure-temporary-objects-metadata-visibility-and-audit-assurance-in-sql-server
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-16T14:28:05.659Z
+    published: Wed, 11 Nov 2026 00:00:05 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

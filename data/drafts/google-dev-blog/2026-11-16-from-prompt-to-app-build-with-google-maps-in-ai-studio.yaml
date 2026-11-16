@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-prompt-to-app-build-with-google-maps-in-ai-studio
+  slug: from-prompt-to-app-build-with-google-maps-in-ai-studio
+  type: reference
+  title: "From prompt to app: Build with Google Maps in AI Studio"
+  description: Developers can now build applications powered by Google Maps
+    Platform directly within Google AI Studio by prompting Gemini with
+    real-world geospatial concepts. The integration eliminates traditional
+    configuration hurdles by providing one-click demo keys that generate
+    instantly wi
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-16T14:27:41.161Z
+    published: null
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-python
+    suggested_type: null

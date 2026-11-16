@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-own-your-intelligence-the-key-to-lasting-ai-advantage
+  slug: own-your-intelligence-the-key-to-lasting-ai-advantage
+  type: reference
+  title: "Own Your Intelligence: The Key to Lasting AI Advantage"
+  description: Learn why companies must own their agent systems, governance,
+    context, and feedback loops to turn generic AI into lasting business
+    advantage.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/own-your-intelligence
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/own-your-intelligence
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-16T14:27:54.678Z
+    published: Thu, 12 Nov 2026 17:19:15 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-governance
+      - cat-agentic
+    suggested_type: tutorial

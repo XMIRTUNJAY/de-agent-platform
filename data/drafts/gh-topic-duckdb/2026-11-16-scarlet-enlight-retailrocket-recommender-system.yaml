@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-scarlet-enlight-retailrocket-recommender-system
+  slug: scarlet-enlight-retailrocket-recommender-system
+  type: reference
+  title: scarlet-enlight/retailrocket-recommender-system
+  description: >-
+    E-commerce recommendation system simulation using the Retailrocket dataset,
+    Apriori algorithm, ASP.NET Core, FastAPI, DuckDB, and PostgreSQL.
+
+
+    Install (from source README):
+
+    1. **Configure Environment Variables:**
+
+        Navigate to the database directory and copy the template environment file:
+
+        ```bash
+        cd database
+        cp .env.example .env
+        ```
+
+        (Optional: Open the newly created `.env` file and change the password if needed. Set `ML_API_KEY` if you want to enable the internal `POST /train` endpoint; when `ML_API_KEY` is left empty, `/train` stays disabled in fail-closed mode).
+
+    2. **Start the Database:**
+
+        Spin up the PostgreSQL instance with all predefined schemas and tables:
+
+        ```bash
+        docker compose up -d
+        ```
+
+        The database will be 
+  category: cat-databases
+  tags:
+    - apriori-algorithm
+    - asp-net-core
+    - duckdb
+    - fastapi
+    - postgresql
+    - retailrocket
+  url: https://github.com/scarlet-enlight/retailrocket-recommender-system
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/scarlet-enlight/retailrocket-recommender-system
+  github_url: https://github.com/scarlet-enlight/retailrocket-recommender-system
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-16T14:31:11.338Z
+    lane: extract

@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-schema-drift-vs-semantic-drift-in-data-pipelines
+  slug: schema-drift-vs-semantic-drift-in-data-pipelines
+  type: reference
+  title: Schema Drift vs. Semantic Drift in Data Pipelines
+  description: When a column is removed from a source database or dataset, the
+    next pipeline run usually fails, making the problem easy to detect. But when
+    a field keeps the same name and data type but its meaning c
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/schema-drift-vs-semantic-drift-in-data-pipelines/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/schema-drift-vs-semantic-drift-in-data-pipelines/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-16T14:27:56.543Z
+    published: Fri, 13 Nov 2026 11:23:18 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

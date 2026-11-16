@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-ai-agents-speed-up-in-phd-research-and-what-they-can-t
+  slug: what-ai-agents-speed-up-in-phd-research-and-what-they-can-t
+  type: reference
+  title: What AI Agents Speed Up in PhD Research, and What They Can't
+  description: A PhD student in ML and ecology on why faster code, experiments,
+    and drafts don't fix data with a backstory, and three predictions for how
+    labs will change. The post What AI Agents Speed Up in PhD Research, and What
+    They Can't appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/what-ai-agents-speed-up-in-phd-research-and-what-they-cant/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/what-ai-agents-speed-up-in-phd-research-and-what-they-cant/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-16T14:27:57.778Z
+    published: Fri, 13 Nov 2026 13:30:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

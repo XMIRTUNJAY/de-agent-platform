@@ -1,0 +1,37 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-maksim-gr-kkon
+  slug: maksim-gr-kkon
+  type: agent
+  title: Maksim-Gr/kkon
+  description: |-
+    kkon — a fast CLI to manage Kafka Connect connectors via the REST API
+
+    Install (from source README):
+    ```bash
+    go install github.com/Maksim-Gr/kkon@latest
+    ```
+  category: cat-kafka
+  tags:
+    - cli
+    - connectors
+    - golang
+    - goreleaser
+    - kafka
+    - kafka-connect
+    - kafka-connect-cli
+  url: https://github.com/Maksim-Gr/kkon
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/Maksim-Gr/kkon
+  github_url: https://github.com/Maksim-Gr/kkon
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-16T14:32:07.232Z
+    lane: extract

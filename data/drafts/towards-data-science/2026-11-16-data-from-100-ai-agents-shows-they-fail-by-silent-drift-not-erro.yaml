@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-data-from-100-ai-agents-shows-they-fail-by-silent-drift-not-erro
+  slug: data-from-100-ai-agents-shows-they-fail-by-silent-drift-not-erro
+  type: reference
+  title: Data From 100+ AI Agents Shows They Fail by Silent Drift, Not Errors
+  description: Quality and token alerts were early signals for 38% of agents and
+    errors for about 1%, so monitoring should start with quality, cost, and
+    latency. The post Data From 100+ AI Agents Shows They Fail by Silent Drift,
+    Not Errors appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/data-from-100-ai-agents-shows-they-fail-by-silent-drift-not-errors/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/data-from-100-ai-agents-shows-they-fail-by-silent-drift-not-errors/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-16T14:27:57.778Z
+    published: Sat, 14 Nov 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-cost-engineering
+    suggested_type: tutorial

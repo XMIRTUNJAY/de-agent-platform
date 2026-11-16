@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-choosing-quepaxa-an-unusual-consensus-algorithm
+  slug: choosing-quepaxa-an-unusual-consensus-algorithm
+  type: reference
+  title: Choosing QuePaxa, an unusual consensus algorithm
+  description: Cloudflare is building an experimental consensus service using a
+    never-before-deployed consensus algorithm, QuePaxa. In this post we explain
+    how QuePaxa works and why we chose it.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/choosing-quepaxa/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/choosing-quepaxa/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-16T14:27:44.621Z
+    published: Wed, 11 Nov 2026 14:24:46 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

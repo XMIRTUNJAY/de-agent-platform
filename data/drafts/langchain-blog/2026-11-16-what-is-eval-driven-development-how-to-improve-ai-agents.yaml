@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-is-eval-driven-development-how-to-improve-ai-agents
+  slug: what-is-eval-driven-development-how-to-improve-ai-agents
+  type: reference
+  title: What Is Eval-Driven Development? How to Improve AI Agents
+  description: Eval-driven development helps you build AI agents against a
+    consistent set of metrics. Define good behavior, write the eval first, then
+    compare experiments.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/what-is-eval-driven-development
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/what-is-eval-driven-development
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-16T14:27:54.678Z
+    published: Thu, 12 Nov 2026 20:32:32 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial
