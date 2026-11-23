@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-use-kimi-code-cli-with-models-on-amazon-bedrock
+  slug: use-kimi-code-cli-with-models-on-amazon-bedrock
+  type: reference
+  title: Use Kimi Code CLI with models on Amazon Bedrock
+  description: Kimi Code CLI v2.7.0 adds a native Amazon Bedrock provider, so you
+    can connect the open source coding agent to models like Kimi K3.1 Pro using
+    your standard AWS credential chain (named profiles or SSO) instead of a
+    separate API key. This post shows how to configure the provider a
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/use-kimi-code-cli-with-models-on-amazon-bedrock/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-23T17:00:21.584Z
+    published: Fri, 20 Nov 2026 00:33:30 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+      - cat-security
+    suggested_type: tutorial

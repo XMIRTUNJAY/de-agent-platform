@@ -1,0 +1,25 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-modelcontextprotocol-experimental-ext-file-uploads
+  slug: modelcontextprotocol-experimental-ext-file-uploads
+  type: reference
+  title: modelcontextprotocol/experimental-ext-file-uploads
+  description: Experimental MCP extension for uploading files to tools over MCP.
+    Maintained by the File Uploads Working Group.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/modelcontextprotocol/experimental-ext-file-uploads
+  publisher: GitHub org — Model Context Protocol
+  source_url: https://github.com/modelcontextprotocol/experimental-ext-file-uploads
+  github_url: https://github.com/modelcontextprotocol/experimental-ext-file-uploads
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-mcp
+    extracted_at: 2026-11-23T17:01:59.498Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-hebbia-sees-improvements-in-financial-research-with-gpt-6-astra
+  slug: hebbia-sees-improvements-in-financial-research-with-gpt-6-astra
+  type: reference
+  title: Hebbia sees improvements in financial research with GPT-6 Astra
+  description: Hebbia tested GPT-6 Astra for financial research. Its prerelease
+    evaluations found gains in source coverage, citation relevance, and
+    presentation quality.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/hebbia
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/hebbia
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-23T17:00:33.753Z
+    published: Fri, 20 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

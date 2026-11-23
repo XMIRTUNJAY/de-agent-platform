@@ -1,0 +1,35 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-olap-to-oltp-how-copel-simplified-reverse-etl-using-bigquer
+  slug: from-olap-to-oltp-how-copel-simplified-reverse-etl-using-bigquer
+  type: reference
+  title: "From OLAP to OLTP: How Copel Simplified Reverse ETL Using BigQuery's
+    Native Export to AlloyDB"
+  description: Bridging the gap between analytical systems (OLAP) and
+    transactional databases (OLTP) is notoriously complex. Synchronizing data
+    between the two systems, often called Reverse ETL (Extract, Transform,
+    Load), traditionally requires heavy middleware, staging buckets, and complex
+    orc
+  category: cat-gcp
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/reverse-etl-bigquery-exports-to-alloydb/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/reverse-etl-bigquery-exports-to-alloydb/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-23T17:00:23.934Z
+    published: Fri, 13 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-gcp
+      - cat-databases
+      - cat-airflow
+    suggested_type: tutorial

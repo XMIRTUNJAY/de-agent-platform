@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-your-fine-tuning-job-takes-longer-than-the-flops-say
+  slug: why-your-fine-tuning-job-takes-longer-than-the-flops-say
+  type: reference
+  title: Why your fine-tuning job takes longer than the FLOPs say
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-23T17:00:34.753Z
+    published: Wed, 18 Nov 2026 18:53:43 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

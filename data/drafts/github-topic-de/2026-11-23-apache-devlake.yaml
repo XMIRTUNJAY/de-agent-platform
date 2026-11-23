@@ -1,0 +1,53 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-apache-devlake
+  slug: apache-devlake
+  type: agent
+  title: apache/devlake
+  description: >-
+    Apache DevLake is an open-source dev data platform to ingest, analyze, and
+    visualize the fragmented data from DevOps tools, extracting insights for
+    engineering excellence, developer experience, and community growth.
+
+
+    Install (from source README):
+
+    You can set up Apache DevLake by following our step-by-step instructions for
+    either Docker Compose or Helm. Feel free to [ask the
+    community](#💙-community) if you get stuck at any point.
+
+
+    - [Install via Docker
+    Compose](https://devlake.apache.org/docs/GettingStarted/DockerComposeSetup)
+
+    - [Install via
+    Helm](https://devlake.apache.org/docs/GettingStarted/HelmSetup)
+
+    - [Install via gh-devlake CLI](https://github.com/DevExpGBB/gh-devlake) — A
+    GitHub CLI extension that deploys, configures, and monitors DevLake entirely
+    from the terminal. Supports local Docker and Azure deployments.
+  category: cat-agentic
+  tags:
+    - dashboard-friendly
+    - data
+    - data-analysis
+    - data-engineering
+    - data-integration
+    - data-transfers
+    - devops
+    - domain-layer
+  url: https://github.com/apache/devlake
+  publisher: GitHub topic — data-engineering
+  source_url: https://github.com/apache/devlake
+  github_url: https://github.com/apache/devlake
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-de
+    extracted_at: 2026-11-23T17:02:43.165Z
+    lane: extract

@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-wvlet-wvlet
+  slug: wvlet-wvlet
+  type: skill
+  title: wvlet/wvlet
+  description: "Wvlet: a flow-style query language that compiles to SQL for
+    DuckDB, Trino, Snowflake, and Hive. Easy for humans and AI agents to read
+    and edit."
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - compiler
+    - data-engineering
+    - data-modeling
+    - dbt
+    - duckdb
+    - llm
+    - llms-txt
+  url: https://github.com/wvlet/wvlet
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/wvlet/wvlet
+  github_url: https://github.com/wvlet/wvlet
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugins/wvlet/skills/wvlet/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-23T17:02:53.114Z
+    lane: extract

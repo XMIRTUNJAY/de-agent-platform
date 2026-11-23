@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-scrape-websites-in-python-with-olostep
+  slug: how-to-scrape-websites-in-python-with-olostep
+  type: reference
+  title: How to Scrape Websites in Python with Olostep
+  description: Web scraping in Python usually starts with requests and Beautiful
+    Soup. While this works well for static pages, it gets harder when a site
+    loads content with JavaScript, blocks repeated requests, or c
+  category: cat-python
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-scrape-websites-in-python-with-olostep/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-scrape-websites-in-python-with-olostep/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-23T17:00:38.136Z
+    published: Thu, 19 Nov 2026 17:54:42 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

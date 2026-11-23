@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-s-new-in-q4-26-confluent-data-streaming-platform-the-most-c
+  slug: what-s-new-in-q4-26-confluent-data-streaming-platform-the-most-c
+  type: reference
+  title: "What’s New in Q4’26 Confluent Data Streaming Platform: The Most
+    Complete, Performant, and Open Foundation for Streamhouse"
+  description: Learn about Lightning Tables, Managed Model Inference,
+    multi-tenancy for CPC, Tableflow for Google Cloud, and other Confluent
+    Cloud, Confluent Platform, and WarpStream updates.
+  category: cat-streaming
+  tags: []
+  url: https://www.confluent.io/blog/2026-q4-confluent-bundle-launch/
+  publisher: Confluent Blog (Kafka/Flink/Streaming)
+  kind: blog
+  why: null
+  source_url: https://www.confluent.io/blog/2026-q4-confluent-bundle-launch/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: confluent
+    extracted_at: 2026-11-23T17:00:26.310Z
+    published: Wed, 04 Nov 2026 15:55:22 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-gcp
+      - cat-streaming
+    suggested_type: tutorial

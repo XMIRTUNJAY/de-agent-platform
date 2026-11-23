@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-mujoco
+  slug: google-deepmind-mujoco
+  type: skill
+  title: google-deepmind/mujoco
+  description: >-
+    Multi-Joint dynamics with Contact. A general purpose physics simulator.
+
+
+    Install (from source README):
+
+    1. **Try MuJoCo in your browser.**
+
+    Visit [mujoco.org](https://mujoco.org) to explore MuJoCo on desktop or
+    mobile
+
+    with nothing to install, or open [live.mujoco.org](https://live.mujoco.org)
+    to
+
+    inspect and drag and drop your own models in the WebAssembly version of the
+
+    [MuJoCo Studio] app (slower than native C, since it runs in WebAssembly).
+
+
+    2. **Run a viewer on your machine.**
+
+    Follow the [Getting Started] guide in the documentation to download a
+    prebuilt
+
+    release and run the [MuJoCo Studio] app or the classic `simulate` viewer
+    (shown
+
+    in [this video](https://www.youtube.com/watch?v=P83tKA1iz2Y))
+  category: cat-agentic
+  tags:
+    - mujoco
+    - physics
+    - robotics
+  url: https://github.com/google-deepmind/mujoco
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/mujoco
+  github_url: https://github.com/google-deepmind/mujoco
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - doc/skills/accelerated/SKILL.md
+    - doc/skills/deformables/SKILL.md
+    - doc/skills/gui/SKILL.md
+    - doc/skills/parity/SKILL.md
+    - doc/skills/python/SKILL.md
+    - doc/skills/rendering/SKILL.md
+    - doc/skills/spec_editing/SKILL.md
+    - doc/skills/studio/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-23T17:01:03.360Z
+    lane: extract

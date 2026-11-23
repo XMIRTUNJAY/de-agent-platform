@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-standard-bank-group-automates-ai-risk-assessment-for-generat
+  slug: how-standard-bank-group-automates-ai-risk-assessment-for-generat
+  type: reference
+  title: How Standard Bank Group automates AI risk assessment for generative AI
+  description: Standard Bank Group automated the evidence behind its generative AI
+    approval gates. Working with AWS Professional Services, the bank built an
+    assessment in its own AWS account that scores each use case against
+    international AI standards and its own policies using LLM-as-a-judge o
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/how-standard-bank-group-automates-ai-risk-assessment-for-generative-ai/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-23T17:00:21.581Z
+    published: Fri, 20 Nov 2026 20:37:31 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-aws
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-oxoffice-dev-oxoffice-skills
+  slug: oxoffice-dev-oxoffice-skills
+  type: skill
+  title: oxoffice-dev/oxoffice-skills
+  description: >+
+    Word and PowerPoint skills for AI agents, built on the oxoffice CLI and
+    Python package.
+
+
+    Install (from source README):
+
+    In Claude Code:
+
+
+    ```
+
+    /plugin marketplace add oxoffice-dev/oxoffice-skills
+
+    /plugin install oxoffice@oxoffice-skills
+
+    ```
+
+
+    oxoffice is the one prerequisite, 0.4.0 or later (the skills are written and
+    checked with 0.4.0). The skills use
+
+    the `oxoffice` already installed, else get it through `uv`, `pip`, `pixi` or
+    `conda`. Without any of them, they
+
+    tell you how to install it from its [official
+    instructions](https://github.com/oxoffice-dev/oxoffice#-install) and
+
+    fall back to the built-in Word and PowerPoint skills meanwhile.
+
+
+    oxoffice itself is also available on its own, for use outside the skills:
+
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - claude
+    - claude-code
+    - claude-plugin
+    - claude-skills
+    - docx
+    - office
+    - oxoffice
+  url: https://github.com/oxoffice-dev/oxoffice-skills
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/oxoffice-dev/oxoffice-skills
+  github_url: https://github.com/oxoffice-dev/oxoffice-skills
+  license: MIT
+  install_command: pip install oxoffice
+  install_candidates:
+    - pip install oxoffice
+    - uv add oxoffice
+  skill_files:
+    - plugin/skills/docx/SKILL.md
+    - plugin/skills/pptx/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-23T17:04:58.319Z
+    lane: extract

@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-can-ai-help-scientists-identify-promising-drug-candidates
+  slug: can-ai-help-scientists-identify-promising-drug-candidates
+  type: reference
+  title: Can AI help scientists identify promising drug candidates?
+  description: MedChemBench evaluates how well AI models interpret molecular
+    structures, reason from experimental evidence, and select compounds in early
+    drug discovery.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/introducing-medchembench
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/introducing-medchembench
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-23T17:00:33.753Z
+    published: Fri, 20 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-moonfrog-scales-analytics-and-lowers-query-cost-with-amazon-
+  slug: how-moonfrog-scales-analytics-and-lowers-query-cost-with-amazon-
+  type: reference
+  title: How Moonfrog scales analytics and lowers query cost with Amazon Redshift
+    RG instances
+  description: Moonfrog Labs migrated a 148 TB Amazon Redshift warehouse from RA3
+    to Graviton-based RG instances with a single elastic resize. See how the
+    team sized capacity for growing analytics demand, verified warehouse and
+    data lake access, and measured faster loads and lower query cost.
+  category: cat-lakes
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/how-moonfrog-scales-analytics-and-lowers-query-cost-with-amazon-redshift-rg-instances/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/how-moonfrog-scales-analytics-and-lowers-query-cost-with-amazon-redshift-rg-instances/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-23T17:00:21.116Z
+    published: Thu, 19 Nov 2026 19:07:32 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-lakes
+      - cat-warehouses
+      - cat-aws
+    suggested_type: null

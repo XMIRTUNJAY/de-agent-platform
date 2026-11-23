@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-managed-model-inference-brings-ai-into-real-time-data-streams
+  slug: managed-model-inference-brings-ai-into-real-time-data-streams
+  type: reference
+  title: Managed Model Inference Brings AI into Real-Time Data Streams
+  description: Managed Model Inference for LLMs and embedding models is now
+    Generally Available in Confluent Cloud. Forecasting, anomaly detection, and
+    text analysis models are in Early Access.
+  category: cat-agentic
+  tags: []
+  url: https://www.confluent.io/blog/managed-model-inference/
+  publisher: Confluent Blog (Kafka/Flink/Streaming)
+  kind: blog
+  why: null
+  source_url: https://www.confluent.io/blog/managed-model-inference/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: confluent
+    extracted_at: 2026-11-23T17:00:26.309Z
+    published: Wed, 18 Nov 2026 15:00:12 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

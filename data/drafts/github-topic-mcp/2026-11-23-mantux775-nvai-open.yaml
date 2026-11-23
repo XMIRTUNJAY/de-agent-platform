@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-mantux775-nvai-open
+  slug: mantux775-nvai-open
+  type: reference
+  title: Mantux775/NVAI-open
+  description: "Studio for whole videos and asset generation on your own PC or
+    Mac: images, video with sound, voice, music and 3D models, all local. Free
+    (MIT license) and uncensored."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/Mantux775/NVAI-open
+  publisher: GitHub topic — mcp
+  kind: blog
+  why: null
+  source_url: https://github.com/Mantux775/NVAI-open
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-23T17:02:50.012Z
+    published: 2026-11-23T17:01:44Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

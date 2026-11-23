@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-deploying-daybreak-red
+  slug: deploying-daybreak-red
+  type: architecture
+  title: Deploying Daybreak Red
+  description: Explore a reference architecture for supervised security
+    investigations with Daybreak Red, including safety controls, setup, and
+    monitoring.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/learn/deploying-daybreak-red
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/learn/deploying-daybreak-red
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-23T17:00:33.754Z
+    published: Thu, 19 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: architecture

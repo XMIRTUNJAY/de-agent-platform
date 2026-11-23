@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-do-you-hire-a-human-q-a-with-tom-harvey-stack-overflow-techn
+  slug: how-do-you-hire-a-human-q-a-with-tom-harvey-stack-overflow-techn
+  type: reference
+  title: How do you hire a human? Q&A with Tom Harvey, Stack Overflow technical
+    recruiter
+  description: Everybody s resume is perfect now, so how do you find the perfect teammate?
+  category: null
+  tags: []
+  url: https://stackoverflow.blog/2026/11/12/how-do-you-hire-a-human-q-and-a-with-tom-harvey-stack-overflow-technical-recruiter/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/12/how-do-you-hire-a-human-q-and-a-with-tom-harvey-stack-overflow-technical-recruiter/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-23T17:00:37.146Z
+    published: Thu, 12 Nov 2026 16:16:25 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

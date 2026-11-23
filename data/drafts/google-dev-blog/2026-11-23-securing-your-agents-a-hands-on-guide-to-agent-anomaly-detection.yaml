@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection
+  slug: securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection
+  type: reference
+  title: "Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection"
+  description: This guide walks developers through setting up Agent Anomaly
+    Detection on the Gemini Enterprise Agent Platform to monitor AI agent
+    telemetry and catch behavioral risks. It demonstrates how to deploy a sample
+    customer support agent, trigger out-of-scope security findings, and conf
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-23T17:00:24.703Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

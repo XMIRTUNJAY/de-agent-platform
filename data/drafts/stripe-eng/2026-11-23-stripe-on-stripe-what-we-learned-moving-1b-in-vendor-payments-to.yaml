@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to
+  slug: stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to
+  type: reference
+  title: "Stripe on Stripe: What we learned moving $1B in vendor payments to
+    Global Payouts"
+  description: In early 2026, we began moving our vendor payments to Global
+    Payouts, Stripe’s product for paying recipients in 160+ countries.
+    New-market setup fell from six weeks to one, with a 99.9% payout success
+    rate. Here’s what we learned.
+  category: null
+  tags: []
+  url: https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/stripe-on-stripe-what-we-learned-moving-1b-in-vendor-payments-to-global-payouts
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-11-23T17:00:31.536Z
+    published: Fri, 30 Oct 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-
+  slug: how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-
+  type: reference
+  title: "How to Generate Synthetic Healthcare Data Using Synthea: A Hands On
+    Tutorial"
+  description: Healthcare generates huge amounts of data every day, from patient
+    visits and lab results to diagnoses, medications, and medical imaging. For
+    developers and data engineers building healthcare applicati
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-23T17:00:38.136Z
+    published: Thu, 19 Nov 2026 22:00:42 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

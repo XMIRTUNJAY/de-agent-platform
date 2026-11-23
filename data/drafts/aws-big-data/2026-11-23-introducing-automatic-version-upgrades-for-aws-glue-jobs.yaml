@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-automatic-version-upgrades-for-aws-glue-jobs
+  slug: introducing-automatic-version-upgrades-for-aws-glue-jobs
+  type: reference
+  title: Introducing automatic version upgrades for AWS Glue jobs
+  description: Today we're announcing automatic version upgrades for AWS Glue
+    jobs. Set a job's version to auto, and AWS Glue checks for breaking changes,
+    asks for your approval, then moves the job to the latest stable version and
+    validates the upgraded runs. Learn how auto upgrade works and ho
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/introducing-automatic-version-upgrades-for-aws-glue-jobs/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/introducing-automatic-version-upgrades-for-aws-glue-jobs/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-23T17:00:21.119Z
+    published: Thu, 19 Nov 2026 00:45:54 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+    suggested_type: tutorial

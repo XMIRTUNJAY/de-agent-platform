@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-ramp-s-internal-ai-agents-crossed-a-million-sessions
+  slug: how-ramp-s-internal-ai-agents-crossed-a-million-sessions
+  type: reference
+  title: How Ramp's internal AI agents crossed a million sessions
+  description: Ramp shares the agents, sandboxes, and dashboards it built by
+    treating internal AI as analytics engineering.
+  category: cat-agentic
+  tags: []
+  url: https://www.getdbt.com/blog/ramp-internal-ai-agents-million-sessions
+  publisher: dbt Labs Blog
+  kind: blog
+  why: null
+  source_url: https://www.getdbt.com/blog/ramp-internal-ai-agents-million-sessions
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: dbt-labs
+    extracted_at: 2026-11-23T17:00:26.889Z
+    published: Tue, 27 Oct 2026 20:10:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-dbt
+    suggested_type: null

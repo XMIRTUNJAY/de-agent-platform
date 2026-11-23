@@ -1,0 +1,38 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-evoila-meho
+  slug: evoila-meho
+  type: skill
+  title: evoila/meho
+  description: Governance backplane for AI agents acting on infrastructure —
+    policy-gated, audit-grade, MCP-native. Apache 2.0.
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - apache-2-0
+    - audit
+    - devops
+    - governance
+    - helm-chart
+    - infrastructure
+    - kubernetes
+  url: https://github.com/evoila/meho
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/evoila/meho
+  github_url: https://github.com/evoila/meho
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - clients/claude-code-plugin/skills/broadcast/SKILL.md
+    - clients/claude-code-plugin/skills/knowledge/SKILL.md
+    - clients/claude-code-plugin/skills/memory/SKILL.md
+    - clients/claude-code-plugin/skills/operations/SKILL.md
+    - clients/claude-code-plugin/skills/prefer-meho/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-23T17:02:50.915Z
+    lane: extract

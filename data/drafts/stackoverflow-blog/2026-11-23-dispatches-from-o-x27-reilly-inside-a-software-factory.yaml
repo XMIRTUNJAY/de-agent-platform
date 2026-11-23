@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-dispatches-from-o-x27-reilly-inside-a-software-factory
+  slug: dispatches-from-o-x27-reilly-inside-a-software-factory
+  type: reference
+  title: "Dispatches from O&#x27;Reilly: Inside a software factory"
+  description: Go from vibe coding to generating clean, maintainable code
+  category: null
+  tags: []
+  url: https://stackoverflow.blog/2026/11/20/dispatches-from-o-reilly-inside-a-software-factory/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/20/dispatches-from-o-reilly-inside-a-software-factory/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-23T17:00:37.145Z
+    published: Fri, 20 Nov 2026 17:18:38 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

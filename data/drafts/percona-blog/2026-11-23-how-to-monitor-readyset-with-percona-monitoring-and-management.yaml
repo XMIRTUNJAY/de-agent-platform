@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-monitor-readyset-with-percona-monitoring-and-management
+  slug: how-to-monitor-readyset-with-percona-monitoring-and-management
+  type: reference
+  title: How to Monitor Readyset with Percona Monitoring and Management
+  description: In a previous blog post, I showed how to add external exporters to
+    Percona Monitoring and Management (PMM) and monitor Valkey/Redis. This time,
+    let s do the same with Readyset. Readyset is a caching layer that sits
+    between your application and your MySQL or PostgreSQL database. I
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/how-to-monitor-readyset-with-percona-monitoring-and-management/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/how-to-monitor-readyset-with-percona-monitoring-and-management/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-23T17:00:48.541Z
+    published: Mon, 23 Nov 2026 14:05:47 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+      - cat-sql
+    suggested_type: tutorial

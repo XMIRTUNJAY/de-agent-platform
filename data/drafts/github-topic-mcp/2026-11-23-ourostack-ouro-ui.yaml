@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ourostack-ouro-ui
+  slug: ourostack-ouro-ui
+  type: skill
+  title: ourostack/ouro-ui
+  description: >-
+    Delightful interfaces, by agents, for everyone. A kit for agents to build
+    interfaces for people and other agents: native kits for web (React), Apple
+    (SwiftUI), Windows (WinUI) and Android (Compose); one action for buttons and
+    agent tools (MCP, App Intents); composed UI via A2UI and MCP Apps; and
+    checks that screens work for people.
+
+
+    Install (from source README):
+
+    npx shadcn@latest add ourostack/ouro-ui/ouro-base#v1.3.482  # once per app:
+    the tokens
+
+    npx shadcn@latest add ourostack/ouro-ui/dialog#v1.3.482     # then any
+    component
+
+    ```
+
+
+    New to shadcn? [Quick start](#quick-start) has the `init` line.
+
+
+    Browse first with `npx shadcn@latest search 'ourostack/ouro-ui#v1.3.482'`
+    (list the items) and `npx shadcn@latest view
+    'ourostack/ouro-ui/dialog#v1.3.482'` (read one). The same commands and the
+    item list, for agents: [llms.txt](https://ui.ouroboros.bot/llms.txt).
+
+
+    Ouro HX is copy-in source in the shadcn/ui registry format: the shadcn CLI
+    copies each component 
+  category: cat-agentic
+  tags:
+    - a2ui
+    - accessibility
+    - agents
+    - ai-agents
+    - app-intents
+    - base-ui
+    - component-library
+    - design-system
+  url: https://github.com/ourostack/ouro-ui
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/ourostack/ouro-ui
+  github_url: https://github.com/ourostack/ouro-ui
+  license: MIT
+  install_command: npx shadcn@latest
+  install_candidates:
+    - npx shadcn@latest
+  skill_files:
+    - plugins/ouro-check/skills/ouro-check/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-23T17:02:46.219Z
+    lane: extract

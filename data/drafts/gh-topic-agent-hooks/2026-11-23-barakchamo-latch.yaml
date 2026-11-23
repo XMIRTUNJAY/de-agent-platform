@@ -1,0 +1,82 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-barakchamo-latch
+  slug: barakchamo-latch
+  type: skill
+  title: BarakChamo/latch
+  description: >-
+    Run project checks after coding-agent edits and turns.
+
+
+    Install (from source README):
+
+    Install Latch in your agent on macOS or glibc Linux (ARM64 and x64). On
+    first use, the plugin downloads and verifies the matching Latch binary. Open
+    a new session in your Git project after installing.
+
+
+
+    **npm** (Node.js 18 or later)
+
+
+    ```sh
+
+    npm install -g latch-hooks
+
+    ```
+
+
+    **Binary** · [Download the archive for your
+    platform](https://barakchamo.github.io/latch/docs/cli/#standalone).
+
+    Extract it and move the executable from `bin` into a folder on your `PATH`.
+
+
+    **Cargo**
+
+
+    ```sh
+
+    cargo install --locked --git https://github.com/BarakChamo/latch --tag
+    v0.1.11 latch
+
+    ```
+
+
+    Run `latch --version` to confirm
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - agent-plugins
+    - agentic-sdlc
+    - claude-code
+    - claude-code-plugin
+    - claude-skills
+    - coding-agents
+    - devtools
+  url: https://github.com/BarakChamo/latch
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/BarakChamo/latch
+  github_url: https://github.com/BarakChamo/latch
+  license: Apache-2.0
+  install_command: npm install -g latch-hooks
+  install_candidates:
+    - npm install -g latch-hooks
+  skill_files:
+    - .agents/skills/tenets-audit/SKILL.md
+    - .agents/skills/tenets-check/SKILL.md
+    - .agents/skills/tenets-init/SKILL.md
+    - .agents/skills/tenets-plan/SKILL.md
+    - .agents/skills/tenets-realign/SKILL.md
+    - .agents/skills/tenets-review/SKILL.md
+    - .agents/skills/tenets/SKILL.md
+    - agent/skills/tenets-audit/SKILL.md
+    - agent/skills/tenets-check/SKILL.md
+    - agent/skills/tenets-init/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-23T17:04:53.111Z
+    lane: extract

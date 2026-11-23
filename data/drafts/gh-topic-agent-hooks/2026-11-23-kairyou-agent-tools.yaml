@@ -1,0 +1,79 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-kairyou-agent-tools
+  slug: kairyou-agent-tools
+  type: skill
+  title: kairyou/agent-tools
+  description: >-
+    Reusable skills and integrations for coding agents, including status lines,
+    gateway usage, image understanding, and session logs.
+
+
+    Install (from source README):
+
+    ```bash
+
+    npx -y skills@latest add kairyou/agent-tools --skill <name...> -g -y
+
+    ```
+
+
+    The Skills installer automatically detects and installs to the Skill
+    directories
+
+    of most supported agents.
+
+
+
+    ```bash
+
+    npx -y @kairyou/agent-tools@latest vision -a claude
+
+    ```
+
+
+    Uninstalling keeps your `vision` configuration.
+
+
+
+    `PromptScript does not support global skill installation` applies only to
+
+    PromptScript; installation for other agents is unaffected. See [`skills`
+    issue #1352](https://github.com/vercel-labs/skills/issues/1352).
+
+
+
+    In Bash, install from the npm package (swap `at-commit` for the skills you
+    want)
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - agent-skills
+    - claude-code
+    - codex
+    - coding-agents
+    - deepseek-harness
+    - developer-tools
+    - opencode
+  url: https://github.com/kairyou/agent-tools
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/kairyou/agent-tools
+  github_url: https://github.com/kairyou/agent-tools
+  license: MIT
+  install_command: npx -y
+  install_candidates:
+    - npx -y
+  skill_files:
+    - skills/systems/at-zentao/SKILL.md
+    - skills/workflow/at-commit/SKILL.md
+    - skills/workflow/at-daily-log/SKILL.md
+    - skills/workflow/at-review/SKILL.md
+    - skills/workflow/at-self-eval/SKILL.md
+    - skills/workflow/at-simplify/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-23T17:04:51.912Z
+    lane: extract

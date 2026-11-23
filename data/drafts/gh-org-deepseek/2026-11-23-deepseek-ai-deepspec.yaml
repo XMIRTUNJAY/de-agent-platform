@@ -1,0 +1,26 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-deepseek-ai-deepspec
+  slug: deepseek-ai-deepspec
+  type: reference
+  title: deepseek-ai/DeepSpec
+  description: "DeepSpec: a full-stack codebase for training and evaluating
+    speculative decoding algorithms"
+  category: cat-agentic
+  tags: []
+  url: https://github.com/deepseek-ai/DeepSpec
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/DeepSpec
+  github_url: https://github.com/deepseek-ai/DeepSpec
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-11-23T17:01:20.263Z
+    lane: extract

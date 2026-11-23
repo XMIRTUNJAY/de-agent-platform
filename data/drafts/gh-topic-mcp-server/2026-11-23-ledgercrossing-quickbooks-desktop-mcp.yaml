@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ledgercrossing-quickbooks-desktop-mcp
+  slug: ledgercrossing-quickbooks-desktop-mcp
+  type: mcp
+  title: LedgerCrossing/quickbooks-desktop-mcp
+  description: "MCP server and HTTP API for QuickBooks Desktop: connect Claude,
+    ChatGPT and other AI assistants. Docs and examples; the app is at
+    ledgercrossing.com"
+  category: cat-agentic
+  tags:
+    - chatgpt
+    - claude
+    - gemini-cli-extension
+    - mcp
+    - mcp-server
+    - model-context-protocol
+    - qbxml
+    - quickbooks
+  url: https://github.com/LedgerCrossing/quickbooks-desktop-mcp
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/LedgerCrossing/quickbooks-desktop-mcp
+  github_url: https://github.com/LedgerCrossing/quickbooks-desktop-mcp
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-23T17:02:13.700Z
+    lane: extract

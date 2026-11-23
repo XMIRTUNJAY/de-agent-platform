@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-kitesurf-is-now-open-source
+  slug: kitesurf-is-now-open-source
+  type: reference
+  title: Kitesurf is now open source
+  description: Kitesurf, our experimental browser engine for AI agents, is now
+    open source. Inspect the code, run it locally, or deploy your own instance
+    on Cloudflare Workers.
+  category: cat-agentic
+  tags: []
+  url: https://blog.cloudflare.com/kitesurf-open-source/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/kitesurf-open-source/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-23T17:00:27.964Z
+    published: Fri, 13 Nov 2026 20:20:21 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

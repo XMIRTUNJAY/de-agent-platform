@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-protect-sensitive-data-in-your-traces-new-controls-in-langsmith
+  slug: protect-sensitive-data-in-your-traces-new-controls-in-langsmith
+  type: reference
+  title: "Protect sensitive data in your traces: new controls in LangSmith"
+  description: New controls are now in LangSmith to help teams manage access to
+    sensitive trace data. Learn more.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-23T17:00:36.673Z
+    published: Tue, 17 Nov 2026 21:31:36 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

@@ -1,0 +1,58 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-lakelogic-lakelogic
+  slug: lakelogic-lakelogic
+  type: agent
+  title: LakeLogic/LakeLogic
+  description: |-
+    Run contract-driven data pipelines with Polars, DuckDB or Spark. Define ingestion, transformations, quality checks and outputs in YAML. Quarantine failed rows with reasons.
+
+    Install (from source README):
+    Install the base package:
+
+    ```bash
+    pip install lakelogic
+    ```
+
+    The fastest complete introduction is the [Google Colab quickstart](https://colab.research.google.com/github/LakeLogic/LakeLogic/blob/main/examples/colab/00_quickstart.ipynb). It creates sample data, executes a contract, and shows accepted and quarantined records without requiring a local Spark environment.
+
+    A contract starts with the fields and rules that matter to the data product:
+
+    ```yaml
+    version: 1.0.0
+    dataset: orders
+
+    info:
+      title: E-Commerce Orders
+      owner: data-team@company.com
+      target_layer: silver
+
+    model:
+      fields:
+        - 
+  category: cat-data-observability
+  tags:
+    - apache-iceberg
+    - data-contracts
+    - data-engineering
+    - data-governance
+    - data-lineage
+    - data-observability
+    - data-quality
+    - data-validation
+  url: https://github.com/LakeLogic/LakeLogic
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/LakeLogic/LakeLogic
+  github_url: https://github.com/LakeLogic/LakeLogic
+  license: Apache-2.0
+  install_command: pip install lakelogic
+  install_candidates:
+    - pip install lakelogic
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-23T17:04:24.171Z
+    lane: extract

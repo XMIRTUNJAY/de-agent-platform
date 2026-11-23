@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-morluto-rea
+  slug: morluto-rea
+  type: skill
+  title: morluto/rea
+  description: >-
+    Reverse engineer anything with agents, from app behavior down to native
+    binaries.
+
+
+    Install (from source README):
+
+    **[Get started at rea.tools](https://rea.tools/get-started/)** for
+    step-by-step
+
+    instructions by operating system, agent, and analysis provider.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai
+    - android
+    - claude-code
+    - cli
+    - cpp
+    - dsh-plugin
+    - html
+  url: https://github.com/morluto/rea
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/morluto/rea
+  github_url: https://github.com/morluto/rea
+  license: MIT
+  install_command: npx rea-agents
+  install_candidates:
+    - npx rea-agents
+  skill_files:
+    - .agents/skills/rea-analysis-optimization/SKILL.md
+    - .agents/skills/rea-changelog-update/SKILL.md
+    - .agents/skills/rea-ci-tests-audit/SKILL.md
+    - .agents/skills/rea-tool-design/SKILL.md
+    - .agents/skills/reverse-engineer-anything/SKILL.md
+    - .cursor-plugin/skills/reverse-engineer-anything/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-23T17:02:23.957Z
+    lane: extract

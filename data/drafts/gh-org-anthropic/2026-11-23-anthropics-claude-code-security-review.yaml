@@ -1,0 +1,59 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-anthropics-claude-code-security-review
+  slug: anthropics-claude-code-security-review
+  type: agent
+  title: anthropics/claude-code-security-review
+  description: >-
+    An AI-powered security review GitHub Action using Claude to analyze code
+    changes for security vulnerabilities.
+
+
+    Install (from source README):
+
+    Add this to your repository's `.github/workflows/security.yml`:
+
+
+    ```yaml
+
+    name: Security Review
+
+
+    permissions:
+      pull-requests: write  # Needed for leaving PR comments
+      contents: read
+
+    on:
+      pull_request:
+
+    jobs:
+      security:
+        runs-on: ubuntu-latest
+        steps:
+          - uses: actions/checkout@v4
+            with:
+              ref: ${{ github.event.pull_request.head.sha || github.sha }}
+              fetch-depth: 2
+          
+          - uses: anthropics/claude-code-security-review@main
+            with:
+              comment-pr: true
+              claude-api-key: ${{ secrets.CLAUDE_API_KEY }}
+    ```
+  category: cat-agentic
+  tags: []
+  url: https://github.com/anthropics/claude-code-security-review
+  publisher: GitHub org — Anthropic (claude, agents, skills)
+  source_url: https://github.com/anthropics/claude-code-security-review
+  github_url: https://github.com/anthropics/claude-code-security-review
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-anthropic
+    extracted_at: 2026-11-23T17:00:55.197Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-announcing-data-annotation-queues
+  slug: announcing-data-annotation-queues
+  type: reference
+  title: Announcing Data Annotation Queues
+  description: Review logs, annotate data, and build datasets with LangSmith s
+    Data Annotation Queues. Improve LLM app performance from prototype to
+    production.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/announcing-data-annotation-queue
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/announcing-data-annotation-queue
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-23T17:00:36.672Z
+    published: Thu, 19 Nov 2026 13:36:39 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

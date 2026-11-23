@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-letter-from-our-founders
+  slug: a-letter-from-our-founders
+  type: reference
+  title: A letter from our founders
+  description: "Our founders on the age of intelligence: agents, open data
+    infrastructure, and the humans building the agentic future."
+  category: cat-agentic
+  tags: []
+  url: https://www.getdbt.com/blog/founders-letter
+  publisher: dbt Labs Blog
+  kind: blog
+  why: null
+  source_url: https://www.getdbt.com/blog/founders-letter
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: dbt-labs
+    extracted_at: 2026-11-23T17:00:26.889Z
+    published: Wed, 11 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-infrastructure
+    suggested_type: null

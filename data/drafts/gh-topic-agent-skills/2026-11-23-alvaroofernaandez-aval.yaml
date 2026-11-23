@@ -1,0 +1,72 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-alvaroofernaandez-aval
+  slug: alvaroofernaandez-aval
+  type: skill
+  title: alvaroofernaandez/aval
+  description: >-
+    Engineering harness for AI coding agents (Claude Code, OpenCode): rules,
+    memory, skills, hooks and quality gates, all verified by tests. One Go
+    binary for macOS, Linux and Windows.
+
+
+    Install (from source README):
+
+    **1. Get the binary.** Any of these; the rest is the same.
+
+
+    ```sh
+
+    npx @alvaroofernaandez/aval@next install   # no clone needed; prerelease
+    from npm
+
+    go install github.com/alvaroofernaandez/aval/cmd/aval@latest
+
+    ```
+
+
+    Or download an archive from
+    [Releases](https://github.com/alvaroofernaandez/aval/releases) (checksums in
+    `SHA256SUMS`).
+
+
+    **2. Run `aval`.** On a terminal, a bare `aval` opens the **hub**: the
+    wordmark, a status panel (version from the update cache, repo, doctor, last
+    backup, theme) and a menu. Opening it writes nothing and makes no network
+    calls. Each entry has an icon, and some a ba
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - developer-experience
+    - developer-tools
+    - ghostty
+    - golang
+    - harness
+  url: https://github.com/alvaroofernaandez/aval
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/alvaroofernaandez/aval
+  github_url: https://github.com/alvaroofernaandez/aval
+  license: MIT
+  install_command: npx @alvaroofernaandez/aval@next
+  install_candidates:
+    - npx @alvaroofernaandez/aval@next
+  skill_files:
+    - .claude/skills/aval-architecture/SKILL.md
+    - .claude/skills/aval-docs/SKILL.md
+    - .claude/skills/aval-release-notes/SKILL.md
+    - .claude/skills/aval-release/SKILL.md
+    - .claude/skills/aval-testing/SKILL.md
+    - skills/accessibility/SKILL.md
+    - skills/ai-sdk-5/SKILL.md
+    - skills/architecture-evidence/SKILL.md
+    - skills/branch-pr/SKILL.md
+    - skills/chained-pr/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-23T17:02:27.630Z
+    lane: extract

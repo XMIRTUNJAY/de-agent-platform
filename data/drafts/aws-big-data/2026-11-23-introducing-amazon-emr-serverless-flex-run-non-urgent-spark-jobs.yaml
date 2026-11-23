@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-amazon-emr-serverless-flex-run-non-urgent-spark-jobs
+  slug: introducing-amazon-emr-serverless-flex-run-non-urgent-spark-jobs
+  type: reference
+  title: "Introducing Amazon EMR Serverless Flex: Run non-urgent Spark jobs at a
+    discount"
+  description: Amazon EMR Serverless Flex is a new execution option that runs
+    non-urgent Spark batch jobs on spare compute capacity at a fixed 60%
+    discount compared to standard pricing. Flex handles Availability Zone
+    selection, instance diversification, driver protection, and automatic
+    retries,
+  category: cat-spark
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/introducing-amazon-emr-serverless-flex-run-non-urgent-spark-jobs-at-a-discount/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/introducing-amazon-emr-serverless-flex-run-non-urgent-spark-jobs-at-a-discount/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-23T17:00:21.116Z
+    published: Thu, 19 Nov 2026 20:58:07 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-spark
+    suggested_type: null

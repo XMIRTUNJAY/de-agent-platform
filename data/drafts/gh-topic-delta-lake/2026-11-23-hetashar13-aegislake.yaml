@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hetashar13-aegislake
+  slug: hetashar13-aegislake
+  type: agent
+  title: HetAshar13/AegisLake
+  description: Replays card-payment corrections and prototypes human-reviewed SQL
+    remediation with PySpark, Delta Lake, dbt, SQLglot and LangGraph.
+  category: cat-lakehouse
+  tags:
+    - databricks
+    - dbt-core
+    - delta-lake
+    - duckdb
+    - financial-engineering
+    - fintech
+    - langgraph
+    - pyspark
+  url: https://github.com/HetAshar13/AegisLake
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/HetAshar13/AegisLake
+  github_url: https://github.com/HetAshar13/AegisLake
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-23T17:03:27.839Z
+    lane: extract

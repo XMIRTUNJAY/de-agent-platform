@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-tale-of-two-houses-a-comparison-between-streamhouse-and-lakeho
+  slug: a-tale-of-two-houses-a-comparison-between-streamhouse-and-lakeho
+  type: reference
+  title: "A Tale of Two Houses: A Comparison Between Streamhouse and Lakehouse"
+  description: Compare streamhouse and lakehouse data architectures, learn which
+    workloads each one fits and how they complement each other.
+  category: cat-lakehouse
+  tags: []
+  url: https://www.confluent.io/blog/a-tale-of-two-houses-streamhouse-lakehouse/
+  publisher: Confluent Blog (Kafka/Flink/Streaming)
+  kind: blog
+  why: null
+  source_url: https://www.confluent.io/blog/a-tale-of-two-houses-streamhouse-lakehouse/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: confluent
+    extracted_at: 2026-11-23T17:00:26.310Z
+    published: Wed, 04 Nov 2026 15:53:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-lakehouse
+    suggested_type: tutorial

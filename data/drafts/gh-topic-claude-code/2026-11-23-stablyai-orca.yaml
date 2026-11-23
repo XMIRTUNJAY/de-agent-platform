@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-stablyai-orca
+  slug: stablyai-orca
+  type: skill
+  title: stablyai/orca
+  description: Orca lets you run a fleet of bots with your own subscription (e.g.
+    Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote
+    runtime.
+  category: cat-agentic
+  tags:
+    - agent-ide
+    - ai-agents
+    - automation
+    - bot
+    - claude-code
+    - codex
+    - ghostty
+    - grok-bot
+  url: https://github.com/stablyai/orca
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/stablyai/orca
+  github_url: https://github.com/stablyai/orca
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - resources/native-chat-visuals/skills/orca-chat-visuals/SKILL.md
+    - skills/jira-tickets/SKILL.md
+    - skills/linear-tickets/SKILL.md
+    - skills/orca-cli/SKILL.md
+    - skills/orca-computer-use/SKILL.md
+    - skills/orca-emulator-android/SKILL.md
+    - skills/orca-emulator/SKILL.md
+    - skills/orca-jira/SKILL.md
+    - skills/orca-linear/SKILL.md
+    - skills/orca-per-workspace-env/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-23T17:02:08.250Z
+    lane: extract

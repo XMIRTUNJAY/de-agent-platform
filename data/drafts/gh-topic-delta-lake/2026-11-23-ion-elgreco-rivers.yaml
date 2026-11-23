@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ion-elgreco-rivers
+  slug: ion-elgreco-rivers
+  type: skill
+  title: ion-elgreco/rivers
+  description: >-
+    Rivers is an orchestration platform for data and ML pipelines, written in
+    Rust for native performance with a Python-first development experience.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install rivers
+
+    ```
+
+
+    Optional extras for IO handlers:
+
+
+    ```bash
+
+    pip install rivers[delta]     # Delta Lake support
+
+    pip install rivers[iceberg]   # Apache Iceberg support
+
+    pip install rivers[iceberg-pyspark]  # Apache Iceberg through PySpark
+
+    pip install rivers[pyarrow]   # PyArrow table support
+
+    pip install rivers[polars]    # Polars DataFrame support
+
+    ```
+  category: cat-lakehouse
+  tags:
+    - data-analytics
+    - data-engineering
+    - data-orchestrator
+    - data-pipelines
+    - data-science
+    - dataops
+    - delta-lake
+    - etl
+  url: https://github.com/ion-elgreco/rivers
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/ion-elgreco/rivers
+  github_url: https://github.com/ion-elgreco/rivers
+  license: Apache-2.0
+  install_command: pip install rivers
+  install_candidates:
+    - pip install rivers
+    - pip install rivers[delta]
+    - pip install rivers[iceberg]
+    - pip install rivers[iceberg-pyspark]
+    - pip install rivers[pyarrow]
+  skill_files:
+    - skills/migrate-to-rivers/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-23T17:03:29.762Z
+    lane: extract

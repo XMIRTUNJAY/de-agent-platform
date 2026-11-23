@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-rypl-ai-rypl
+  slug: rypl-ai-rypl
+  type: reference
+  title: rypl-ai/rypl
+  description: AI replies and moderation for Facebook and Instagram comments and
+    DMs, plus TikTok ad comments. API and MCP server. Flat pricing, no comment
+    limit.
+  category: cat-agentic
+  tags:
+    - ad-comments
+    - ai
+    - ai-agents
+    - api
+    - automation
+    - comment-moderation
+    - customer-support
+    - facebook
+  url: https://github.com/rypl-ai/rypl
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/rypl-ai/rypl
+  github_url: https://github.com/rypl-ai/rypl
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-23T17:02:16.214Z
+    lane: extract

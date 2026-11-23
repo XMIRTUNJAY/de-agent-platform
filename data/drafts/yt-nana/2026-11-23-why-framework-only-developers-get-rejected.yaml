@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-framework-only-developers-get-rejected
+  slug: why-framework-only-developers-get-rejected
+  type: reference
+  title: Why Framework-Only Developers Get Rejected 🛑
+  description: Summary pending review — see the source.
+  category: null
+  tags: []
+  url: https://www.youtube.com/shorts/dS4AFQkC2I4
+  publisher: TechWorld with Nana (devops/data infra)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/shorts/dS4AFQkC2I4
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-nana
+    extracted_at: 2026-11-23T17:00:50.074Z
+    published: 2026-11-18T16:00:20+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

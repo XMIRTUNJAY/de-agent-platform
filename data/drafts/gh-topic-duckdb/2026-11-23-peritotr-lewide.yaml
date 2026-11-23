@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-peritotr-lewide
+  slug: peritotr-lewide
+  type: agent
+  title: peritotr/lewide
+  description: >-
+    Free, open-source database client and SQL editor for PostgreSQL, MySQL,
+    SQLite, SQL Server, ClickHouse, DuckDB, Redis, MongoDB, Qdrant and Neo4j,
+    with an AI assistant.
+
+
+    Install (from source README):
+
+    Download the installer for your system from the
+
+    **[latest release](https://github.com/peritotr/lewide/releases/latest)**:
+
+
+    | System | File |
+
+    |---|---|
+
+    | macOS, Apple silicon (M1 and later) | `LewIDE_…_aarch64.dmg` |
+
+    | macOS, Intel | `LewIDE_…_x64.dmg` |
+
+    | Windows 10 and 11 | `LewIDE_…_x64-setup.exe` or `.msi` |
+
+    | Linux | `.AppImage` (any distribution), `.deb` (Debian, Ubuntu) or `.rpm`
+    (Fedora, openSUSE) |
+
+
+    The installers are not signed with a paid developer certificate yet, so the
+
+    first launch shows a warning:
+
+
+    - **macOS:** open the app once, then go to System Settings → Privacy &
+    Security an
+  category: cat-databases
+  tags:
+    - ai-assistant
+    - clickhouse
+    - database-client
+    - database-gui
+    - database-management
+    - dbeaver-alternative
+    - duckdb
+    - mongodb
+  url: https://github.com/peritotr/lewide
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/peritotr/lewide
+  github_url: https://github.com/peritotr/lewide
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-23T17:03:41.115Z
+    lane: extract

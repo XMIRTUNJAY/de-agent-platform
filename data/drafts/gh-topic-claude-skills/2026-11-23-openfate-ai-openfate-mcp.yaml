@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-openfate-ai-openfate-mcp
+  slug: openfate-ai-openfate-mcp
+  type: skill
+  title: openfate-ai/openfate-mcp
+  description: |-
+    OpenFate Bazi MCP server with deterministic Four Pillars calculation, True Solar Time, branch interactions, and reverse Bazi lookup.
+
+    Install (from source README):
+    **Claude Desktop.** Download the [v0.4.0 desktop extension (.mcpb)](https://github.com/openfate-ai/openfate-mcp/releases/download/v0.4.0/openfate-bazi-mcp-v0.4.0.mcpb) and open it in a client that supports desktop extensions. The release includes its runtime dependencies. [Release notes](https://github.com/openfate-ai/openfate-mcp/releases/tag/v0.4.0)
+
+    **Claude Code.** With Node.js 20+ and `npx` on your path, run:
+
+    ```sh
+    claude mcp add --transport stdio openfate-bazi -- npx -y @openfate/bazi-mcp@0.4.0
+    ```
+
+    Run `claude mcp get openfate-bazi` to check the connection. **Cursor and Cline** can lau
+  category: cat-agentic
+  tags:
+    - claude-skills
+    - four-pillars
+    - mcp
+    - openfate
+    - true-solar-time
+  url: https://github.com/openfate-ai/openfate-mcp
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/openfate-ai/openfate-mcp
+  github_url: https://github.com/openfate-ai/openfate-mcp
+  license: MIT
+  install_command: npx -y
+  install_candidates:
+    - npx -y
+  skill_files:
+    - skills/openfate-bazi/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-23T17:04:57.634Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-inside-kvrocks
+  slug: inside-kvrocks
+  type: reference
+  title: Inside Kvrocks
+  description: "How Valkey/Redis data lives on RocksDB Based on my Percona Live
+    2026 talk On-disk and Redis Compatible: Evaluating Kvrocks. I will cover
+    benchmarking Kvrocks in a separate post. We all run Valkey or Redis for
+    well-known reasons: all the data lives in RAM, and it s fast. Storing d"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/inside-kvrocks/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/inside-kvrocks/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-23T17:00:48.542Z
+    published: Mon, 16 Nov 2026 21:49:34 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

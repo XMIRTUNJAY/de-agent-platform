@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-postgresql-19-is-available-on-lakebase
+  slug: postgresql-19-is-available-on-lakebase
+  type: reference
+  title: PostgreSQL 19 is available on Lakebase
+  description: PostgreSQL 19 reached GA today and it's already available on
+    Lakebase. New major...
+  category: cat-sql
+  tags: []
+  url: https://www.databricks.com/blog/postgresql-19-available-lakebase
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/postgresql-19-available-lakebase
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-23T17:00:25.171Z
+    published: Thu, 19 Nov 2026 15:31:46 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+    suggested_type: null

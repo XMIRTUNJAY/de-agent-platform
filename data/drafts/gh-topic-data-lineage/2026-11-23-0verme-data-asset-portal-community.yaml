@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-0verme-data-asset-portal-community
+  slug: 0verme-data-asset-portal-community
+  type: agent
+  title: 0verme/data-asset-portal-community
+  description: 数据资产门户（Data Asset Portal）：面向数仓团队的轻量数据资产目录，支持数据资产管理、字段映射与血缘分析。 / A
+    lightweight data asset catalog for data warehouse teams.
+  category: cat-warehouses
+  tags:
+    - data-assets
+    - data-catalog
+    - data-governance
+    - data-lineage
+    - fastapi
+    - metadata
+    - react
+  url: https://github.com/0verme/data-asset-portal-community
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/0verme/data-asset-portal-community
+  github_url: https://github.com/0verme/data-asset-portal-community
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-23T17:04:15.591Z
+    lane: extract

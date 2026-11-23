@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-design-once-deploy-at-scale-building-a-template-driven-ml-ecosys
+  slug: design-once-deploy-at-scale-building-a-template-driven-ml-ecosys
+  type: reference
+  title: "Design Once, Deploy at Scale: Building a Template-Driven ML Ecosystem"
+  description: As ML ecosystems grow to a large number of production models, the
+    bottleneck is no longer inventing new techniques to improve these models,
+    but rather shipping them reliably and efficiently across a fragmented model
+    space, creating a rising tide that lifts all the boats. At Meta,
+  category: cat-agentic
+  tags: []
+  url: https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/11/18/ml-applications/design-once-deploy-at-scale-template-driven-ml-ecosystem/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-11-23T17:00:29.484Z
+    published: Wed, 18 Nov 2026 16:59:38 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

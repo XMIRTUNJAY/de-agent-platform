@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-davidvictor-metamodern-skills
+  slug: davidvictor-metamodern-skills
+  type: skill
+  title: davidvictor/metamodern-skills
+  description: >-
+    Practical agent skills for prompting, writing, brand development, project
+    work, and engineering. Install individually in Codex and Claude Code.
+
+
+    Install (from source README):
+
+    Requires Node.js 22+ with npm and either Codex or Claude Code. The examples
+    pin the tested [Skills CLI](https://github.com/vercel-labs/skills) version.
+    They install for both agents; omit either `--agent` option if you use only
+    one.
+
+
+    Install Prompt and Writing globally:
+
+
+    ```bash
+
+    npx --yes skills@1.7.0 add davidvictor/metamodern-skills \
+      --skill metamodern-shape-prompt \
+      --skill metamodern-refine-writing \
+      --global --agent codex --agent claude-code --yes
+    ```
+
+
+    Browse the collection without installing:
+
+
+    ```bash
+
+    npx --yes skills@1.7.0 add davidvictor/metamodern-skills --list
+
+    ```
+
+
+    Install ever
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-code
+    - codex
+    - design
+    - developer-tools
+    - prompting
+  url: https://github.com/davidvictor/metamodern-skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/davidvictor/metamodern-skills
+  github_url: https://github.com/davidvictor/metamodern-skills
+  license: MIT
+  install_command: npx --yes
+  install_candidates:
+    - npx --yes
+  skill_files:
+    - metamodern-bootstrap-app/SKILL.md
+    - metamodern-build-brand-world/SKILL.md
+    - metamodern-configure-engineering/SKILL.md
+    - metamodern-develop-brand/SKILL.md
+    - metamodern-execute-development/SKILL.md
+    - metamodern-explore-brand-expression/SKILL.md
+    - metamodern-export-pdf/SKILL.md
+    - metamodern-fix-development/SKILL.md
+    - metamodern-initiate-engineering/SKILL.md
+    - metamodern-interface-studio/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-23T17:02:24.610Z
+    lane: extract

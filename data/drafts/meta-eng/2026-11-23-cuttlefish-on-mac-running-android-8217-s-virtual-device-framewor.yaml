@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-cuttlefish-on-mac-running-android-8217-s-virtual-device-framewor
+  slug: cuttlefish-on-mac-running-android-8217-s-virtual-device-framewor
+  type: reference
+  title: "Cuttlefish on Mac: Running Android&#8217;s Virtual Device Framework
+    Natively on Apple Silicon"
+  description: "How Meta's Reality Labs brought Cuttlefish and its QEMU backend to
+    macOS and Apple silicon. [...] Read More... The post Cuttlefish on Mac:
+    Running Android s Virtual Device Framework Natively on Apple Silicon
+    appeared first on Engineering at Meta ."
+  category: null
+  tags: []
+  url: https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-11-23T17:00:29.485Z
+    published: Fri, 13 Nov 2026 17:00:39 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-four-ai-architecture-patterns-for-regulated-industries
+  slug: four-ai-architecture-patterns-for-regulated-industries
+  type: architecture
+  title: Four AI Architecture Patterns for Regulated Industries
+  description: Enterprise AI cannot replace every deterministic control. These
+    four patterns help...
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/ai-architecture-patterns-regulated-industries
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/ai-architecture-patterns-regulated-industries
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-23T17:00:25.169Z
+    published: Thu, 19 Nov 2026 19:30:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: architecture

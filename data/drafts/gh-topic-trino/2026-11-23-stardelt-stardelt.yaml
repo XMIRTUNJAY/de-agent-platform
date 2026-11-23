@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-stardelt-stardelt
+  slug: stardelt-stardelt
+  type: skill
+  title: stardelt/stardelt
+  description: "The open-source data platform you actually own: SQL over Iceberg,
+    notebooks, pipelines and dashboards on any Kubernetes cluster."
+  category: cat-warehouses
+  tags:
+    - airflow
+    - data-platform
+    - iceberg
+    - jupyterhub
+    - kubernetes
+    - lakehouse
+    - lakekeeper
+    - open-source
+  url: https://github.com/stardelt/stardelt
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/stardelt/stardelt
+  github_url: https://github.com/stardelt/stardelt
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - python/stardelt/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-23T17:03:43.877Z
+    lane: extract

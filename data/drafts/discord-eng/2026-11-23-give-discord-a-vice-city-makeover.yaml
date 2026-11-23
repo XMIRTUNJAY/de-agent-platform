@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-give-discord-a-vice-city-makeover
+  slug: give-discord-a-vice-city-makeover
+  type: reference
+  title: Give Discord a Vice City Makeover
+  description: We’ve got a limited-time custom theme, app icon, and Display Name
+    Style to celebrate the launch of Grand Theft Auto VI.
+  category: null
+  tags: []
+  url: https://discord.com/blog/vice-city-theme-available-in-discord
+  publisher: Discord Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://discord.com/blog/vice-city-theme-available-in-discord
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: discord-eng
+    extracted_at: 2026-11-23T17:00:32.038Z
+    published: Mon, 16 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

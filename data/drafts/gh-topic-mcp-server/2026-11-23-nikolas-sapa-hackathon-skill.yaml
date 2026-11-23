@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-nikolas-sapa-hackathon-skill
+  slug: nikolas-sapa-hackathon-skill
+  type: skill
+  title: nikolas-sapa/hackathon-skill
+  description: >-
+    Agent skill + MCP that turns a coding agent into a hackathon teammate: brief
+    decoding, rubric scoring, scope cutting, demo pacing.
+
+
+    Install (from source README):
+
+    ```bash
+
+    npx skills add nikolas-sapa/hackathon-skill      # any agent: Claude Code,
+    Cursor, Codex, Gemini, 50+ hosts
+
+    ./install.sh                                   # local clone: detects
+    harness dirs and installs
+
+    npx hackathon-skill plan --hours 48            # CLI only, stdlib Python 3
+
+    ```
+
+
+    | Harness | Command |
+
+    |---|---|
+
+    | Claude Code | `/plugin marketplace add nikolas-sapa/hackathon-skill` then
+    `/plugin install hackathon-skill` |
+
+    | Cursor | `npx skills add nikolas-sapa/hackathon-skill` |
+
+    | Codex | `codex plugin marketplace add nikolas-sapa/hackathon-skill
+    --sparse .claude-plugin` |
+
+    | Gemini 
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - codex
+    - cursor
+    - devpost
+    - hackathon
+    - mcp-server
+  url: https://github.com/nikolas-sapa/hackathon-skill
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/nikolas-sapa/hackathon-skill
+  github_url: https://github.com/nikolas-sapa/hackathon-skill
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+    - npx hackathon-skill
+  skill_files:
+    - skills/hackathon/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-23T17:02:17.643Z
+    lane: extract

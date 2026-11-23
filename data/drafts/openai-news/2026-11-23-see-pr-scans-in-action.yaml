@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-see-pr-scans-in-action
+  slug: see-pr-scans-in-action
+  type: reference
+  title: See PR scans in action
+  description: Watch a walkthrough of PR scans and see how the presenter reviews
+    scan results in a pull request workflow.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/learn/pr-scans-demo
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/learn/pr-scans-demo
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-23T17:00:33.754Z
+    published: Thu, 19 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

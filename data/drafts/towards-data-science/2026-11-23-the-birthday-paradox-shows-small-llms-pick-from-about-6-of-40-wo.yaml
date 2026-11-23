@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-birthday-paradox-shows-small-llms-pick-from-about-6-of-40-wo
+  slug: the-birthday-paradox-shows-small-llms-pick-from-about-6-of-40-wo
+  type: reference
+  title: The Birthday Paradox Shows Small LLMs Pick From About 6 of 40 Words
+  description: "Ask the same question 300 times, count the repeats, and solve for
+    N: a few lines of Python that work on any chatbot you can type into. The
+    post The Birthday Paradox Shows Small LLMs Pick From About 6 of 40 Words
+    appeared first on Towards Data Science ."
+  category: cat-python
+  tags: []
+  url: https://towardsdatascience.com/the-birthday-paradox-shows-small-llms-pick-from-about-6-of-40-words/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/the-birthday-paradox-shows-small-llms-pick-from-about-6-of-40-words/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-23T17:00:39.133Z
+    published: Mon, 23 Nov 2026 13:30:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-python
+      - cat-agentic
+    suggested_type: tutorial

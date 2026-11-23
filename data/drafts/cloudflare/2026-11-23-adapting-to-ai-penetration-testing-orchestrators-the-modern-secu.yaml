@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-adapting-to-ai-penetration-testing-orchestrators-the-modern-secu
+  slug: adapting-to-ai-penetration-testing-orchestrators-the-modern-secu
+  type: reference
+  title: "Adapting to AI penetration testing orchestrators: The Modern Security Model"
+  description: AI-orchestrated penetration testing platforms like ARTEX have
+    become increasingly powerful tools enabling effective attacks on exposed
+    infrastructure. Here we share Cloudflare’s observations and recommended
+    countermeasures.
+  category: cat-data-formats
+  tags: []
+  url: https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/adapting-to-ai-penetration-testing-orchestrators/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-23T17:00:27.964Z
+    published: Fri, 13 Nov 2026 19:26:07 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-infrastructure
+    suggested_type: null

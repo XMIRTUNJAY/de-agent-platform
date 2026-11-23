@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-adityajagtap18-logimesh-supply-chain-lakehouse
+  slug: adityajagtap18-logimesh-supply-chain-lakehouse
+  type: reference
+  title: AdityaJagtap18/logimesh-supply-chain-lakehouse
+  description: Modern data stack logistics lakehouse with Apache Airflow, dbt,
+    Apache Iceberg, DuckDB, Google BigQuery, and Great Expectations.
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/AdityaJagtap18/logimesh-supply-chain-lakehouse
+  publisher: GitHub topic — Great Expectations ecosystem
+  kind: blog
+  why: null
+  source_url: https://github.com/AdityaJagtap18/logimesh-supply-chain-lakehouse
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-23T17:04:41.007Z
+    published: 2026-11-20T07:31:39Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-lakehouse
+      - cat-data-quality
+      - cat-databases
+    suggested_type: null

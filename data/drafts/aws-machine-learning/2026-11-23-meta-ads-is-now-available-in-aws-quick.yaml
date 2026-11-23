@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-meta-ads-is-now-available-in-aws-quick
+  slug: meta-ads-is-now-available-in-aws-quick
+  type: reference
+  title: Meta ads is now available in AWS Quick
+  description: AWS Quick now has a Meta ads AI connector. Meta advertisers can use
+    natural language in Quick to create, manage, and analyze campaigns while
+    staying connected to the Meta ad management network, and combine Meta ad
+    data with first- and third-party sources to build dashboards, docu
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-23T17:00:21.578Z
+    published: Sun, 22 Nov 2026 01:59:13 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+    suggested_type: null

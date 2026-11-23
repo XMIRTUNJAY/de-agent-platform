@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-konethegreat-agentos-studio
+  slug: konethegreat-agentos-studio
+  type: skill
+  title: konethegreat/agentos-studio
+  description: Stop copy-pasting prompts between terminals and IDEs. 1-click
+    bootstrapper and live control plane for Hermes, Claude Code, Qoder,
+    Antigravity, Obsidian and Notion, with a native Rust MCP bus.
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - claude-code
+    - mcp
+    - notion
+    - obsidian
+    - react
+    - rust
+    - tauri
+  url: https://github.com/konethegreat/agentos-studio
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/konethegreat/agentos-studio
+  github_url: https://github.com/konethegreat/agentos-studio
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - examples/capabilities/community-file-count/SKILL.md
+    - examples/capabilities/release-notes/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-23T17:02:10.611Z
+    lane: extract

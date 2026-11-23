@@ -1,0 +1,25 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-formal-quantum-computation
+  slug: google-deepmind-formal-quantum-computation
+  type: agent
+  title: google-deepmind/formal-quantum-computation
+  description: A Lean 4 library for formally specifying and verifying quantum
+    programs, grounded in quantum Hoare logic with classical variables.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/formal-quantum-computation
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/formal-quantum-computation
+  github_url: https://github.com/google-deepmind/formal-quantum-computation
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-23T17:01:00.472Z
+    lane: extract

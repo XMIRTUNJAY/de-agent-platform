@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-clairic-hit-98-accuracy-on-72-8-of-questions-via-confidence-scor
+  slug: clairic-hit-98-accuracy-on-72-8-of-questions-via-confidence-scor
+  type: reference
+  title: Clairic Hit 98% Accuracy on 72.8% of Questions via Confidence Scores
+  description: With a 0.9 confidence cutoff, Cloudflare's System One model handles
+    the easy cases and routes the rest to a bigger, slower LLM like Luna. The
+    post Clairic Hit 98% Accuracy on 72.8% of Questions via Confidence Scores
+    appeared first on Towards Data Science .
+  category: cat-production-operations
+  tags: []
+  url: https://towardsdatascience.com/clairic-hit-98-accuracy-on-728-of-questions-via-confidence-scores/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/clairic-hit-98-accuracy-on-728-of-questions-via-confidence-scores/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-23T17:00:39.134Z
+    published: Fri, 20 Nov 2026 15:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-production-operations
+      - cat-agentic
+    suggested_type: tutorial

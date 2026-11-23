@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-bob88p-supplychain-platform
+  slug: bob88p-supplychain-platform
+  type: reference
+  title: bob88p/supplychain-platform
+  description: "End-to-end supply chain data platform: PostgreSQL CDC -> Kafka ->
+    Iceberg lakehouse with Spark, dbt/Trino, Airflow, Great Expectations and
+    Power BI"
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/bob88p/supplychain-platform
+  publisher: GitHub topic — Great Expectations ecosystem
+  kind: blog
+  why: null
+  source_url: https://github.com/bob88p/supplychain-platform
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-23T17:04:40.729Z
+    published: 2026-11-21T03:16:41Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-lakehouse
+      - cat-data-quality
+      - cat-sql
+    suggested_type: tutorial

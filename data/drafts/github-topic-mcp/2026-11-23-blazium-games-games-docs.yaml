@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-blazium-games-games-docs
+  slug: blazium-games-games-docs
+  type: skill
+  title: blazium-games/games_docs
+  description: >-
+    Official Blazium Games plugin for Cursor (MCP + skills) and Blazium Games
+    documentation
+
+
+    Install (from source README):
+
+    Read the site at [docs.blazium.games](https://docs.blazium.games).
+
+
+    To use the plugin, add `blazium-games/games_skill` from **Cursor Settings >
+    Plugins**, then enable **Blazium Games**.
+
+
+    ```bash
+
+    npm install @blazium-games/skills
+
+    ```
+
+
+    The first time the agent uses a Blazium Games tool, Cursor opens a browser
+    for the Blazium Games sign-in and consent page. No key is stored in the
+    plugin.
+  category: cat-agentic
+  tags:
+    - blazium
+    - crash-reporting
+    - cursor
+    - cursor-plugin
+    - docusaurus
+    - game-distribution
+    - gamedev
+    - mcp
+  url: https://github.com/blazium-games/games_docs
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/blazium-games/games_docs
+  github_url: https://github.com/blazium-games/games_docs
+  license: MIT
+  install_command: npm install @blazium-games/skills
+  install_candidates:
+    - npm install @blazium-games/skills
+    - npm install -g @blazium-games/cli
+  skill_files:
+    - skills/blazium-games-analytics/SKILL.md
+    - skills/blazium-games-crash-reporting/SKILL.md
+    - skills/blazium-games-debug-crash/SKILL.md
+    - skills/blazium-games-deploy/SKILL.md
+    - skills/blazium-games-get-started/SKILL.md
+    - skills/blazium-games-keys/SKILL.md
+    - skills/blazium-games-lobby-pack/SKILL.md
+    - skills/blazium-games-module/SKILL.md
+    - skills/blazium-games-player/SKILL.md
+    - skills/blazium-games-plugin/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-23T17:02:47.862Z
+    lane: extract

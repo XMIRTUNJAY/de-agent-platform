@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-le-chonk-built-for-coders-trusted-by-defenders
+  slug: le-chonk-built-for-coders-trusted-by-defenders
+  type: reference
+  title: "Le Chonk: Built for Coders, Trusted by Defenders."
+  description: The weights of Mistral Large 4 (Le Chonk) are now open. A 1T
+    parameter multimodal model, and best open-weight model for coding, trained
+    in Europe.
+  category: cat-agentic
+  tags: []
+  url: https://mistral.ai/news/mistral-large-4-oss/
+  publisher: Mistral AI News
+  kind: blog
+  why: null
+  source_url: https://mistral.ai/news/mistral-large-4-oss/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: mistral-news
+    extracted_at: 2026-11-23T17:00:34.266Z
+    published: Thu, 29 Oct 2026 12:00:07 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

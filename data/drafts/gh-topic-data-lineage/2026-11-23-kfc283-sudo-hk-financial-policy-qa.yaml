@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-kfc283-sudo-hk-financial-policy-qa
+  slug: kfc283-sudo-hk-financial-policy-qa
+  type: reference
+  title: kfc283-sudo/hk-financial-policy-qa
+  description: Ask questions of Hong Kong financial-policy papers (LegCo Panel on
+    Financial Affairs, 2022 to now). Every answer quotes its source, and each
+    quote is checked by code before it is shown.
+  category: cat-data-observability
+  tags:
+    - amazon-bedrock
+    - data-lineage
+    - hong-kong
+    - llm-evaluation
+    - open-data
+    - rag
+    - retrieval
+  url: https://github.com/kfc283-sudo/hk-financial-policy-qa
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/kfc283-sudo/hk-financial-policy-qa
+  github_url: https://github.com/kfc283-sudo/hk-financial-policy-qa
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-23T17:04:13.155Z
+    lane: extract

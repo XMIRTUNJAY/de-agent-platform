@@ -1,0 +1,60 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ankushbl6-quiver
+  slug: ankushbl6-quiver
+  type: agent
+  title: AnkushBL6/quiver
+  description: >-
+    One skill library for every coding agent. Install an Agent Skill once;
+    Claude Code, Codex, Cursor and 60+ agents see it.
+
+
+    Install (from source README):
+
+    **macOS app:** download the `.dmg` from
+    [Releases](https://github.com/AnkushBL6/quiver/releases/latest) (universal:
+    Apple Silicon and Intel, macOS 12+).
+
+
+    **Windows app:** download `Quiver-windows-x64-setup.exe` from
+    [Releases](https://github.com/AnkushBL6/quiver/releases/latest) (Windows 10
+    and 11, 64-bit). It installs for the current user, so no admin rights are
+    needed. The installer isn't code-signed yet, so SmartScreen may show
+    "Windows protected your PC": choose **More info → Run anyway**.
+
+
+    **CLI:**
+
+
+    ```sh
+
+    cargo install --git https://github.com/AnkushBL6/quiver quiver-cli
+
+    ```
+
+
+    or download 
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-code
+    - codex
+    - cursor
+    - macos
+    - rust
+    - tauri
+  url: https://github.com/AnkushBL6/quiver
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/AnkushBL6/quiver
+  github_url: https://github.com/AnkushBL6/quiver
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-23T17:02:09.521Z
+    lane: extract

@@ -1,0 +1,31 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-maeva-rodrigues-wattlake
+  slug: maeva-rodrigues-wattlake
+  type: agent
+  title: Maeva-RODRIGUES/wattlake
+  description: "Plateforme Lakehouse sur les données publiques du mix électrique
+    français : Iceberg, Nessie, Trino, Airflow, Kubernetes"
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - data-engineering
+    - kubernetes
+    - lakehouse
+    - nessie
+    - trino
+  url: https://github.com/Maeva-RODRIGUES/wattlake
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/Maeva-RODRIGUES/wattlake
+  github_url: https://github.com/Maeva-RODRIGUES/wattlake
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-23T17:03:48.177Z
+    lane: extract

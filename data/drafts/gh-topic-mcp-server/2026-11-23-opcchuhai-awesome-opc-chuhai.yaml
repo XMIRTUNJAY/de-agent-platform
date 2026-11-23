@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-opcchuhai-awesome-opc-chuhai
+  slug: opcchuhai-awesome-opc-chuhai
+  type: reference
+  title: OPCchuhai/awesome-opc-chuhai
+  description: 一人公司 AI 出海清单：从大模型与 MCP，到建站、收款与获客。
+  category: cat-agentic
+  tags: []
+  url: https://github.com/OPCchuhai/awesome-opc-chuhai
+  publisher: GitHub topic — mcp-server
+  kind: blog
+  why: null
+  source_url: https://github.com/OPCchuhai/awesome-opc-chuhai
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-23T17:02:14.059Z
+    published: 2026-11-23T17:00:38Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

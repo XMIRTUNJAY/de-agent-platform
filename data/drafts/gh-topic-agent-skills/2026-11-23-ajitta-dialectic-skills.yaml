@@ -1,0 +1,85 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ajitta-dialectic-skills
+  slug: ajitta-dialectic-skills
+  type: skill
+  title: ajitta/dialectic-skills
+  description: >-
+    Thirteen reasoning-and-review skills in one plugin (dia), started with dia
+    or a skill's name: Socratic dialogue, reductio ad absurdum, internal
+    critique, review rounds, writing for models, deepening a request as a
+    field's best would. For Claude, Claude Code, Codex and ChatGPT.
+
+
+    Install (from source README):
+
+    Claude Code:
+
+
+    ```
+
+    /plugin marketplace add ajitta/dialectic-skills
+
+    /plugin install dia@dialectic-skills
+
+    ```
+
+
+    Codex CLI:
+
+
+    ```
+
+    codex plugin marketplace add ajitta/dialectic-skills
+
+    codex plugin add dia@dialectic-skills
+
+    ```
+
+
+    claude.ai (web): Customize › Plugins › Add › Add marketplace with
+    `ajitta/dialectic-skills`, then Discover › `dia` › Add. This reaches the web
+    and the mobile app. Step by step below.
+
+
+    Then try: `dia reductio Remote work always raises productivity.`
+
+
+
+    **Where you install decides where dia shows up.** An install made on the web
+    (claude.ai, chatgpt.com) is saved to your account an
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-assistant
+    - brainstorming
+    - chatgpt
+    - claude-code
+    - claude-code-plugin
+    - claude-plugin
+    - claude-skills
+  url: https://github.com/ajitta/dialectic-skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/ajitta/dialectic-skills
+  github_url: https://github.com/ajitta/dialectic-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - docs/writing-for-models/ab-dia-adjudicate/A/SKILL.md
+    - docs/writing-for-models/ab-dia-adjudicate/B/SKILL.md
+    - docs/writing-for-models/ab-dia-adjudicate/skills/skill-k3/SKILL.md
+    - docs/writing-for-models/ab-dia-adjudicate/skills/skill-m7/SKILL.md
+    - docs/writing-for-models/ab-dia-adjudicate/skills/skill-q5/SKILL.md
+    - plugins/dia/skills/dia-adjudicate/SKILL.md
+    - plugins/dia/skills/dia-conjecture/SKILL.md
+    - plugins/dia/skills/dia-counterplan/SKILL.md
+    - plugins/dia/skills/dia-elenchus/SKILL.md
+    - plugins/dia/skills/dia-emend/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-23T17:02:25.503Z
+    lane: extract

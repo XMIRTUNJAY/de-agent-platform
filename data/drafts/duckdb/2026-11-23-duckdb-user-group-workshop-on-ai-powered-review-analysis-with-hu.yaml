@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-duckdb-user-group-workshop-on-ai-powered-review-analysis-with-hu
+  slug: duckdb-user-group-workshop-on-ai-powered-review-analysis-with-hu
+  type: reference
+  title: DuckDB User Group Workshop on AI-Powered Review Analysis with Hugging Face
+  description: On 11 November 2026, the DuckDB User Group held its first workshop
+    in Amsterdam, together with Hugging Face. Pratik Patel from Hugging Face led
+    the session.
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/11/17/duckdb-user-group-workshop-ai-powered-review-analysis.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/11/17/duckdb-user-group-workshop-ai-powered-review-analysis.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-11-23T17:00:27.461Z
+    published: 2026-11-17T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+    suggested_type: null

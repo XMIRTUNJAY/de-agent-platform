@@ -1,0 +1,31 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-ishandutta2007-awesome-data-centric-ai-data-quality-curation
+  slug: ishandutta2007-awesome-data-centric-ai-data-quality-curation
+  type: reference
+  title: ishandutta2007/Awesome-Data-Centric-AI-Data-Quality-Curation
+  description: "Top Data Centric AI Data Quality Curation (Opensource)  Star if
+    you like it! "
+  category: cat-data-quality
+  tags:
+    - awesome-list
+    - curated-list
+    - data-centric-ai
+    - data-curation
+    - data-quality
+    - label-errors
+  url: https://github.com/ishandutta2007/Awesome-Data-Centric-AI-Data-Quality-Curation
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/ishandutta2007/Awesome-Data-Centric-AI-Data-Quality-Curation
+  github_url: https://github.com/ishandutta2007/Awesome-Data-Centric-AI-Data-Quality-Curation
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-23T17:03:58.649Z
+    lane: extract

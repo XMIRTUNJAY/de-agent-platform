@@ -1,0 +1,25 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-modelcontextprotocol-ext-skills
+  slug: modelcontextprotocol-ext-skills
+  type: agent
+  title: modelcontextprotocol/ext-skills
+  description: MCP Extension for Skills discovery and distribution through MCP
+    primitives. Maintained by the Skills Over MCP Working Group.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/modelcontextprotocol/ext-skills
+  publisher: GitHub org — Model Context Protocol
+  source_url: https://github.com/modelcontextprotocol/ext-skills
+  github_url: https://github.com/modelcontextprotocol/ext-skills
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-mcp
+    extracted_at: 2026-11-23T17:02:02.420Z
+    lane: extract

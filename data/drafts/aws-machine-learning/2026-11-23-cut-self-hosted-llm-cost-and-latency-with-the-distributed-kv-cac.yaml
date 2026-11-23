@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-cac
+  slug: cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-cac
+  type: reference
+  title: Cut self-hosted LLM cost and latency with the distributed KV caching
+    agent skill
+  description: Self-hosting LLMs on GPUs means paying to recompute the same
+    context on every turn. Distributed KV caching with Amazon ElastiCache can
+    cut inference cost by up to 40% and time to first token by up to 80%. This
+    post walks through the distributed KV caching skill in the Agent Toolk
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-23T17:00:21.579Z
+    published: Sat, 21 Nov 2026 00:14:26 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+      - cat-cost-engineering
+    suggested_type: null

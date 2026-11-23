@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-conditional-retries-in-microsoft-fabric-pipelines
+  slug: conditional-retries-in-microsoft-fabric-pipelines
+  type: reference
+  title: Conditional Retries in Microsoft Fabric Pipelines
+  description: "I have built a pipeline in Microsoft Fabric. In this pipeline,
+    there’s an activity that sometimes fails. I want the activity to retry
+    automatically, but only if certain conditions are met, such as a specific
+    error message. Is this possible in Fabric? The post Conditional Retries "
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/conditional-retries-in-microsoft-fabric-pipelines
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/conditional-retries-in-microsoft-fabric-pipelines
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-23T17:00:46.473Z
+    published: Mon, 23 Nov 2026 00:00:11 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-azure
+      - cat-reliability
+    suggested_type: tutorial

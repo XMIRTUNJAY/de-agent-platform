@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-zai-org-zcode-plugins
+  slug: zai-org-zcode-plugins
+  type: skill
+  title: zai-org/zcode-plugins
+  description: ZCode Plugins Marketplace - official built-in and community plugins for ZCode
+  category: cat-agentic
+  tags: []
+  url: https://github.com/zai-org/zcode-plugins
+  publisher: GitHub org — Zhipu AI (GLM — moved to zai-org)
+  source_url: https://github.com/zai-org/zcode-plugins
+  github_url: https://github.com/zai-org/zcode-plugins
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - external_plugins/anet/skills/anet-setup/SKILL.md
+    - external_plugins/anet/skills/anet/SKILL.md
+    - external_plugins/autoresearch/skills/autoresearch-hooks/SKILL.md
+    - external_plugins/autoresearch/skills/autoresearch/SKILL.md
+    - external_plugins/excalidraw/skills/excalidraw/SKILL.md
+    - external_plugins/jev-decisions/skills/jev-judgment/SKILL.md
+    - external_plugins/kicad/skills/kicad-board/SKILL.md
+    - external_plugins/openpencil/skills/design/SKILL.md
+    - external_plugins/rfauto/skills/rf-verdict/SKILL.md
+    - external_plugins/rfauto/skills/rfauto-branchline-coupler/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-zhipu
+    extracted_at: 2026-11-23T17:01:37.644Z
+    lane: extract

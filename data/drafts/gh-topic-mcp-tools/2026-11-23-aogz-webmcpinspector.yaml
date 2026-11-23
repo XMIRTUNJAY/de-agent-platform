@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-aogz-webmcpinspector
+  slug: aogz-webmcpinspector
+  type: reference
+  title: aogz/webmcpinspector
+  description: "WebMCP Inspector discovers both declarative (HTML form-based) and
+    imperative (JavaScript API) tools exposed via the WebMCP specification. It
+    lets you view schemas, edit attributes, execute tools, and "
+  category: cat-agentic
+  tags: []
+  url: https://github.com/aogz/webmcpinspector
+  publisher: GitHub topic — MCP tools
+  kind: blog
+  why: null
+  source_url: https://github.com/aogz/webmcpinspector
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-mcp-tools
+    extracted_at: 2026-11-23T17:04:42.892Z
+    published: 2026-11-23T13:30:33Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-4lph7-ai-hive
+  slug: 4lph7-ai-hive
+  type: skill
+  title: 4LPH7/ai-hive
+  description: >-
+    One shared, self-improving memory for Claude Code, Codex and Antigravity:
+    Obsidian vault + graphify code graphs over MCP, with ACE playbooks, vault
+    lint and Laya inbox triage
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/4LPH7/ai-hive.git
+
+    cd ai-hive
+
+    python -m unittest                       # 41 tests, stdlib only
+
+    set HIVE_VAULT=D:\path\to\vault          # or export on macOS/Linux
+
+    python hive.py status                    # index the vault, list graphs
+
+    python hive.py search "why sqlite"       # BM25 over notes
+
+    python hive.py lint                      # vault health report
+
+    ```
+
+
+    Then register `python -I /path/to/ai-hive/hive.py serve` as an MCP server in
+    each agent.
+
+    [docs/setup.md](docs/setup.md) walks through the full installation, step by
+    step.
+  category: cat-agentic
+  tags:
+    - agent-memory
+    - ai-agents
+    - claude-code
+    - codex
+    - knowledge-graph
+    - mcp
+    - obsidian
+  url: https://github.com/4LPH7/ai-hive
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/4LPH7/ai-hive
+  github_url: https://github.com/4LPH7/ai-hive
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/hive-ace/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-23T17:02:49.028Z
+    lane: extract

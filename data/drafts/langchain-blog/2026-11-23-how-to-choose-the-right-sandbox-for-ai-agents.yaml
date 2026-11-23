@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-choose-the-right-sandbox-for-ai-agents
+  slug: how-to-choose-the-right-sandbox-for-ai-agents
+  type: reference
+  title: How to Choose the Right Sandbox for AI Agents
+  description: Learn how to choose a secure sandbox for AI agents, with guidance
+    on filesystem isolation, network access, resource limits, and microVMs.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/how-to-choose-the-right-sandbox-for-your-agent
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/how-to-choose-the-right-sandbox-for-your-agent
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-23T17:00:36.673Z
+    published: Wed, 18 Nov 2026 10:31:18 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

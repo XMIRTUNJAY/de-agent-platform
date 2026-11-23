@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-sun-wukhan-semantic-gate
+  slug: sun-wukhan-semantic-gate
+  type: agent
+  title: Sun-Wukhan/semantic-gate
+  description: >-
+    A CI gate for semantic drift in dbt definitions: detects meaning changes in
+    SQL models and YAML metrics, and requires a human attestation for them.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install .
+
+    semantic-gate diff \
+      --base examples/sample-dbt-project/base \
+      --head examples/sample-dbt-project/head
+    ```
+
+
+    The sample diff contains a revenue filter change with no attestation
+
+    (flagged), a metric filter change with an attestation (reported as
+
+    attested), a purely cosmetic SQL reformat (no finding), and a column
+
+    addition (reported as structural, separately). See
+
+    [examples/README.md](examples/README.md) for the expected behaviour of
+
+    each case.
+
+
+    Enforce mode fails on the same sample, because the revenue change is
+
+    unattested:
+
+
+    ```bash
+
+    semantic-gate diff \
+      --base example
+  category: cat-governance
+  tags:
+    - ci
+    - continuous-integration
+    - data-contracts
+    - data-engineering
+    - data-quality
+    - dbt
+    - github-action
+    - python
+  url: https://github.com/Sun-Wukhan/semantic-gate
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/Sun-Wukhan/semantic-gate
+  github_url: https://github.com/Sun-Wukhan/semantic-gate
+  license: MIT
+  install_command: pip install .
+  install_candidates:
+    - pip install .
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-23T17:04:06.967Z
+    lane: extract

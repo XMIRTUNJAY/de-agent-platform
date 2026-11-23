@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-gemini-intelligence-new-features-on-more-devices
+  slug: gemini-intelligence-new-features-on-more-devices
+  type: reference
+  title: "Gemini Intelligence: New features, on more devices"
+  description: Gemini Intelligence is rolling out to more devices. See how
+    expanded capabilities across these devices help you do more.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-11-23T17:00:35.325Z
+    published: Tue, 10 Nov 2026 19:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

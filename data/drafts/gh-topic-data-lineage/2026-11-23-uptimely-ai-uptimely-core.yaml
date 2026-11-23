@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-uptimely-ai-uptimely-core
+  slug: uptimely-ai-uptimely-core
+  type: skill
+  title: uptimely-ai/uptimely-core
+  description: Manage data-driven numerical analytics with complex dependencies at scale
+  category: cat-data-observability
+  tags:
+    - analytical-modeling
+    - data-lineage
+    - data-pipeline
+    - data-science
+    - feature-engineering
+    - industrial-ai
+    - industrial-analytics
+  url: https://github.com/uptimely-ai/uptimely-core
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/uptimely-ai/uptimely-core
+  github_url: https://github.com/uptimely-ai/uptimely-core
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/analytics-spec-design/SKILL.md
+    - .agents/skills/python-feature-delivery/SKILL.md
+    - .agents/skills/release-preparation/SKILL.md
+    - .agents/skills/roadmap-management/SKILL.md
+    - .github/skills/roadmap-management/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-23T17:04:14.025Z
+    lane: extract

@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-muzaqil555-gemini-pro-mcp
+  slug: muzaqil555-gemini-pro-mcp
+  type: skill
+  title: Muzaqil555/gemini-pro-mcp
+  description: "Use your Google AI Pro subscription from Claude, Codex,
+    Antigravity and Gemini CLI: Gemini via Antigravity, Flow, Gemini app,
+    Notebooks, Jules, Omni video and Nano Banana images. One-command setup. MCP
+    server."
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - antigravity
+    - antigravity-cli
+    - claude
+    - claude-code
+    - codex
+    - deep-research
+    - gemini
+  url: https://github.com/Muzaqil555/gemini-pro-mcp
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/Muzaqil555/gemini-pro-mcp
+  github_url: https://github.com/Muzaqil555/gemini-pro-mcp
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugins/gemini-pro/skills/gemini-pro/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-23T17:02:04.099Z
+    lane: extract

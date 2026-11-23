@@ -1,0 +1,24 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-earthengine-api
+  slug: google-earthengine-api
+  type: agent
+  title: google/earthengine-api
+  description: Python and JavaScript bindings for calling the Earth Engine API.
+  category: cat-python
+  tags: []
+  url: https://github.com/google/earthengine-api
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/earthengine-api
+  github_url: https://github.com/google/earthengine-api
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-23T17:01:11.976Z
+    lane: extract

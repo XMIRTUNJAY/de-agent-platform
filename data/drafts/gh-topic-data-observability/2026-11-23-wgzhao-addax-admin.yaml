@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-wgzhao-addax-admin
+  slug: wgzhao-addax-admin
+  type: agent
+  title: wgzhao/addax-admin
+  description: "面向 Addax 离线引擎的 T+1 ODS 采集控制台：采集定义、调度、补数、对账、告警与审计一体。 | Enterprise
+    T+1 ODS console for the Addax offline ETL engine: collection definitions,
+    scheduling, backfill, reconciliation, alerting and audit in one place."
+  category: cat-airflow
+  tags:
+    - addax
+    - data-engineering
+    - data-integration
+    - data-observability
+    - data-pipeline
+    - dataops
+    - elasticsearch
+    - etl
+  url: https://github.com/wgzhao/addax-admin
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/wgzhao/addax-admin
+  github_url: https://github.com/wgzhao/addax-admin
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-23T17:04:21.688Z
+    lane: extract

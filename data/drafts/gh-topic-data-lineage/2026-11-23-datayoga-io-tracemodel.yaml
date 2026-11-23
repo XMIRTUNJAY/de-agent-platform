@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-datayoga-io-tracemodel
+  slug: datayoga-io-tracemodel
+  type: agent
+  title: datayoga-io/tracemodel
+  description: "Traced, checked financial models in Python: every number has an
+    address, a source and rules that check it."
+  category: cat-python
+  tags:
+    - ai-agents
+    - audit-trail
+    - data-lineage
+    - data-quality
+    - data-validation
+    - excel
+    - financial-model
+    - financial-modeling
+  url: https://github.com/datayoga-io/tracemodel
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/datayoga-io/tracemodel
+  github_url: https://github.com/datayoga-io/tracemodel
+  license: Apache-2.0
+  install_command: pip install pytracemodel
+  install_candidates:
+    - pip install pytracemodel
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-23T17:04:14.654Z
+    lane: extract

@@ -1,0 +1,60 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-norvegianforestcat-bootcamp2026-notebooks
+  slug: norvegianforestcat-bootcamp2026-notebooks
+  type: reference
+  title: NorvegianForestCat/bootcamp2026-notebooks
+  description: >
+    Lakehouse-архитектура для аналитики Dota 2 на Apache Iceberg, Spark, Trino и
+    Airflow. Включает governance, проверки качества данных и ML-пайплайны.
+
+
+    Install (from source README):
+
+    Для развёртывания всей инфраструктуры и запуска пайплайна:  
+
+    *To deploy the entire infrastructure and run the pipeline:*
+
+
+    1. Перейдите в директорию `VERSION_2`:  
+       *Navigate to the `VERSION_2` directory:*
+       ```bash
+       cd VERSION_2
+       ```
+
+    2. Скопируйте переменные окружения (при необходимости отредактируйте
+    `.env`):  
+       *Copy environment variables (edit `.env` if necessary):*
+       ```bash
+       cp .env.example .env
+       ```
+
+    3. Запустите инфраструктуру:  
+       *Start the infrastructure:*
+       ```bash
+       docker compose --profile base --profile etl --profile compute --profile bi --profile lineage up -d
+  category: cat-lakehouse
+  tags:
+    - airflow-dags
+    - apache-iceberg
+    - apache-spark
+    - data-engineering
+    - data-governance
+    - data-pipeline
+    - data-quality
+    - data-quality-checks
+  url: https://github.com/NorvegianForestCat/bootcamp2026-notebooks
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/NorvegianForestCat/bootcamp2026-notebooks
+  github_url: https://github.com/NorvegianForestCat/bootcamp2026-notebooks
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-23T17:03:47.442Z
+    lane: extract

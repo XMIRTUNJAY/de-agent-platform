@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-the-fastest-growing-enterprises-on-stripe-scale-globally
+  slug: how-the-fastest-growing-enterprises-on-stripe-scale-globally
+  type: reference
+  title: How the fastest-growing enterprises on Stripe scale globally
+  description: Despite slower global economic growth and greater geopolitical
+    fragmentation, the fastest-growing enterprises continue to look beyond their
+    home markets and are investing in tools and workflows that make expansion
+    faster and more repeatable.
+  category: cat-production-operations
+  tags: []
+  url: https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/how-the-fastest-growing-enterprises-on-stripe-scale-globally
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-11-23T17:00:31.536Z
+    published: Tue, 27 Oct 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-production-operations
+      - cat-agentic
+    suggested_type: null

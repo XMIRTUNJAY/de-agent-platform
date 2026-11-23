@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hmakhlouf-data-quality-starter-kit
+  slug: hmakhlouf-data-quality-starter-kit
+  type: agent
+  title: hmakhlouf/data-quality-starter-kit
+  description: >-
+    Automated data quality checks for any pipeline: rules as config, stored
+    results and an issue log with owners. Demo + dbt, Spark, Glue, GX,
+    Snowflake, Airflow examples. By Tassili Technology.
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/hmakhlouf/data-quality-starter-kit.git
+
+    cd data-quality-starter-kit
+
+    pip install -r requirements.txt
+
+    python demo/generate_data.py
+
+    python dq/run_checks.py
+
+    ```
+
+
+    Output:
+
+
+    ```
+
+    Data quality run 3f9c1a2b7d4e: STOP
+
+      PASS  critical RAW_001  Every record has a record_id                            rows=0
+      FAIL  warn     RAW_002  start_date text converts to a real date                 rows=12
+      FAIL  critical MAP_001  Every category value has a mapping                      rows=3
+      FAIL  critical STG_001  program_id is filled                                    rows=6
+  category: cat-data-quality
+  tags:
+    - aws-glue
+    - data-engineering
+    - data-quality
+    - data-reconciliation
+    - data-validation
+    - dbt
+    - duckdb
+    - etl
+  url: https://github.com/hmakhlouf/data-quality-starter-kit
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/hmakhlouf/data-quality-starter-kit
+  github_url: https://github.com/hmakhlouf/data-quality-starter-kit
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-23T17:04:39.465Z
+    lane: extract

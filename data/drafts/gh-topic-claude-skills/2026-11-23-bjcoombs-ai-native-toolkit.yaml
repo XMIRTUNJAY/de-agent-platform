@@ -1,0 +1,45 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-bjcoombs-ai-native-toolkit
+  slug: bjcoombs-ai-native-toolkit
+  type: skill
+  title: bjcoombs/ai-native-toolkit
+  description: "Claude Code plugin & Agent Skills for AI-native development:
+    codebase readiness scoring (/assess), Six Thinking Hats deliberation
+    (/huddle), AI-slop removal (/deslop), skill hardening (/skill-forge), and
+    more."
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - agentic-ai
+    - ai-agents
+    - anthropic
+    - claude
+    - claude-code
+    - claude-code-plugin
+    - claude-skills
+  url: https://github.com/bjcoombs/ai-native-toolkit
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/bjcoombs/ai-native-toolkit
+  github_url: https://github.com/bjcoombs/ai-native-toolkit
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/6hats/SKILL.md
+    - skills/ab-equivalence/SKILL.md
+    - skills/assess-findings/SKILL.md
+    - skills/assess-pr/SKILL.md
+    - skills/assess/SKILL.md
+    - skills/assess/tests/fixtures/claude_config_plugin/extra-skills/typo/SKILL.md
+    - skills/assess/tests/fixtures/claude_config_plugin/skills/clean/SKILL.md
+    - skills/assess/tests/fixtures/lean_with_skills/.claude/skills/go-conventions/SKILL.md
+    - skills/assess/tests/fixtures/lean_with_skills/.claude/skills/java-conventions/SKILL.md
+    - skills/deslop/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-23T17:05:01.570Z
+    lane: extract

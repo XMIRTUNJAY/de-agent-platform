@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-alir-lab-f1-analytics
+  slug: alir-lab-f1-analytics
+  type: reference
+  title: AliR-lab/f1-analytics
+  description: "Formula 1 data analysis with Python: from historical results to
+    telemetry and prediction. A hands-on learning project in data analytics, big
+    data and AI."
+  category: cat-python
+  tags: []
+  url: https://github.com/AliR-lab/f1-analytics
+  publisher: GitHub topic — DuckDB tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/AliR-lab/f1-analytics
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-23T17:03:39.991Z
+    published: 2026-11-23T16:53:35Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

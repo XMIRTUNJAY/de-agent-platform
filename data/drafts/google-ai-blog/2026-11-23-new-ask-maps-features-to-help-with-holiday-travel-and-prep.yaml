@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-new-ask-maps-features-to-help-with-holiday-travel-and-prep
+  slug: new-ask-maps-features-to-help-with-holiday-travel-and-prep
+  type: reference
+  title: New Ask Maps features to help with holiday travel and prep
+  description: Plan holiday road trips, get route tips, find local appointments,
+    and search your saved lists with new Ask Maps features.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-11-23T17:00:35.323Z
+    published: Mon, 16 Nov 2026 14:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

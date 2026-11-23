@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-will-your-mongodb-upgrade-break-check-it-with-ucfm
+  slug: will-your-mongodb-upgrade-break-check-it-with-ucfm
+  type: reference
+  title: Will your MongoDB upgrade break? Check it with UCFM
+  description: "You were assigned one of the most common, yet feared, tasks in the
+    life of a database administrator: Upgrades are needed for many reasons,
+    whether to fix an existing bug or to keep the environment under support and
+    eligible to receive security fixes. Either way, the task is yours"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/will-your-mongodb-upgrade-break-check-it-with-ucfm/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/will-your-mongodb-upgrade-break-check-it-with-ucfm/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-23T17:00:48.542Z
+    published: Fri, 13 Nov 2026 19:01:03 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

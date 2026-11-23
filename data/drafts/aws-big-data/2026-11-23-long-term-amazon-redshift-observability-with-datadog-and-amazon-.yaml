@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-long-term-amazon-redshift-observability-with-datadog-and-amazon-
+  slug: long-term-amazon-redshift-observability-with-datadog-and-amazon-
+  type: reference
+  title: Long-term Amazon Redshift observability with Datadog and Amazon S3 Tables
+  description: Amazon Redshift keeps only 7 days of system table history. This
+    post pairs Datadog Data Observability with the new Amazon Redshift system
+    table integration with Amazon S3 Tables, so you can retain query history for
+    the long term and analyze lineage, query performance, and data qu
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/long-term-amazon-redshift-observability-with-datadog-and-amazon-s3-tables/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/long-term-amazon-redshift-observability-with-datadog-and-amazon-s3-tables/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-23T17:00:21.119Z
+    published: Wed, 18 Nov 2026 22:57:27 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-aws
+      - cat-data-quality
+      - cat-warehouses
+    suggested_type: null

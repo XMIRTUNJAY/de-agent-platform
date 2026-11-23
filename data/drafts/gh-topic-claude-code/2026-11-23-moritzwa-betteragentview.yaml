@@ -1,0 +1,88 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-moritzwa-betteragentview
+  slug: moritzwa-betteragentview
+  type: agent
+  title: moritzWa/BetterAgentView
+  description: >-
+    All your coding agents. One terminal. Claude Code, Codex, OpenCode, Cursor,
+    Pi and 13 more.
+
+
+    Install (from source README):
+
+    ```console
+
+    curl -fsSL
+    https://raw.githubusercontent.com/moritzWa/betteragentview/main/install.sh |
+    bash
+
+    ```
+
+
+    <details>
+
+    <summary>Windows PowerShell</summary>
+
+
+    ```powershell
+
+    irm
+    https://raw.githubusercontent.com/moritzWa/betteragentview/main/install.ps1
+    | iex
+
+    ```
+
+
+    </details>
+
+
+    <details>
+
+    <summary>Build from source</summary>
+
+
+    ```console
+
+    cargo install --locked --git https://github.com/moritzWa/betteragentview
+
+    ```
+
+
+    </details>
+
+
+    Run `betteragentview`, or the shorter `av` command the installer adds. The
+    old
+
+    `agentview` command, configuration paths and environment variables still
+    work.
+
+    Type a task,
+
+    press
+  category: cat-agentic
+  tags:
+    - agents
+    - claude-code
+    - codex
+    - coding-agents
+    - opencode
+    - rust
+    - terminal
+    - tui
+  url: https://github.com/moritzWa/BetterAgentView
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/moritzWa/BetterAgentView
+  github_url: https://github.com/moritzWa/BetterAgentView
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-23T17:02:08.867Z
+    lane: extract

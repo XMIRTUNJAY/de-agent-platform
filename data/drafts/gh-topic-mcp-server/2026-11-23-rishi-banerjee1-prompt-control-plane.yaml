@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-rishi-banerjee1-prompt-control-plane
+  slug: rishi-banerjee1-prompt-control-plane
+  type: agent
+  title: rishi-banerjee1/prompt-control-plane
+  description: >-
+    The control plane for AI prompts. Score, enforce policy, lock config, audit
+    prompts, and route across 4 providers / 21 costed models before any LLM
+    call.
+
+
+    Install (from source README):
+
+    ```bash
+
+    npm install -g pcp-engine
+  category: cat-agentic
+  tags:
+    - anthropic
+    - audit-trail
+    - claude
+    - cli
+    - enterprise
+    - gemini
+    - google
+    - governance
+  url: https://github.com/rishi-banerjee1/prompt-control-plane
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/rishi-banerjee1/prompt-control-plane
+  github_url: https://github.com/rishi-banerjee1/prompt-control-plane
+  license: Apache-2.0
+  install_command: npm install -g pcp-engine
+  install_candidates:
+    - npm install -g pcp-engine
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-23T17:02:15.434Z
+    lane: extract

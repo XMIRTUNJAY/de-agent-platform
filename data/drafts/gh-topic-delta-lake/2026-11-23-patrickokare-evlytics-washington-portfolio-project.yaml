@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-patrickokare-evlytics-washington-portfolio-project
+  slug: patrickokare-evlytics-washington-portfolio-project
+  type: agent
+  title: patrickokare/evlytics-washington-portfolio-project
+  description: "Production-style EV lakehouse on Databricks: medallion, Kimball
+    star schema, Asset Bundles, tested and CI-gated"
+  category: cat-lakehouse
+  tags:
+    - data-engineering
+    - data-quality
+    - databricks
+    - delta-lake
+    - electric-vehicles
+    - kimball
+    - lakehouse
+    - medallion-architecture
+  url: https://github.com/patrickokare/evlytics-washington-portfolio-project
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/patrickokare/evlytics-washington-portfolio-project
+  github_url: https://github.com/patrickokare/evlytics-washington-portfolio-project
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-23T17:03:30.402Z
+    lane: extract

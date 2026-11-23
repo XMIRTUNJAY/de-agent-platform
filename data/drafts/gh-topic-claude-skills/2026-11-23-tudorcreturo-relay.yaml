@@ -1,0 +1,48 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-tudorcreturo-relay
+  slug: tudorcreturo-relay
+  type: skill
+  title: tudorcreturo/relay
+  description: >-
+    Claude Code skill for building software across many sessions in small
+    slices, without burning usage limits on lost context.
+
+
+    Install (from source README):
+
+    Personal (available in every project):
+
+
+    ```bash
+
+    git clone https://github.com/tudorcreturo/relay.git ~/.claude/skills/relay
+
+    ```
+
+
+    Or for a single project: copy `SKILL.md` to `.claude/skills/relay/SKILL.md`
+    inside that project.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - anthropic
+    - claude-code
+    - claude-skills
+    - context-management
+  url: https://github.com/tudorcreturo/relay
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/tudorcreturo/relay
+  github_url: https://github.com/tudorcreturo/relay
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-23T17:05:00.754Z
+    lane: extract

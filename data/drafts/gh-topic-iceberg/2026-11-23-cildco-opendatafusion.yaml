@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-cildco-opendatafusion
+  slug: cildco-opendatafusion
+  type: agent
+  title: CildCo/opendatafusion
+  description: "Open-source low-code data platform: pipelines, lakehouse (Iceberg,
+    Trino, Spark, Flink), catalog, governed APIs, dashboards, apps, CDC and MCP
+    for AI agents."
+  category: cat-agentic
+  tags:
+    - apache-flink
+    - apache-iceberg
+    - apache-spark
+    - api-gateway
+    - bi-dashboards
+    - cdc
+    - data-catalog
+    - data-governance
+  url: https://github.com/CildCo/opendatafusion
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/CildCo/opendatafusion
+  github_url: https://github.com/CildCo/opendatafusion
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-23T17:03:17.545Z
+    lane: extract

@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-prachi735-iowa-liquor-etl
+  slug: prachi735-iowa-liquor-etl
+  type: agent
+  title: prachi735/iowa-liquor-etl
+  description: >-
+    SQL-first Python & PostgreSQL 16 ELT pipeline for Iowa Liquor Sales with SCD
+    Type 2 history, invoice-level CDC, and 16 transactional data-quality gates
+
+
+    Install (from source README):
+
+    Needs **Python 3.10+** and **PostgreSQL 16+** (staging uses
+    `pg_input_is_valid`).
+  category: cat-data-quality
+  tags:
+    - data-engineering
+    - data-quality
+    - elt
+    - etl
+    - postgresql
+    - python
+    - scd-type-2
+    - sql
+  url: https://github.com/prachi735/iowa-liquor-etl
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/prachi735/iowa-liquor-etl
+  github_url: https://github.com/prachi735/iowa-liquor-etl
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-23T17:03:55.975Z
+    lane: extract

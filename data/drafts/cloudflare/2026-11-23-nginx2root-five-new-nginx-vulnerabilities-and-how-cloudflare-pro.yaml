@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-nginx2root-five-new-nginx-vulnerabilities-and-how-cloudflare-pro
+  slug: nginx2root-five-new-nginx-vulnerabilities-and-how-cloudflare-pro
+  type: reference
+  title: "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects
+    origins from the worst of them"
+  description: Five memory corruption bugs in nginx, called nginx2root, can let an
+    unauthenticated attacker run code on a server. Here’s how they work, and why
+    origins behind Cloudflare's proxy are shielded from the most serious of
+    these bugs.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/nginx2root/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/nginx2root/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-23T17:00:27.962Z
+    published: Fri, 20 Nov 2026 01:58:29 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

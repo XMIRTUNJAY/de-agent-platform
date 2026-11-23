@@ -1,0 +1,73 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ikerabad-market-data-service
+  slug: ikerabad-market-data-service
+  type: agent
+  title: IkerAbad/market-data-service
+  description: >-
+    Read-only Binance market data ingestion with Parquet, DuckDB and a live
+    dashboard
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/IkerAbad/market-data-service.git
+
+    cd market-data-service
+
+    docker compose up --build
+
+    ```
+
+
+    | Service | URL |
+
+    |---|---|
+
+    | Dashboard | <http://localhost:8000> |
+
+    | OpenAPI docs | <http://localhost:8000/docs> |
+
+    | Prometheus | <http://localhost:9090> |
+
+
+    To ingest another symbol:
+
+
+    ```bash
+
+    MDS_SYMBOL=ETHUSDT docker compose up --build
+
+    ```
+
+
+    `docker compose down` keeps both volumes. `docker compose down -v` deletes
+    the
+
+    Parquet lake and the Prometheus database.
+  category: cat-warehouses
+  tags:
+    - binance
+    - duckdb
+    - fastapi
+    - market-data
+    - parquet
+    - prometheus
+    - time-series
+  url: https://github.com/IkerAbad/market-data-service
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/IkerAbad/market-data-service
+  github_url: https://github.com/IkerAbad/market-data-service
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-23T17:03:40.573Z
+    lane: extract

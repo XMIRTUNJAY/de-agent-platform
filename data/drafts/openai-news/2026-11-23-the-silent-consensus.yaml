@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-silent-consensus
+  slug: the-silent-consensus
+  type: reference
+  title: The Silent Consensus
+  description: Dean Ball, Head of Strategic Futures at OpenAI, examines how more
+    capable AI could reshape society and how people can retain control of their
+    institutions.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/the-silent-consensus
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/the-silent-consensus
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-23T17:00:33.755Z
+    published: Wed, 18 Nov 2026 10:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

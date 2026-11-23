@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-nvsirkhvn404-swiftbite
+  slug: nvsirkhvn404-swiftbite
+  type: reference
+  title: nvsirkhvn404/swiftbite
+  description: End-to-end data engineering project using Databricks, PySpark and
+    Delta Lake to build a Medallion Architecture pipeline with synthetic food
+    delivery data.
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/nvsirkhvn404/swiftbite
+  publisher: GitHub topic — Delta Lake tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/nvsirkhvn404/swiftbite
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-23T17:03:34.244Z
+    published: 2026-11-23T16:33:23Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-spark
+      - cat-lakehouse
+      - cat-databricks
+    suggested_type: tutorial

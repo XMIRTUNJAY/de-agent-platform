@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-your-algorithm-giving-people-more-ways-to-personalize-facebook-r
+  slug: your-algorithm-giving-people-more-ways-to-personalize-facebook-r
+  type: reference
+  title: "Your Algorithm: Giving People More Ways to Personalize Facebook
+    Recommendations"
+  description: Your algorithm is a suite of AI-powered tools that makes Facebook
+    recommendations more transparent and steerable, with a single editable view
+    of the interests that shape Feed and Reels. We’re sharing how Your algorithm
+    turns people’s natural language preferences into responsive r
+  category: cat-agentic
+  tags: []
+  url: https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-11-23T17:00:29.486Z
+    published: Tue, 10 Nov 2026 17:00:49 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

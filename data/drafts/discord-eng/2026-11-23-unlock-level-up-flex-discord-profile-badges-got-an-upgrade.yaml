@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-unlock-level-up-flex-discord-profile-badges-got-an-upgrade
+  slug: unlock-level-up-flex-discord-profile-badges-got-an-upgrade
+  type: reference
+  title: "Unlock, Level Up, Flex: Discord Profile Badges Got an Upgrade"
+  description: "Meet the new badge directory: one spot to browse every badge on
+    Discord, including 4 shiny new ones to unlock, level up, and flex."
+  category: null
+  tags: []
+  url: https://discord.com/blog/unlock-level-up-flex-discord-profile-badges-got-an-upgrade
+  publisher: Discord Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://discord.com/blog/unlock-level-up-flex-discord-profile-badges-got-an-upgrade
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: discord-eng
+    extracted_at: 2026-11-23T17:00:32.039Z
+    published: Mon, 09 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-openai-s-performance-factory-keeps-chatgpt-fast
+  slug: how-openai-s-performance-factory-keeps-chatgpt-fast
+  type: reference
+  title: How OpenAI’s Performance Factory keeps ChatGPT fast
+  description: Learn how OpenAI built the Performance Factory, a system of
+    Codex-powered workflows that finds and fixes performance issues to help keep
+    ChatGPT fast.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-23T17:00:33.754Z
+    published: Thu, 19 Nov 2026 08:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

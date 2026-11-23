@@ -1,0 +1,52 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-cgraf78-agentguard
+  slug: cgraf78-agentguard
+  type: agent
+  title: cgraf78/agentguard
+  description: >-
+    Safety hooks for AI coding agents: block destructive commands, guard
+    secrets, audit every tool call
+
+
+    Install (from source README):
+
+    Requirements:
+
+
+    - Bash 4 or newer at a standard path (`/bin/bash`, `/usr/bin/bash`,
+      `/usr/local/bin/bash`, `/opt/homebrew/bin/bash`, or Termux's). Without one,
+      `agent-hook-pre-bash` blocks every shell command; macOS's `/bin/bash` 3.2 is
+      too old, so install Homebrew Bash there. See [Dependencies](#dependencies)
+      for why the path is fixed.
+    - `jq`.
+
+    - For post-edit formatting, which is always on, and lint, which is on by
+      default: [sley](https://github.com/cgraf78/sley) and
+      [checkrun](https://github.com/cgraf78/checkrun), plus checkrun's own
+      requirements, [`yq`](https://github.com/mikef
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - ai-agents
+    - claude-code
+    - claude-code-hooks
+    - codex
+    - gemini-cli
+    - guardrails
+    - opencode
+  url: https://github.com/cgraf78/agentguard
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/cgraf78/agentguard
+  github_url: https://github.com/cgraf78/agentguard
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-23T17:04:50.831Z
+    lane: extract

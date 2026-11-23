@@ -1,0 +1,84 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-zaydiscold-zone-mcp
+  slug: zaydiscold-zone-mcp
+  type: agent
+  title: zaydiscold/zone-mcp
+  description: >-
+    Your iPhone dictations, voice notes and meeting transcripts on your computer
+    and inside your AI agents. The computer side of Zone: MCP server, CLI, local
+    history page, Link over iroh and color Flash.
+
+
+    Install (from source README):
+
+    <!-- mac-app -->
+
+    Zone for Mac, a menu bar app that brings `zone` with it, is on its way.
+
+    <!-- /mac-app -->
+
+
+    Until then, one line installs the command line program. Nothing else is
+    needed: no Rust, no admin rights.
+
+
+    **macOS and Linux**
+
+
+    ```sh
+
+    curl -fsSL
+    https://raw.githubusercontent.com/zaydiscold/zone-mcp/main/install.sh | sh
+
+    ```
+
+
+    **Windows** (PowerShell)
+
+
+    ```powershell
+
+    irm https://raw.githubusercontent.com/zaydiscold/zone-mcp/main/install.ps1 |
+    iex
+
+    ```
+
+
+    **Homebrew** (soon: the formula is written, the tap is not published yet)
+
+
+    ```sh
+
+    brew install zaydiscold/zone/zone
+
+    ```
+
+
+    The script downloads 
+  category: cat-agentic
+  tags:
+    - claude-code
+    - dictation
+    - iphone
+    - iroh
+    - mcp
+    - mcp-server
+    - qr-code
+    - rust
+  url: https://github.com/zaydiscold/zone-mcp
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/zaydiscold/zone-mcp
+  github_url: https://github.com/zaydiscold/zone-mcp
+  license: MIT
+  install_command: brew install zaydiscold/zone/zone
+  install_candidates:
+    - brew install zaydiscold/zone/zone
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-23T17:02:14.704Z
+    lane: extract

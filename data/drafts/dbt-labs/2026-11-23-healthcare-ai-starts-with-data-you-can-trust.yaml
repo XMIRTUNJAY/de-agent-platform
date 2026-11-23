@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-healthcare-ai-starts-with-data-you-can-trust
+  slug: healthcare-ai-starts-with-data-you-can-trust
+  type: reference
+  title: Healthcare AI starts with data you can trust
+  description: Define metrics once, give agents context, and keep pipelines fresh.
+    See how healthcare teams build AI their care teams can trust.
+  category: cat-agentic
+  tags: []
+  url: https://www.getdbt.com/blog/healthcare-ai-starts-with-trusted-data
+  publisher: dbt Labs Blog
+  kind: blog
+  why: null
+  source_url: https://www.getdbt.com/blog/healthcare-ai-starts-with-trusted-data
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: dbt-labs
+    extracted_at: 2026-11-23T17:00:26.888Z
+    published: Mon, 16 Nov 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

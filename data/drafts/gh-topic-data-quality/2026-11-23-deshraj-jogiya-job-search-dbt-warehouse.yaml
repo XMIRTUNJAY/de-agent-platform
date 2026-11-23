@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-deshraj-jogiya-job-search-dbt-warehouse
+  slug: deshraj-jogiya-job-search-dbt-warehouse
+  type: agent
+  title: Deshraj-Jogiya/job-search-dbt-warehouse
+  description: Dimensional dbt model (staging + dim/fact tables) on a real
+    Databricks SQL warehouse.
+  category: cat-data-quality
+  tags:
+    - analytics-engineering
+    - data-quality
+    - data-warehouse
+    - databricks
+    - dbt
+    - dimensional-modeling
+    - github-actions
+    - sql
+  url: https://github.com/Deshraj-Jogiya/job-search-dbt-warehouse
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/Deshraj-Jogiya/job-search-dbt-warehouse
+  github_url: https://github.com/Deshraj-Jogiya/job-search-dbt-warehouse
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-23T17:03:51.116Z
+    lane: extract

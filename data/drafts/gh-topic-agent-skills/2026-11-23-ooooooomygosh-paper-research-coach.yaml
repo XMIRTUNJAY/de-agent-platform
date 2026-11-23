@@ -1,0 +1,37 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ooooooomygosh-paper-research-coach
+  slug: ooooooomygosh-paper-research-coach
+  type: skill
+  title: ooooooomygosh/paper-research-coach
+  description: A source-grounded research reading coach with a local PDF
+    workbench, Zotero sync, and portable agent skill.
+  category: cat-agentic
+  tags:
+    - academic-tools
+    - agent-skills
+    - claude-code
+    - codex
+    - deepseek
+    - deepseek-harness
+    - dsh
+    - dsh-plugin
+  url: https://github.com/ooooooomygosh/paper-research-coach
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/ooooooomygosh/paper-research-coach
+  github_url: https://github.com/ooooooomygosh/paper-research-coach
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - ports/deepseek-harness/integrations/answer-me-with-html/skills/answer-me-with-html/SKILL.md
+    - ports/deepseek-harness/integrations/learn-from-materials/SKILL.md
+    - ports/deepseek-harness/upstream/skills/paper-research-coach/SKILL.md
+    - skills/paper-research-coach/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-23T17:02:26.191Z
+    lane: extract

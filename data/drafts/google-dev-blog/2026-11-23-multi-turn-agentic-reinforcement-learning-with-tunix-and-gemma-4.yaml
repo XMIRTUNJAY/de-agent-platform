@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4
+  slug: multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4
+  type: reference
+  title: Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on
+    Google TPUs
+  description: This post walks developers through training a multi-turn,
+    tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging
+    agentic Group Relative Policy Optimization (GRPO) and asynchronous vLLM
+    rollouts, the approach significantly improves complex reasoning and tool com
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-23T17:00:24.699Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-data-formats
+    suggested_type: null

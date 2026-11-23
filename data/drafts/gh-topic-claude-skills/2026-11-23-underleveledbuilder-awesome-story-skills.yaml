@@ -1,0 +1,37 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-underleveledbuilder-awesome-story-skills
+  slug: underleveledbuilder-awesome-story-skills
+  type: skill
+  title: UnderleveledBuilder/awesome-story-skills
+  description: "能直接装、直接用的 AI 写故事开源工具（不是论文清单）：小说、网文、剧本、短剧、跑团、同人和非虚构叙事的
+    skill、应用和框架，按叙事方法分类 · Ready-to-use open-source tools for LLM storytelling,
+    not a paper list: skills, apps and harnesses for novels, scripts,
+    interactive fiction, roleplay and narrative nonfiction, sorted by method"
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-writing
+    - awesome
+    - awesome-list
+    - chinese
+    - claude-code
+    - claude-skills
+    - creative-writing
+  url: https://github.com/UnderleveledBuilder/awesome-story-skills
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/UnderleveledBuilder/awesome-story-skills
+  github_url: https://github.com/UnderleveledBuilder/awesome-story-skills
+  license: CC0-1.0
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/storytelling-methods/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-23T17:04:59.029Z
+    lane: extract

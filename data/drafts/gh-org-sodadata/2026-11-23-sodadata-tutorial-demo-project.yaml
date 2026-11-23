@@ -1,0 +1,26 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-sodadata-tutorial-demo-project
+  slug: sodadata-tutorial-demo-project
+  type: reference
+  title: sodadata/tutorial-demo-project
+  description: Material and setup files for Soda-sql getting started tutorial.
+    Provides users with docker containers with soda-sql installed and pre-filled
+    database.
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/sodadata/tutorial-demo-project
+  publisher: GitHub org — Soda
+  source_url: https://github.com/sodadata/tutorial-demo-project
+  github_url: https://github.com/sodadata/tutorial-demo-project
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-sodadata
+    extracted_at: 2026-11-23T17:05:28.117Z
+    lane: extract

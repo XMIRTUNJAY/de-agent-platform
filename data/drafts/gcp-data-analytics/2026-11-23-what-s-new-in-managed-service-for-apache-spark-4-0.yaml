@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-s-new-in-managed-service-for-apache-spark-4-0
+  slug: what-s-new-in-managed-service-for-apache-spark-4-0
+  type: reference
+  title: What’s new in Managed Service for Apache Spark 4.0
+  description: "As organizations move from reactive analytics to proactive systems
+    of action powered by autonomous AI agents, data platforms face a new set of
+    demands. Moving from human scale to agent scale changes both how data
+    pipelines run and how they are built: Teams and AI agents now use M"
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-23T17:00:23.928Z
+    published: Fri, 20 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-lakehouse
+      - cat-sql
+    suggested_type: tutorial

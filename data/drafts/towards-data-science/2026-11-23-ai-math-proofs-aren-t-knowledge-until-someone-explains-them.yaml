@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-ai-math-proofs-aren-t-knowledge-until-someone-explains-them
+  slug: ai-math-proofs-aren-t-knowledge-until-someone-explains-them
+  type: reference
+  title: AI Math Proofs Aren't Knowledge Until Someone Explains Them
+  description: From the Four Color Theorem to OpenAI's October 2026 claims, why
+    computer-checked proofs still need people to explain, test, and extend them.
+    The post AI Math Proofs Aren't Knowledge Until Someone Explains Them
+    appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/ai-math-proofs-arent-knowledge-until-someone-explains-them/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/ai-math-proofs-arent-knowledge-until-someone-explains-them/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-23T17:00:39.132Z
+    published: Mon, 23 Nov 2026 15:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

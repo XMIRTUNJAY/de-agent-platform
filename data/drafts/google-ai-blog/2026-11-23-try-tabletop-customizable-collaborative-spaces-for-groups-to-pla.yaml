@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-try-tabletop-customizable-collaborative-spaces-for-groups-to-pla
+  slug: try-tabletop-customizable-collaborative-spaces-for-groups-to-pla
+  type: reference
+  title: "Try Tabletop: Customizable, collaborative spaces for groups to plan,
+    play and do more together."
+  description: Tabletop is a new Google Labs experiment for group collaboration.
+    Build interactive itineraries, polls, and brackets with your team. Join the
+    waitlist.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-11-23T17:00:35.324Z
+    published: Wed, 11 Nov 2026 16:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,91 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-realyin-scope-lineage
+  slug: realyin-scope-lineage
+  type: skill
+  title: realyin/scope-lineage
+  description: >-
+    Turn Spark/Hive SQL into structured, traceable facts for Agents, RAG, and AI
+    knowledge bases.
+
+
+    Install (from source README):
+
+    For an isolated CLI environment, install the published package from PyPI
+    with `pipx`:
+
+
+    ```bash
+
+    pipx install scope-lineage
+
+    scope-lineage --help
+
+    ```
+
+
+    Alternatively, install it in a Python virtual environment:
+
+
+    ```bash
+
+    python3 -m venv .venv
+
+    source .venv/bin/activate
+
+    python -m pip install scope-lineage
+
+    ```
+
+
+    Install from source when contributing:
+
+
+    ```bash
+
+    git clone https://github.com/realyin/scope-lineage.git
+
+    cd scope-lineage
+
+    python3 -m venv .venv
+
+    source .venv/bin/activate
+
+    python -m pip install --upgrade pip
+
+    python -m pip install .
+
+    ```
+
+
+    The PyPI distribution and CLI are named `scope-lineage`; the P
+  category: cat-agentic
+  tags:
+    - agents
+    - column-lineage
+    - data-engineering
+    - data-lineage
+    - hive
+    - knowledge-graph
+    - metadata
+    - rag
+  url: https://github.com/realyin/scope-lineage
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/realyin/scope-lineage
+  github_url: https://github.com/realyin/scope-lineage
+  license: Apache-2.0
+  install_command: pip install scope-lineage
+  install_candidates:
+    - pip install scope-lineage
+    - pip install --upgrade
+    - pip install .
+  skill_files:
+    - skills/scope-lineage-ontology/SKILL.md
+    - skills/scope-lineage/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-23T17:04:12.351Z
+    lane: extract

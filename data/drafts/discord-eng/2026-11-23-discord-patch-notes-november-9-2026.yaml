@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-discord-patch-notes-november-9-2026
+  slug: discord-patch-notes-november-9-2026
+  type: reference
+  title: "Discord Patch Notes: November 9, 2026"
+  description: Check out the finer details of the more technical fixes implemented
+    into Discord recently.
+  category: null
+  tags: []
+  url: https://discord.com/blog/discord-patch-notes-november-9-2026
+  publisher: Discord Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://discord.com/blog/discord-patch-notes-november-9-2026
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: discord-eng
+    extracted_at: 2026-11-23T17:00:32.039Z
+    published: Mon, 09 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

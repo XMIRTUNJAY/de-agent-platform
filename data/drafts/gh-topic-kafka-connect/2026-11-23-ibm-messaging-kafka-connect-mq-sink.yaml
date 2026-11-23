@@ -1,0 +1,27 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ibm-messaging-kafka-connect-mq-sink
+  slug: ibm-messaging-kafka-connect-mq-sink
+  type: agent
+  title: ibm-messaging/kafka-connect-mq-sink
+  description: This repository contains a Kafka Connect sink connector for copying
+    data from Apache Kafka into IBM MQ.
+  category: cat-kafka
+  tags:
+    - ibm-mq
+    - kafka-connect
+  url: https://github.com/ibm-messaging/kafka-connect-mq-sink
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/ibm-messaging/kafka-connect-mq-sink
+  github_url: https://github.com/ibm-messaging/kafka-connect-mq-sink
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-23T17:04:34.342Z
+    lane: extract

@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-explore-the-codex-security-plugin
+  slug: explore-the-codex-security-plugin
+  type: reference
+  title: Explore the Codex Security Plugin
+  description: Watch a demo of the Codex Security Plugin and see the workflow in
+    action, from getting started to reviewing the results shown in the
+    recording.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/learn/codex-security-plugin-demo
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/learn/codex-security-plugin-demo
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-23T17:00:33.755Z
+    published: Thu, 19 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

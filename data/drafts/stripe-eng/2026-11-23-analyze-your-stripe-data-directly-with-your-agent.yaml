@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-analyze-your-stripe-data-directly-with-your-agent
+  slug: analyze-your-stripe-data-directly-with-your-agent
+  type: reference
+  title: Analyze your Stripe data directly with your agent
+  description: You can now use natural language to create an investor slide deck
+    highlighting where your business outperformed in the previous quarter, or
+    build a custom dashboard to understand why your Stripe revenue changed.
+  category: cat-agentic
+  tags: []
+  url: https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/analyze-your-stripe-data-directly-with-your-agent
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-11-23T17:00:31.535Z
+    published: Thu, 05 Nov 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

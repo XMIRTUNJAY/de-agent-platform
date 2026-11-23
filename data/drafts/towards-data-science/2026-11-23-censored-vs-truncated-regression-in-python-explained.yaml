@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-censored-vs-truncated-regression-in-python-explained
+  slug: censored-vs-truncated-regression-in-python-explained
+  type: reference
+  title: Censored vs. Truncated Regression in Python, Explained
+  description: A simulated salary survey shows OLS shrinking a $5k-per-year effect
+    to $3.2k, then recovers it with Tobit and truncated likelihoods built from
+    scratch. The post Censored vs. Truncated Regression in Python, Explained
+    appeared first on Towards Data Science .
+  category: cat-python
+  tags: []
+  url: https://towardsdatascience.com/censored-vs-truncated-regression-in-python-explained/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/censored-vs-truncated-regression-in-python-explained/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-23T17:00:39.134Z
+    published: Sat, 21 Nov 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sodadata-sodacl-workshop
+  slug: sodadata-sodacl-workshop
+  type: reference
+  title: sodadata/sodacl-workshop
+  description: Summary pending review — see the source.
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/sodadata/sodacl-workshop
+  publisher: GitHub org — Soda
+  kind: blog
+  why: null
+  source_url: https://github.com/sodadata/sodacl-workshop
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-sodadata
+    extracted_at: 2026-11-23T17:05:28.478Z
+    published: 2022-05-03T15:47:13Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-data-quality
+    suggested_type: null

@@ -1,0 +1,55 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-alex20-create-skills-marketplace
+  slug: alex20-create-skills-marketplace
+  type: reference
+  title: alex20-create/skills-marketplace
+  description: >-
+    Claude Code plugin marketplace for Alex's agent skills
+
+
+    Install (from source README):
+
+    ```
+
+    /plugin marketplace add alex20-create/skills-marketplace
+
+    /plugin install code-care-skills@corvus-skills
+
+    ```
+
+
+    Or from a terminal:
+
+
+    ```
+
+    claude plugin marketplace add alex20-create/skills-marketplace
+
+    claude plugin install code-care-skills@corvus-skills
+
+    ```
+
+
+    Installed skills are namespaced by plugin, for example
+    `code-care-skills:branch-review`.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-code-plugins
+    - claude-skills
+  url: https://github.com/alex20-create/skills-marketplace
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/alex20-create/skills-marketplace
+  github_url: https://github.com/alex20-create/skills-marketplace
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-23T17:05:02.105Z
+    lane: extract

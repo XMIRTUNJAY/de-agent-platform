@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-partners-use-genie-s-free-tier-on-azure-databricks
+  slug: how-partners-use-genie-s-free-tier-on-azure-databricks
+  type: reference
+  title: How partners use Genie's free tier on Azure Databricks
+  description: Every Azure Databricks user gets $10 of free Genie usage each
+    month, usage that many...
+  category: cat-azure
+  tags: []
+  url: https://www.databricks.com/blog/how-partners-use-genies-free-tier-azure-databricks
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/how-partners-use-genies-free-tier-azure-databricks
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-23T17:00:25.169Z
+    published: Thu, 19 Nov 2026 18:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-azure
+      - cat-databricks
+    suggested_type: null

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-prepare-for-a-credit-risk-internship-interview-in-nine-st
+  slug: how-to-prepare-for-a-credit-risk-internship-interview-in-nine-st
+  type: reference
+  title: How to Prepare for a Credit Risk Internship Interview in Nine Steps
+  description: Two years of interviewing master's students distilled into one
+    logistic regression scoring model, from missing values and VIF to AUC and
+    Gini. The post How to Prepare for a Credit Risk Internship Interview in Nine
+    Steps appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/how-to-prepare-for-a-credit-risk-internship-interview-in-nine-steps/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-prepare-for-a-credit-risk-internship-interview-in-nine-steps/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-23T17:00:39.135Z
+    published: Fri, 20 Nov 2026 13:30:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

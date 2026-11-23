@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-guardrails-and-cost-control-for-your-agentic-workloads-with-amaz
+  slug: guardrails-and-cost-control-for-your-agentic-workloads-with-amaz
+  type: reference
+  title: Guardrails and cost control for your agentic workloads with Amazon Redshift
+  description: "AI agents are becoming major consumers of warehouse data, and two
+    risks decide whether they reach production: excessive agency and unbounded
+    consumption. Learn how to run agentic analytics on Amazon Redshift safely
+    and without runaway costs, using one model: six guardrails, three"
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/guardrails-and-cost-control-for-your-agentic-workloads-with-amazon-redshift/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/guardrails-and-cost-control-for-your-agentic-workloads-with-amazon-redshift/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-23T17:00:21.118Z
+    published: Thu, 19 Nov 2026 18:08:06 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-data-formats
+      - cat-warehouses
+    suggested_type: tutorial

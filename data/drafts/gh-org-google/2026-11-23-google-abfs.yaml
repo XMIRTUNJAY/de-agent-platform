@@ -1,0 +1,58 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-abfs
+  slug: google-abfs
+  type: reference
+  title: google/abfs
+  description: >-
+    Install (from source README):
+
+    1. Clone this abfs repo
+
+    2. `cd abfs`
+
+    3. Install:
+
+        ```sh
+        make
+        ```
+
+    > [!NOTE]
+
+    > This will request `sudo` privilege to run `setcap` on the binaries
+    `casfs-mounter`, `casfuse-mounter`, and `abfs-resources`. If you prefer to
+    do this yourself, set `SKIP_SETCAP=1` and read the [Makefile](Makefile) to
+    run `setcap` yourself.
+
+
+
+    `make` installs the binaries into Go's bin directory (`$(go env
+    GOPATH)/bin`, usually `~/go/bin`, or `$GOBIN` if you set it). Make sure it
+    is on your `PATH`:
+
+
+    ```sh
+
+    export PATH="$PATH:$(go env GOPATH)/bin"
+
+    ```
+
+
+    Add that line to your shell startup file (e.g. `~/.bashrc
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google/abfs
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/abfs
+  github_url: https://github.com/google/abfs
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-23T17:01:10.394Z
+    lane: extract

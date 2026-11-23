@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-rebuilding-guardian-how-pinterest-upgraded-its-real-time-abuse-p
+  slug: rebuilding-guardian-how-pinterest-upgraded-its-real-time-abuse-p
+  type: reference
+  title: "Rebuilding Guardian: How Pinterest Upgraded Its Real-Time Abuse Platform
+    to Modern Infrastructure…"
+  description: Summary pending review — see the source.
+  category: cat-infrastructure
+  tags: []
+  url: https://medium.com/pinterest-engineering/rebuilding-guardian-how-pinterest-upgraded-its-real-time-abuse-platform-to-modern-infrastructure-56e45ee8f471?source=rss----4c5a5f6279b6---4
+  publisher: Pinterest Engineering
+  kind: blog
+  why: null
+  source_url: https://medium.com/pinterest-engineering/rebuilding-guardian-how-pinterest-upgraded-its-real-time-abuse-platform-to-modern-infrastructure-56e45ee8f471?source=rss----4c5a5f6279b6---4
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: pinterest-eng
+    extracted_at: 2026-11-23T17:00:32.572Z
+    published: Mon, 16 Nov 2026 16:01:03 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-infrastructure
+    suggested_type: null

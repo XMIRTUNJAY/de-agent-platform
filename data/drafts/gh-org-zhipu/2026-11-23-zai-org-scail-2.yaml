@@ -1,0 +1,25 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-zai-org-scail-2
+  slug: zai-org-scail-2
+  type: reference
+  title: zai-org/SCAIL-2
+  description: "Official Implementation of SCAIL-2: Unifying Controlled Character
+    Animation with End-to-end In-Context Conditioning"
+  category: cat-agentic
+  tags: []
+  url: https://github.com/zai-org/SCAIL-2
+  publisher: GitHub org — Zhipu AI (GLM — moved to zai-org)
+  source_url: https://github.com/zai-org/SCAIL-2
+  github_url: https://github.com/zai-org/SCAIL-2
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-zhipu
+    extracted_at: 2026-11-23T17:01:38.945Z
+    lane: extract

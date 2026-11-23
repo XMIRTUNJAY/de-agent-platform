@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sodadata-soda-sql-cloud-runner
+  slug: sodadata-soda-sql-cloud-runner
+  type: reference
+  title: sodadata/soda-sql-cloud-runner
+  description: Provides boilerplate templates and guidelines on deploying Soda SQL
+    to a Cloud Provider
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/sodadata/soda-sql-cloud-runner
+  publisher: GitHub org — Soda
+  kind: blog
+  why: null
+  source_url: https://github.com/sodadata/soda-sql-cloud-runner
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-sodadata
+    extracted_at: 2026-11-23T17:05:29.601Z
+    published: 2022-03-25T07:12:07Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-data-quality
+    suggested_type: null

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-virgin-media-o2-cut-compute-costs-30-by-giving-dbt-a-memory
+  slug: how-virgin-media-o2-cut-compute-costs-30-by-giving-dbt-a-memory
+  type: reference
+  title: How Virgin Media O2 cut compute costs 30% by giving dbt a memory
+  description: Virgin Media O2 cut dbt compute costs 30% and model run times 35%
+    by adopting dbt v2 and dbt State at scale.
+  category: cat-dbt
+  tags: []
+  url: https://www.getdbt.com/blog/virgin-media-o2-dbt-state-compute-costs
+  publisher: dbt Labs Blog
+  kind: blog
+  why: null
+  source_url: https://www.getdbt.com/blog/virgin-media-o2-dbt-state-compute-costs
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: dbt-labs
+    extracted_at: 2026-11-23T17:00:26.890Z
+    published: Tue, 27 Oct 2026 20:02:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-dbt
+      - cat-cost-engineering
+    suggested_type: null

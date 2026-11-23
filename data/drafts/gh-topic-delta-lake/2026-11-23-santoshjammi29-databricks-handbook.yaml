@@ -1,0 +1,52 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-santoshjammi29-databricks-handbook
+  slug: santoshjammi29-databricks-handbook
+  type: skill
+  title: santoshjammi29/databricks-handbook
+  description: >-
+    ⚡ The Databricks Handbook: 105 battle-tested production recipes, Lakeflow,
+    Unity Catalog, Delta Lake 3.x, DABs, FinOps, Mosaic AI, and incident
+    runbooks.
+
+
+    Install (from source README):
+
+    pip install -r requirements.txt
+
+    ```
+  category: cat-lakehouse
+  tags:
+    - apache-spark
+    - dabs
+    - data-engineering
+    - databricks
+    - delta-lake
+    - finops
+    - lakeflow
+    - lakehouse
+  url: https://github.com/santoshjammi29/databricks-handbook
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/santoshjammi29/databricks-handbook
+  github_url: https://github.com/santoshjammi29/databricks-handbook
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files:
+    - .agents/skills/big-data-data-engineer-architect/SKILL.md
+    - .agents/skills/coding-learning-repo-architect/SKILL.md
+    - .agents/skills/databricks-asset-bundles-dev/SKILL.md
+    - .agents/skills/databricks-handbook/SKILL.md
+    - .agents/skills/pyspark-lakehouse-mastery/SKILL.md
+    - .agents/skills/security-handbook/SKILL.md
+    - .agents/skills/spark-performance-and-memory-triage/SKILL.md
+    - .agents/skills/sql-handbook/SKILL.md
+    - .agents/skills/whiteboard-architecture-diagrams/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-23T17:03:31.587Z
+    lane: extract

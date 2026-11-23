@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-kushal9889-kushal9889
+  slug: kushal9889-kushal9889
+  type: reference
+  title: Kushal9889/Kushal9889
+  description: "Open-source contributions to popular projects: vLLM (90k+ stars)
+    PR #56846 and LlamaIndex (50k+ stars) PR #23053, under review; reported
+    LangChain deepagents (29k+) issue #4846, fixed by a maintainer "
+  category: cat-agentic
+  tags: []
+  url: https://github.com/Kushal9889/Kushal9889
+  publisher: GitHub topic — llm agents
+  kind: blog
+  why: null
+  source_url: https://github.com/Kushal9889/Kushal9889
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-23T17:02:32.716Z
+    published: 2026-11-23T16:48:20Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-python
+    suggested_type: tutorial

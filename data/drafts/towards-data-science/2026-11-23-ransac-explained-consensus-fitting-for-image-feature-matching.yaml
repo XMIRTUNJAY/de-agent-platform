@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-ransac-explained-consensus-fitting-for-image-feature-matching
+  slug: ransac-explained-consensus-fitting-for-image-feature-matching
+  type: reference
+  title: "RANSAC, Explained: Consensus Fitting for Image Feature Matching"
+  description: "How random sampling of 4 matched pairs, an error threshold, and
+    inlier counts turn noisy SIFT matches into an accurate homography matrix.
+    The post RANSAC, Explained: Consensus Fitting for Image Feature Matching
+    appeared first on Towards Data Science ."
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/ransac-explained-consensus-fitting-for-image-feature-matching/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/ransac-explained-consensus-fitting-for-image-feature-matching/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-23T17:00:39.133Z
+    published: Sun, 22 Nov 2026 15:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

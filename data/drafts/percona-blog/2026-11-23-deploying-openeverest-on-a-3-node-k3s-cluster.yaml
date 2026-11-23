@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-deploying-openeverest-on-a-3-node-k3s-cluster
+  slug: deploying-openeverest-on-a-3-node-k3s-cluster
+  type: reference
+  title: Deploying OpenEverest on a 3-Node K3s Cluster
+  description: "Part 1 of 2: From bare Ubuntu servers to a running MySQL cluster
+    OpenEverest is an open source platform for running databases such as MySQL,
+    PostgreSQL and MongoDB on Kubernetes. You get a web console and an API, and
+    Kubernetes operators handle provisioning, scaling, backups and "
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/deploying-openeverest-on-a-3-node-k3s-cluster/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/deploying-openeverest-on-a-3-node-k3s-cluster/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-23T17:00:48.543Z
+    published: Thu, 12 Nov 2026 03:52:56 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+      - cat-sql
+      - cat-infrastructure
+    suggested_type: null

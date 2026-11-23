@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jykitro-docket
+  slug: jykitro-docket
+  type: skill
+  title: Jykitro/Docket
+  description: >-
+    Personal task planner your AI assistant can use: one Go binary + SQLite, web
+    UI, MCP server for Claude Code, Claude Desktop and Codex. Local-first,
+    self-hostable.
+
+
+    Install (from source README):
+
+    Requirements: [Docker](https://docs.docker.com/get-docker/).
+    [`make`](https://www.gnu.org/software/make/) is optional but convenient.
+
+
+    Prebuilt image (published with every release, `linux/amd64` and
+    `linux/arm64`):
+
+
+    ```bash
+
+    docker run -d --name docket -p 127.0.0.1:7777:7777 -v "$PWD/data:/data"
+    --restart unless-stopped \
+      ghcr.io/jykitro/docket:latest
+    ```
+
+
+    Or download a binary for Linux, macOS or Windows from the [releases
+    page](https://github.com/Jykitro/Docket/releases)
+
+    and run it. Outside Docker set `DOCKET_ADDR=127.0.0.1:7777` (the default
+    `:7777` listens on every interface) and point
+
+    `DO
+  category: cat-agentic
+  tags:
+    - claude-code
+    - codex
+    - golang
+    - kanban
+    - local-first
+    - mcp
+    - mcp-server
+    - model-context-protocol
+  url: https://github.com/Jykitro/Docket
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/Jykitro/Docket
+  github_url: https://github.com/Jykitro/Docket
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/docket-patterns/SKILL.md
+    - skills/docket-reference/SKILL.md
+    - skills/docket-setup/SKILL.md
+    - skills/docket/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-23T17:02:18.277Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-a-translator-with-chrome-s-built-in-ai
+  slug: how-to-build-a-translator-with-chrome-s-built-in-ai
+  type: reference
+  title: How to Build a Translator with Chrome’s Built-In AI
+  description: Most translation features work the same way. The user types text,
+    your app sends it to a translation API, and the API sends a translation
+    back. That works, but every request adds cost and latency, and
+  category: cat-cost-engineering
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-build-a-translator-with-chrome-s-built-in-ai/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-build-a-translator-with-chrome-s-built-in-ai/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-23T17:00:38.137Z
+    published: Tue, 17 Nov 2026 00:18:42 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-cost-engineering
+    suggested_type: tutorial

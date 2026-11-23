@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-heygen-com-hyperframes
+  slug: heygen-com-hyperframes
+  type: skill
+  title: heygen-com/hyperframes
+  description: "Open-source AI video editor: edit your own footage, or create and
+    remake any video with Claude Code, Codex or the free Studio app. Write HTML,
+    render MP4. By HeyGen."
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai
+    - ai-agents
+    - ai-video
+    - ai-video-editor
+    - animation
+    - claude-code
+    - ffmpeg
+  url: https://github.com/heygen-com/hyperframes
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/heygen-com/hyperframes
+  github_url: https://github.com/heygen-com/hyperframes
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/captions-overlay/SKILL.md
+    - .agents/skills/changelog-video/SKILL.md
+    - .agents/skills/cut-the-curve/SKILL.md
+    - .agents/skills/motion-doctrine/SKILL.md
+    - .agents/skills/oversized-cursor/SKILL.md
+    - .agents/skills/seam-craft/SKILL.md
+    - .claude/skills/captions-overlay/SKILL.md
+    - .claude/skills/changelog-video/SKILL.md
+    - .claude/skills/cut-the-curve/SKILL.md
+    - .claude/skills/motion-doctrine/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-23T17:02:23.074Z
+    lane: extract

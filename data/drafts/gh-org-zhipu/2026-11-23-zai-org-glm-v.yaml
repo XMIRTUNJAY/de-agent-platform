@@ -1,0 +1,39 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-zai-org-glm-v
+  slug: zai-org-glm-v
+  type: skill
+  title: zai-org/GLM-V
+  description: "GLM-4.6V/4.5V/4.1V-Thinking: Towards Versatile Multimodal
+    Reasoning with Scalable Reinforcement Learning"
+  category: cat-agentic
+  tags:
+    - image2text
+    - reasoning
+    - video-understanding
+    - vlm
+  url: https://github.com/zai-org/GLM-V
+  publisher: GitHub org — Zhipu AI (GLM — moved to zai-org)
+  source_url: https://github.com/zai-org/GLM-V
+  github_url: https://github.com/zai-org/GLM-V
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/glmv-caption/SKILL.md
+    - skills/glmv-doc-based-writing/SKILL.md
+    - skills/glmv-grounding/SKILL.md
+    - skills/glmv-pdf-to-ppt/SKILL.md
+    - skills/glmv-pdf-to-web/SKILL.md
+    - skills/glmv-prd-to-app/SKILL.md
+    - skills/glmv-prompt-gen/SKILL.md
+    - skills/glmv-resume-screen/SKILL.md
+    - skills/glmv-stock-analyst/SKILL.md
+    - skills/glmv-web-replication/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-zhipu
+    extracted_at: 2026-11-23T17:01:36.169Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-your-coding-agent-shouldn-x27-t-grade-its-own-homework
+  slug: your-coding-agent-shouldn-x27-t-grade-its-own-homework
+  type: reference
+  title: Your coding agent shouldn&#x27;t grade its own homework
+  description: AI coding agents can now write design docs, mock up frontends, and
+    implement entire projects end to end. But can they be trusted to verify that
+    their own code actually works?
+  category: cat-agentic
+  tags: []
+  url: https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-23T17:00:37.146Z
+    published: Fri, 13 Nov 2026 17:27:39 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

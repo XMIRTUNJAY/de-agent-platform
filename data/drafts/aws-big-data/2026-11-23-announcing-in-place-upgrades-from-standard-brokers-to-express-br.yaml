@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-announcing-in-place-upgrades-from-standard-brokers-to-express-br
+  slug: announcing-in-place-upgrades-from-standard-brokers-to-express-br
+  type: reference
+  title: Announcing in-place upgrades from Standard brokers to Express brokers for
+    Amazon MSK
+  description: Amazon MSK now supports in-place upgrades from Standard brokers to
+    Express brokers. You can modernize an existing MSK Provisioned cluster
+    through a fully managed workflow, with no new cluster, no application
+    changes, and no downtime. This post shows how to assess readiness, run t
+  category: null
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/announcing-in-place-upgrades-from-standard-brokers-to-express-brokers-for-amazon-msk/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/announcing-in-place-upgrades-from-standard-brokers-to-express-brokers-for-amazon-msk/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-23T17:00:21.114Z
+    published: Thu, 19 Nov 2026 22:51:20 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

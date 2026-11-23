@@ -1,0 +1,31 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-andreabozzo-dataprof-dq-comparison
+  slug: andreabozzo-dataprof-dq-comparison
+  type: reference
+  title: AndreaBozzo/dataprof-dq-comparison
+  description: "Seven data-quality rules in six tools: what each catches, at what cost"
+  category: cat-cost-engineering
+  tags:
+    - data-quality
+    - data-validation
+    - dataprof
+    - great-expectations
+    - pandera
+    - soda
+  url: https://github.com/AndreaBozzo/dataprof-dq-comparison
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/AndreaBozzo/dataprof-dq-comparison
+  github_url: https://github.com/AndreaBozzo/dataprof-dq-comparison
+  license: MIT
+  install_command: pip install --python
+  install_candidates:
+    - pip install --python
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-23T17:04:38.911Z
+    lane: extract

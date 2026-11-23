@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-amazon-s3-tables-with-dbt-iceberg-based-data-transformations-usi
+  slug: amazon-s3-tables-with-dbt-iceberg-based-data-transformations-usi
+  type: reference
+  title: "Amazon S3 Tables with dbt: Iceberg-based data transformations using AWS
+    Glue"
+  description: Amazon S3 Tables, a capability of Amazon S3, bring built-in Apache
+    Iceberg support to object storage. This post shows how to configure and run
+    dbt transformations on S3 Tables with the AWS Glue dbt-glue adapter, using
+    incremental merge and append strategies across a staging and m
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/amazon-s3-tables-with-dbt-iceberg-based-data-transformations-using-aws-glue/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/amazon-s3-tables-with-dbt-iceberg-based-data-transformations-using-aws-glue/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-23T17:00:21.118Z
+    published: Thu, 19 Nov 2026 17:58:50 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-aws
+      - cat-lakes
+      - cat-dbt
+    suggested_type: tutorial

@@ -1,0 +1,80 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jaschadub-skill-formal-proofs
+  slug: jaschadub-skill-formal-proofs
+  type: skill
+  title: jaschadub/skill-formal-proofs
+  description: >-
+    Catch bugs your tests miss. Agent skills that turn the rules your code must
+    keep into formal checks (TLA+), and flag when that code changes without a
+    recheck. For Claude Code, Codex, and Pi.
+
+
+    Install (from source README):
+
+    **Claude Code**
+
+
+    ```
+
+    /plugin marketplace add jaschadub/skill-formal-proofs
+
+    /plugin install formal-proofs@formal-proofs
+
+    ```
+
+
+    **Codex**
+
+
+    ```sh
+
+    codex plugin marketplace add jaschadub/skill-formal-proofs
+
+    codex plugin add formal-proofs@formal-proofs
+
+    ```
+
+
+    **Pi**
+
+
+    ```sh
+
+    pi install git:github.com/jaschadub/skill-formal-proofs
+
+    ```
+
+
+    **Other agents:** the skills are plain `SKILL.md` folders. Clone the repo
+    and link `skills/*` into `~/.agents/skills/`. Cursor can add the repo as a
+    plugin.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - claude-skill
+    - claude-skills
+    - codex
+    - codex-skill
+    - concurrency
+  url: https://github.com/jaschadub/skill-formal-proofs
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/jaschadub/skill-formal-proofs
+  github_url: https://github.com/jaschadub/skill-formal-proofs
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/create-formal-verification/SKILL.md
+    - skills/maintain-formal-verification/SKILL.md
+    - skills/statechart/SKILL.md
+    - skills/tla-check/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-23T17:02:05.261Z
+    lane: extract

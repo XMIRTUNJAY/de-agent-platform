@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-harness-adapters-adapt-your-favorite-model-to-your-h
+  slug: introducing-harness-adapters-adapt-your-favorite-model-to-your-h
+  type: reference
+  title: "Introducing harness adapters: adapt your favorite model to your harness
+    to improve performance and cost"
+  description: Summary pending review — see the source.
+  category: cat-cost-engineering
+  tags: []
+  url: https://huggingface.co/blog/harness-adapters-at-scale
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/harness-adapters-at-scale
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-23T17:00:34.752Z
+    published: Fri, 20 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-cost-engineering
+    suggested_type: null

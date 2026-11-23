@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-s-new-with-google-data-cloud
+  slug: what-s-new-with-google-data-cloud
+  type: reference
+  title: What’s new with Google Data Cloud
+  description: "November 9 - November 13 Bringing conversational analytics to
+    Gemini with Data Cloud connectors : Data Cloud connectors in Gemini are now
+    in preview, enabling knowledge workers to query live enterprise data using
+    natural language directly within tools like Google Docs, Gmail, and"
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-23T17:00:23.937Z
+    published: Thu, 12 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-warehouses
+      - cat-lakehouse
+    suggested_type: tutorial

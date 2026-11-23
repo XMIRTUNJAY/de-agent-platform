@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-kinprove-genealogy-research-recipes
+  slug: kinprove-genealogy-research-recipes
+  type: reference
+  title: Kinprove/genealogy-research-recipes
+  description: "Fact-checked genealogy research recipes for AI agents: DNA
+    evidence and record searches."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/Kinprove/genealogy-research-recipes
+  publisher: GitHub topic — Claude skills
+  kind: blog
+  why: null
+  source_url: https://github.com/Kinprove/genealogy-research-recipes
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-23T17:04:56.965Z
+    published: 2026-11-23T17:02:34Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

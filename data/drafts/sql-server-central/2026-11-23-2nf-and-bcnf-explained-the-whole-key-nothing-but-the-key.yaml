@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-2nf-and-bcnf-explained-the-whole-key-nothing-but-the-key
+  slug: 2nf-and-bcnf-explained-the-whole-key-nothing-but-the-key
+  type: reference
+  title: "2NF and BCNF explained: the whole key, nothing but the key"
+  description: "The classic mnemonic — “the key, the whole key, and nothing but
+    the key” — captures all three normal forms in one line. This guide breaks
+    down what each rule actually means, using worked examples you can apply to
+    your own schema. The post 2NF and BCNF explained: the whole key, no"
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/2nf-and-bcnf-explained-the-whole-key-nothing-but-the-key
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/2nf-and-bcnf-explained-the-whole-key-nothing-but-the-key
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-23T17:00:46.474Z
+    published: Fri, 20 Nov 2026 00:00:38 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

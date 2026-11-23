@@ -1,0 +1,91 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-krishivai-krishiv-engine
+  slug: krishivai-krishiv-engine
+  type: skill
+  title: KrishivAI/krishiv-engine
+  description: >-
+    Spark alternative in Rust: run your PySpark and Spark SQL without the JVM.
+    10x faster than Spark on one machine. Embedded, Arrow-native, on PyPI and
+    crates.io.
+
+
+    Install (from source README):
+
+    **Python** (3.11+, or free-threaded 3.14t):
+
+
+    ```bash
+
+    pip install "krishiv[pyarrow]"
+
+    ```
+
+
+    **Rust:**
+
+
+    ```bash
+
+    cargo add krishiv   # needs Rust 1.97 or newer
+
+    ```
+
+
+    **CLI** (the `krishiv` binary):
+
+
+    ```bash
+
+    cargo install krishiv-cli   # needs Rust 1.97 or newer
+
+    ```
+
+
+    Prebuilt `krishiv` CLI binaries are not available yet; install the CLI from
+    source with the command above.
+
+
+    Install with the `pyarrow` extra: `collect()`, `show()` and `toArrow()`
+    return Arrow data. Wheels cover Linux x86_64
+
+    and aarch64 (manylinux and musllinux x86_64) and macOS arm64. For an x86-64
+    CPU without AVX2 use
+
+    `pip install kris
+  category: cat-spark
+  tags:
+    - apache-arrow
+    - apache-spark
+    - big-data
+    - data-engineering
+    - dataframe
+    - delta-lake
+    - etl
+    - iceberg
+  url: https://github.com/KrishivAI/krishiv-engine
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/KrishivAI/krishiv-engine
+  github_url: https://github.com/KrishivAI/krishiv-engine
+  license: Apache-2.0
+  install_command: pip install krishiv-compat
+  install_candidates:
+    - pip install krishiv-compat
+  skill_files:
+    - .claude/skills/krishiv-add-config/SKILL.md
+    - .claude/skills/krishiv-add-error-class/SKILL.md
+    - .claude/skills/krishiv-add-type/SKILL.md
+    - .claude/skills/krishiv-adr/SKILL.md
+    - .claude/skills/krishiv-bench-suite/SKILL.md
+    - .claude/skills/krishiv-benchmark/SKILL.md
+    - .claude/skills/krishiv-codec-feature/SKILL.md
+    - .claude/skills/krishiv-dependency/SKILL.md
+    - .claude/skills/krishiv-experiment/SKILL.md
+    - .claude/skills/krishiv-golden-category/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-23T17:03:28.836Z
+    lane: extract

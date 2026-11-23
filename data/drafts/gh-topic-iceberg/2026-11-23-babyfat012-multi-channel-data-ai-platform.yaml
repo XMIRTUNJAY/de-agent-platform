@@ -1,0 +1,58 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-babyfat012-multi-channel-data-ai-platform
+  slug: babyfat012-multi-channel-data-ai-platform
+  type: agent
+  title: Babyfat012/multi-channel-data-ai-platform
+  description: >-
+    Multi-channel e-commerce data & AI platform on AWS
+
+
+    Install (from source README):
+
+    Requirements: Python 3.12+, `uv`, Docker Engine and Docker Compose v2. Run
+    commands from the repository root.
+
+    Kubernetes is used for ML/LLM; the AWS deployment uses EKS `platform-apps`.
+
+
+    Start deploying from [Cloud setup](docs/shared/cloud_setup.md), then follow
+    the [AWS runbook](docs/shared/aws_deploy.md) and
+    [IaC](docs/ml-llm-platform/iac.md). Results so far and open items are in the
+    [AWS validation status](docs/shared/aws_validation.md).
+
+
+    <details>
+
+    <summary>Set up local data sources for development</summary>
+
+
+    The development environment uses Docker Compose, and kind for Kubernetes.
+
+
+    ```bash
+  category: cat-aws
+  tags:
+    - airflow
+    - ansible
+    - apache-flink
+    - apache-iceberg
+    - apache-spark
+    - aws
+    - data-engineering
+    - datahub
+  url: https://github.com/Babyfat012/multi-channel-data-ai-platform
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/Babyfat012/multi-channel-data-ai-platform
+  github_url: https://github.com/Babyfat012/multi-channel-data-ai-platform
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-23T17:03:23.490Z
+    lane: extract

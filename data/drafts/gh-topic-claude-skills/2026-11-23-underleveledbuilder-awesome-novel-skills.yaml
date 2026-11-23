@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-underleveledbuilder-awesome-novel-skills
+  slug: underleveledbuilder-awesome-novel-skills
+  type: agent
+  title: UnderleveledBuilder/awesome-novel-skills
+  description: AI 写小说 · 网文 Skill 精选：扫榜拆书、长篇连载、去 AI 味、短剧剧本、翻译出海、发布、下载书源 | Curated
+    agent skills for novels & web fiction
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-writing
+    - awesome
+    - awesome-list
+    - claude-code
+    - claude-skills
+    - codex
+    - creative-writing
+  url: https://github.com/UnderleveledBuilder/awesome-novel-skills
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/UnderleveledBuilder/awesome-novel-skills
+  github_url: https://github.com/UnderleveledBuilder/awesome-novel-skills
+  license: CC0-1.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-23T17:04:59.632Z
+    lane: extract

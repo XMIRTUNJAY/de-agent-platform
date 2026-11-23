@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-kele-tao-schema-forge
+  slug: kele-tao-schema-forge
+  type: agent
+  title: kele-tao/schema-forge
+  description: >-
+    Infer JSON Schema data contracts from messy CSV/JSON with per-column
+    confidence, validate new data against them in CI, and diff schema versions
+    for breaking changes. Pure Python.
+
+
+    Install (from source README):
+
+    Not on PyPI yet. Install from source:
+
+
+    ```bash
+
+    git clone https://github.com/kele-tao/schema-forge
+
+    cd schema-forge
+
+    python -m pip install -e .
+
+    schema-forge --version
+
+    ```
+
+
+    Python 3.10+. No runtime dependencies at all; `pytest` and `ruff` are
+    dev-only.
+  category: cat-governance
+  tags:
+    - cli
+    - csv
+    - data-contracts
+    - data-quality
+    - json-schema
+    - validation
+  url: https://github.com/kele-tao/schema-forge
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/kele-tao/schema-forge
+  github_url: https://github.com/kele-tao/schema-forge
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-23T17:04:04.761Z
+    lane: extract

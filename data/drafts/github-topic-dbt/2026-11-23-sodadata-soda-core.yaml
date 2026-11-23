@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sodadata-soda-core
+  slug: sodadata-soda-core
+  type: reference
+  title: sodadata/soda-core
+  description: Data Contracts engine for the modern data stack. https://www.soda.io
+  category: cat-dbt
+  tags: []
+  url: https://github.com/sodadata/soda-core
+  publisher: GitHub topic — dbt
+  kind: blog
+  why: null
+  source_url: https://github.com/sodadata/soda-core
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-23T17:02:57.721Z
+    published: 2026-11-23T12:25:50Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-contracts
+      - cat-data-quality
+    suggested_type: null

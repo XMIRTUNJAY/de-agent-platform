@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mewdev-recut-prototype
+  slug: mewdev-recut-prototype
+  type: skill
+  title: mewdev/recut-prototype
+  description: >-
+    Declarative audio editing — describe music edits in code, let an LLM agent
+    compose them
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/mewdev/recut-prototype.git
+
+    git clone https://github.com/mewdev/recut-data.git        # private: ticket
+    data, auto-saved
+
+    cd recut-prototype
+
+    conda create -n recut python=3.11 -y && conda activate recut
+
+    pip install -e ".[dev,qc]"          # Intel Mac: see "Setup details"
+
+
+    recut ticket demo                   # demo ticket from
+    examples/summer-party, 2 cuts rendered
+
+    recut serve                         # → http://localhost:8000
+
+    ```
+
+
+    In the browser:
+
+    - `space` plays and pauses.
+
+    - `a` switches between the cut and the original at the same musical
+    position.
+
+    - `n` / `p
+  category: cat-agentic
+  tags:
+    - agentic-workflows
+    - audio
+    - audio-editing
+    - claude-code
+    - declarative-programming
+    - llm-agents
+    - music-information-retrieval
+    - python
+  url: https://github.com/mewdev/recut-prototype
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/mewdev/recut-prototype
+  github_url: https://github.com/mewdev/recut-prototype
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files:
+    - skills/cutting/SKILL.md
+    - skills/music-theory/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-23T17:02:33.418Z
+    lane: extract

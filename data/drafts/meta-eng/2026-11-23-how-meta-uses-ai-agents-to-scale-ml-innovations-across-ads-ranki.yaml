@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-meta-uses-ai-agents-to-scale-ml-innovations-across-ads-ranki
+  slug: how-meta-uses-ai-agents-to-scale-ml-innovations-across-ads-ranki
+  type: reference
+  title: How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models
+  description: Our previous post in this series introduced the Ranking Engineer
+    Agent (REA), an autonomous system that generates hypotheses, designs
+    experiments, and proves new machine learning (ML) techniques on ads ranking
+    models. Now, we’re sharing how we propagate ranking model improvements
+  category: cat-agentic
+  tags: []
+  url: https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-11-23T17:00:29.483Z
+    published: Wed, 18 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null
