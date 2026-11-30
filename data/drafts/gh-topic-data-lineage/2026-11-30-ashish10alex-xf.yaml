@@ -1,0 +1,79 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ashish10alex-xf
+  slug: ashish10alex-xf
+  type: skill
+  title: ashish10alex/xf
+  description: >-
+    Cost and breakage checks for Dataform and dbt branches on BigQuery and
+    Databricks, in CI and coding agents
+
+
+    Install (from source README):
+
+    xf is a single executable. On Windows, see
+    [Windows](docs/windows.md#xf-on-windows).
+
+
+    On macOS, with [Homebrew](https://brew.sh):
+
+
+    ```bash
+
+    brew install --cask ashish10alex/tap/xf
+
+    ```
+
+
+    On macOS or Linux without Homebrew, the install script puts the latest
+    release in `~/.local/bin` (`XF_INSTALL_DIR` picks another folder), after
+    checking it against the release's checksums:
+
+
+    ```bash
+
+    curl -fsSL
+    https://raw.githubusercontent.com/ashish10alex/xf/main/scripts/install.sh |
+    sh
+
+    ```
+
+
+    With Go 1.26+ (Go 1.21+ downloads the 1.26 toolchain itself), into `$GOBIN`
+    (by default `~/go/bin`):
+
+
+    ```bash
+
+    go install gi
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - bigquery
+    - ci-cd
+    - claude-code
+    - cost-estimation
+    - data-lineage
+    - databricks
+    - dataform
+  url: https://github.com/ashish10alex/xf
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/ashish10alex/xf
+  github_url: https://github.com/ashish10alex/xf
+  license: MIT
+  install_command: brew install --cask
+  install_candidates:
+    - brew install --cask
+    - npm i -g @dataform/cli
+    - pip install dbt-core
+    - brew install dbt-labs/dbt/dbt
+  skill_files:
+    - skills/xf-checks/SKILL.md
+    - skills/xf-run/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-30T18:02:39.485Z
+    lane: extract

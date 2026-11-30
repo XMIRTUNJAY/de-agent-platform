@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-is-your-observability-pipeline-becoming-the-bottleneck
+  slug: is-your-observability-pipeline-becoming-the-bottleneck
+  type: reference
+  title: Is your observability pipeline becoming the bottleneck?
+  description: Discover four signs your observability pipeline is reaching its
+    limits and learn how data streaming can help you build a more scalable
+    architecture. Get the guide.
+  category: cat-streaming
+  tags: []
+  url: https://www.confluent.io/blog/is-your-observability-pipeline-becoming-the-bottleneck/
+  publisher: Confluent Blog (Kafka/Flink/Streaming)
+  kind: blog
+  why: null
+  source_url: https://www.confluent.io/blog/is-your-observability-pipeline-becoming-the-bottleneck/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: confluent
+    extracted_at: 2026-11-30T17:58:34.197Z
+    published: Wed, 18 Nov 2026 05:04:51 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-streaming
+      - cat-data-observability
+    suggested_type: tutorial

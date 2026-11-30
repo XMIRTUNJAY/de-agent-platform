@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-search-for-agents
+  slug: introducing-search-for-agents
+  type: reference
+  title: Introducing Search for Agents
+  description: Flip one toggle to make your site searchable by AI agents —
+    complete with automatic content indexing, a discoverable search API, and
+    native HTTP QUERY support.
+  category: cat-agentic
+  tags: []
+  url: https://blog.cloudflare.com/search-for-agents/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/search-for-agents/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-30T17:58:36.270Z
+    published: Wed, 25 Nov 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

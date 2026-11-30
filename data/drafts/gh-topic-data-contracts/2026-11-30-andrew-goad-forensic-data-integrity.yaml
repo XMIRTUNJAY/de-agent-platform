@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-andrew-goad-forensic-data-integrity
+  slug: andrew-goad-forensic-data-integrity
+  type: agent
+  title: andrew-goad/forensic-data-integrity
+  description: Get to know an unfamiliar dataset. Profile each field, define which
+    values count as missing, and investigate distributions and exceptions in
+    context. Run a CSV scorecard locally in your browser or use Python for
+    validation rules and Excel and PowerPoint reports.
+  category: cat-python
+  tags:
+    - csv
+    - data-contracts
+    - data-profiling
+    - data-quality
+    - data-validation
+    - exploratory-data-analysis
+    - missing-data
+    - pandas
+  url: https://github.com/andrew-goad/forensic-data-integrity
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/andrew-goad/forensic-data-integrity
+  github_url: https://github.com/andrew-goad/forensic-data-integrity
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-30T18:02:33.539Z
+    lane: extract

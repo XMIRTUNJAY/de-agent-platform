@@ -1,0 +1,30 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-dannyyoung21-logi-claude-plugin
+  slug: dannyyoung21-logi-claude-plugin
+  type: reference
+  title: DannyYoung21/logi-claude-plugin
+  description: "Claude Controller: unofficial Logi Actions SDK plugin for live
+    Claude Code sessions (Claude desktop app and terminal) on the Logitech MX
+    Creative Keypad (macOS)"
+  category: cat-agentic
+  tags:
+    - claude-code
+    - logi-actions-sdk
+    - logitech
+    - mx-creative-keypad
+  url: https://github.com/DannyYoung21/logi-claude-plugin
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/DannyYoung21/logi-claude-plugin
+  github_url: https://github.com/DannyYoung21/logi-claude-plugin
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-30T18:00:24.957Z
+    lane: extract

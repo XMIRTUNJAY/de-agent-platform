@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-pre-calculating-hugepages-for-postgresql
+  slug: pre-calculating-hugepages-for-postgresql
+  type: reference
+  title: Pre-Calculating HugePages for PostgreSQL
+  description: Pre-Calculating HugePages for PostgreSQL Huge pages (HugeTLB) are
+    one of the most important PostgreSQL tuning steps, and they must be right
+    before the server starts. They matter mainly for stability and reliability,
+    more than for speed. Recently I also came across reports of up t
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/pre-calculating-hugepages-for-postgresql/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/pre-calculating-hugepages-for-postgresql/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-30T17:58:59.401Z
+    published: Tue, 24 Nov 2026 09:42:35 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-reliability
+    suggested_type: null

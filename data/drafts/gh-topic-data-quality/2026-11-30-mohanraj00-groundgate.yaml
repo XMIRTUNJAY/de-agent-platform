@@ -1,0 +1,73 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mohanraj00-groundgate
+  slug: mohanraj00-groundgate
+  type: agent
+  title: mohanraj00/groundgate
+  description: >-
+    Deterministic admission for LLM-extracted facts: admit, flag for review, or
+    reject, with verifiable receipts.
+
+
+    Install (from source README):
+
+    Install [uv](https://docs.astral.sh/uv/), then get the code:
+
+
+    ```bash
+
+    git clone https://github.com/mohanraj00/groundgate.git
+
+    cd groundgate
+
+    uv sync
+
+    ```
+
+
+    Save this as `quickstart.py`, and run it with `uv run python quickstart.py`:
+
+
+    ```python
+
+    import groundgate as gg
+
+
+    text = "The IRA contribution limit is $7,000. The deduction phases out above
+    $79,000."
+
+    schema = {
+        "fields": {
+            "ira_limit": {"type": "integer", "unit": "USD"},
+            "phaseout_start": {"type": "integer", "unit": "USD"},
+        }
+    }
+
+
+
+    def cite(field, value, quote):
+        """A candidate whose evidence is a quote: groundgate find
+  category: cat-agentic
+  tags:
+    - data-quality
+    - grounding
+    - information-extraction
+    - langextract
+    - llm
+    - python
+  url: https://github.com/mohanraj00/groundgate
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/mohanraj00/groundgate
+  github_url: https://github.com/mohanraj00/groundgate
+  license: Apache-2.0
+  install_command: pip install groundgate
+  install_candidates:
+    - pip install groundgate
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-30T18:02:26.037Z
+    lane: extract

@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-files-to-cited-answers-in-one-api-call-managed-ingestion-an
+  slug: from-files-to-cited-answers-in-one-api-call-managed-ingestion-an
+  type: reference
+  title: "From Files to Cited Answers in One API Call: Managed Ingestion and
+    SearchDocuments in Agent Retrieval"
+  description: Agent Retrieval in Vertex AI introduces managed ingestion and
+    SearchDocuments to replace custom chunking and embedding pipelines.
+    Developers can now import document and video files directly from Cloud
+    Storage and query them with a single API call for cited page numbers and
+    timest
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-30T17:58:32.116Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-ingestion
+    suggested_type: null

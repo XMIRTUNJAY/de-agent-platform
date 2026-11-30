@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-fivesocket-mt5-mcp-server
+  slug: fivesocket-mt5-mcp-server
+  type: agent
+  title: fivesocket/mt5-mcp-server
+  description: "Hosted MT5 MCP server and REST API: connect MetaTrader 5 to
+    Claude, ChatGPT, Cursor or your own code. No Windows, no VPS. Read-only
+    endpoint available."
+  category: cat-agentic
+  tags:
+    - algorithmic-trading
+    - chatgpt
+    - claude
+    - cursor
+    - forex
+    - mcp
+    - mcp-server
+    - metatrader
+  url: https://github.com/fivesocket/mt5-mcp-server
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/fivesocket/mt5-mcp-server
+  github_url: https://github.com/fivesocket/mt5-mcp-server
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-30T18:00:33.656Z
+    lane: extract

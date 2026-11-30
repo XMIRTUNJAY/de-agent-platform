@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-we-achieved-iso-42001-with-langsmith
+  slug: how-we-achieved-iso-42001-with-langsmith
+  type: reference
+  title: How We Achieved ISO 42001 with LangSmith
+  description: LangChain earned ISO/IEC 42001 certification, the international
+    standard for AI management systems, using LangSmith. Learn how.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-30T17:58:46.065Z
+    published: Wed, 25 Nov 2026 10:04:11 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

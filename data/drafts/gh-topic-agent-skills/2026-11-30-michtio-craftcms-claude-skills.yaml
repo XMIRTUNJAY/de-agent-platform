@@ -1,0 +1,54 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-michtio-craftcms-claude-skills
+  slug: michtio-craftcms-claude-skills
+  type: skill
+  title: michtio/craftcms-claude-skills
+  description: >-
+    Production-ready Claude Code skills, agents, and project templates for Craft
+    CMS 5 development
+
+
+    Install (from source README):
+
+    ```bash
+
+    /plugin marketplace add michtio/craftcms-claude-skills
+
+    /plugin install craftcms-claude-skills@craftcms-claude-skills
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-code
+    - claude-code-plugin
+    - claude-code-skills
+    - claude-skills
+    - content-modeling
+    - craft-cms
+    - craft-cms-5
+  url: https://github.com/michtio/craftcms-claude-skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/michtio/craftcms-claude-skills
+  github_url: https://github.com/michtio/craftcms-claude-skills
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/craft-cloud/SKILL.md
+    - skills/craft-content-modeling/SKILL.md
+    - skills/craft-fortrabbit/SKILL.md
+    - skills/craft-garnish/SKILL.md
+    - skills/craft-gated-build/SKILL.md
+    - skills/craft-mcp/SKILL.md
+    - skills/craft-pest/SKILL.md
+    - skills/craft-php-guidelines/SKILL.md
+    - skills/craft-plugin-release/SKILL.md
+    - skills/craft-plugins/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-30T18:00:43.342Z
+    lane: extract

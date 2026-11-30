@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-auto-clips-just-play-the-game-we-ll-save-the-clip
+  slug: introducing-auto-clips-just-play-the-game-we-ll-save-the-clip
+  type: reference
+  title: "Introducing Auto Clips: Just Play the Game, We’ll Save the Clip"
+  description: Today, we re thrilled to announce Auto Clips. Just hop on voice,
+    launch a game, and play. When your call erupts, Discord captures the exact
+    moment everyone loses it. Rolling out in early access for Nitro members over
+    the coming weeks.
+  category: null
+  tags: []
+  url: https://discord.com/blog/introducing-auto-clips
+  publisher: Discord Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://discord.com/blog/introducing-auto-clips
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: discord-eng
+    extracted_at: 2026-11-30T17:58:40.751Z
+    published: Mon, 23 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

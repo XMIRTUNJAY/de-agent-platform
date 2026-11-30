@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-intentful-uses-dots-to-make-more-time-for-growth
+  slug: how-intentful-uses-dots-to-make-more-time-for-growth
+  type: reference
+  title: How Intentful uses dots to make more time for growth
+  description: Marina Petrova’s dot Aria helps research websites and build
+    proposals, while proactively flagging messages and resolving issues.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/intentful-dots
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/intentful-dots
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-30T17:58:42.680Z
+    published: Tue, 24 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

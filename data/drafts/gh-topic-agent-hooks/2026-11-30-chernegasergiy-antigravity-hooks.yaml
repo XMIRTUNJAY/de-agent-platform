@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-chernegasergiy-antigravity-hooks
+  slug: chernegasergiy-antigravity-hooks
+  type: reference
+  title: ChernegaSergiy/antigravity-hooks
+  description: A collection of the custom bash hooks for the Google Antigravity
+    CLI that plays the R2-D2 sound effects during the specific agent lifecycle
+    events.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/ChernegaSergiy/antigravity-hooks
+  publisher: GitHub topic — agent hooks
+  kind: blog
+  why: null
+  source_url: https://github.com/ChernegaSergiy/antigravity-hooks
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-30T18:03:29.258Z
+    published: 2026-11-28T23:30:24Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

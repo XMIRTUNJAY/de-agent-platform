@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-organizations-progress-from-trusted-data-to-trusted-ai-and-a
+  slug: how-organizations-progress-from-trusted-data-to-trusted-ai-and-a
+  type: reference
+  title: How organizations progress from trusted data to trusted AI and agents
+  description: Autonomy is an outcome of AI maturity. Build the trusted data,
+    governance, and context that let AI and agents act with control.
+  category: cat-agentic
+  tags: []
+  url: https://www.getdbt.com/blog/ai-maturity-trusted-data-to-trusted-ai-agents
+  publisher: dbt Labs Blog
+  kind: blog
+  why: null
+  source_url: https://www.getdbt.com/blog/ai-maturity-trusted-data-to-trusted-ai-agents
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: dbt-labs
+    extracted_at: 2026-11-30T17:58:34.962Z
+    published: Tue, 10 Nov 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-governance
+    suggested_type: null

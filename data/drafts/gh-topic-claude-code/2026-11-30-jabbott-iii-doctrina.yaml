@@ -1,0 +1,45 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jabbott-iii-doctrina
+  slug: jabbott-iii-doctrina
+  type: skill
+  title: jabbott-iii/Doctrina
+  description: A practical collection of AI skills, rules, guidelines, and
+    learning materials for core software engineering practices. Including but
+    not limited to testing, QA, security, paired programming, technical writing,
+    architecture, and project planning.
+  category: cat-agentic
+  tags:
+    - ai-assisted-development
+    - claude-code
+    - claude-code-skills
+    - claude-skills
+    - coding-standards
+    - computer-science-education
+    - developer-tools
+    - llm
+  url: https://github.com/jabbott-iii/Doctrina
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/jabbott-iii/Doctrina
+  github_url: https://github.com/jabbott-iii/Doctrina
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/build-course/SKILL.md
+    - .agents/skills/set-up-github/SKILL.md
+    - .claude/skills/build-course/SKILL.md
+    - .claude/skills/set-up-github/SKILL.md
+    - skills/build-course/SKILL.md
+    - skills/build-language-packs/SKILL.md
+    - skills/build-roadmap-and-docs/SKILL.md
+    - skills/draw-diagrams/SKILL.md
+    - skills/fix-doc-drift/SKILL.md
+    - skills/next-task/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-30T18:00:27.274Z
+    lane: extract

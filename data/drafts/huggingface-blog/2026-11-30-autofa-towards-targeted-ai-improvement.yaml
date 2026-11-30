@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-autofa-towards-targeted-ai-improvement
+  slug: autofa-towards-targeted-ai-improvement
+  type: reference
+  title: "AutoFA: Towards Targeted AI Improvement"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/nvidia/autofa
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/nvidia/autofa
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-30T17:58:43.847Z
+    published: Mon, 30 Nov 2026 13:56:10 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

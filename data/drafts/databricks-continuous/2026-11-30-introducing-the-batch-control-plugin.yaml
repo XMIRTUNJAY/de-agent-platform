@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-the-batch-control-plugin
+  slug: introducing-the-batch-control-plugin
+  type: reference
+  title: Introducing the Batch Control Plugin
+  description: Many Jenkins controllers do not build software. They run nightly
+    settlements, data loads and reconciliation scripts on a timer, the way a
+    batch scheduler would. On those controllers the scheduled run is rarely the
+    problem. The manual one is. A vendor file arrives late, so someone
+  category: null
+  tags: []
+  url: https://www.jenkins.io/blog/2026/11/24/introducing-batch-control-plugin/
+  publisher: Continuous Coalition (DE blog via Feedburner)
+  kind: blog
+  why: null
+  source_url: https://www.jenkins.io/blog/2026/11/24/introducing-batch-control-plugin/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-continuous
+    extracted_at: 2026-11-30T17:58:42.077Z
+    published: 2026-11-24T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

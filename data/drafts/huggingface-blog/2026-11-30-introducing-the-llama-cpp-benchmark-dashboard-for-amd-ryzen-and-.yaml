@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-the-llama-cpp-benchmark-dashboard-for-amd-ryzen-and-
+  slug: introducing-the-llama-cpp-benchmark-dashboard-for-amd-ryzen-and-
+  type: reference
+  title: Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-30T17:58:43.847Z
+    published: Thu, 26 Nov 2026 11:37:17 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

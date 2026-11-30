@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sandboxes-secure-inference-and-keeping-agents-from-going-rogue
+  slug: sandboxes-secure-inference-and-keeping-agents-from-going-rogue
+  type: reference
+  title: Sandboxes, secure inference, and keeping agents from going rogue
+  description: At We Are Developers, Ryan talks with Daytona CEO and cofounder
+    Ivan Burazin about agent sandboxes and Blackbox AI CTO and cofounder Richard
+    Risk about encrypted inference.
+  category: cat-agentic
+  tags: []
+  url: https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-30T17:58:46.641Z
+    published: Fri, 27 Nov 2026 08:40:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

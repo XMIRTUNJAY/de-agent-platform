@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-agent-lake
+  slug: the-agent-lake
+  type: reference
+  title: The Agent Lake
+  description: An agent lake holds every trace your agents produce. See how
+    LangSmith finds high-signal traces at scale and turns them into fixes and
+    fine-tuned models.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/the-agent-lake
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/the-agent-lake
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-30T17:58:46.064Z
+    published: Thu, 26 Nov 2026 10:21:47 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

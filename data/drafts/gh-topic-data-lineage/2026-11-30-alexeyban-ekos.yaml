@@ -1,0 +1,75 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-alexeyban-ekos
+  slug: alexeyban-ekos
+  type: skill
+  title: alexeyban/EKOS
+  description: >-
+    EKOS is an AI-native platform that continuously reconstructs, compiles,
+    stores and serves enterprise knowledge.
+
+
+    Install (from source README):
+
+    **1. Install** (Linux, macOS):
+
+
+    ```bash
+
+    curl -fsSL https://raw.githubusercontent.com/alexeyban/EKOS/main/install.sh
+    | sh
+
+    ```
+
+
+    Windows:
+
+
+    ```powershell
+
+    powershell -ExecutionPolicy Bypass -c "irm
+    https://raw.githubusercontent.com/alexeyban/EKOS/main/install.ps1 | iex"
+
+    ```
+
+
+    This opens a setup page in your browser. It asks for a project directory and
+    registers EKOS with
+
+    Claude Code, Claude Desktop or VS Code for you. Native installers (`.msi`,
+    `.pkg`, `.deb`, `.rpm`)
+
+    are on the [releases page](https://github.com/alexeyban/EKOS/releases);
+    other ways to install are
+
+    in the [installation guide](https:/
+  category: cat-data-observability
+  tags:
+    - ai-agents
+    - claude-code
+    - code-intelligence
+    - codebase-understanding
+    - data-lineage
+    - developer-tools
+    - knowledge-graph
+    - llm
+  url: https://github.com/alexeyban/EKOS
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/alexeyban/EKOS
+  github_url: https://github.com/alexeyban/EKOS
+  license: MIT
+  install_command: pip install ekos
+  install_candidates:
+    - pip install ekos
+  skill_files:
+    - .claude/skills/ekos-knowledge/SKILL.md
+    - .claude/skills/memory/SKILL.md
+    - .claude/skills/session-memory/SKILL.md
+    - .claude/skills/text-to-sql/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-30T18:02:43.333Z
+    lane: extract

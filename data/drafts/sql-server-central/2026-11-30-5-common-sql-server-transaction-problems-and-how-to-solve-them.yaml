@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-5-common-sql-server-transaction-problems-and-how-to-solve-them
+  slug: 5-common-sql-server-transaction-problems-and-how-to-solve-them
+  type: reference
+  title: 5 common SQL Server transaction problems (and how to solve them)
+  description: Five practical SQL Server transaction problems — dirty reads,
+    non-repeatable reads, phantom reads, rollback behavior, and nested
+    transactions The post 5 common SQL Server transaction problems (and how to
+    solve them) appeared first on SQLServerCentral .
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/5-common-sql-server-transaction-problems-and-how-to-solve-them
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/5-common-sql-server-transaction-problems-and-how-to-solve-them
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-30T17:58:57.532Z
+    published: Wed, 25 Nov 2026 00:00:38 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

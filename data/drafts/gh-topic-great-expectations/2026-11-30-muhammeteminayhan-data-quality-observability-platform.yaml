@@ -1,0 +1,86 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-muhammeteminayhan-data-quality-observability-platform
+  slug: muhammeteminayhan-data-quality-observability-platform
+  type: reference
+  title: muhammeteminayhan/data-quality-observability-platform
+  description: >-
+    Centralized data quality and observability platform
+
+
+    Install (from source README):
+
+    ```bash
+
+    cp .env.example .env
+
+    ```
+
+
+    Replace every `change_me` value — `scripts/start.sh` refuses to start
+    otherwise.
+
+
+    ```bash
+
+    ./scripts/start.sh
+
+    ```
+
+
+    ```bash
+
+    ./scripts/start.sh --dev
+
+    ```
+
+
+    The full stack needs about **10 GiB** of Docker memory. `--dev` runs the
+    whole
+
+    data-quality workflow in about **6 GiB**, without Marquez, Prometheus,
+    Grafana,
+
+    the API, the exporter or the webhook.
+
+
+    ```bash
+
+    ./scripts/health_check.sh
+
+    ```
+
+
+    Then open Airflow at <http://localhost:8293> and trigger
+
+    `centralized_data_quality_pipeline`, or run the pass directly:
+
+
+    ```powershell
+
+    docker compose exec dq-api python -m src.o
+  category: cat-data-quality
+  tags:
+    - airflow
+    - anomaly-detection
+    - data-contracts
+    - data-engineering
+    - data-quality
+    - dbt
+    - grafana
+    - great-expectations
+  url: https://github.com/muhammeteminayhan/data-quality-observability-platform
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/muhammeteminayhan/data-quality-observability-platform
+  github_url: https://github.com/muhammeteminayhan/data-quality-observability-platform
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-30T18:03:11.256Z
+    lane: extract

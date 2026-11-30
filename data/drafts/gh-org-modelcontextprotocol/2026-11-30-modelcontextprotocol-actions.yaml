@@ -1,0 +1,24 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-modelcontextprotocol-actions
+  slug: modelcontextprotocol-actions
+  type: reference
+  title: modelcontextprotocol/actions
+  description: GitHub Actions relevant to the management of MCP repositories.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/modelcontextprotocol/actions
+  publisher: GitHub org — modelcontextprotocol
+  source_url: https://github.com/modelcontextprotocol/actions
+  github_url: https://github.com/modelcontextprotocol/actions
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-modelcontextprotocol
+    extracted_at: 2026-11-30T18:03:52.718Z
+    lane: extract

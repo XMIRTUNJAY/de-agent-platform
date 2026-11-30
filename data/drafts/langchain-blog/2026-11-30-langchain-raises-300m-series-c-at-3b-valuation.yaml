@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-langchain-raises-300m-series-c-at-3b-valuation
+  slug: langchain-raises-300m-series-c-at-3b-valuation
+  type: reference
+  title: LangChain Raises $300M Series C at $3B Valuation
+  description: LangChain raises $300M Series C at a $3B valuation, led by
+    CapitalG, to help every company own its intelligence with LangSmith, the
+    agent engineering platform.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/series-c
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/series-c
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-30T17:58:46.065Z
+    published: Mon, 23 Nov 2026 11:15:09 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

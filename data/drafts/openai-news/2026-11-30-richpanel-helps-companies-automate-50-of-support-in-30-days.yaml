@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-richpanel-helps-companies-automate-50-of-support-in-30-days
+  slug: richpanel-helps-companies-automate-50-of-support-in-30-days
+  type: reference
+  title: Richpanel helps companies automate 50% of support in 30 days
+  description: Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support
+    agents with tools and procedures, and GPT-6 Luna for their conversations.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/richpanel-ai-customer-support
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/richpanel-ai-customer-support
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-30T17:58:42.682Z
+    published: Mon, 23 Nov 2026 08:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

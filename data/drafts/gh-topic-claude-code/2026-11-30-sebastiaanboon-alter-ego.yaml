@@ -1,0 +1,31 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-sebastiaanboon-alter-ego
+  slug: sebastiaanboon-alter-ego
+  type: skill
+  title: SebastiaanBoon/alter-ego
+  description: "Your cloud alter ego for AI coding agents: shared memory, working
+    rules and auto-journaling for Claude Code and Codex, synced through Git."
+  category: cat-agentic
+  tags:
+    - agent-memory
+    - ai-agents
+    - claude-code
+    - claude-code-hooks
+    - codex
+    - developer-tools
+  url: https://github.com/SebastiaanBoon/alter-ego
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/SebastiaanBoon/alter-ego
+  github_url: https://github.com/SebastiaanBoon/alter-ego
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-30T18:00:28.830Z
+    lane: extract

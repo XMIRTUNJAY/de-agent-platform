@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-pioneering-coding-tricks-that-built-doom-and-quake
+  slug: the-pioneering-coding-tricks-that-built-doom-and-quake
+  type: architecture
+  title: The pioneering coding tricks that built Doom and Quake
+  description: "Ryan chats with John Romero, creator of the WAD file and the video
+    game Doom, about the self-modifying code and blitting techniques that made
+    Wolfenstein run so fast on early PCs, the mod-friendly architecture that
+    turned Doom into a cultural phenomenon, and why the raw creative "
+  category: cat-agentic
+  tags: []
+  url: https://stackoverflow.blog/2026/11/17/coding-tricks-that-built-doom-and-quake/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/17/coding-tricks-that-built-doom-and-quake/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-30T17:58:46.643Z
+    published: Tue, 17 Nov 2026 08:40:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: architecture

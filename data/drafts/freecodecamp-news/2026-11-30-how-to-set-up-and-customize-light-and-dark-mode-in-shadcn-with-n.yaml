@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-n
+  slug: how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-n
+  type: reference
+  title: How to Set Up and Customize Light and Dark Mode in shadcn with Next.js
+  description: If you've created a Next.js project with shadcn/ui recently,
+    there's a good chance dark mode is already set up. I noticed this while
+    looking through a fresh project. I opened app/globals.css expecting
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-30T17:58:47.936Z
+    published: Wed, 25 Nov 2026 00:14:03 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

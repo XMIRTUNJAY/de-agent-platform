@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-xmc
+  slug: google-xmc
+  type: skill
+  title: google/xmc
+  description: >-
+    Install (from source README):
+
+    You can deploy XMC to GKE or evaluate it locally on KinD in three steps:
+
+
+    1. **Stand up an XMC environment**
+       - For GKE deployments, provision a stack with Cluster Toolkit v2 or Terraform and Helm using the [Installation & Deployment Guide](INSTALL.md).
+       - For local evaluation, boot a KinD control plane with `python3 tools/dev_env/dev_env.py up` (requires a GCP project for Cloud Spanner, `gcloud`, and `bazel`; see [Local & Hybrid Development](tools/dev_env/README.md)).
+    2. **Install the XManager launcher and sign in**
+       The launcher and `xmanager` CLI come from [google-deepmind/xmanager](h
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google/xmc
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/xmc
+  github_url: https://github.com/google/xmc
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/xmc_address_pr_comment/SKILL.md
+    - .agents/skills/xmc_cleanup_environment/SKILL.md
+    - .agents/skills/xmc_create_pr/SKILL.md
+    - .agents/skills/xmc_deploy/SKILL.md
+    - .agents/skills/xmc_feature_development/SKILL.md
+    - .agents/skills/xmc_fix_nightly/SKILL.md
+    - .agents/skills/xmc_generate_release_notes/SKILL.md
+    - .agents/skills/xmc_iterative_reflection/SKILL.md
+    - .agents/skills/xmc_pr_split_verification/SKILL.md
+    - .agents/skills/xmc_release/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-30T17:59:25.018Z
+    lane: extract

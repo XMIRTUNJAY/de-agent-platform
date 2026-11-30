@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise
+  slug: how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise
+  type: reference
+  title: How to handle user, connector, and agent auth in Gemini Enterprise with a
+    custom UI
+  description: When building a custom enterprise UI on top of Gemini Enterprise's
+    :streamAssist API, developers must manually implement three core
+    authentication layers. These include authenticating users or workloads via
+    Google Identity or Workforce/Workload Identity Federation, managing third
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-30T17:58:32.119Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-data-formats
+      - cat-gcp
+    suggested_type: tutorial

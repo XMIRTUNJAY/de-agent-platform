@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-data-modeling-best-practices-for-an-agentic-cdp-part-1-the-data-
+  slug: data-modeling-best-practices-for-an-agentic-cdp-part-1-the-data-
+  type: reference
+  title: "Data Modeling Best Practices for an Agentic CDP, Part 1: The Data
+    Foundation"
+  description: A customer saved a jacket to their wishlist on your site 9 days
+    ago. This morning...
+  category: cat-agentic
+  tags: []
+  url: https://www.databricks.com/blog/agentic-cdp-data-modeling-data-foundation
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/agentic-cdp-data-modeling-data-foundation
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-30T17:58:32.711Z
+    published: Tue, 24 Nov 2026 19:36:52 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

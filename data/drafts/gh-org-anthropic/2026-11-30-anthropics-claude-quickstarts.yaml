@@ -1,0 +1,51 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-anthropics-claude-quickstarts
+  slug: anthropics-claude-quickstarts
+  type: skill
+  title: anthropics/claude-quickstarts
+  description: >-
+    A collection of projects designed to help developers quickly get started
+    with building deployable applications using the Claude API
+
+
+    Install (from source README):
+
+    Claude Quickstarts is a collection of projects designed to help developers
+    quickly get started with building  applications using the Claude API. Each
+    quickstart provides a foundation that you can easily build upon and
+    customize for your specific needs.
+
+
+
+    To use these quickstarts, you'll need an Claude API key. If you don't have
+    one yet, you can sign up for free at
+    [console.anthropic.com](https://console.anthropic.com).
+
+
+
+
+    The minimal CDP example of Claude's browser toolset
+    (`browser_toolset_20260801`), in Python and TypeScript. It has a small
+    driver for one Chromium tab over the Chrome DevTool
+  category: cat-agentic
+  tags: []
+  url: https://github.com/anthropics/claude-quickstarts
+  publisher: GitHub org — Anthropic (claude, agents, skills)
+  source_url: https://github.com/anthropics/claude-quickstarts
+  github_url: https://github.com/anthropics/claude-quickstarts
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - computer-use-best-practices/.claude/skills/first-run/SKILL.md
+    - computer-use-demo/.claude/skills/verify/SKILL.md
+    - managed-agents/copilot-kit-ag-ui/.claude/skills/verify/SKILL.md
+    - managed-agents/self-hosted-sandboxes/openshell-policy/sandbox/openshell-skills/policy-advisor/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-anthropic
+    extracted_at: 2026-11-30T17:59:06.623Z
+    lane: extract

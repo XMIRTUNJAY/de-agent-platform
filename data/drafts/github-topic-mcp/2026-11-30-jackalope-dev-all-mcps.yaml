@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-jackalope-dev-all-mcps
+  slug: jackalope-dev-all-mcps
+  type: reference
+  title: Jackalope-Dev/all-mcps
+  description: The open directory for Model Context Protocol (MCP) servers -
+    discover, evaluate, and install 22,000+ servers for Claude, Cursor, and AI
+    agents.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/Jackalope-Dev/all-mcps
+  publisher: GitHub topic — mcp
+  kind: blog
+  why: null
+  source_url: https://github.com/Jackalope-Dev/all-mcps
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-30T18:01:14.590Z
+    published: 2026-11-30T18:00:17Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

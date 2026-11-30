@@ -1,0 +1,41 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-scalefreecom-datavault4dbt
+  slug: scalefreecom-datavault4dbt
+  type: agent
+  title: ScalefreeCOM/datavault4dbt
+  description: |-
+    Scalefree's dbt package for a Data Vault 2 implementation congruent to the original Data Vault 2 definition by Dan Linstedt including the Staging Area, DV2 main entities, PITs and Snapshot Tables.
+
+    Install (from source README):
+    1. Include this package in your `packages.yml` -- check [here](https://hub.getdbt.com/scalefreecom/datavault4dbt/latest/)
+    for installation instructions.
+    2. Run `dbt deps`
+
+    For further information on how to install packages in dbt, please visit the following link: 
+    [https://docs.getdbt.com/docs/building-a-dbt-project/package-management](https://docs.getdbt.com/docs/building-a-dbt-project/package-management#how-do-i-add-a-package-to-my-project)
+  category: cat-dbt
+  tags:
+    - azure-synapse
+    - bigquery
+    - datavault
+    - dbt
+    - dbt-packages
+    - exasol
+    - google-bigquery
+    - hubs
+  url: https://github.com/ScalefreeCOM/datavault4dbt
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/ScalefreeCOM/datavault4dbt
+  github_url: https://github.com/ScalefreeCOM/datavault4dbt
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-11-30T18:01:21.821Z
+    lane: extract

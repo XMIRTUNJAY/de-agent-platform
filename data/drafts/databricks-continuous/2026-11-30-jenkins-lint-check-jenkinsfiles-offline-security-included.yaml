@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-jenkins-lint-check-jenkinsfiles-offline-security-included
+  slug: jenkins-lint-check-jenkinsfiles-offline-security-included
+  type: reference
+  title: "jenkins-lint: Check Jenkinsfiles Offline, Security Included"
+  description: In June I introduced jenkinsfilelint, a pre-commit hook that sends
+    your Jenkinsfile to your Jenkins controller for validation before you
+    commit. It worked, but every check needed a running controller, credentials
+    and a network connection. Its successor, jenkins-lint, needs none o
+  category: cat-python
+  tags: []
+  url: https://www.jenkins.io/blog/2026/11/30/jenkins-lint/
+  publisher: Continuous Coalition (DE blog via Feedburner)
+  kind: blog
+  why: null
+  source_url: https://www.jenkins.io/blog/2026/11/30/jenkins-lint/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-continuous
+    extracted_at: 2026-11-30T17:58:42.076Z
+    published: 2026-11-30T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-python
+      - cat-streaming
+      - cat-infrastructure
+    suggested_type: tutorial

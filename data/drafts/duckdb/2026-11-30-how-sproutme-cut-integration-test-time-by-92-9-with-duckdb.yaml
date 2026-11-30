@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-sproutme-cut-integration-test-time-by-92-9-with-duckdb
+  slug: how-sproutme-cut-integration-test-time-by-92-9-with-duckdb
+  type: reference
+  title: How SproutMe Cut Integration Test Time by 92.9% with DuckDB
+  description: At [SproutMe](https://sproutme.ai/), a fast-moving, early-stage AI
+    marketing startup, data engineer [Archit
+    Dukhande](https://www.linkedin.com/in/archit-dukhande/) added DuckDB to
+    their local development and CI workflow for a data-heavy AI product. Running
+    the integration tests o
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/11/24/sproutme-faster-pipeline-testing.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/11/24/sproutme-faster-pipeline-testing.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-11-30T17:58:35.679Z
+    published: 2026-11-24T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+    suggested_type: null

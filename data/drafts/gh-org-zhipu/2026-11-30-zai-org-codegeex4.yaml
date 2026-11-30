@@ -1,0 +1,26 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-zai-org-codegeex4
+  slug: zai-org-codegeex4
+  type: reference
+  title: zai-org/CodeGeeX4
+  description: CodeGeeX4-ALL-9B, a versatile model for all AI software development
+    scenarios, including code completion, code interpreter, web search, function
+    calling, repository-level Q&A and much more.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/zai-org/CodeGeeX4
+  publisher: GitHub org — Zhipu AI (GLM — moved to zai-org)
+  source_url: https://github.com/zai-org/CodeGeeX4
+  github_url: https://github.com/zai-org/CodeGeeX4
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-zhipu
+    extracted_at: 2026-11-30T17:59:50.904Z
+    lane: extract

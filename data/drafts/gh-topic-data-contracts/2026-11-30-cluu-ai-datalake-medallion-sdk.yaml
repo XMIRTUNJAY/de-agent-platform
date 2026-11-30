@@ -1,0 +1,48 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-cluu-ai-datalake-medallion-sdk
+  slug: cluu-ai-datalake-medallion-sdk
+  type: agent
+  title: cluu-ai/datalake-medallion-sdk
+  description: |-
+    Build and serve multi-tenant medallion data lakes on S3: contract-checked Bronze ingestion, Silver/Gold Iceberg writes, and tenant-scoped Parquet & Iceberg reads. Rust core, Python API.
+
+    Install (from source README):
+    ```bash
+    pip install datalake-medallion-sdk                    # Bronze ingestion
+    pip install "datalake-medallion-sdk[read,write]"      # + LakeReader and LakeWriter
+    ```
+
+    | Extra | Adds | For |
+    |---|---|---|
+    | *(none)* | nothing | ingestion of dicts, JSON and Arrow (via the [PyCapsule interface](https://arrow.apache.org/docs/format/CDataInterface/PyCapsuleInterface.html)) |
+    | `[read]` | Polars, pyarrow, pyiceberg | `LakeReader` with the default engine |
+    | `[duckdb]` | DuckDB, pyarrow | `LakeReader(engine="duckdb")` |
+    | `[write]` | pyarrow, pyiceberg 0.12 | `LakeWriter`, `LakeMaintenance` |
+    | `[
+  category: cat-lakes
+  tags:
+    - apache-arrow
+    - bronze-layer
+    - data-contracts
+    - data-engineering
+    - datalake
+    - duckdb
+    - gold-layer
+    - iceberg
+  url: https://github.com/cluu-ai/datalake-medallion-sdk
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/cluu-ai/datalake-medallion-sdk
+  github_url: https://github.com/cluu-ai/datalake-medallion-sdk
+  license: Apache-2.0
+  install_command: pip install datalake-medallion-sdk
+  install_candidates:
+    - pip install datalake-medallion-sdk
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-30T18:02:31.220Z
+    lane: extract

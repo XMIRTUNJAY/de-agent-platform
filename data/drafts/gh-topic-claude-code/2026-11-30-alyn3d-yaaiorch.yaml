@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-alyn3d-yaaiorch
+  slug: alyn3d-yaaiorch
+  type: reference
+  title: alyn3d/yaaiorch
+  description: "Hand Claude Code a goal or a backlog: it plans, builds in
+    parallel, runs your tests and stops only when they pass. Desktop app,
+    browser UI and CLI."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/alyn3d/yaaiorch
+  publisher: GitHub topic — claude-code
+  kind: blog
+  why: null
+  source_url: https://github.com/alyn3d/yaaiorch
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-30T18:00:27.916Z
+    published: 2026-11-30T17:59:36Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-agentic
+    suggested_type: null

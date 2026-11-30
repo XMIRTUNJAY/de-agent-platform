@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-bikash9cmd-bike-demand-forecast-mlops
+  slug: bikash9cmd-bike-demand-forecast-mlops
+  type: reference
+  title: bikash9cmd/bike-demand-forecast-mlops
+  description: "Production-style MLOps pipeline for bike demand forecasting:
+    Airflow ETL, training and drift-monitoring DAGs, a FastAPI prediction API
+    with Redis caching, a MariaDB star schema, Evidently drift report"
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/bikash9cmd/bike-demand-forecast-mlops
+  publisher: GitHub topic — Great Expectations ecosystem
+  kind: blog
+  why: null
+  source_url: https://github.com/bikash9cmd/bike-demand-forecast-mlops
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-30T18:03:10.461Z
+    published: 2026-11-28T04:31:33Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-airflow
+      - cat-infrastructure
+    suggested_type: null

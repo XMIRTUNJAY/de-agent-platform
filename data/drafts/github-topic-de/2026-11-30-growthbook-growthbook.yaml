@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-growthbook-growthbook
+  slug: growthbook-growthbook
+  type: reference
+  title: growthbook/growthbook
+  description: Open Source Feature Flags, Experimentation, and Product Analytics
+  category: null
+  tags: []
+  url: https://github.com/growthbook/growthbook
+  publisher: GitHub topic — data-engineering
+  kind: blog
+  why: null
+  source_url: https://github.com/growthbook/growthbook
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-de
+    extracted_at: 2026-11-30T18:00:58.353Z
+    published: 2026-11-30T17:58:54Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

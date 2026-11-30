@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-deepseek-ai-deepgemm-ascend
+  slug: deepseek-ai-deepgemm-ascend
+  type: reference
+  title: deepseek-ai/DeepGEMM-Ascend
+  description: >-
+    DeepGEMM-Ascend: clean and efficient matrix multiplication kernel library
+    for Huawei Ascend NPUs
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install . --no-build-isolation
+
+    ```
+  category: cat-agentic
+  tags: []
+  url: https://github.com/deepseek-ai/DeepGEMM-Ascend
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/DeepGEMM-Ascend
+  github_url: https://github.com/deepseek-ai/DeepGEMM-Ascend
+  license: MIT
+  install_command: pip install .
+  install_candidates:
+    - pip install .
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-11-30T17:59:38.586Z
+    lane: extract

@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-eneskeremaydin-seniormode
+  slug: eneskeremaydin-seniormode
+  type: skill
+  title: EnesKeremAYDIN/SeniorMode
+  description: >-
+    Real-world engineering knowledge for AI coding agents.
+
+
+    Install (from source README):
+
+    Give this prompt to your coding agent, or choose your agent below for the
+    terminal command.
+
+
+    ```text
+
+    Install SeniorMode from https://github.com/EnesKeremAYDIN/SeniorMode. Follow
+    the installation instructions for my coding agent and current project. Check
+    the target directory before writing, preserve my settings and any existing
+    skill edits, and verify that the skill is available. Ask before overwriting
+    an existing copy. Leave MCP setup for a separate request.
+
+    ```
+
+
+
+    Copy the entire skills/seniormode directory from a trusted checkout into the
+    host’s skills directory. Retain SKILL.md, references,
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-coding
+    - claude-code
+    - claude-skills
+    - codex
+    - developer-tools
+    - gemini-cli-extension
+    - local-first
+  url: https://github.com/EnesKeremAYDIN/SeniorMode
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/EnesKeremAYDIN/SeniorMode
+  github_url: https://github.com/EnesKeremAYDIN/SeniorMode
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/seniormode/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-30T18:03:31.462Z
+    lane: extract

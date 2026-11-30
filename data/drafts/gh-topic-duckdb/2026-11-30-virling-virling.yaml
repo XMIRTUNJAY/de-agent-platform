@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-virling-virling
+  slug: virling-virling
+  type: reference
+  title: virling/virling
+  description: "Open-source revenue attribution: see which channel brings paying
+    customers. Stripe, Paddle, Shopify, WooCommerce, Polar, Lemon Squeezy, Dodo
+    Payments, Creem and RevenueCat. One Rust binary."
+  category: cat-warehouses
+  tags: []
+  url: https://github.com/virling/virling
+  publisher: GitHub topic — DuckDB tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/virling/virling
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-30T18:02:08.223Z
+    published: 2026-11-30T17:54:55Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

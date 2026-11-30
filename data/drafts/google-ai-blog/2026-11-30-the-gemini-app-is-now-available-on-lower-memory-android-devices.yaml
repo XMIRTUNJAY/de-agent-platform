@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-gemini-app-is-now-available-on-lower-memory-android-devices
+  slug: the-gemini-app-is-now-available-on-lower-memory-android-devices
+  type: reference
+  title: The Gemini app is now available on lower-memory Android devices.
+  description: The Google Gemini app now supports lower-memory Android devices.
+    Access Gemini Live and custom image creation on your phone. Download the app
+    today.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-11-30T17:58:44.560Z
+    published: Wed, 18 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

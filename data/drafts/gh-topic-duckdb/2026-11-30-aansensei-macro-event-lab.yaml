@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-aansensei-macro-event-lab
+  slug: aansensei-macro-event-lab
+  type: agent
+  title: aansensei/macro-event-lab
+  description: Every economic number is published once, then revised. Who
+    predicted the first version best? A point in time test of forecasters and
+    models on first published US GDP, CPI and payrolls, rebuilt daily. Python,
+    DuckDB, React.
+  category: cat-warehouses
+  tags:
+    - cpi
+    - data-science
+    - duckdb
+    - fred-api
+    - macroeconomics
+    - point-in-time
+    - point-in-time-data
+    - polars
+  url: https://github.com/aansensei/macro-event-lab
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/aansensei/macro-event-lab
+  github_url: https://github.com/aansensei/macro-event-lab
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-30T18:02:04.797Z
+    lane: extract

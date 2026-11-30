@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-geeflow
+  slug: google-deepmind-geeflow
+  type: agent
+  title: google-deepmind/geeflow
+  description: >-
+    GeeFlow - generate and process large-scale geospatial datasets with Google
+    Earth Engine.
+
+
+    Install (from source README):
+
+    The first step is to clone GeeFlow and install relevant Python dependencies
+
+    in a virtual environment:
+
+
+    ```sh
+
+    git clone https://github.com/google-deepmind/geeflow
+  category: cat-agentic
+  tags:
+    - earth-enginge
+    - earth-observation
+    - geospatial
+    - gis
+    - remote-sensing
+    - research
+  url: https://github.com/google-deepmind/geeflow
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/geeflow
+  github_url: https://github.com/google-deepmind/geeflow
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-30T17:59:13.627Z
+    lane: extract

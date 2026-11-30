@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-oodinhoo-dtsx-inspect
+  slug: oodinhoo-dtsx-inspect
+  type: agent
+  title: oodinhoo/dtsx-inspect
+  description: >-
+    Inventory, table and column lineage, lint and HTML report for SSIS packages
+    (.dtsx)
+
+
+    Install (from source README):
+
+    ```sh
+
+    cargo install --path .        # copies the executable to ~/.cargo/bin
+
+    dtsx-inspect --version
+
+    ```
+
+
+    To update after a `git pull`, run the same command again; `cargo uninstall
+    dtsx-inspect`
+
+    removes it.
+
+
+
+    On Windows, **double-click** `dtsx-inspect.exe`: it asks for a folder,
+    analyzes it and opens the
+
+    HTML report in your browser. From a terminal, run it without arguments for
+    the same result.
+
+
+    ```sh
+
+    dtsx-inspect inventory MyProject/            # Markdown inventory
+
+    dtsx-inspect lint MyProject/                 # anti-patterns, exit code 1 on
+    errors
+
+    dtsx-inspect lineage MyProject/ --focus dbo.Cus
+  category: cat-data-lineage
+  tags:
+    - cli
+    - data-lineage
+    - dtsx
+    - etl
+    - rust
+    - sql-server
+    - ssis
+  url: https://github.com/oodinhoo/dtsx-inspect
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/oodinhoo/dtsx-inspect
+  github_url: https://github.com/oodinhoo/dtsx-inspect
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-30T18:02:45.308Z
+    lane: extract

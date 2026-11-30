@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-visual-evolution-of-looker-modern-design-for-enterprise-data
+  slug: the-visual-evolution-of-looker-modern-design-for-enterprise-data
+  type: reference
+  title: "The visual evolution of Looker: Modern design for enterprise data
+    storytelling"
+  description: Over the past year, we’ve focused on making Looker easier to use
+    for every business user. We started by redesigning the exploration
+    experience with drag-and-drop workspaces , streamlined field pickers, and
+    conversational analytics to make it easier to start from a blank canvas. T
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/business-intelligence/modern-data-visualizations-and-custom-charts-in-looker/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/business-intelligence/modern-data-visualizations-and-custom-charts-in-looker/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-30T17:58:31.330Z
+    published: Tue, 17 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-spark
+      - cat-cost-engineering
+    suggested_type: tutorial

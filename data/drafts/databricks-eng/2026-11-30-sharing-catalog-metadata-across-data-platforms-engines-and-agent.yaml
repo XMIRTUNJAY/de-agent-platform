@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sharing-catalog-metadata-across-data-platforms-engines-and-agent
+  slug: sharing-catalog-metadata-across-data-platforms-engines-and-agent
+  type: reference
+  title: Sharing catalog metadata across data platforms, engines, and agents
+  description: We’re excited to announce support for catalog labels – a new
+    capability in the Apache...
+  category: cat-agentic
+  tags: []
+  url: https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-30T17:58:32.711Z
+    published: Tue, 24 Nov 2026 01:30:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

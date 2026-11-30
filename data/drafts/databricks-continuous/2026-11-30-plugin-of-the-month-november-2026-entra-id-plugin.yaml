@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-plugin-of-the-month-november-2026-entra-id-plugin
+  slug: plugin-of-the-month-november-2026-entra-id-plugin
+  type: reference
+  title: "Plugin of the Month – November 2026: Entra ID Plugin"
+  description: As organizations scale their CI/CD infrastructure, managing local
+    user accounts directly inside Jenkins quickly becomes an administrative
+    bottleneck and a security risk. Centralizing identity management ensures
+    that when team members join, change roles, or leave, their permission
+  category: cat-azure
+  tags: []
+  url: https://www.jenkins.io/blog/2026/11/27/plugin_month_november/
+  publisher: Continuous Coalition (DE blog via Feedburner)
+  kind: blog
+  why: null
+  source_url: https://www.jenkins.io/blog/2026/11/27/plugin_month_november/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-continuous
+    extracted_at: 2026-11-30T17:58:42.076Z
+    published: 2026-11-27T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-azure
+      - cat-cicd
+      - cat-infrastructure
+    suggested_type: null

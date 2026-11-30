@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-witho
+  slug: how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-witho
+  type: reference
+  title: How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS
+    Access Keys
+  description: When you're learning AWS, Amazon S3 is one of the services you're
+    likely to come across early. Storage is one of the core components of cloud
+    computing, and S3 makes it easy to store and manage files
+  category: cat-aws
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-30T17:58:47.936Z
+    published: Wed, 25 Nov 2026 19:49:25 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+      - cat-lakes
+      - cat-cicd
+    suggested_type: tutorial

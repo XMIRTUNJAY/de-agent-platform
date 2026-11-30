@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-custom-software-specialized-workflows-and-other-new-growth-paths
+  slug: custom-software-specialized-workflows-and-other-new-growth-paths
+  type: reference
+  title: Custom software, specialized workflows, and other new growth paths from
+    SaaS Platform Summit
+  description: SaaS platforms have long built for specific verticals. Now AI makes
+    it practical to build for one merchant. At Stripe’s SaaS Platform Summit,
+    founders and operators shared how custom software and embedded finance can
+    open new revenue streams.
+  category: null
+  tags: []
+  url: https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/custom-software-specialized-workflows-and-other-new-growth-paths-from-saas-platform-summit
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-11-30T17:58:40.182Z
+    published: Mon, 23 Nov 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover
+  slug: code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover
+  type: reference
+  title: Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover
+  description: For agent builders with many MCP integrations, Code Mode was 120x
+    cheaper and 18x faster on 100-item fan-outs but less reliable on single
+    lookups. The post Code Mode vs. Tool Calling Benchmarks Find a 16-Tool
+    Crossover appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-30T17:58:49.362Z
+    published: Fri, 27 Nov 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

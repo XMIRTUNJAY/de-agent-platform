@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-i-don-t-want-a-lesson-in-computer-science
+  slug: i-don-t-want-a-lesson-in-computer-science
+  type: reference
+  title: I Don’t Want a Lesson in Computer Science!
+  description: For seven seasons, the crew of the Enterprise talked to the ship’s
+    computer and solved hard data problems. We gave Claude a DuckDB database and
+    the crew’s actual lines to see whether we have the Enterprise computer now.
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/11/25/star-trek-queries-duckdb.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/11/25/star-trek-queries-duckdb.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-11-30T17:58:35.679Z
+    published: 2026-11-25T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databases
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,93 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-goldziher-scythe
+  slug: goldziher-scythe
+  type: skill
+  title: Goldziher/scythe
+  description: >-
+    SQL as a first-class language: formatting, linting, security auditing and
+    pre-commit hooks for your .sql files, plus type-safe code generation for 10
+    languages across 10 databases.
+
+
+    Install (from source README):
+
+    ```bash
+
+    cargo install scythe-cli
+
+    cargo binstall scythe-cli              # prebuilt binary, no compile
+
+    brew install Goldziher/tap/scythe
+
+    ```
+
+
+    No Rust toolchain required — both wrappers download the prebuilt binary for
+    your platform and verify
+
+    its checksum:
+
+
+    ```bash
+
+    pnpm add --save-dev scythe-cli
+
+    pip install scythe-sql
+
+    ```
+
+
+    Install scythe in a GitHub Actions workflow with the moving major-version
+    action:
+
+
+    ```yaml
+
+    - name: Install scythe
+      id: scythe
+      uses: Goldziher/scythe@v0
+    - run: scythe --version
+
+    ```
+
+
+    `v0` tracks the latest compatible action. Pin the downloaded CLI
+    independently with
+
+    `version
+  category: cat-sql
+  tags:
+    - code-generation
+    - codegen
+    - database
+    - developer-tools
+    - mysql
+    - orm-alternative
+    - postgresql
+    - pre-commit
+  url: https://github.com/Goldziher/scythe
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/Goldziher/scythe
+  github_url: https://github.com/Goldziher/scythe
+  license: MIT
+  install_command: brew install Goldziher/tap/scythe
+  install_candidates:
+    - brew install Goldziher/tap/scythe
+    - pip install scythe-sql
+  skill_files:
+    - plugin/.ai-rulez/skills/scythe/SKILL.md
+    - plugin/.cursor-plugin/skills/scythe/SKILL.md
+    - plugin/.hermes/package/src/scythe_hermes_plugin/skills/scythe/SKILL.md
+    - plugin/.hermes/plugins/scythe/skills/scythe/SKILL.md
+    - plugin/.opencode/skills/scythe/SKILL.md
+    - plugin/.pi/skills/scythe/SKILL.md
+    - plugin/skills/scythe/SKILL.md
+    - skills/scythe/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-11-30T18:03:47.589Z
+    lane: extract

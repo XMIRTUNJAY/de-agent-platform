@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-ifood-scales-coding-agents-across-15-000-repositories
+  slug: how-ifood-scales-coding-agents-across-15-000-repositories
+  type: reference
+  title: How iFood scales coding agents across 15,000 repositories
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/ifood
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/ifood
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-30T17:58:42.681Z
+    published: Tue, 24 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

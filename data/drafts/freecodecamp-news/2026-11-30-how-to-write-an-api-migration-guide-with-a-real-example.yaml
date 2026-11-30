@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-write-an-api-migration-guide-with-a-real-example
+  slug: how-to-write-an-api-migration-guide-with-a-real-example
+  type: reference
+  title: How to Write an API Migration Guide (With a Real Example)
+  description: When an API releases a new version, every developer using it has to
+    update their code. If they only get a changelog entry that says “pagination
+    now uses cursors,” then they’ll have to figure things ou
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-30T17:58:47.938Z
+    published: Fri, 20 Nov 2026 18:40:04 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

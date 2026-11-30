@@ -1,0 +1,64 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckdb-duckdb-rs
+  slug: duckdb-duckdb-rs
+  type: agent
+  title: duckdb/duckdb-rs
+  description: |2-
+     Ergonomic bindings to duckdb for Rust 
+
+    Install (from source README):
+    Create a new project and add the `duckdb` crate:
+
+    ```shell
+    cargo new quack-in-rust
+    cd quack-in-rust
+    cargo add duckdb -F bundled
+    ```
+
+    Update `src/main.rs` with the following code:
+
+    ```rust
+    use duckdb::{params, Connection, Result};
+
+    struct Duck {
+        id: i32,
+        name: String,
+    }
+
+    fn main() -> Result<()> {
+        let conn = Connection::open_in_memory()?;
+
+        conn.execute(
+            "CREATE TABLE ducks (id INTEGER PRIMARY KEY, name TEXT)",
+            [], // empty list of parameters
+        )?;
+
+        conn.execute_batch(
+            r#"
+            INSERT INTO ducks (id, name) VALUES (1, 'Donald Duck');
+            INSERT 
+  category: cat-databases
+  tags:
+    - arrow
+    - database
+    - duckdb
+    - ffi
+    - ffi-bindings
+    - olap
+    - rust
+  url: https://github.com/duckdb/duckdb-rs
+  publisher: GitHub org — DuckDB
+  source_url: https://github.com/duckdb/duckdb-rs
+  github_url: https://github.com/duckdb/duckdb-rs
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-11-30T18:04:23.054Z
+    lane: extract

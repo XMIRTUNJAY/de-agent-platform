@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-managed-cluster-extensions-for-observability-and-use
+  slug: introducing-managed-cluster-extensions-for-observability-and-use
+  type: reference
+  title: Introducing managed cluster extensions for observability and user
+    management in Amazon SageMaker HyperPod Slurm
+  description: Amazon SageMaker HyperPod now offers managed cluster extensions for
+    observability and user management, bringing declarative, API- and
+    console-driven configuration to the software running on Slurm cluster nodes.
+    This post explains how the extensions work and follows a platform tea
+  category: cat-data-observability
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/introducing-managed-cluster-extensions-for-observability-and-user-management-in-amazon-sagemaker-hyperpod-slurm/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-30T17:58:29.244Z
+    published: Fri, 20 Nov 2026 23:07:03 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-data-observability
+    suggested_type: null

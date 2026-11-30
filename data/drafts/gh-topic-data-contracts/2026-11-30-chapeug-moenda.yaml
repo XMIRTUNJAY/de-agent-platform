@@ -1,0 +1,42 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-chapeug-moenda
+  slug: chapeug-moenda
+  type: skill
+  title: ChapeuG/moenda
+  description: Um data contract entra; a pipeline, a qualidade e o catálogo saem
+    prontos. Data contracts ODCS → ingestão e transformação em Spark.
+  category: cat-governance
+  tags:
+    - aws-glue
+    - data-catalog
+    - data-contracts
+    - data-engineering
+    - data-governance
+    - data-pipeline
+    - data-quality
+    - delta-lake
+  url: https://github.com/ChapeuG/moenda
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/ChapeuG/moenda
+  github_url: https://github.com/ChapeuG/moenda
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - packages/generator/src/moenda/skills/documento-da-tabela/SKILL.md
+    - packages/generator/src/moenda/skills/falhas/SKILL.md
+    - packages/generator/src/moenda/skills/gravacao-e-catalogo/SKILL.md
+    - packages/generator/src/moenda/skills/ingestao/SKILL.md
+    - packages/generator/src/moenda/skills/leitura-de-schema/SKILL.md
+    - packages/generator/src/moenda/skills/nomenclatura/SKILL.md
+    - packages/generator/src/moenda/skills/projeto-gerado/SKILL.md
+    - packages/generator/src/moenda/skills/tabelas-de-apoio/SKILL.md
+    - packages/generator/src/moenda/skills/transformacao-de-colunas/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-30T18:02:32.163Z
+    lane: extract

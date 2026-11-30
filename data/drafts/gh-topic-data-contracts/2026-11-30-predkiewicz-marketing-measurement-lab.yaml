@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-predkiewicz-marketing-measurement-lab
+  slug: predkiewicz-marketing-measurement-lab
+  type: agent
+  title: predkiewicz/marketing-measurement-lab
+  description: "Marketing decisions as tested code: scale, test or stop per
+    channel from holdouts, response curves, customer value and geo tests. dbt +
+    DuckDB on synthetic data, with intake contracts, a decision deck and a
+    self-service dashboard."
+  category: cat-governance
+  tags:
+    - analytics-engineering
+    - attribution
+    - customer-lifetime-value
+    - data-contracts
+    - data-quality
+    - dbt
+    - duckdb
+    - geo-testing
+  url: https://github.com/predkiewicz/marketing-measurement-lab
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/predkiewicz/marketing-measurement-lab
+  github_url: https://github.com/predkiewicz/marketing-measurement-lab
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-11-30T18:02:36.429Z
+    lane: extract

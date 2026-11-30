@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-jenkins-and-java4shell
+  slug: jenkins-and-java4shell
+  type: reference
+  title: Jenkins and Java4Shell
+  description: CVE-2026-114938 ("Java4Shell") is a heap overflow vulnerability in
+    OpenJDK s hardware-accelerated Base64 decoder affecting Java 17, 21, and 25
+    running on x86-64 CPUs with AVX-512 VBMI (Intel Ice Lake or newer; AMD Zen 4
+    or newer). The issue is fixed in the November 2026 Java rele
+  category: null
+  tags: []
+  url: https://www.jenkins.io/blog/2026/11/18/mitigating-java4shell/
+  publisher: Continuous Coalition (DE blog via Feedburner)
+  kind: blog
+  why: null
+  source_url: https://www.jenkins.io/blog/2026/11/18/mitigating-java4shell/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-continuous
+    extracted_at: 2026-11-30T17:58:42.077Z
+    published: 2026-11-18T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

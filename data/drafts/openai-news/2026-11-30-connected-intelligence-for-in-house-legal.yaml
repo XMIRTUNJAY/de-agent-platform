@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-connected-intelligence-for-in-house-legal
+  slug: connected-intelligence-for-in-house-legal
+  type: reference
+  title: Connected intelligence for in-house legal
+  description: Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of
+    LECG, and Cooley’s Richard Segal explore how AI can help in-house legal
+    teams connect business context, build reusable workflows and get more from
+    outside counsel.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/learn/connected-intelligence-for-in-house-legal
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/learn/connected-intelligence-for-in-house-legal
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-30T17:58:42.681Z
+    published: Mon, 23 Nov 2026 08:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

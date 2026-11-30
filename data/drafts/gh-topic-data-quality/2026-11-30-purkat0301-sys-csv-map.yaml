@@ -1,0 +1,54 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-purkat0301-sys-csv-map
+  slug: purkat0301-sys-csv-map
+  type: agent
+  title: purkat0301-sys/csv-map
+  description: >-
+    Rename CSV columns to a canonical set using presets or a mapping file, and
+    check required headers
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install git+https://github.com/purkat0301-sys/csv-map
+
+
+    csv-map presets
+
+    csv-map sniff statement.csv
+
+    csv-map apply statement.csv --preset generic-bank -o statement.canonical.csv
+
+    csv-map check statement.canonical.csv --require date,debit,credit
+
+    ```
+
+
+    You can also pass `--map mapping.json` (a JSON object of source header →
+    canonical name) instead of a preset.
+  category: cat-data-quality
+  tags:
+    - cli
+    - csv
+    - data-quality
+    - headers
+    - python
+  url: https://github.com/purkat0301-sys/csv-map
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/purkat0301-sys/csv-map
+  github_url: https://github.com/purkat0301-sys/csv-map
+  license: MIT
+  install_command: pip install git+https://github.com/purkat0301-sys/csv-map
+  install_candidates:
+    - pip install git+https://github.com/purkat0301-sys/csv-map
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-30T18:02:28.160Z
+    lane: extract

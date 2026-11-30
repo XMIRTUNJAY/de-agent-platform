@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000
+  slug: hill-climbing-inkling-2-mini-inference-on-one-rtx-pro-6000
+  type: reference
+  title: Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/inkling-2-mini-inference-hillclimb
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/inkling-2-mini-inference-hillclimb
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-30T17:58:43.848Z
+    published: Wed, 25 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

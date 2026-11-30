@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-djrien-ai-pbi-doc-generator
+  slug: djrien-ai-pbi-doc-generator
+  type: skill
+  title: djrien-ai/pbi-doc-generator
+  description: "Power BI & Microsoft Fabric Architecture Portal: Report X-Ray,
+    RLS-Bypass & Unused .csx Cleanup, Medallion Notebook Lineage, DEV vs PROD
+    Diff & 14-Tool Local MCP"
+  category: cat-data-observability
+  tags:
+    - business-intelligence
+    - data-catalog
+    - data-governance
+    - data-lineage
+    - dataflows
+    - dax
+    - direct-lake
+    - documentation-generator
+  url: https://github.com/djrien-ai/pbi-doc-generator
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/djrien-ai/pbi-doc-generator
+  github_url: https://github.com/djrien-ai/pbi-doc-generator
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+    - pbi_catalog/resources/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-11-30T18:02:40.376Z
+    lane: extract

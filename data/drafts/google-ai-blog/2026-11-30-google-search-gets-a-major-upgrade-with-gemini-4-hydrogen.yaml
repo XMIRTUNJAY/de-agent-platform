@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-google-search-gets-a-major-upgrade-with-gemini-4-hydrogen
+  slug: google-search-gets-a-major-upgrade-with-gemini-4-hydrogen
+  type: reference
+  title: Google Search gets a major upgrade with Gemini 4 Hydrogen
+  description: We are bringing Gemini 4 Hydrogen to Google Search globally to
+    provide you with more helpful, visual, and intuitive responses.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-11-30T17:58:44.561Z
+    published: Thu, 12 Nov 2026 18:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

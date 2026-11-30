@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-drowning-in-clicks-scaling-black-friday-pipelines-with-managed-a
+  slug: drowning-in-clicks-scaling-black-friday-pipelines-with-managed-a
+  type: reference
+  title: "Drowning in clicks: Scaling Black Friday pipelines with Managed Airflow
+    agents"
+  description: When an Airflow pipeline fails in production, the hard part is
+    rarely the fix. It's finding out what to fix. A task dies without a
+    traceback. Is it the code, the data, or the environment? Hard to say, as
+    clues are scattered across task logs, scheduler logs, and worker metrics. An
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/scaling-airflow-pipelines-with-ai-agents-on-managed-airflow/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-30T17:58:31.326Z
+    published: Fri, 20 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-gcp
+      - cat-python
+    suggested_type: tutorial

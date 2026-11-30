@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-tenalisriharsha-sql-parity-lab
+  slug: tenalisriharsha-sql-parity-lab
+  type: agent
+  title: tenalisriharsha/sql-parity-lab
+  description: >-
+    Finds where the same SQL gives different answers on Athena and BigQuery: a
+    library of dialect traps, property-based differential tests, a per-engine
+    cost model and a CI gate. Terraform for both warehouses is plan-only.
+
+
+    Install (from source README):
+
+    From a checkout of this repository:
+
+
+    ```bash
+
+    python3 -m venv .venv
+
+    source .venv/bin/activate
+
+    pip install -e .
+
+
+    sql-parity-lab rules --category arithmetic
+
+    sql-parity-lab show R001
+
+    sql-parity-lab check "SELECT a / b, arr[1] FROM t ORDER BY a"
+
+    sql-parity-lab transpile "SELECT a / b, arr[1] FROM t ORDER BY a" --from
+    athena --to bigquery
+
+    sql-parity-lab diff "SELECT a / b FROM t" --schema "a:int,b:int"
+
+    sql-parity-lab cost "SELECT a, b FROM t WHERE dt = '2024-01-01'" --schema
+    "a:int,b:int,dt:string" --row-count 1000000 --partition-column dt
+    --partitions 365
+
+    ```
+  category: cat-warehouses
+  tags:
+    - athena
+    - bigquery
+    - data-engineering
+    - property-based-testing
+    - sql
+    - terraform
+    - testing
+    - trino
+  url: https://github.com/tenalisriharsha/sql-parity-lab
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/tenalisriharsha/sql-parity-lab
+  github_url: https://github.com/tenalisriharsha/sql-parity-lab
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-30T18:02:18.337Z
+    lane: extract

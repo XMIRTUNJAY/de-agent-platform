@@ -1,0 +1,59 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-deepseek-ai-deepseek-math
+  slug: deepseek-ai-deepseek-math
+  type: reference
+  title: deepseek-ai/DeepSeek-Math
+  description: >-
+    DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language
+    Models
+
+
+    Install (from source README):
+
+    You can directly employ [Huggingface's
+    Transformers](https://github.com/huggingface/transformers) for model
+    inference.
+
+
+    **Text Completion**
+
+
+    ```python
+
+    import torch
+
+    from transformers import AutoTokenizer, AutoModelForCausalLM,
+    GenerationConfig
+
+
+    model_name = "deepseek-ai/deepseek-math-7b-base"
+
+    tokenizer = AutoTokenizer.from_pretrained(model_name)
+
+    model = AutoModelForCausalLM.from_pretrained(model_name,
+    torch_dtype=torch.bfloat16, device_map="auto")
+
+    model.generation_config = GenerationConfig.from_pretrained(model_name)
+
+    model.generation_config.pad_token_id = model.generation_config.eos_token_id
+
+
+    t
+  category: cat-agentic
+  tags: []
+  url: https://github.com/deepseek-ai/DeepSeek-Math
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/DeepSeek-Math
+  github_url: https://github.com/deepseek-ai/DeepSeek-Math
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-11-30T17:59:34.133Z
+    lane: extract

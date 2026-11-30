@@ -1,0 +1,91 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-blocunited-llc-mozaiks
+  slug: blocunited-llc-mozaiks
+  type: skill
+  title: BlocUnited-LLC/mozaiks
+  description: >-
+    The Mozaiks core is a self-hostable runtime for deploying AI-driven,
+    multi-tenant web apps with real-time UI, auth, and billing built in. Apps
+    are defined via YAML and lightweight Python/JS stubs for agent logic,
+    workflows, and integrations — so developers focus on behavior, not plumbing.
+    :link: https://docs.mozaiks.ai/  :link: https://mozaiks.ai
+
+
+    Install (from source README):
+
+    Five steps from installation to your first app in Studio.
+
+
+
+    Install the public package from PyPI:
+
+
+    ```bash
+
+    python -m pip install mozaiks
+
+    ```
+
+
+    Contributors working on the framework should instead use an editable
+    checkout.
+
+    These commands are the same in every shell:
+
+
+    ```bash
+
+    git clone https://github.com/BlocUnited-LLC/mozaiks.git
+
+    cd mozaiks
+
+    python -m pip install -e ".[dev]"
+
+    ```
+
+
+    On macOS and Linux, use `python3` wherever these steps say `python` if your
+
+    system has no `python` command. If pip refuses with an
+
+    `externally-managed-environment` error, create and activate a virtual
+
+    environment first, 
+  category: cat-agentic
+  tags:
+    - agent-automation
+    - agent-framework
+    - agentic
+    - agentic-ai
+    - ai
+    - ai-agents
+    - ai-agents-framework
+    - ai-framework
+  url: https://github.com/BlocUnited-LLC/mozaiks
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/BlocUnited-LLC/mozaiks
+  github_url: https://github.com/BlocUnited-LLC/mozaiks
+  license: MIT
+  install_command: pip install mozaiks
+  install_candidates:
+    - pip install mozaiks
+    - pip install -e
+  skill_files:
+    - .agents/skills/add-branding/SKILL.md
+    - .agents/skills/add-capability/SKILL.md
+    - .agents/skills/add-feature/SKILL.md
+    - .agents/skills/add-module/SKILL.md
+    - .agents/skills/add-page/SKILL.md
+    - .agents/skills/agentgenerator-change/SKILL.md
+    - .agents/skills/appgenerator-change/SKILL.md
+    - .agents/skills/build-sequence-change/SKILL.md
+    - .agents/skills/control-plane-refinement-change/SKILL.md
+    - .agents/skills/create-workflow/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-30T18:00:53.310Z
+    lane: extract

@@ -1,0 +1,73 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-huketo-herdr-cron
+  slug: huketo-herdr-cron
+  type: skill
+  title: huketo/herdr-cron
+  description: >-
+    Schedule automated work for coding agents: shell commands and prompts to
+    coding agents in Herdr panes.
+
+
+    Install (from source README):
+
+    Validate the schedule before you write it. This parses through the same code
+    the daemon uses, so a job that would silently never fire fails here instead:
+
+
+    ```sh
+
+    herdr-cron validate --schedule "17 3 * * 1-5" --timezone Asia/Seoul --next 5
+
+    ```
+
+
+    Add a shell job:
+
+
+    ```sh
+
+    herdr-cron job add --id build-smoke --schedule 30m --command 'go build ./...
+    && go test ./...' --cwd ~/src/herdr --timeout 10m
+
+    ```
+
+
+    Run it once, synchronously, in this process — no daemon involved:
+
+
+    ```sh
+
+    herdr-cron run-once build-smoke
+
+    ```
+
+
+    Add an agent job. A prompt implies `kind: agent`, a command implies `kind:
+    shell`, and supp
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - automation
+    - bubbletea
+    - cli
+    - coding-agent
+    - cron
+    - go
+    - golang
+  url: https://github.com/huketo/herdr-cron
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/huketo/herdr-cron
+  github_url: https://github.com/huketo/herdr-cron
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/herdr-cron/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-30T18:00:42.463Z
+    lane: extract

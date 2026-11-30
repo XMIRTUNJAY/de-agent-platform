@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-second-llm-judge-hit-87-5-precision-but-left-21-of-33-for-huma
+  slug: a-second-llm-judge-hit-87-5-precision-but-left-21-of-33-for-huma
+  type: reference
+  title: A Second LLM Judge Hit 87.5% Precision but Left 21 of 33 for Humans
+  description: Using Han and Kim's Chatbot Arena data, GPT-6 Luna and Claude Haiku
+    4.5 were tested as a panel, and Haiku alone matched users on 22 of 23 clear
+    matchups. The post A Second LLM Judge Hit 87.5% Precision but Left 21 of 33
+    for Humans appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/a-second-llm-judge-hit-875-precision-but-left-21-of-33-for-humans/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/a-second-llm-judge-hit-875-precision-but-left-21-of-33-for-humans/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-30T17:58:49.363Z
+    published: Wed, 25 Nov 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

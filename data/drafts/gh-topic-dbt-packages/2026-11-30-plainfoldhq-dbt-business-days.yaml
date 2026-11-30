@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-plainfoldhq-dbt-business-days
+  slug: plainfoldhq-dbt-business-days
+  type: reference
+  title: plainfoldhq/dbt-business-days
+  description: "Free dbt package: holiday calendars (USD Fed, EUR T2, GBP, JPY,
+    NZD, 9 stock exchanges) and is_business_day / business_days_between macros,
+    2026-2028; tested on DuckDB against QuantLib"
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/plainfoldhq/dbt-business-days
+  publisher: GitHub topic — dbt packages
+  kind: blog
+  why: null
+  source_url: https://github.com/plainfoldhq/dbt-business-days
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-dbt-packages
+    extracted_at: 2026-11-30T18:01:28.978Z
+    published: 2026-11-25T03:50:23Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databases
+      - cat-dbt
+    suggested_type: null

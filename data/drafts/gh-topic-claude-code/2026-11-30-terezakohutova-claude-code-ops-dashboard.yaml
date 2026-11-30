@@ -1,0 +1,30 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-terezakohutova-claude-code-ops-dashboard
+  slug: terezakohutova-claude-code-ops-dashboard
+  type: agent
+  title: terezakohutova/claude-code-ops-dashboard
+  description: "One local page for a solo operator running projects with AI
+    agents: decisions to approve, today's tasks, results, time per project,
+    alerts to Telegram. Python stdlib, sample data, tests."
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - claude-code
+    - dashboard
+    - python
+  url: https://github.com/terezakohutova/claude-code-ops-dashboard
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/terezakohutova/claude-code-ops-dashboard
+  github_url: https://github.com/terezakohutova/claude-code-ops-dashboard
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-30T18:00:29.855Z
+    lane: extract

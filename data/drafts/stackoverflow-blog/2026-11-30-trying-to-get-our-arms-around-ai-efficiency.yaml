@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-trying-to-get-our-arms-around-ai-efficiency
+  slug: trying-to-get-our-arms-around-ai-efficiency
+  type: reference
+  title: Trying to get our Arms around AI efficiency
+  description: Ryan sits down with Alex Spinelli, Senior Vice President of AI and
+    Developer Platforms at Arm, for a conversation about bringing ML
+    capabilities to edge devices, adapting software tools to meet the unique
+    demands of autonomous agents, and the critical importance of prioritizing f
+  category: cat-agentic
+  tags: []
+  url: https://stackoverflow.blog/2026/11/20/trying-to-get-our-arms-around-ai-efficiency/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/20/trying-to-get-our-arms-around-ai-efficiency/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-30T17:58:46.643Z
+    published: Fri, 20 Nov 2026 08:40:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

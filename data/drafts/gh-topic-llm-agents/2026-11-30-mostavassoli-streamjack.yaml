@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mostavassoli-streamjack
+  slug: mostavassoli-streamjack
+  type: agent
+  title: mosTavassoli/streamjack
+  description: Can your AI agent be hijacked through a Kafka message? Security and
+    utility test harness for event-driven AI agents (Java, Quarkus,
+    LangChain4j).
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - ai-security
+    - apache-kafka
+    - event-driven
+    - java
+    - kafka
+    - kafka-share-groups
+    - langchain4j
+  url: https://github.com/mosTavassoli/streamjack
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/mosTavassoli/streamjack
+  github_url: https://github.com/mosTavassoli/streamjack
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-30T18:00:52.316Z
+    lane: extract

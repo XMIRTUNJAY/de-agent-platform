@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-klaviyo-processes-3-billion-daily-events-at-scale-with-amazo
+  slug: how-klaviyo-processes-3-billion-daily-events-at-scale-with-amazo
+  type: reference
+  title: How Klaviyo processes 3 billion daily events at scale with Amazon MSK Express
+  description: Learn how Klaviyo migrated its event pipeline from RabbitMQ to
+    Amazon MSK Express brokers, ingesting roughly 3 billion events per day. A
+    small team scaled the broker fleet multi-fold for Black Friday/Cyber Monday
+    2025, delivered 22.7 billion messages (up 25% year over year), then
+  category: null
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/how-klaviyo-processes-3-billion-daily-events-at-scale-with-amazon-msk-express/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/how-klaviyo-processes-3-billion-daily-events-at-scale-with-amazon-msk-express/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-30T17:58:28.713Z
+    published: Thu, 19 Nov 2026 23:18:51 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

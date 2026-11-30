@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-aliemrearar-finsent
+  slug: aliemrearar-finsent
+  type: reference
+  title: AliEmreArar/finsent
+  description: "BIST finansal duygu & örüntü analizi: Airflow + S3 + PySpark/Delta
+    + MLflow + Grok LLM ajanı + PHP/MySQL arayüz"
+  category: cat-spark
+  tags: []
+  url: https://github.com/AliEmreArar/finsent
+  publisher: GitHub topic — Delta Lake tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/AliEmreArar/finsent
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-11-30T18:01:56.754Z
+    published: 2026-11-30T17:41:13Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-spark
+      - cat-sql
+      - cat-databases
+    suggested_type: null

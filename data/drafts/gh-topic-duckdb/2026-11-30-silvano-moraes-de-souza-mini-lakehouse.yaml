@@ -1,0 +1,70 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-silvano-moraes-de-souza-mini-lakehouse
+  slug: silvano-moraes-de-souza-mini-lakehouse
+  type: agent
+  title: silvano-moraes-de-souza/mini-lakehouse
+  description: >-
+    Day 04: bronze, silver and gold on Parquet and DuckDB, with late data,
+    incremental merges, partition pruning and compaction measured
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/silvano-moraes-de-souza/mini-lakehouse
+
+    cd mini-lakehouse
+
+    docker compose up --build    # dataset pequeno, execução completa, imprime
+    as categorias principais
+
+    ```
+
+
+    Sem Docker:
+
+
+    ```bash
+
+    uv sync
+
+    uv run pytest                                   # 16 testes
+
+    uv run lakehouse generate --scale 0.1 --out data/sf0.1
+
+    uv run lakehouse run --source data/sf0.1 --lake lake
+
+    uv run lakehouse sql --lake lake "SELECT * FROM gold.daily_sales ORDER BY
+    day DESC LIMIT 5"
+
+    uv run python -m bench.run                      # reconstrói results/ e os
+    gráficos
+
+    ```
+  category: cat-warehouses
+  tags:
+    - 30-days-data-eng
+    - data-engineering
+    - duckdb
+    - etl
+    - lakehouse
+    - medallion-architecture
+    - parquet
+    - python
+  url: https://github.com/silvano-moraes-de-souza/mini-lakehouse
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/silvano-moraes-de-souza/mini-lakehouse
+  github_url: https://github.com/silvano-moraes-de-souza/mini-lakehouse
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-30T18:02:04.067Z
+    lane: extract

@@ -1,0 +1,64 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hanneskapsch-tools-plus-plus
+  slug: hanneskapsch-tools-plus-plus
+  type: agent
+  title: HannesKapsch/tools-plus-plus
+  description: >-
+    MCP server with 55 tools for Claude Code, Claude Desktop and Cursor: exact
+    math, dates and public holidays, CSV, SQLite, PDF, files, ports and ffmpeg
+    helpers. Zero dependencies, only Node.js.
+
+
+    Install (from source README):
+
+    You need Node.js 20.3 or newer (22.5+ if you want the `sqlite` tool). Get it
+    from [nodejs.org](https://nodejs.org) and check that it works:
+
+
+    ```
+
+    node --version
+
+    ```
+
+
+
+    Only the media tools need it. Everything else works without it.
+
+
+    ```
+
+    winget install Gyan.FFmpeg     # Windows
+
+    brew install ffmpeg            # macOS
+
+    sudo apt install ffmpeg        # Debian/Ubuntu
+
+    ```
+  category: cat-agentic
+  tags:
+    - ai-tools
+    - calculator
+    - claude
+    - claude-code
+    - claude-code-plugin
+    - claude-desktop
+    - csv
+    - cursor
+  url: https://github.com/HannesKapsch/tools-plus-plus
+  publisher: GitHub topic — MCP tools
+  source_url: https://github.com/HannesKapsch/tools-plus-plus
+  github_url: https://github.com/HannesKapsch/tools-plus-plus
+  license: MIT
+  install_command: brew install ffmpeg
+  install_candidates:
+    - brew install ffmpeg
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-tools
+    extracted_at: 2026-11-30T18:03:18.904Z
+    lane: extract

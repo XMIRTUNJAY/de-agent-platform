@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-granite-docling-v2-compact-vision-language-models-for-end-to-end
+  slug: granite-docling-v2-compact-vision-language-models-for-end-to-end
+  type: reference
+  title: "Granite Docling V2: Compact Vision-Language Models for End-to-End
+    Document Conversion"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-30T17:58:43.846Z
+    published: Mon, 30 Nov 2026 15:10:01 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

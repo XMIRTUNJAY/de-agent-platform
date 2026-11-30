@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-retention-context-trust-turning-observability-data-into-business
+  slug: retention-context-trust-turning-observability-data-into-business
+  type: reference
+  title: "Retention, context, trust: turning observability data into business impact"
+  description: It's 2:00 AM and your checkout service is giving errors. Your
+    observability tool...
+  category: cat-data-observability
+  tags: []
+  url: https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-30T17:58:32.709Z
+    published: Mon, 30 Nov 2026 13:30:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-data-observability
+    suggested_type: null

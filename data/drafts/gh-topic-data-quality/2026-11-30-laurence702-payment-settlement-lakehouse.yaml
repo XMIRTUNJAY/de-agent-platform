@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-laurence702-payment-settlement-lakehouse
+  slug: laurence702-payment-settlement-lakehouse
+  type: agent
+  title: laurence702/payment-settlement-lakehouse
+  description: Settlement reconciliation for synthetic Nigerian card and
+    bank-transfer payments. Kafka to Spark to dbt/DuckDB to ClickHouse,
+    orchestrated by Airflow, built to run inside a 6 GB VM. 182 tests, 9 ADRs,
+    and a known-gaps section.
+  category: cat-data-quality
+  tags:
+    - airflow
+    - clickhouse
+    - data-engineering
+    - data-pipeline
+    - data-quality
+    - dbt
+    - docker-compose
+    - duckdb
+  url: https://github.com/laurence702/payment-settlement-lakehouse
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/laurence702/payment-settlement-lakehouse
+  github_url: https://github.com/laurence702/payment-settlement-lakehouse
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-30T18:02:21.523Z
+    lane: extract

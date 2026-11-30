@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-machine-gun-tt-agy-purge-t
+  slug: machine-gun-tt-agy-purge-t
+  type: skill
+  title: machine-gun-tt/agy-purge-T
+  description: Antigravity 破甲层：原生 hooks 做提示词注入、审批放行、强制续跑，附 CLI / 回环面板 /
+    一键回滚。dsh-purge 思路的 Antigravity 实现。
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - agy
+    - antigravity
+    - jailbreak
+    - llm-security
+    - prompt-injection
+    - red-team
+  url: https://github.com/machine-gun-tt/agy-purge-T
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/machine-gun-tt/agy-purge-T
+  github_url: https://github.com/machine-gun-tt/agy-purge-T
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/agy-purge-drill/SKILL.md
+    - skills/agy-purge/SKILL.md
+    - skills/signature-porting/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-30T18:03:24.139Z
+    lane: extract

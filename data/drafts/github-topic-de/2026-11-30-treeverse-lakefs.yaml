@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-treeverse-lakefs
+  slug: treeverse-lakefs
+  type: reference
+  title: treeverse/lakeFS
+  description: lakeFS - Data version control for your data lake | Git for data
+  category: cat-lakes
+  tags: []
+  url: https://github.com/treeverse/lakeFS
+  publisher: GitHub topic — data-engineering
+  kind: blog
+  why: null
+  source_url: https://github.com/treeverse/lakeFS
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-de
+    extracted_at: 2026-11-30T18:01:07.905Z
+    published: 2026-11-30T16:12:19Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-lakes
+    suggested_type: null

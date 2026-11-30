@@ -1,0 +1,59 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-arsham1ho-labellens
+  slug: arsham1ho-labellens
+  type: agent
+  title: Arsham1ho/LabelLens
+  description: >-
+    Find wrong labels in object-detection datasets: rule checks, a decoder and a
+    detector as second opinions, optional Claude review, and a benchmark that
+    measures each check
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/Arsham1ho/LabelLens && cd LabelLens && uv sync
+
+    uv run labellens scan path/to/dataset --out report             # COCO json,
+    a folder with annotations/coco.json, or a YOLO folder
+
+    uv run labellens scan path/to/dataset --predictions preds.json  # add a
+    detector's second opinion
+
+    uv run labellens scan path/to/dataset --vlm vlm.json            # add a
+    local vision model's view of every box
+
+    uv run labellens scan path/to/dataset --llm                     # add
+    Claude's review (needs ANTHROPIC_API_KEY)
+
+    ```
+
+
+    `scan` writes `report/index.html` (crops of every suspect bo
+  category: cat-agentic
+  tags:
+    - claude
+    - computer-vision
+    - data-quality
+    - dataset-audit
+    - label-errors
+    - object-detection
+    - python
+    - yolov8
+  url: https://github.com/Arsham1ho/LabelLens
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/Arsham1ho/LabelLens
+  github_url: https://github.com/Arsham1ho/LabelLens
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-30T18:02:20.701Z
+    lane: extract

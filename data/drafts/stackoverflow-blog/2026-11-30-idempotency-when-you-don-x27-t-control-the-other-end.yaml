@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-idempotency-when-you-don-x27-t-control-the-other-end
+  slug: idempotency-when-you-don-x27-t-control-the-other-end
+  type: reference
+  title: Idempotency when you don&#x27;t control the other end
+  description: Summary pending review — see the source.
+  category: null
+  tags: []
+  url: https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/24/idempotency-when-you-don-t-control-the-other-end/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-30T17:58:46.641Z
+    published: Tue, 24 Nov 2026 17:01:51 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

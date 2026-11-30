@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-s-new-in-okf-v0-3-enterprise-ready-knowledge-use-cases-and-
+  slug: what-s-new-in-okf-v0-3-enterprise-ready-knowledge-use-cases-and-
+  type: reference
+  title: "What’s new in OKF v0.3: enterprise-ready knowledge, use cases, and skills"
+  description: "In June we introduced the Open Knowledge Format (OKF) , an open
+    specification that provides plain markdown and YAML to give agents the
+    context they need. In July, v0.2 added trust signals: provenance, trust,
+    freshness, lifecycle, and attestation. In production, bundles move betwe"
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/introducing-okf-v0-3/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/introducing-okf-v0-3/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-11-30T17:58:31.329Z
+    published: Wed, 18 Nov 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-data-formats
+      - cat-gcp
+    suggested_type: tutorial

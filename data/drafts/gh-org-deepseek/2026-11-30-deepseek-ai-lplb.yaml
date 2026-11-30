@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-deepseek-ai-lplb
+  slug: deepseek-ai-lplb
+  type: reference
+  title: deepseek-ai/LPLB
+  description: >-
+    An early research stage expert-parallel load balancer for MoE models based
+    on linear programming.
+
+
+    Install (from source README):
+
+    **Prerequisites:**
+
+
+    - CUDA Toolkit >= 12.6.3 (with cuSolverDx dependencies).
+
+    - DeepEP is optional but **strongly recommended** for practical use.
+
+    - EPLB is embedded.
+
+
+    ```bash
+
+    ./download-mathdx.sh
+  category: cat-agentic
+  tags: []
+  url: https://github.com/deepseek-ai/LPLB
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/LPLB
+  github_url: https://github.com/deepseek-ai/LPLB
+  license: MIT
+  install_command: pip install --no-build-isolation
+  install_candidates:
+    - pip install --no-build-isolation
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-11-30T17:59:34.768Z
+    lane: extract

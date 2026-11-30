@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-azzammasood-roshni-pipeline
+  slug: azzammasood-roshni-pipeline
+  type: agent
+  title: azzammasood/roshni-pipeline
+  description: "Production data pipeline for Pakistan's load-shedding schedules:
+    polite snapshots, typed parsers, Great Expectations, dbt on
+    DuckDB/Databricks, LLM-assisted entity resolution, bilingual static site."
+  category: cat-data-quality
+  tags:
+    - airflow
+    - data-engineering
+    - databricks
+    - dbt
+    - duckdb
+    - great-expectations
+    - nextjs
+    - open-data
+  url: https://github.com/azzammasood/roshni-pipeline
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/azzammasood/roshni-pipeline
+  github_url: https://github.com/azzammasood/roshni-pipeline
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-30T18:03:08.240Z
+    lane: extract

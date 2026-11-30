@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-understanding-and-optimizing-materialized-views-in-amazon-redshi
+  slug: understanding-and-optimizing-materialized-views-in-amazon-redshi
+  type: reference
+  title: Understanding and optimizing materialized views in Amazon Redshift
+  description: Materialized views in Amazon Redshift speed up expensive queries,
+    but every refresh costs compute whether or not a query reads the result.
+    This post shares a diagnostic view, v_mv_health, and the
+    sp_populate_mv_definitions procedure that surface each MV's refresh
+    eligibility, cos
+  category: cat-warehouses
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/understanding-and-optimizing-materialized-views-in-amazon-redshift/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/understanding-and-optimizing-materialized-views-in-amazon-redshift/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-11-30T17:58:28.719Z
+    published: Thu, 19 Nov 2026 21:42:39 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-warehouses
+      - cat-aws
+      - cat-cost-engineering
+    suggested_type: null

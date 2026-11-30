@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-zai-org-vision2web
+  slug: zai-org-vision2web
+  type: reference
+  title: zai-org/Vision2Web
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/zai-org/Vision2Web
+  publisher: GitHub org — Zhipu AI (GLM — moved to zai-org)
+  kind: blog
+  why: null
+  source_url: https://github.com/zai-org/Vision2Web
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-zhipu
+    extracted_at: 2026-11-30T17:59:54.184Z
+    published: 2026-10-01T05:57:52Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

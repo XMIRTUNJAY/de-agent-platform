@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-southlodge-ai-session-handoff
+  slug: southlodge-ai-session-handoff
+  type: agent
+  title: southlodge/ai-session-handoff
+  description: >-
+    Carry AI coding work into the next session: enforced recaps, local hand-off
+    notes and a 100%-claim check against git, for Claude Code, OpenAI Codex CLI
+    and xAI Grok Build. Node built-ins only; nothing leaves your machine.
+
+
+    Install (from source README):
+
+    | You use          | Start
+    here                                                         |
+    Install                                   |
+
+    | ---------------- |
+    ------------------------------------------------------------------ |
+    ----------------------------------------- |
+
+    | Claude Code      |
+    [BUILD-YOUR-OWN-CHAT-HANDOFF.md](BUILD-YOUR-OWN-CHAT-HANDOFF.md)   | `node
+    install-claude.mjs`, then `--write` |
+
+    | OpenAI Codex CLI |
+    [BUILD-YOUR-OWN-CODEX-HANDOFF.md](BUILD-YOUR-OWN-CODEX-HANDOFF.md) | `node
+    install-codex.mjs`, then `--write`  |
+
+    | xAI Grok Build   | [BUILD-YOUR-OWN-GROK-HANDOFF.md](BUILD-YOUR
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - ai-coding
+    - claude-code
+    - codex-cli
+    - context-window
+    - developer-tools
+    - grok
+    - nodejs
+  url: https://github.com/southlodge/ai-session-handoff
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/southlodge/ai-session-handoff
+  github_url: https://github.com/southlodge/ai-session-handoff
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-11-30T18:03:28.196Z
+    lane: extract

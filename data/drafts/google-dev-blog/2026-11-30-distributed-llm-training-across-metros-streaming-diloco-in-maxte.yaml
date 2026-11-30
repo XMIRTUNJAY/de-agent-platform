@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-distributed-llm-training-across-metros-streaming-diloco-in-maxte
+  slug: distributed-llm-training-across-metros-streaming-diloco-in-maxte
+  type: reference
+  title: "Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText"
+  description: Streaming DiLoCo in MaxText enables developers to efficiently train
+    large language models across geographically distributed TPU slices by
+    streaming parameter fragments instead of synchronizing full models at every
+    step. This approach slashes cross-slice communication volume by ov
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-11-30T17:58:32.122Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-streaming
+    suggested_type: null

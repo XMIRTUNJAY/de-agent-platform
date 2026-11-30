@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-searching-for-distant-planets-with-astra
+  slug: searching-for-distant-planets-with-astra
+  type: reference
+  title: Searching for distant planets with Astra
+  description: See how two amateur astronomers used Codex and Astra to find
+    potential exoplanets in public data from NASA’s Kepler and TESS space
+    telescopes.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/searching-for-distant-planets-with-astra
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/searching-for-distant-planets-with-astra
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-30T17:58:42.680Z
+    published: Tue, 24 Nov 2026 11:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

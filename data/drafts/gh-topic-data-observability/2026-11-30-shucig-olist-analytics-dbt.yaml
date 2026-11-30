@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-shucig-olist-analytics-dbt
+  slug: shucig-olist-analytics-dbt
+  type: skill
+  title: ShuCiG/olist-analytics-dbt
+  description: "Olist e-commerce as a data product: dlt + dbt on DuckDB, BigQuery,
+    Databricks and Snowflake, Airflow + Cosmos live feed, data contracts,
+    Elementary, Terraform, Streamlit dashboard, T-SQL to Spark parity harness"
+  category: cat-data-observability
+  tags:
+    - airflow
+    - analytics-engineering
+    - bigquery
+    - data-contracts
+    - data-engineering
+    - data-modeling
+    - data-observability
+    - data-product
+  url: https://github.com/ShuCiG/olist-analytics-dbt
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/ShuCiG/olist-analytics-dbt
+  github_url: https://github.com/ShuCiG/olist-analytics-dbt
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/audit/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-30T18:02:52.130Z
+    lane: extract

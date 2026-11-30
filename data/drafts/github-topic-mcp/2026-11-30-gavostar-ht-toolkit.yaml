@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-gavostar-ht-toolkit
+  slug: gavostar-ht-toolkit
+  type: reference
+  title: gavostar/HT-Toolkit
+  description: "HT Toolkit: Claude AI editing and downloads for After Effects and
+    Premiere Pro, plus the HT Captions Mac app for animated captions. Download
+    for macOS."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/gavostar/HT-Toolkit
+  publisher: GitHub topic — mcp
+  kind: blog
+  why: null
+  source_url: https://github.com/gavostar/HT-Toolkit
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-30T18:01:10.061Z
+    published: 2026-11-30T18:00:52Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

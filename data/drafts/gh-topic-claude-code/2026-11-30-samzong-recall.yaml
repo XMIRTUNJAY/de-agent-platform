@@ -1,0 +1,47 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-samzong-recall
+  slug: samzong-recall
+  type: skill
+  title: samzong/Recall
+  description: >-
+    Switch agents. Keep the history. Local-first search across your AI coding
+    sessions.
+
+
+    Install (from source README):
+
+    ```bash
+
+    brew install samzong/tap/recall
+
+    ```
+  category: cat-agentic
+  tags:
+    - ai-coding
+    - claude-code
+    - cli
+    - cline
+    - codex
+    - cursor
+    - dsh-plugins
+    - gemini
+  url: https://github.com/samzong/Recall
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/samzong/Recall
+  github_url: https://github.com/samzong/Recall
+  license: MIT
+  install_command: brew install samzong/tap/recall
+  install_candidates:
+    - brew install samzong/tap/recall
+  skill_files:
+    - .agents/skills/recall-ext/SKILL.md
+    - skills/recall/SKILL.md
+    - skills/reflect/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-30T18:00:26.385Z
+    lane: extract

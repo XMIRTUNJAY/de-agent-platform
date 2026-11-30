@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-we-need-to-talk-about-ponytail
+  slug: we-need-to-talk-about-ponytail
+  type: reference
+  title: We Need to Talk About Ponytail
+  description: Summary pending review — see the source.
+  category: cat-python
+  tags: []
+  url: https://www.youtube.com/watch?v=Sfiu7rnLGj0
+  publisher: ArjanCodes (software design, Python)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/watch?v=Sfiu7rnLGj0
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-arjancodes
+    extracted_at: 2026-11-30T17:59:00.011Z
+    published: 2026-11-27T16:00:27+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

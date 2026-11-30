@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-multiverse
+  slug: google-deepmind-multiverse
+  type: agent
+  title: google-deepmind/MultiVerse
+  description: >-
+    MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation
+    under Harnesses
+
+
+    Install (from source README):
+
+    The first block installs `uv` only if it is not there yet, puts it on the
+
+    `PATH`, and restarts the shell. Other ways to install it are in
+
+    [uv's installation
+    guide](https://docs.astral.sh/uv/getting-started/installation/).
+
+
+    ```bash
+
+    if ! command -v uv >/dev/null; then
+      curl -LsSf https://astral.sh/uv/install.sh | sh
+      source $HOME/.local/bin/env
+      exec $SHELL
+    fi
+
+    ```
+
+
+    ```bash
+
+    uv run multiverse --help
+
+    ```
+
+
+    The first call creates the environment of the checkout in `.venv` and
+    installs
+
+    the CLI and its dependencies; later calls reuse it. Every `multiverse`
+    command
+
+    below starts with `uv run`, so the 
+  category: cat-agentic
+  tags:
+    - agents
+    - benchmark
+    - evaluation
+    - function-calling
+    - llm
+    - tool-use
+  url: https://github.com/google-deepmind/MultiVerse
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/MultiVerse
+  github_url: https://github.com/google-deepmind/MultiVerse
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-11-30T17:59:15.793Z
+    lane: extract

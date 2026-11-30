@@ -1,0 +1,61 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-shirjankhadka1-investment-analyst-toolkit
+  slug: shirjankhadka1-investment-analyst-toolkit
+  type: agent
+  title: ShirjanKhadka1/investment-analyst-toolkit
+  description: >-
+    Free, open research engine. NEPSE, native: sourced frictions,
+    effective-dated rules, Time Machine, zero-LLM rules mode. World: global
+    equities, ETFs, FX, crypto — market profiles, SEC EDGAR, 5 global personas.
+    Zero keys, zero dependencies. Research only.
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/ShirjanKhadka1/investment-analyst-toolkit.git
+
+    cd investment-analyst-toolkit
+
+    python -m toolkit.terminal demo.csv
+
+    ```
+
+
+    No `pip install` step: the toolkit is standard-library only, so there is
+    nothing to install beyond Python 3.10+ itself. No API key, no account, no
+    network. Timed 2026-11-07 on this machine: a clean clone plus the command
+    above took **2.3 seconds** end to end. (Your machine and network will
+    differ; the point is that the only wait is the clone.)
+
+
+    One exception, Windows only: the daily track-record script needs the IANA
+    time-zone database, which
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - backtesting
+    - claude-skills
+    - crypto
+    - equity-research
+    - etf
+    - fintech
+    - forex
+  url: https://github.com/ShirjanKhadka1/investment-analyst-toolkit
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/ShirjanKhadka1/investment-analyst-toolkit
+  github_url: https://github.com/ShirjanKhadka1/investment-analyst-toolkit
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-30T18:00:54.369Z
+    lane: extract

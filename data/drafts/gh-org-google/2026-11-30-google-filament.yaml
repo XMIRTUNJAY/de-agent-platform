@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-filament
+  slug: google-filament
+  type: skill
+  title: google/filament
+  description: Filament is a real-time physically based rendering engine for
+    Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2
+  category: cat-streaming
+  tags:
+    - 3d-graphics
+    - android
+    - gltf
+    - gltf-viewer
+    - graphics
+    - metal
+    - opengl
+    - opengl-es
+  url: https://github.com/google/filament
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/filament
+  github_url: https://github.com/google/filament
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/bindings_synchronization/SKILL.md
+    - skills/code_review/SKILL.md
+    - skills/cpp_header_inclusion/SKILL.md
+    - skills/cpp_static_thread_safety/SKILL.md
+    - skills/filament_android_development/SKILL.md
+    - skills/filament_build_clean/SKILL.md
+    - skills/filament_desktop_testing/SKILL.md
+    - skills/header_self_containment/SKILL.md
+    - skills/preprocessor_guard_hygiene/SKILL.md
+    - skills/verification_protocols/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-11-30T17:59:23.190Z
+    lane: extract

@@ -1,0 +1,31 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-anthropics-jacobian-lens
+  slug: anthropics-jacobian-lens
+  type: reference
+  title: anthropics/jacobian-lens
+  description: |2-
+     Companion code for the global workspace interpretability paper
+
+    Install (from source README):
+    ```bash
+    pip install -e .
+    ```
+  category: cat-agentic
+  tags: []
+  url: https://github.com/anthropics/jacobian-lens
+  publisher: GitHub org — Anthropic (claude, agents, skills)
+  source_url: https://github.com/anthropics/jacobian-lens
+  github_url: https://github.com/anthropics/jacobian-lens
+  license: Apache-2.0
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-anthropic
+    extracted_at: 2026-11-30T17:59:09.985Z
+    lane: extract

@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-swarms-flocks-gangs-how-to-build-train-and-evaluate-multi-agent-
+  slug: swarms-flocks-gangs-how-to-build-train-and-evaluate-multi-agent-
+  type: reference
+  title: "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent
+    systems"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/training-swarms
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/training-swarms
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-11-30T17:58:43.848Z
+    published: Thu, 26 Nov 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

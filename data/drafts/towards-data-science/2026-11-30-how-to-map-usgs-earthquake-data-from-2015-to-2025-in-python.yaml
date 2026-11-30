@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-map-usgs-earthquake-data-from-2015-to-2025-in-python
+  slug: how-to-map-usgs-earthquake-data-from-2015-to-2025-in-python
+  type: reference
+  title: How to Map USGS Earthquake Data from 2015 to 2025 in Python
+  description: A project that pulls M2.5+ events from the USGS API, cleans them in
+    Pandas, and maps, clusters, and flags anomalies with Cartopy, Folium, and
+    DBSCAN. The post How to Map USGS Earthquake Data from 2015 to 2025 in Python
+    appeared first on Towards Data Science .
+  category: cat-python
+  tags: []
+  url: https://towardsdatascience.com/how-to-map-usgs-earthquake-data-from-2015-to-2025-in-python/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-map-usgs-earthquake-data-from-2015-to-2025-in-python/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-30T17:58:49.363Z
+    published: Thu, 26 Nov 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

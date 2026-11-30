@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-enhanced-infrastructure-observability-in-amazon-sage
+  slug: introducing-enhanced-infrastructure-observability-in-amazon-sage
+  type: reference
+  title: Introducing enhanced infrastructure observability in Amazon SageMaker
+    HyperPod
+  description: Amazon SageMaker HyperPod now offers enhanced observability to help
+    you diagnose GPU training issues faster. It brings together diagnostic and
+    profiling capabilities for training workloads on both Amazon EKS and Slurm
+    orchestrators, pinpointing issues across GPU, network, and hos
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/introducing-enhanced-observability-in-amazon-sagemaker-hyperpod-to-diagnose-gpu-training-issues/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-30T17:58:29.246Z
+    published: Fri, 20 Nov 2026 18:24:06 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-data-observability
+      - cat-infrastructure
+    suggested_type: null

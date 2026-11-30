@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-agent-governance-starts-with-observability
+  slug: why-agent-governance-starts-with-observability
+  type: reference
+  title: Why agent governance starts with observability
+  description: A strong AI agent governance strategy
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/agent-governance-observability
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/agent-governance-observability
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-30T17:58:46.066Z
+    published: Fri, 20 Nov 2026 13:25:09 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-data-observability
+      - cat-governance
+    suggested_type: null

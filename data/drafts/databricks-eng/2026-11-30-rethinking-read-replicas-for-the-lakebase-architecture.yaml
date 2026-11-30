@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-rethinking-read-replicas-for-the-lakebase-architecture
+  slug: rethinking-read-replicas-for-the-lakebase-architecture
+  type: architecture
+  title: Rethinking read replicas for the lakebase architecture
+  description: "The idea behind read replicas makes sense: when your app gets
+    busy, you add a couple..."
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-30T17:58:32.710Z
+    published: Thu, 26 Nov 2026 13:45:08 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: architecture

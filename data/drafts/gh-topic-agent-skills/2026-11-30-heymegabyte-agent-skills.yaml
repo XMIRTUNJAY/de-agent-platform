@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-heymegabyte-agent-skills
+  slug: heymegabyte-agent-skills
+  type: reference
+  title: heymegabyte/agent-skills
+  description: Agent Skills — agent-neutral autonomous product-building OS for 32+
+    AI coding tools. 23 skill categories · 28 agents · 149 reference docs · 37
+    platform variants. One-line prompts → deployed products o
+  category: cat-agentic
+  tags: []
+  url: https://github.com/heymegabyte/agent-skills
+  publisher: GitHub topic — agent-skills
+  kind: blog
+  why: null
+  source_url: https://github.com/heymegabyte/agent-skills
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-30T18:00:40.281Z
+    published: 2026-11-30T18:00:06Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

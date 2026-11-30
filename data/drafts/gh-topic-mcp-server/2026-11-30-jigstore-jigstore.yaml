@@ -1,0 +1,50 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jigstore-jigstore
+  slug: jigstore-jigstore
+  type: agent
+  title: jigstore/jigstore
+  description: >-
+    Tools AI agents call instead of writing the output themselves. A short JSON
+    spec in, the same clean chart out, as SVG or PNG. Works over MCP, the CLI
+    and Python.
+
+
+    Install (from source README):
+
+    ```sh
+
+    pip install jigstore
+
+    pip install "jigstore[png]"
+
+    ```
+
+
+    No runtime dependencies. Python 3.10+.
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - charts
+    - data-visualization
+    - llm-tools
+    - mcp
+    - mcp-server
+    - python
+    - svg
+  url: https://github.com/jigstore/jigstore
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/jigstore/jigstore
+  github_url: https://github.com/jigstore/jigstore
+  license: MIT
+  install_command: pip install jigstore
+  install_candidates:
+    - pip install jigstore
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-30T18:00:34.801Z
+    lane: extract

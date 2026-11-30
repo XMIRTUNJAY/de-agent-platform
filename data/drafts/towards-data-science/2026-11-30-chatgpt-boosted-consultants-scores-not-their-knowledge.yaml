@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-chatgpt-boosted-consultants-scores-not-their-knowledge
+  slug: chatgpt-boosted-consultants-scores-not-their-knowledge
+  type: reference
+  title: ChatGPT Boosted Consultants' Scores, Not Their Knowledge
+  description: Consultants gained 49 points on coding with AI, while apprentices
+    also gained comprehension — which is why assisted work and expertise need
+    separate names. The post ChatGPT Boosted Consultants' Scores, Not Their
+    Knowledge appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/chatgpt-boosted-consultants-scores-not-their-knowledge/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/chatgpt-boosted-consultants-scores-not-their-knowledge/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-30T17:58:49.362Z
+    published: Thu, 26 Nov 2026 16:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

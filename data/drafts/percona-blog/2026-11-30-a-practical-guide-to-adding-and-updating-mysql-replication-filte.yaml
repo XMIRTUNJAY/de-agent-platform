@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-practical-guide-to-adding-and-updating-mysql-replication-filte
+  slug: a-practical-guide-to-adding-and-updating-mysql-replication-filte
+  type: reference
+  title: A Practical Guide to Adding and Updating MySQL Replication Filters
+  description: Managing MySQL replication filters in a live production environment
+    doesn t have to mean rebuilding your replicas from scratch. In this post,
+    we’ll walk through how to safely exclude specific tables from replication
+    and cleanly re-sync and add live tables back into the replicatio
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/a-practical-guide-to-adding-and-updating-mysql-replication-filters/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/a-practical-guide-to-adding-and-updating-mysql-replication-filters/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-30T17:58:59.398Z
+    published: Fri, 27 Nov 2026 04:11:52 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+    suggested_type: tutorial

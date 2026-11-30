@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-catch-production-failures-early-with-langsmith-alerts
+  slug: catch-production-failures-early-with-langsmith-alerts
+  type: reference
+  title: Catch production failures early with LangSmith Alerts
+  description: Set up real‑time notifications on error rates, run latency &
+    feedback scores to spot failures before your customers do.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/langsmith-alerts
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/langsmith-alerts
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-11-30T17:58:46.067Z
+    published: Thu, 19 Nov 2026 13:36:39 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

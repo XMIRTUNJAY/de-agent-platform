@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckdb-duckdb-skills
+  slug: duckdb-duckdb-skills
+  type: skill
+  title: duckdb/duckdb-skills
+  description: >-
+    Install (from source README):
+
+    Install or update DuckDB extensions. Supports `name@repo` syntax for
+    community extensions and a `--update` flag that also checks whether your
+    DuckDB CLI is on the latest stable version.
+
+
+    ```
+
+    /duckdb-skills:install-duckdb spatial httpfs
+
+    /duckdb-skills:install-duckdb gcs@community
+
+    /duckdb-skills:install-duckdb --update
+
+    ```
+  category: cat-databases
+  tags: []
+  url: https://github.com/duckdb/duckdb-skills
+  publisher: GitHub org — DuckDB
+  source_url: https://github.com/duckdb/duckdb-skills
+  github_url: https://github.com/duckdb/duckdb-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/attach-db/SKILL.md
+    - skills/convert-file/SKILL.md
+    - skills/duckdb-docs/SKILL.md
+    - skills/install-duckdb/SKILL.md
+    - skills/query/SKILL.md
+    - skills/read-file/SKILL.md
+    - skills/read-memories/SKILL.md
+    - skills/s3-explore/SKILL.md
+    - skills/spatial/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-11-30T18:04:26.279Z
+    lane: extract

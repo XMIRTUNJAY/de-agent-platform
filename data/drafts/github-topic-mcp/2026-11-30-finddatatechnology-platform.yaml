@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-finddatatechnology-platform
+  slug: finddatatechnology-platform
+  type: skill
+  title: FindDataTechnology/platform
+  description: >-
+    Local-first AI assistant platform on the DeepSeek Harness (dsh) runtime —
+    streaming agent chat, document RAG, and MCP extensibility across web and
+    desktop.
+
+
+    Install (from source README):
+
+    ```bash
+
+    npm install        # backend deps + builds web/dist
+
+    npm start          # http://localhost:3000 (headless launcher)
+
+    npm run web:dev    # Vite dev server :5173 with HMR (backend must also run
+    on :3000)
+
+    ```
+
+
+    `npm start` runs the headless launcher (`scripts/start.js`), which
+    supervises a single child process — `server.js` — handling `.env` loading,
+    health checks, restart-on-crash, and log capture. LLM routing is handled
+    natively by the bundled `dsh-llm` plugin (`settings.yaml` +
+    `.credentials.yaml` hot-reload) and SaaS connectors by `dsh-mcp-client`, so
+    the project bundles and deploys no a
+  category: cat-agentic
+  tags:
+    - ai-assistant
+    - base
+    - deepseek
+    - dsh
+    - electron
+    - mcp
+    - rag
+    - xunshu
+  url: https://github.com/FindDataTechnology/platform
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/FindDataTechnology/platform
+  github_url: https://github.com/FindDataTechnology/platform
+  license: MIT
+  install_command: "npm install        #"
+  install_candidates:
+    - "npm install        #"
+  skill_files:
+    - packs/crm-desk-suite/skills/crm-desk-reception-merchant/SKILL.md
+    - skills/computer-file-system/SKILL.md
+    - skills/computer-process/SKILL.md
+    - skills/computer-shell/SKILL.md
+    - skills/crm-desk-reception/SKILL.md
+    - skills/example-skill/SKILL.md
+    - skills/platform-output-contract/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-30T18:01:15.587Z
+    lane: extract

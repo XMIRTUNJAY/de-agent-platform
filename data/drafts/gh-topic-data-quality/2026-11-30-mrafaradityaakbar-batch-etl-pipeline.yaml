@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mrafaradityaakbar-batch-etl-pipeline
+  slug: mrafaradityaakbar-batch-etl-pipeline
+  type: agent
+  title: mrafaradityaakbar/batch-etl-pipeline
+  description: >-
+    Daily batch ETL with Airflow 3 and PostgreSQL: idempotent loads, retries,
+    data quality gates, and audit logging.
+
+
+    Install (from source README):
+
+    Requirements: Docker Desktop (or Docker Engine with Compose v2), about 6 GB
+    of free RAM for Docker and 5 GB of disk for the images.
+
+
+    ```bash
+
+    git clone https://github.com/mrafaradityaakbar/batch-etl-pipeline.git
+
+    cd batch-etl-pipeline
+
+    docker compose up -d
+
+    ```
+
+
+    Open **http://localhost:8080**. The DAG starts on its own and backfills
+    every day since 2026-11-01. Some `extract` tasks will fail once and retry;
+    that is the flaky source simulation.
+
+
+    Connect to the warehouse with any SQL client: `localhost:5433`, database
+    `warehouse`, user/password `etl`/`etl`.
+
+
+    Stop everything with `docker compose down`
+  category: cat-data-quality
+  tags:
+    - apache-airflow
+    - data-engineering
+    - data-quality
+    - docker
+    - etl
+    - postgresql
+    - python
+  url: https://github.com/mrafaradityaakbar/batch-etl-pipeline
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/mrafaradityaakbar/batch-etl-pipeline
+  github_url: https://github.com/mrafaradityaakbar/batch-etl-pipeline
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-30T18:02:26.740Z
+    lane: extract

@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-mysql-or-is-slower-than-in
+  slug: why-mysql-or-is-slower-than-in
+  type: reference
+  title: Why MySQL OR is slower than IN
+  description: "Queries with OR conditions are commonly used to implement business
+    logic. However, it might be slower than we expected. Although the query
+    below scans only 1 million rows, it runs for 6,7254 seconds.
+    [crayon-6b0da9c335b9f850107428/] The CPU profile indicates that 99% of CPU
+    time "
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/why-mysql-or-is-slower-than-in/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/why-mysql-or-is-slower-than-in/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-30T17:58:59.404Z
+    published: Thu, 19 Nov 2026 00:22:44 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-production-operations
+    suggested_type: null

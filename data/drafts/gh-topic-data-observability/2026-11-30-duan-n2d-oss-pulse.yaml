@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duan-n2d-oss-pulse
+  slug: duan-n2d-oss-pulse
+  type: agent
+  title: duan-n2d/oss-pulse
+  description: >-
+    Review latency, merge rate, maintainer concentration and adoption for
+    data-ecosystem open source: dbt-duckdb star schema on GitHub, GH Archive and
+    PyPI data, with pseudonymisation, data-quality monitoring and a daily GitHub
+    Actions → Pages pipeline.
+
+
+    Install (from source README):
+
+    ```bash
+
+    python -m venv .venv && . .venv/bin/activate     # Windows:
+    .venv\Scripts\activate
+
+    pip install -e ".[dev]"
+
+    make salt                     # creates .salt (git-ignored); export it as
+    OSS_PULSE_SALT
+
+    export OSS_PULSE_SALT=$(cat .salt)
+
+
+    oss-pulse ingest-github       # GITHUB_TOKEN or `gh auth login`; first run
+    backfills 365 days
+
+    oss-pulse ingest-gharchive    # yesterday, all 24 hours (or --date/--hours)
+
+    oss-pulse ingest-pypi
+
+    oss-pulse build               # dbt source freshness + dbt build
+
+    oss-pulse export-site && make docs
+
+    python -m http.server 8000 --directory site
+
+
+    oss-pulse locate https:
+  category: cat-data-observability
+  tags:
+    - analytics-engineering
+    - data-engineering
+    - data-governance
+    - data-observability
+    - data-quality
+    - dbt
+    - duckdb
+    - github-actions
+  url: https://github.com/duan-n2d/oss-pulse
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/duan-n2d/oss-pulse
+  github_url: https://github.com/duan-n2d/oss-pulse
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-30T18:02:50.876Z
+    lane: extract

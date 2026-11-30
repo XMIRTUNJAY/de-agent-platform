@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-use-the-github-cli-with-github-actions
+  slug: how-to-use-the-github-cli-with-github-actions
+  type: reference
+  title: How to Use the GitHub CLI with GitHub Actions
+  description: GitHub CLI is a command-line tool that lets you manage GitHub's web
+    features right in your local terminal. You can manage repositories, issues,
+    pull requests, and automation workflows without needing
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-30T17:58:47.937Z
+    published: Mon, 23 Nov 2026 15:17:35 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

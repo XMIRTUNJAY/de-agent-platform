@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sumit07sagar-growth100x-ai-skills
+  slug: sumit07sagar-growth100x-ai-skills
+  type: reference
+  title: sumit07sagar/growth100x-ai-skills
+  description: "Marketing engineering skills for Claude: programmatic SEO, AEO/GEO
+    audits, GA4/GTM & UTM attribution, ad creative testing, competitor intel,
+    ABM pages, X listening, video clipping."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/sumit07sagar/growth100x-ai-skills
+  publisher: GitHub topic — Claude skills
+  kind: blog
+  why: null
+  source_url: https://github.com/sumit07sagar/growth100x-ai-skills
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-11-30T18:03:34.176Z
+    published: 2026-11-30T17:53:41Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

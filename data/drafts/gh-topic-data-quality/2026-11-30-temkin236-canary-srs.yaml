@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-temkin236-canary-srs
+  slug: temkin236-canary-srs
+  type: agent
+  title: Temkin236/canary-srs
+  description: Privacy-first dataset contamination investigation platform for
+    human-written datasets. Explainable evidence, deterministic analysis, and
+    human-controlled review.
+  category: cat-data-quality
+  tags:
+    - contamination-detection
+    - data-quality
+    - dataset-integrity
+    - fastapi
+    - human-review
+    - machine-learning-evaluation
+    - open-source
+    - privacy-first
+  url: https://github.com/Temkin236/canary-srs
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/Temkin236/canary-srs
+  github_url: https://github.com/Temkin236/canary-srs
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-11-30T18:02:27.502Z
+    lane: extract

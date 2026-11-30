@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-tool-retrieval-in-the-gemini-api
+  slug: introducing-tool-retrieval-in-the-gemini-api
+  type: reference
+  title: Introducing Tool Retrieval in the Gemini API
+  description: Give your agents access to hundreds of tools while using fewer
+    tokens with Tool Retrieval, now in preview in the Gemini API.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-11-30T17:58:44.559Z
+    published: Thu, 19 Nov 2026 18:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

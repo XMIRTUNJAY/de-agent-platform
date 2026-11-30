@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-ai-series-on-coursera-12-expert-curated-learning-pla
+  slug: introducing-ai-series-on-coursera-12-expert-curated-learning-pla
+  type: reference
+  title: "Introducing AI Series on Coursera: 12 Expert-curated learning plans to
+    help you apply AI in your field"
+  description: Every job across every industry is being reshaped by AI, but many
+    professionals struggle to identify the right AI skills they need and where
+    to start. Today, we’re introducing AI Series on Coursera, 12 expert-curated
+    learning plans that help professionals build and apply AI skill
+  category: null
+  tags: []
+  url: https://blog.coursera.org/introducing-ai-series-on-coursera/
+  publisher: Coursera Blog
+  kind: blog
+  why: null
+  source_url: https://blog.coursera.org/introducing-ai-series-on-coursera/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: coursera-blog
+    extracted_at: 2026-11-30T17:58:47.335Z
+    published: Thu, 12 Nov 2026 14:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

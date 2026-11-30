@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hatchuuuu-grabityman
+  slug: hatchuuuu-grabityman
+  type: skill
+  title: Hatchuuuu/GrabityMan
+  description: >-
+    Turn any idea into studio-grade 2D, 2.5D, 3D & Stickman animated videos
+    (Short-Form 9:16 & Long-Form 16:9) inside Antigravity.
+
+
+    Install (from source README):
+
+    Paste this into **Antigravity** and press Enter:
+
+
+    ```text
+
+    Install and set up the GrabityMan animation skill from
+    https://github.com/Hatchuuuu/GrabityMan
+
+    ```
+
+
+    > **Already installed earlier? Update in 3 seconds** (zero model re-download
+    — keeps all your existing local runtimes untouched):
+
+    > ```text
+
+    > Update my GrabityMan skill from https://github.com/Hatchuuuu/GrabityMan
+
+    > ```
+
+
+    <div align="center">
+      <img src="./assets/gm-setup-v2.png" alt="GrabityMan Local Setup Spec — Lite Laptop (~1.5 GB) vs Full Studio (~10 GB) and 4-Step Flow" width="100%" />
+    </div>
+
+
+    <br />
+  category: cat-agentic
+  tags:
+    - 2d-animation
+    - 3d-animation
+    - agent-skills
+    - animation
+    - antigravity
+    - stickman
+    - video-creation
+  url: https://github.com/Hatchuuuu/GrabityMan
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/Hatchuuuu/GrabityMan
+  github_url: https://github.com/Hatchuuuu/GrabityMan
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/grabityman/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-30T18:00:47.279Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-detecting-outliers-in-power-bi-using-z-score
+  slug: detecting-outliers-in-power-bi-using-z-score
+  type: reference
+  title: Detecting Outliers in Power BI using Z-Score
+  description: Learn how to use the z-score calculation in Power BI to detect
+    anomalies in your data. The post Detecting Outliers in Power BI using
+    Z-Score appeared first on SQLServerCentral .
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/detecting-outliers-in-power-bi-using-z-score
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/detecting-outliers-in-power-bi-using-z-score
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-30T17:58:57.525Z
+    published: Mon, 30 Nov 2026 00:00:20 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

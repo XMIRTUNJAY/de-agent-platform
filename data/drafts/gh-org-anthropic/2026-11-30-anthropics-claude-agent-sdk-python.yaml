@@ -1,0 +1,64 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-anthropics-claude-agent-sdk-python
+  slug: anthropics-claude-agent-sdk-python
+  type: skill
+  title: anthropics/claude-agent-sdk-python
+  description: >-
+    Install (from source README):
+
+    ```bash
+
+    pip install claude-agent-sdk
+
+    ```
+
+
+    **Prerequisites:**
+
+
+    - Python 3.10+
+
+
+    **Note:** The Claude Code CLI is automatically bundled with the package - no
+    separate installation required! The SDK will use the bundled CLI by default.
+    If you prefer to use a system-wide installation or a specific version, you
+    can:
+
+
+    - Install Claude Code separately: `curl -fsSL https://claude.ai/install.sh |
+    bash`
+
+    - Specify a custom path: `ClaudeAgentOptions(cli_path="/path/to/claude")`
+
+
+
+    ```python
+
+    import anyio
+
+    from claude_agent_sdk import query
+
+
+    async def main():
+        async for message in query(prompt="What is 2 + 
+  category: cat-agentic
+  tags: []
+  url: https://github.com/anthropics/claude-agent-sdk-python
+  publisher: GitHub org — Anthropic (claude, agents, skills)
+  source_url: https://github.com/anthropics/claude-agent-sdk-python
+  github_url: https://github.com/anthropics/claude-agent-sdk-python
+  license: MIT
+  install_command: pip install claude-agent-sdk
+  install_candidates:
+    - pip install claude-agent-sdk
+    - pip install build
+  skill_files:
+    - .claude/skills/verify/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-anthropic
+    extracted_at: 2026-11-30T17:59:07.616Z
+    lane: extract

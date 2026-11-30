@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-orifisher2-sqlike
+  slug: orifisher2-sqlike
+  type: skill
+  title: orifisher2/sqlike
+  description: >-
+    CLI, MCP server, GitHub Action and pre-commit hook for sqlike: deterministic
+    SQL analysis and query-equivalence checking. Tokenizes locally, so your real
+    table names and values never leave your machine.
+
+
+    Install (from source README):
+
+    Add it to any MCP client (Claude Code, Claude Desktop, Cursor, and so on):
+
+
+    ```json
+
+    {
+      "mcpServers": {
+        "sqlike": { "command": "npx", "args": ["-y", "@sqlike/mcp"] }
+      }
+    }
+
+    ```
+
+
+    No key or account is needed. If you have an API key, set `SQLIKE_API_KEY`
+    for higher rate limits.
+  category: cat-sql
+  tags:
+    - cli
+    - developer-tools
+    - duckdb
+    - github-actions
+    - mariadb
+    - mcp
+    - model-context-protocol
+    - mysql
+  url: https://github.com/orifisher2/sqlike
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/orifisher2/sqlike
+  github_url: https://github.com/orifisher2/sqlike
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/sqlike/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-11-30T18:03:44.540Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-grand-team-assemble-percona-meet-up-at-phuket
+  slug: grand-team-assemble-percona-meet-up-at-phuket
+  type: reference
+  title: "Grand Team Assemble: Percona Meet-up at Phuket"
+  description: On November 19, half the planet was staring at a progress bar,
+    waiting for 212 GB of Vice City to download. GTA VI went on to do $3.79
+    billion on day one. Biggest entertainment launch ever. A few weeks earlier,
+    a different crew had already loaded into its own open world. No contr
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/grand-team-assemble-percona-meet-up-at-phuket/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/grand-team-assemble-percona-meet-up-at-phuket/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-30T17:58:59.399Z
+    published: Thu, 26 Nov 2026 16:20:19 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

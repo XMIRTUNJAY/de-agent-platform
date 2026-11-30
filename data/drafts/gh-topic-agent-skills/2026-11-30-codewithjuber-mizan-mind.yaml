@@ -1,0 +1,37 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-codewithjuber-mizan-mind
+  slug: codewithjuber-mizan-mind
+  type: skill
+  title: CodeWithJuber/mizan-mind
+  description: "Weigh before you answer. A free, plain-language thinking method
+    for any AI (ChatGPT, Claude, Gemini, Copilot, Cursor, Llama): 7 steps, 40
+    rules, clear answers with essence, steps, checks and limits. Drawn from the
+    Qur'an, tafsir and hadith."
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - agentic-ai
+    - chain-of-thought
+    - claude-code
+    - claude-code-plugin
+    - claude-skills
+    - critical-thinking
+    - decision-making
+  url: https://github.com/CodeWithJuber/mizan-mind
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/CodeWithJuber/mizan-mind
+  github_url: https://github.com/CodeWithJuber/mizan-mind
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/generic-deep-thinking/SKILL.md
+    - skills/generic-deep-thinking/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-30T18:00:45.185Z
+    lane: extract

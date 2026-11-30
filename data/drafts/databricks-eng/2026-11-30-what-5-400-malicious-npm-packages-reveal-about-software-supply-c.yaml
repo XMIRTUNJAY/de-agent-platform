@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-5-400-malicious-npm-packages-reveal-about-software-supply-c
+  slug: what-5-400-malicious-npm-packages-reveal-about-software-supply-c
+  type: reference
+  title: What 5,400 Malicious npm Packages Reveal about Software Supply Chain Risk
+    in 2026
+  description: Executive summaryThis report is the first of a series of blogs
+    analyzing the supply chain threat landscape...
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/what-5400-malicious-npm-packages-reveal-about-software-supply-chain-risk-2026
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-30T17:58:32.712Z
+    published: Mon, 23 Nov 2026 20:47:23 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

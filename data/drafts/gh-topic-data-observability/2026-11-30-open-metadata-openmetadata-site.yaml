@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-open-metadata-openmetadata-site
+  slug: open-metadata-openmetadata-site
+  type: reference
+  title: open-metadata/openmetadata-site
+  description: Open Standard for Metadata. A Single place to Discover, Collaborate
+    and Get your data right.
+  category: cat-data-catalog
+  tags: []
+  url: https://github.com/open-metadata/openmetadata-site
+  publisher: GitHub topic — data observability
+  kind: blog
+  why: null
+  source_url: https://github.com/open-metadata/openmetadata-site
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-11-30T18:02:51.167Z
+    published: 2026-11-30T17:32:06Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-data-catalog
+    suggested_type: null

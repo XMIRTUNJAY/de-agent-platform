@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-akko-p-akko-mcp-trino
+  slug: akko-p-akko-mcp-trino
+  type: agent
+  title: AKKO-p/akko-mcp-trino
+  description: "Read-only MCP server for Trino: each query runs as the user who
+    asked, and Trino's access control decides what they see. Nine tools, writes
+    refused on the SQL tree, bounded SQL, rows, bytes and time. Any MCP host,
+    any model."
+  category: cat-warehouses
+  tags:
+    - agentic-ai
+    - ai-agents
+    - apache-ranger
+    - data-governance
+    - lakehouse
+    - llm
+    - mcp
+    - mcp-server
+  url: https://github.com/AKKO-p/akko-mcp-trino
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/AKKO-p/akko-mcp-trino
+  github_url: https://github.com/AKKO-p/akko-mcp-trino
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-11-30T18:02:17.415Z
+    lane: extract

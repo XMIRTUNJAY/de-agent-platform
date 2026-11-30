@@ -1,0 +1,24 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckdb-duckdb-vss
+  slug: duckdb-duckdb-vss
+  type: agent
+  title: duckdb/duckdb-vss
+  description: See the source repository.
+  category: cat-databases
+  tags: []
+  url: https://github.com/duckdb/duckdb-vss
+  publisher: GitHub org — DuckDB
+  source_url: https://github.com/duckdb/duckdb-vss
+  github_url: https://github.com/duckdb/duckdb-vss
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-11-30T18:04:24.683Z
+    lane: extract

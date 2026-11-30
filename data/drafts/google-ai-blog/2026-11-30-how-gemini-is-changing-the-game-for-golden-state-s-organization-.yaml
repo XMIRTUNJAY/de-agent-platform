@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-gemini-is-changing-the-game-for-golden-state-s-organization-
+  slug: how-gemini-is-changing-the-game-for-golden-state-s-organization-
+  type: reference
+  title: How Gemini is changing the game for Golden State's organization and fans.
+  description: Google Gemini partners with Golden State to power fan experiences
+    and business operations for the Warriors, Valkyries, and Chase Center. See
+    the news.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-11-30T17:58:44.558Z
+    published: Tue, 24 Nov 2026 16:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-duckdb-2-0-vs-polars-2-0-in-five-real-world-tests-and-one-14x-ga
+  slug: duckdb-2-0-vs-polars-2-0-in-five-real-world-tests-and-one-14x-ga
+  type: reference
+  title: DuckDB 2.0 vs Polars 2.0 in Five Real-World Tests  and One 14x Gap
+  description: Three years after a tie between Polars 0.18 and DuckDB 0.9, both
+    2.0 releases go head to head on datasets of up to 335 million records. The
+    post DuckDB 2.0 vs Polars 2.0 in Five Real-World Tests and One 14x Gap
+    appeared first on Towards Data Science .
+  category: cat-databases
+  tags: []
+  url: https://towardsdatascience.com/duckdb-20-vs-polars-20-in-five-real-world-tests-and-one-14x-gap/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/duckdb-20-vs-polars-20-in-five-real-world-tests-and-one-14x-gap/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-30T17:58:49.363Z
+    published: Wed, 25 Nov 2026 13:30:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+    suggested_type: tutorial

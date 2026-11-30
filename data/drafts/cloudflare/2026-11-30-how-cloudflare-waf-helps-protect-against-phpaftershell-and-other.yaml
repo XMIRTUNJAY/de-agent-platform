@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-cloudflare-waf-helps-protect-against-phpaftershell-and-other
+  slug: how-cloudflare-waf-helps-protect-against-phpaftershell-and-other
+  type: reference
+  title: How Cloudflare WAF helps protect against phpAfterShell and other critical
+    PHP flaws
+  description: phpAfterShell is a critical flaw in PHP's default session handler
+    that can lead to code execution. Cloudflare WAF blocks it for all customers,
+    including Free plans, and adds new rules for other PHP flaws fixed in the
+    same release.
+  category: cat-aws
+  tags: []
+  url: https://blog.cloudflare.com/phpaftershell-waf-protection/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/phpaftershell-waf-protection/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-11-30T17:58:36.272Z
+    published: Fri, 20 Nov 2026 20:00:45 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+    suggested_type: null

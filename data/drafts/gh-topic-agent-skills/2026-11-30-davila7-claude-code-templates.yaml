@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-davila7-claude-code-templates
+  slug: davila7-claude-code-templates
+  type: skill
+  title: davila7/claude-code-templates
+  description: >-
+    Open-source registry and CLI for Claude Code components: agents, commands,
+    skills, hooks, MCPs, settings and mods
+
+
+    Install (from source README):
+
+    Runs with `npx`, no global install needed.
+
+
+    ```bash
+
+    npx claude-code-templates@latest
+
+
+    npx claude-code-templates@latest --skill creative-design/frontend-design
+
+
+    npx claude-code-templates@latest \
+      --agent development-team/frontend-developer \
+      --command testing/generate-tests \
+      --mcp integration/github-integration
+    ```
+
+
+    Add `--yes` to skip the confirmation prompt. Every component page on
+    [aitmpl.com](https://www.aitmpl.com) shows its exact install command. To
+    find one from the terminal: `npx claude-code-templates@latest --search "code
+    review"`.
+
+
+    <details>
+
+    <summary>One example per component t
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - anthropic
+    - anthropic-claude
+    - claude
+    - claude-code
+    - claude-code-plugins
+    - cli
+  url: https://github.com/davila7/claude-code-templates
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/davila7/claude-code-templates
+  github_url: https://github.com/davila7/claude-code-templates
+  license: MIT
+  install_command: npx claude-code-templates@latest
+  install_candidates:
+    - npx claude-code-templates@latest
+  skill_files:
+    - .claude-plugin/skills/owasp-security/SKILL.md
+    - cli-tool/components/skills/ai-maestro/agent-management/SKILL.md
+    - cli-tool/components/skills/ai-maestro/agent-messaging/SKILL.md
+    - cli-tool/components/skills/ai-maestro/docs-search/SKILL.md
+    - cli-tool/components/skills/ai-maestro/graph-query/SKILL.md
+    - cli-tool/components/skills/ai-maestro/memory-search/SKILL.md
+    - cli-tool/components/skills/ai-maestro/planning/SKILL.md
+    - cli-tool/components/skills/ai-research/agent-evaluation/SKILL.md
+    - cli-tool/components/skills/ai-research/agent-manager-skill/SKILL.md
+    - cli-tool/components/skills/ai-research/agent-memory-mcp/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-30T18:00:41.621Z
+    lane: extract

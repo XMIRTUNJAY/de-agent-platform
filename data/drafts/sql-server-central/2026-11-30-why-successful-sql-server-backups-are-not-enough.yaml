@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-successful-sql-server-backups-are-not-enough
+  slug: why-successful-sql-server-backups-are-not-enough
+  type: reference
+  title: Why Successful SQL Server Backups Are Not Enough
+  description: "A backup job can complete successfully, the backup can pass
+    RESTORE VERIFYONLY, and SQL Server can have a complete record of that backup
+    in msdb. And yet, when the restore is needed, the required recovery point
+    may still be unreachable. The post Why Successful SQL Server Backups "
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/why-successful-sql-server-backups-are-not-enough
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/why-successful-sql-server-backups-are-not-enough
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-30T17:58:57.534Z
+    published: Fri, 20 Nov 2026 00:00:24 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: runbook

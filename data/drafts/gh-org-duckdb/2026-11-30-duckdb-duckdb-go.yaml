@@ -1,0 +1,30 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckdb-duckdb-go
+  slug: duckdb-duckdb-go
+  type: agent
+  title: duckdb/duckdb-go
+  description: |-
+    duckdb-go provides a database/sql driver for the DuckDB database engine.
+
+    Install (from source README):
+    ```sh
+    go get github.com/duckdb/duckdb-go/v2
+    ```
+  category: cat-warehouses
+  tags: []
+  url: https://github.com/duckdb/duckdb-go
+  publisher: GitHub org — DuckDB
+  source_url: https://github.com/duckdb/duckdb-go
+  github_url: https://github.com/duckdb/duckdb-go
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-11-30T18:04:27.097Z
+    lane: extract

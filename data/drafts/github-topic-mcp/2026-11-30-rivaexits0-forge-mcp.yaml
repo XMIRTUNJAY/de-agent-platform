@@ -1,0 +1,45 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-rivaexits0-forge-mcp
+  slug: rivaexits0-forge-mcp
+  type: agent
+  title: RivaExits0/forge-mcp
+  description: >-
+    MCP server for game modding helpers (hex, offsets, PE, APK, Unity/Unreal,
+    tables, archives). Cross-platform Windows/Linux. 10 tools: open_game,
+    inspect, search, edit, patch_code, rebuild, validate, export, diagnose,
+    undo.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install "forge-mcp @
+    git+https://github.com/RivaExits0/forge-mcp.git@v0.1.1"
+  category: cat-agentic
+  tags:
+    - apktool
+    - frida
+    - game-modding
+    - hex-editor
+    - mcp
+    - pe-analysis
+    - reverse-engineering
+    - unity
+  url: https://github.com/RivaExits0/forge-mcp
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/RivaExits0/forge-mcp
+  github_url: https://github.com/RivaExits0/forge-mcp
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-30T18:01:12.209Z
+    lane: extract

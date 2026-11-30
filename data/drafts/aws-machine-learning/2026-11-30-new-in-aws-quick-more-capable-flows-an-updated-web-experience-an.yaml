@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-new-in-aws-quick-more-capable-flows-an-updated-web-experience-an
+  slug: new-in-aws-quick-more-capable-flows-an-updated-web-experience-an
+  type: reference
+  title: "New in AWS Quick: More capable flows, an updated web experience, and
+    agents that work together"
+  description: "AWS Quick is the AI workspace built only for work. Today we're
+    releasing updates that help your team get more done: build and run
+    business-process flows in chat, triage your day in the updated web app, get
+    more complete answers from multiple agents at once, and connect new data s"
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-30T17:58:29.242Z
+    published: Sat, 21 Nov 2026 01:06:42 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+    suggested_type: null

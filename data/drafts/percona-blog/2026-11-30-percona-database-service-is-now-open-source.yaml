@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-percona-database-service-is-now-open-source
+  slug: percona-database-service-is-now-open-source
+  type: reference
+  title: Percona Database Service Is Now Open Source
+  description: "We have some exciting news to share: Percona Database Service
+    (PDS) is now open source! The source code is available on GitHub under the
+    Apache 2.0 license, and we ve also launched a redesigned PDS website to make
+    it easier to explore and get started. When we first introduced PDS"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/percona-database-service-open-source/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/percona-database-service-open-source/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-11-30T17:58:59.399Z
+    published: Tue, 24 Nov 2026 19:03:50 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

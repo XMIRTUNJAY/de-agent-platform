@@ -1,0 +1,59 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ventz-ai-skills-agents-context
+  slug: ventz-ai-skills-agents-context
+  type: skill
+  title: ventz/ai-skills-agents-context
+  description: >-
+    Claude Code agents, skills, and reference guides: security, code-quality and
+    WCAG accessibility auditors, Gemini/GPT/Grok consult agents, and in-depth
+    guides to Agent Skills and MCP.
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/ventz/ai-skills-agents-context
+
+    cd ai-skills-agents-context
+
+    mkdir -p ~/.claude/agents ~/.claude/skills
+
+    cp agents/*.md ~/.claude/agents/ && cp -R skills/* ~/.claude/skills/
+
+    ```
+
+
+    Restart Claude Code, then run `/agents` to confirm they loaded. `cp`
+    overwrites same-named files, so back up any existing agents first. To
+    install for one project only, copy into that project's `.claude/agents/` and
+    `.claude/skills/` instead. The consult agents also need their CLIs; see
+    [Requirements](#requirements).
+  category: cat-agentic
+  tags:
+    - accessibility
+    - agent-skills
+    - ai-agents
+    - ai-tools
+    - axe-core
+    - claude
+    - claude-code
+    - claude-skills
+  url: https://github.com/ventz/ai-skills-agents-context
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/ventz/ai-skills-agents-context
+  github_url: https://github.com/ventz/ai-skills-agents-context
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - context/creating-a-new-skill/SKILL.md
+    - skills/documenting-project-context/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-11-30T18:00:46.388Z
+    lane: extract

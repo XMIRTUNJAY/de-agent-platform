@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-standardize-mlops-reporting-and-evaluation-using-an-open-
+  slug: how-to-standardize-mlops-reporting-and-evaluation-using-an-open-
+  type: reference
+  title: How to Standardize MLOps Reporting and Evaluation using an Open Source
+    Python Package
+  description: Working on machine learning projects in production can be a bit
+    challenging. If you've built models in real-world environments, you know how
+    quickly things get complicated once you step outside the cl
+  category: cat-python
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-11-30T17:58:47.937Z
+    published: Mon, 23 Nov 2026 15:13:31 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

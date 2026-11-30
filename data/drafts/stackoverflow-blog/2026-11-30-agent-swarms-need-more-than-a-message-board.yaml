@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-agent-swarms-need-more-than-a-message-board
+  slug: agent-swarms-need-more-than-a-message-board
+  type: reference
+  title: Agent swarms need more than a message board
+  description: Agent swarms are really distributed systems problems in disguise.
+  category: cat-agentic
+  tags: []
+  url: https://stackoverflow.blog/2026/11/24/agent-swarms-need-more-than-a-message-board/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/24/agent-swarms-need-more-than-a-message-board/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-30T17:58:46.642Z
+    published: Tue, 24 Nov 2026 08:40:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

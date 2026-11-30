@@ -1,0 +1,58 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-moonshotai-flashkda
+  slug: moonshotai-flashkda
+  type: reference
+  title: MoonshotAI/FlashKDA
+  description: >-
+    FlashKDA: high-performance Kimi Delta Attention kernels
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/MoonshotAI/FlashKDA.git flash-kda
+
+    cd flash-kda
+
+    git submodule update --init --recursive
+
+    pip install -v --no-build-isolation .
+
+    ```
+
+
+    By default, the build detects the current CUDA device and compiles for that
+    architecture. For wheel or CI builds, compile all supported architectures
+    explicitly:
+
+
+    ```bash
+
+    FLASH_KDA_CUDA_ARCHS=all pip install -v --no-build-isolation .
+
+    ```
+
+
+    Supported values are `auto` (default), `all`, or a comma-separated arch list
+    such as `90a,100a`.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/MoonshotAI/FlashKDA
+  publisher: GitHub org — MoonshotAI (Kimi)
+  source_url: https://github.com/MoonshotAI/FlashKDA
+  github_url: https://github.com/MoonshotAI/FlashKDA
+  license: MIT
+  install_command: pip install -v
+  install_candidates:
+    - pip install -v
+    - pip install -U
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-kimi
+    extracted_at: 2026-11-30T17:59:44.041Z
+    lane: extract

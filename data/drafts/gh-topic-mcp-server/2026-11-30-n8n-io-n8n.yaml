@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-n8n-io-n8n
+  slug: n8n-io-n8n
+  type: reference
+  title: n8n-io/n8n
+  description: Fair-code workflow automation platform with native AI capabilities.
+    Combine visual building with custom code, self-host or cloud, 400+
+    integrations.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/n8n-io/n8n
+  publisher: GitHub topic — mcp-server
+  kind: blog
+  why: null
+  source_url: https://github.com/n8n-io/n8n
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-30T18:00:31.714Z
+    published: 2026-11-30T18:00:07Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

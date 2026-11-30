@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-2026-jenkins-election-candidate-statements
+  slug: 2026-jenkins-election-candidate-statements
+  type: reference
+  title: 2026 Jenkins Election Candidate Statements
+  description: Candidate nominations for the 2026 Jenkins elections are now
+    complete. Thanks to everyone who submitted nominations and to the candidates
+    that have accepted the nominations. Candidate statements This announcement
+    shares the election candidates and their statements. Nominees for t
+  category: cat-governance
+  tags: []
+  url: https://www.jenkins.io/blog/2026/11/12/jenkins-election-candidates/
+  publisher: Continuous Coalition (DE blog via Feedburner)
+  kind: blog
+  why: null
+  source_url: https://www.jenkins.io/blog/2026/11/12/jenkins-election-candidates/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-continuous
+    extracted_at: 2026-11-30T17:58:42.078Z
+    published: 2026-11-12T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-governance
+      - cat-infrastructure
+    suggested_type: null

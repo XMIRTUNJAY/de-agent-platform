@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-polythings-timelake
+  slug: polythings-timelake
+  type: agent
+  title: polythings/timelake
+  description: The open time-series lakehouse
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - datafusion
+    - iiot
+    - iot
+    - lakehouse
+    - object-storage
+    - parquet
+    - rust
+  url: https://github.com/polythings/timelake
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/polythings/timelake
+  github_url: https://github.com/polythings/timelake
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-11-30T18:01:47.654Z
+    lane: extract

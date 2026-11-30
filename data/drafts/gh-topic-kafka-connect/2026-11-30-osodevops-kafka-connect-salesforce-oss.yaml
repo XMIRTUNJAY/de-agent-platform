@@ -1,0 +1,52 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-osodevops-kafka-connect-salesforce-oss
+  slug: osodevops-kafka-connect-salesforce-oss
+  type: agent
+  title: osodevops/kafka-connect-salesforce-oss
+  description: |-
+    Open-source Salesforce connectors for Apache Kafka — Pub/Sub API CDC streaming, Bulk API 2.0, SObject & Platform Event sinks. The Apache-2.0 alternative to Confluent's Salesforce connectors.
+
+    Install (from source README):
+    Download a connector plugin ZIP from [GitHub Releases](https://github.com/osodevops/kafka-connect-salesforce-oss/releases), unzip it onto your Connect worker's `plugin.path`, and restart the worker.
+
+    Or build from source (JDK 17+, Maven 3.6.3+):
+
+    ```bash
+    mvn clean package -DskipTests
+
+    ```bash
+    cd examples
+    mkdir -p plugins && for z in ../*/target/*-kafka-connect-plugin.zip; do unzip -o "$z" -d plugins/; done
+    docker compose up -d
+
+    curl -s -X POST -H 'Content-Type: application/json' \
+      --data @source-connector.json localhost:8083/connectors
+    ```
+
+    Create an Account in Salesforce and watch the chang
+  category: cat-streaming
+  tags:
+    - bulk-api
+    - cdc
+    - change-data-capture
+    - kafka
+    - kafka-connect
+    - kafka-connector
+    - pub-sub-api
+    - salesforce
+  url: https://github.com/osodevops/kafka-connect-salesforce-oss
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/osodevops/kafka-connect-salesforce-oss
+  github_url: https://github.com/osodevops/kafka-connect-salesforce-oss
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-11-30T18:03:04.796Z
+    lane: extract

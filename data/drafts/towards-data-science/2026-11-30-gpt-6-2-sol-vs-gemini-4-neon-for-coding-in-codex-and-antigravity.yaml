@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-gpt-6-2-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity
+  slug: gpt-6-2-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity
+  type: reference
+  title: GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity
+  description: Google's SWE-sweep put Neon at 39% in Antigravity and Sol at 8.3%
+    in Codex, and two hands-on builds show how each harness shapes the model.
+    The post GPT-6.2 Sol vs. Gemini 4 Neon for Coding in Codex and Antigravity
+    appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-30T17:58:49.361Z
+    published: Mon, 30 Nov 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

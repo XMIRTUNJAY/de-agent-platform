@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-lexio-rent-git-airflow-provider-lexio
+  slug: lexio-rent-git-airflow-provider-lexio
+  type: reference
+  title: lexio-rent-git/airflow-provider-lexio
+  description: >-
+    Apache Airflow provider for the Lexio Rent API (car rental software): hook,
+    operators and an event sensor for fleet, rentals and payments.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install airflow-provider-lexio
+
+    ```
+  category: cat-airflow
+  tags:
+    - airflow
+    - airflow-provider
+    - apache-airflow
+    - car-rental
+    - fleet-management
+    - lexio
+    - python
+  url: https://github.com/lexio-rent-git/airflow-provider-lexio
+  publisher: GitHub topic — airflow providers
+  source_url: https://github.com/lexio-rent-git/airflow-provider-lexio
+  github_url: https://github.com/lexio-rent-git/airflow-provider-lexio
+  license: MIT
+  install_command: pip install airflow-provider-lexio
+  install_candidates:
+    - pip install airflow-provider-lexio
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-airflow-providers
+    extracted_at: 2026-11-30T18:01:41.106Z
+    lane: extract

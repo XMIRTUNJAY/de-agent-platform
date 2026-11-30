@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-a-weekday-average-beat-sarimax-on-buckethead-s-wikipedia-tra
+  slug: why-a-weekday-average-beat-sarimax-on-buckethead-s-wikipedia-tra
+  type: reference
+  title: Why a Weekday Average Beat SARIMAX on Buckethead’s Wikipedia Traffic
+  description: After SARIMAX systematically overpredicted traffic and LightGBM
+    corrections offered little improvement, TimesFM 2.5 and Chronos-2
+    outperformed the weekday baseline. The post Why a Weekday Average Beat
+    SARIMAX on Buckethead’s Wikipedia Traffic appeared first on Towards Data
+    Scienc
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/why-a-weekday-average-beat-sarimax-on-bucketheads-wikipedia-traffic/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-30T17:58:49.360Z
+    published: Mon, 30 Nov 2026 17:17:44 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

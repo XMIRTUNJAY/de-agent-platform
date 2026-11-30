@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-mistral-multimodal-embed
+  slug: introducing-mistral-multimodal-embed
+  type: reference
+  title: Introducing Mistral Multimodal Embed
+  description: Clipstral is Mistral's 1.2B open-weight multimodal embedding model
+    unifying images, videos and multilingual text, with fast, flexible
+    deployment.
+  category: cat-agentic
+  tags: []
+  url: https://mistral.ai/news/mistral-multimodal-embed/
+  publisher: Mistral AI News
+  kind: blog
+  why: null
+  source_url: https://mistral.ai/news/mistral-multimodal-embed/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: mistral-news
+    extracted_at: 2026-11-30T17:58:43.250Z
+    published: Mon, 30 Nov 2026 12:00:18 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

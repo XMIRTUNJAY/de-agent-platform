@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-spreadsheets-to-ducklake-a-data-engineer-s-road-to-duckdb
+  slug: from-spreadsheets-to-ducklake-a-data-engineer-s-road-to-duckdb
+  type: reference
+  title: "From Spreadsheets to DuckLake: A Data Engineer's Road to DuckDB"
+  description: After nearly two decades working with increasingly sophisticated
+    data infrastructure, data engineer [Matt
+    Martin](https://www.linkedin.com/in/mattmartin14/) discovered DuckDB could
+    handle many of the analytical tasks he cared about without the operational
+    complexity he had come t
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/10/29/from-spreadsheets-to-ducklake.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/10/29/from-spreadsheets-to-ducklake.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-11-30T17:58:35.682Z
+    published: 2026-10-29T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-infrastructure
+    suggested_type: null

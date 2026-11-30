@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-the-amazon-bedrock-trusted-access-api-with-enterpris
+  slug: introducing-the-amazon-bedrock-trusted-access-api-with-enterpris
+  type: reference
+  title: Introducing the Amazon Bedrock Trusted Access API, with Enterprise
+    Frontier Safeguards and Enterprise Data Controls for Claude models
+  description: "Amazon Bedrock now offers a trusted access program API: one place
+    to discover, request, and enroll in model provider programs. The first two
+    offerings, in public preview, are Anthropic's Enterprise Frontier Safeguards
+    (EFS) and Enterprise Data Controls (EDC), which give you contr"
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-30T17:58:29.241Z
+    published: Tue, 24 Nov 2026 05:01:14 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

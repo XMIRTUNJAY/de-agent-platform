@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-chebyshev-s-inequality-in-sql-server
+  slug: chebyshev-s-inequality-in-sql-server
+  type: reference
+  title: Chebyshev’s Inequality in SQL Server
+  description: In statistics when you have a dataset with no information about the
+    shape of the distribution how can you estimate a safety net when you only
+    know the mean and the variance? Let’s see how this can be done in SQL Server
+    using Chebyshev’s inequality. The post Chebyshev’s Inequality
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/chebyshevs-inequality-in-sql-server
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/chebyshevs-inequality-in-sql-server
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-11-30T17:58:57.530Z
+    published: Fri, 27 Nov 2026 00:00:13 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

@@ -1,0 +1,81 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-cyanheads-japan-parliament-mcp-server
+  slug: cyanheads-japan-parliament-mcp-server
+  type: skill
+  title: cyanheads/japan-parliament-mcp-server
+  description: >-
+    Search Japanese National Diet speeches and read meeting minutes since 1947
+    via MCP. STDIO or Streamable HTTP.
+
+
+    Install (from source README):
+
+    The National Diet Library API requires no key. To register the local stdio
+    server in Claude Code:
+
+
+    ```sh
+
+    claude mcp add japan-parliament-mcp-server -- npx -y
+    @cyanheads/japan-parliament-mcp-server
+
+    ```
+
+
+    For other clients, add this to the MCP config file:
+
+
+    ```json
+
+    {
+      "mcpServers": {
+        "japan-parliament-mcp-server": {
+          "command": "npx",
+          "args": ["-y", "@cyanheads/japan-parliament-mcp-server"]
+        }
+      }
+    }
+
+    ```
+
+
+    Try these tool arguments using the first plenary sitting of the House of
+    Councillors on May 20, 1947. [Original sitting
+    record](https://kokkai.ndl.go.jp/simple/detail?current=-
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - ai-tools
+    - bun
+    - cyanheads
+    - japan
+    - mcp
+    - mcp-server
+    - meeting-minutes
+  url: https://github.com/cyanheads/japan-parliament-mcp-server
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/cyanheads/japan-parliament-mcp-server
+  github_url: https://github.com/cyanheads/japan-parliament-mcp-server
+  license: Apache-2.0
+  install_command: npx -y
+  install_candidates:
+    - npx -y
+  skill_files:
+    - framework-skills/add-app-tool/SKILL.md
+    - framework-skills/add-prompt/SKILL.md
+    - framework-skills/add-resource/SKILL.md
+    - framework-skills/add-service/SKILL.md
+    - framework-skills/add-skill/SKILL.md
+    - framework-skills/add-test/SKILL.md
+    - framework-skills/add-tool/SKILL.md
+    - framework-skills/api-auth/SKILL.md
+    - framework-skills/api-canvas/SKILL.md
+    - framework-skills/api-config/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-11-30T18:00:32.951Z
+    lane: extract

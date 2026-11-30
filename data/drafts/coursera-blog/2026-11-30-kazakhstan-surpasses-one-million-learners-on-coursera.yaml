@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-kazakhstan-surpasses-one-million-learners-on-coursera
+  slug: kazakhstan-surpasses-one-million-learners-on-coursera
+  type: reference
+  title: Kazakhstan surpasses one million learners on Coursera
+  description: "Registered learners are up 23% year over year, and Professional
+    Certificate enrollments have doubled, as universities bring global courses
+    into their degree programs. This week, at the Third International Forum of
+    Strategic Partners in Astana, we announced an exciting milestone: "
+  category: cat-agentic
+  tags: []
+  url: https://blog.coursera.org/kazakhstan-surpasses-one-million-learners-on-coursera/
+  publisher: Coursera Blog
+  kind: blog
+  why: null
+  source_url: https://blog.coursera.org/kazakhstan-surpasses-one-million-learners-on-coursera/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: coursera-blog
+    extracted_at: 2026-11-30T17:58:47.334Z
+    published: Tue, 24 Nov 2026 14:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

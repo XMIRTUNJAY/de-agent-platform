@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-amazon-sagemaker-inference-2026-launches-in-review-part-2
+  slug: amazon-sagemaker-inference-2026-launches-in-review-part-2
+  type: reference
+  title: "Amazon SageMaker Inference: 2026 launches in review, part 2"
+  description: "This second installment reviews 13 more Amazon SageMaker AI
+    inference launches from 2026, spanning configuration recommendations,
+    fitting more models onto each GPU, serving models too large for one
+    instance, cross-Region routing, and post-launch tuning, bringing the year's
+    total "
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-30T17:58:29.247Z
+    published: Fri, 20 Nov 2026 00:34:07 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

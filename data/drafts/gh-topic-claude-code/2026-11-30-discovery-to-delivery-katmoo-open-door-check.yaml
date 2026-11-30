@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-discovery-to-delivery-katmoo-open-door-check
+  slug: discovery-to-delivery-katmoo-open-door-check
+  type: reference
+  title: discovery-to-delivery-katmoo/open-door-check
+  description: Find what's left open before real users arrive. A free, read-only
+    security check for apps built with AI tools such as Lovable, Bolt or Cursor,
+    or built any other way. Your AI reads your project, chang
+  category: cat-agentic
+  tags: []
+  url: https://github.com/discovery-to-delivery-katmoo/open-door-check
+  publisher: GitHub topic — claude-code
+  kind: blog
+  why: null
+  source_url: https://github.com/discovery-to-delivery-katmoo/open-door-check
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-11-30T18:00:30.163Z
+    published: 2026-11-30T17:58:56Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

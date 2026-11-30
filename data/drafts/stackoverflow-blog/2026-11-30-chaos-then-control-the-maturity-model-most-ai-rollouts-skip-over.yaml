@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-chaos-then-control-the-maturity-model-most-ai-rollouts-skip-over
+  slug: chaos-then-control-the-maturity-model-most-ai-rollouts-skip-over
+  type: reference
+  title: "Chaos, then control: the maturity model most AI rollouts skip over"
+  description: Every engineering org has rolled out AI coding tools by now, but
+    far fewer have actually seen the outcomes they were hoping for.
+  category: null
+  tags: []
+  url: https://stackoverflow.blog/2026/11/19/chaos-then-control/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/11/19/chaos-then-control/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-11-30T17:58:46.643Z
+    published: Thu, 19 Nov 2026 08:40:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

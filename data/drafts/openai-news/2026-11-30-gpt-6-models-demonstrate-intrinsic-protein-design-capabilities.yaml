@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+  slug: gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+  type: reference
+  title: GPT-6 models demonstrate intrinsic protein-design capabilities
+  description: GPT-6 models design protein structures and sequences using
+    reasoning and code. Lab tests found evidence of binding across five targets.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-11-30T17:58:42.679Z
+    published: Tue, 24 Nov 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

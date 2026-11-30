@@ -1,0 +1,73 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-balakrishnagatla-infralens
+  slug: balakrishnagatla-infralens
+  type: agent
+  title: balakrishnagatla/infralens
+  description: >-
+    Discover cloud cost savings and catch reliability issues early, across any
+    cloud, through any AI (MCP). Read-only, audited, vendor-neutral.
+
+
+    Install (from source README):
+
+    No cloud account needed, one command:
+
+
+    ```bash
+
+    pip install "infralens-mcp[aws,k8s]"
+
+    infralens scan                  # built-in demo environment: 10 discoveries,
+    $533/mo of cost savings
+
+    ```
+
+
+    As a container (multi-arch, non-root, with SBOM):
+
+
+    ```bash
+
+    docker run -p 127.0.0.1:8080:8080 -e INFRALENS_API_TOKEN=change-me
+    ghcr.io/balakrishnagatla/infralens:latest
+
+    ```
+
+
+    From source: `git clone https://github.com/balakrishnagatla/infralens && cd
+    infralens && pip install -e ".[aws]"`.
+
+
+    **Full local demo against a simulated AWS account** (Docker only):
+
+
+    ```bash
+
+    docker compose up --build -d    # simulated A
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - cost-optimization
+    - finops
+    - mcp
+    - model-context-protocol
+    - opentofu
+    - platform-engineering
+    - sre
+  url: https://github.com/balakrishnagatla/infralens
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/balakrishnagatla/infralens
+  github_url: https://github.com/balakrishnagatla/infralens
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-11-30T18:01:16.706Z
+    lane: extract

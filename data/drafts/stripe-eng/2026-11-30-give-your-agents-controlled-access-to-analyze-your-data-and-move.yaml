@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-give-your-agents-controlled-access-to-analyze-your-data-and-move
+  slug: give-your-agents-controlled-access-to-analyze-your-data-and-move
+  type: reference
+  title: Give your agents controlled access to analyze your data and move funds
+  description: Stripe Treasury now lets agents transfer funds, convert currencies,
+    and pay vendors within limits you set. Give agents the access they need to
+    help run your business, with customizable controls and human approvals.
+  category: cat-agentic
+  tags: []
+  url: https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/give-your-agents-controlled-access-to-analyze-your-data-and-move-funds
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-11-30T17:58:40.183Z
+    published: Thu, 19 Nov 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

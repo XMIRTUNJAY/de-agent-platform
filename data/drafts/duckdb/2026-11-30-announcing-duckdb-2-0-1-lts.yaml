@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-announcing-duckdb-2-0-1-lts
+  slug: announcing-duckdb-2-0-1-lts
+  type: reference
+  title: Announcing DuckDB 2.0.1 LTS
+  description: "Today we are releasing DuckDB 2.0.1, the first patch release of
+    our 2.0 LTS line. This release ships bugfixes, performance improvements, and
+    security patches. In addition, a capability is added to define custom
+    extension repositories with only their hostname, and we are shipping "
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/11/20/announcing-duckdb-201.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/11/20/announcing-duckdb-201.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-11-30T17:58:35.680Z
+    published: 2026-11-20T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+    suggested_type: null

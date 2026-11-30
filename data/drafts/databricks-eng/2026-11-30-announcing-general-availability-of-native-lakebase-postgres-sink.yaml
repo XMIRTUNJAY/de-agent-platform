@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-announcing-general-availability-of-native-lakebase-postgres-sink
+  slug: announcing-general-availability-of-native-lakebase-postgres-sink
+  type: reference
+  title: Announcing General Availability of native Lakebase Postgres sink for
+    Spark Structured Streaming
+  description: Low-latency use cases like fraud detection, live personalization,
+    and real-time feature...
+  category: cat-databases
+  tags: []
+  url: https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-11-30T17:58:32.712Z
+    published: Mon, 23 Nov 2026 16:32:10 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databases
+      - cat-spark
+      - cat-streaming
+    suggested_type: null

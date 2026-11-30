@@ -1,0 +1,25 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckdb-duckdb-spatial
+  slug: duckdb-duckdb-spatial
+  type: agent
+  title: duckdb/duckdb-spatial
+  description: See the source repository.
+  category: cat-databases
+  tags: []
+  url: https://github.com/duckdb/duckdb-spatial
+  publisher: GitHub org — DuckDB
+  source_url: https://github.com/duckdb/duckdb-spatial
+  github_url: https://github.com/duckdb/duckdb-spatial
+  license: MIT
+  install_command: brew install openssl
+  install_candidates:
+    - brew install openssl
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-11-30T18:04:28.607Z
+    lane: extract

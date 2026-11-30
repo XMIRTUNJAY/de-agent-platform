@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-announcing-amazon-textract-insights-verifiable-generative-ai-for
+  slug: announcing-amazon-textract-insights-verifiable-generative-ai-for
+  type: reference
+  title: "Announcing Amazon Textract Insights: Verifiable generative AI for documents"
+  description: "Announcing the general availability of Amazon Textract Insights, a
+    new generative AI feature of Amazon Textract. Describe the fields you need
+    in natural language, submit a document or a mixed packet, and receive
+    structured results with a confidence score and page-level grounding "
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/announcing-amazon-textract-insights-verifiable-generative-ai-for-documents/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-11-30T17:58:29.245Z
+    published: Fri, 20 Nov 2026 20:22:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

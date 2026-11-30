@@ -1,0 +1,31 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-wdblink-uav-llm-inspection-benchmark
+  slug: wdblink-uav-llm-inspection-benchmark
+  type: plugin
+  title: WdBlink/uav-llm-inspection-benchmark
+  description: Four-aircraft fixed-wing continuous-flight benchmark and diagnostic
+    audit for LLM mission agents (PyFlyt 240 Hz, 72 scenarios, 1,296 episodes)
+  category: cat-agentic
+  tags:
+    - fixed-wing
+    - llm-agents
+    - multi-agent
+    - pyflyt
+    - robotics-benchmark
+    - uav
+  url: https://github.com/WdBlink/uav-llm-inspection-benchmark
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/WdBlink/uav-llm-inspection-benchmark
+  github_url: https://github.com/WdBlink/uav-llm-inspection-benchmark
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-30T18:00:49.336Z
+    lane: extract

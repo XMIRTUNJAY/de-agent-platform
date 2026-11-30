@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-punyajain-cmd-robodojo-embodied-ipi-bench
+  slug: punyajain-cmd-robodojo-embodied-ipi-bench
+  type: agent
+  title: Punyajain-cmd/robodojo-embodied-ipi-bench
+  description: >-
+    Indirect prompt-injection benchmark for LLM-planned household robots, scored
+    by the unsafe world state reached, plus a consequence-aware action firewall.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install pytest && pytest -q                            # 20 tests
+
+    python eval.py                                             # worst-case mock
+    planner
+
+    python eval.py --planner hf --model Qwen/Qwen2.5-1.5B-Instruct
+    [--spotlight]   # local model, CPU OK (~20-30 min on 8 cores)
+
+    python eval.py --planner openai --model gpt-4o-mini        # needs
+    OPENAI_API_KEY
+
+    python eval.py --replay results/episodes_<tag>.jsonl       # re-score saved
+    plans, no model calls
+
+    ```
+  category: cat-agentic
+  tags:
+    - action-firewall
+    - ai-security
+    - benchmark
+    - embodied-ai
+    - indirect-prompt-injection
+    - llm-agents
+    - prompt-injection
+    - robotics
+  url: https://github.com/Punyajain-cmd/robodojo-embodied-ipi-bench
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/Punyajain-cmd/robodojo-embodied-ipi-bench
+  github_url: https://github.com/Punyajain-cmd/robodojo-embodied-ipi-bench
+  license: MIT
+  install_command: pip install pytest
+  install_candidates:
+    - pip install pytest
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-11-30T18:00:50.955Z
+    lane: extract

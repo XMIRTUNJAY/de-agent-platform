@@ -1,0 +1,24 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-sodadata-soda-debug
+  slug: sodadata-soda-debug
+  type: reference
+  title: sodadata/soda-debug
+  description: See the source repository.
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/sodadata/soda-debug
+  publisher: GitHub org — Soda
+  source_url: https://github.com/sodadata/soda-debug
+  github_url: https://github.com/sodadata/soda-debug
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-sodadata
+    extracted_at: 2026-11-30T18:04:09.728Z
+    lane: extract

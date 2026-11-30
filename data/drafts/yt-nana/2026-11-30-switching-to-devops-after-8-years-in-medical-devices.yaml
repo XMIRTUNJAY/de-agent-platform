@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-switching-to-devops-after-8-years-in-medical-devices
+  slug: switching-to-devops-after-8-years-in-medical-devices
+  type: reference
+  title: Switching to DevOps After 8 Years in Medical Devices
+  description: Summary pending review — see the source.
+  category: cat-infrastructure
+  tags: []
+  url: https://www.youtube.com/shorts/L6ZfR6PgeGk
+  publisher: TechWorld with Nana (devops/data infra)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/shorts/L6ZfR6PgeGk
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-nana
+    extracted_at: 2026-11-30T17:59:00.957Z
+    published: 2026-11-30T16:00:23+00:00
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-infrastructure
+    suggested_type: tutorial

@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hugues31-duckpad
+  slug: hugues31-duckpad
+  type: skill
+  title: hugues31/duckpad
+  description: The data transformation tool the open-source community deserves.
+  category: cat-warehouses
+  tags:
+    - data-engineering
+    - data-lineage
+    - data-pipeline
+    - data-preparation
+    - duckdb
+    - etl
+    - low-code
+    - python
+  url: https://github.com/hugues31/duckpad
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/hugues31/duckpad
+  github_url: https://github.com/hugues31/duckpad
+  license: MIT
+  install_command: pip install duckpad
+  install_candidates:
+    - pip install duckpad
+  skill_files:
+    - .agents/skills/repository-conventions/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-11-30T18:02:07.181Z
+    lane: extract

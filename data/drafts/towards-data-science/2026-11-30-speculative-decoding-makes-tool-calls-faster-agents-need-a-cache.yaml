@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-speculative-decoding-makes-tool-calls-faster-agents-need-a-cache
+  slug: speculative-decoding-makes-tool-calls-faster-agents-need-a-cache
+  type: reference
+  title: Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.
+  description: Benchmarks with Qwen3 and Llama on llama.cpp show a draft model
+    sped up code, JSON, and tool calls up to 1.7x, while uncached agent loops
+    ran 6% slower. The post Speculative Decoding Makes Tool Calls Faster. Agents
+    Need a Cache. appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-11-30T17:58:49.361Z
+    published: Fri, 27 Nov 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-production-operations
+    suggested_type: tutorial

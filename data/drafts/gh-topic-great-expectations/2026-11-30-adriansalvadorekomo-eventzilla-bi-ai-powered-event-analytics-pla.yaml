@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-adriansalvadorekomo-eventzilla-bi-ai-powered-event-analytics-pla
+  slug: adriansalvadorekomo-eventzilla-bi-ai-powered-event-analytics-pla
+  type: reference
+  title: adriansalvadorekomo/EventZilla-BI-AI-Powered-Event-Analytics-Platform
+  description: "Event analytics on a gated data platform: Airbyte, a dbt star
+    schema with 43 tests and a Great Expectations gate, run daily by Airflow;
+    Metabase and an Angular app whose analyst runs read-only SQL. v2"
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/adriansalvadorekomo/EventZilla-BI-AI-Powered-Event-Analytics-Platform
+  publisher: GitHub topic — Great Expectations ecosystem
+  kind: blog
+  why: null
+  source_url: https://github.com/adriansalvadorekomo/EventZilla-BI-AI-Powered-Event-Analytics-Platform
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-11-30T18:03:11.883Z
+    published: 2026-11-26T21:58:20Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-quality
+      - cat-sql
+      - cat-dbt
+    suggested_type: tutorial
