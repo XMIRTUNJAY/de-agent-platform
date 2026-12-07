@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-deploy-genkit-apps-on-cloudflare-workers
+  slug: how-to-deploy-genkit-apps-on-cloudflare-workers
+  type: reference
+  title: How to Deploy Genkit Apps on Cloudflare Workers
+  description: Genkit is an open-source framework built by Google you can use to
+    build AI-powered applications. The framework gives you structured output and
+    tool calling, RAG, streaming, and generative UI. It also
+  category: cat-streaming
+  tags: []
+  url: https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-07T18:04:02.587Z
+    published: Thu, 03 Dec 2026 16:59:35 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-streaming
+      - cat-agentic
+    suggested_type: tutorial

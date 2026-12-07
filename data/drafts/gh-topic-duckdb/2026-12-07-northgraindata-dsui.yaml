@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-northgraindata-dsui
+  slug: northgraindata-dsui
+  type: skill
+  title: northgraindata/dsui
+  description: The AI-native control plane for your data stack.
+  category: cat-warehouses
+  tags:
+    - ai-agent
+    - airflow
+    - clickhouse
+    - control-plane
+    - data-engineering
+    - data-stack
+    - database-gui
+    - dbt
+  url: https://github.com/northgraindata/dsui
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/northgraindata/dsui
+  github_url: https://github.com/northgraindata/dsui
+  license: Apache-2.0
+  install_command: npx @northgraindata/dsui
+  install_candidates:
+    - npx @northgraindata/dsui
+  skill_files:
+    - .agents/skills/dsui-adapter-ui/SKILL.md
+    - .agents/skills/dsui-ui-review/SKILL.md
+    - apps/site/.agents/skills/animate/SKILL.md
+    - apps/site/.agents/skills/animation-vocabulary/SKILL.md
+    - apps/site/.agents/skills/emil-design-eng/SKILL.md
+    - apps/site/.agents/skills/find-animation-opportunities/SKILL.md
+    - apps/site/.agents/skills/improve-animations/SKILL.md
+    - apps/site/.agents/skills/review-animations/SKILL.md
+    - skills/dsui-adapter-dev/SKILL.md
+    - skills/dsui-plugin-dev/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-07T18:07:32.229Z
+    lane: extract

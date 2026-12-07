@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-commonwealth-bank-of-australia-built-agentic-data-lineage
+  slug: how-commonwealth-bank-of-australia-built-agentic-data-lineage
+  type: reference
+  title: How Commonwealth Bank of Australia built agentic data lineage
+  description: Commonwealth Bank of Australia and the AWS Generative AI Innovation
+    Center built CommDataIQ, an agentic data lineage application on Amazon
+    Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language
+    questions about the bank's data estate and simulates downstream i
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-07T18:03:45.306Z
+    published: Mon, 07 Dec 2026 16:45:13 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+      - cat-data-lineage
+    suggested_type: null

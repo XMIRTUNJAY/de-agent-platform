@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-roscoeholden443-gloomwood-mod-kit
+  slug: roscoeholden443-gloomwood-mod-kit
+  type: reference
+  title: RoscoeHolden443/gloomwood-mod-kit
+  description: "Gloomwood (v3.5.5) — Preconfigured plugin pack, module loader, and
+    configuration manager for Windows 10/11 x64. Tags: gloomwood mod kit,
+    gloomwood mod kit v3.5.5, gloomwood mod kit windows 11, gloomwood mod kit
+    x64"
+  category: cat-streaming
+  tags:
+    - bepinex
+    - cli-tool
+    - comfyui-workflow
+    - extension
+    - mcp
+    - portable
+    - python
+    - quantization
+  url: https://github.com/RoscoeHolden443/gloomwood-mod-kit
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/RoscoeHolden443/gloomwood-mod-kit
+  github_url: https://github.com/RoscoeHolden443/gloomwood-mod-kit
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-07T18:06:38.950Z
+    lane: extract

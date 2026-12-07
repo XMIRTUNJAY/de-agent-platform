@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ricksan37-dashboard-or-agent
+  slug: ricksan37-dashboard-or-agent
+  type: mcp
+  title: ricksan37/dashboard-or-agent
+  description: Can a classic BI dashboard be replaced by a dashboard defined as
+    code and a natural-language agent? A test on open data (dbt, dbt Charts,
+    Tableau Public, Nao), measured against control figures known in advance.
+  category: cat-warehouses
+  tags:
+    - analytics-engineering
+    - business-intelligence
+    - data-visualization
+    - dbt
+    - dbt-charts
+    - duckdb
+    - ile-de-france-mobilites
+    - nao
+  url: https://github.com/ricksan37/dashboard-or-agent
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/ricksan37/dashboard-or-agent
+  github_url: https://github.com/ricksan37/dashboard-or-agent
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-07T18:07:30.203Z
+    lane: extract

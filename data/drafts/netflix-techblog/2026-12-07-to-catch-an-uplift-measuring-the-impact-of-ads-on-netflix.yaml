@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix
+  slug: to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix
+  type: reference
+  title: "To Catch an Uplift: Measuring the Impact of Ads on Netflix"
+  description: Summary pending review — see the source.
+  category: null
+  tags: []
+  url: https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4
+  publisher: Netflix TechBlog (data platform posts)
+  kind: blog
+  why: null
+  source_url: https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: netflix-techblog
+    extracted_at: 2026-12-07T18:03:53.808Z
+    published: Mon, 07 Dec 2026 17:01:02 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

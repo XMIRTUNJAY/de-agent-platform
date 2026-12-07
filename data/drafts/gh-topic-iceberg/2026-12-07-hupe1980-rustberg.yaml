@@ -1,0 +1,70 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hupe1980-rustberg
+  slug: hupe1980-rustberg
+  type: agent
+  title: hupe1980/rustberg
+  description: >-
+    A production-grade, cross-platform, single-binary Apache Iceberg REST
+    Catalog server written in Rust.
+
+
+    Install (from source README):
+
+    ```bash
+
+    brew install hupe1980/tap/rustberg      # macOS (Apple Silicon) and Linux
+
+    rustberg --dev --insecure-http
+
+    ```
+
+
+    Authentication is on by default. With nothing configured, Rustberg mints an
+
+    admin key and prints it:
+
+
+    ```text
+
+    WARN No API keys or OIDC configured — minted a temporary admin key.
+
+    WARN     X-API-Key: rb_sOYl2CxcSLwECS2K8Ri8Y14JgqsBpYydrX7hZqVRxrc
+
+    WARN     curl -H 'X-API-Key: rb_sOYl…' http://localhost:8000/v1/config
+
+    ```
+
+
+    The key lives in memory only, so a restart mints a new one — configure
+
+    `[[server.auth.api_keys]]` or OIDC for anything lasting.
+
+
+    Open **<http://localhost:8000/ui
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - catalog
+    - cedar
+    - data
+    - data-lakehouse
+    - iceberg
+    - iceberg-catalog
+    - lakehouse
+  url: https://github.com/hupe1980/rustberg
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/hupe1980/rustberg
+  github_url: https://github.com/hupe1980/rustberg
+  license: Apache-2.0
+  install_command: brew install hupe1980/tap/rustberg
+  install_candidates:
+    - brew install hupe1980/tap/rustberg
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-12-07T18:07:11.883Z
+    lane: extract

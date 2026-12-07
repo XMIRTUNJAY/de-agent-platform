@@ -1,0 +1,86 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jinukmoon-oh-my-mlip
+  slug: jinukmoon-oh-my-mlip
+  type: skill
+  title: JinukMoon/oh-my-mlip
+  description: >-
+    Take the pain out of installing and running machine-learning interatomic
+    potentials: every major MLIP in one registry, set up, verified and run by
+    your LLM.
+
+
+    Install (from source README):
+
+    **Claude Code** — add the plugin, then ask "install MACE and check it runs
+    on my GPU":
+
+
+    ```
+
+    /plugin marketplace add JinukMoon/oh-my-mlip
+
+    ```
+
+
+    ```
+
+    /plugin install oh-my-mlip@oh-my-mlip
+
+    ```
+
+
+    **Codex or another coding agent** — tell it:
+
+
+    ```text
+
+    Clone https://github.com/JinukMoon/oh-my-mlip, read its AGENTS.md and the
+
+    documentation at https://oh-my-mlip.org/, and use it for the
+
+    MLIP work I ask for.
+
+    ```
+
+
+    **From the terminal**, without an agent:
+
+
+    ```bash
+
+    git clone https://github.com/JinukMoon/oh-my-mlip.git && cd oh-my-mlip
+
+    source env.sh
+
+    ./install.sh MACE                                  # MACE in 
+  category: cat-agentic
+  tags:
+    - ase
+    - catalysis
+    - claude-code
+    - computational-chemistry
+    - interatomic-potentials
+    - llm-agents
+    - machine-learning-potentials
+    - materials-science
+  url: https://github.com/JinukMoon/oh-my-mlip
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/JinukMoon/oh-my-mlip
+  github_url: https://github.com/JinukMoon/oh-my-mlip
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/catbench/SKILL.md
+    - skills/distill/SKILL.md
+    - skills/finetune/SKILL.md
+    - skills/run/SKILL.md
+    - skills/setup/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-07T18:06:20.843Z
+    lane: extract

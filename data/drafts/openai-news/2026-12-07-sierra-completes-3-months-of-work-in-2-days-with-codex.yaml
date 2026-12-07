@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-sierra-completes-3-months-of-work-in-2-days-with-codex
+  slug: sierra-completes-3-months-of-work-in-2-days-with-codex
+  type: reference
+  title: Sierra completes 3 months of work in 2 days with Codex
+  description: Sierra uses Codex to build and scale an internal AI platform that
+    helps employees find answers, prepare for meetings, ship code, and more.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/sierra-internal-ai-codex
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/sierra-internal-ai-codex
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-07T18:03:57.647Z
+    published: Fri, 04 Dec 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

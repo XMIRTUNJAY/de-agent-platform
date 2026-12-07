@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-camilbenameur-llm-veto-council
+  slug: camilbenameur-llm-veto-council
+  type: agent
+  title: camilbenameur/llm-veto-council
+  description: >-
+    Proof of concept taken directly from arena: LLM agents that can only reduce
+    a trading position, as a LangGraph graph with human approval, checkpoints
+    and a hash-chained audit trail
+
+
+    Install (from source README):
+
+    ```
+
+    uv venv --python 3.12 && source .venv/bin/activate
+
+    uv pip install -r requirements.txt && uv pip install -e . --no-deps
+
+    pytest -q                               # replays the recorded rounds, no
+    network
+
+    python -m llm_veto_council.bench        # the comparison, writes
+    results/bench.json
+
+    ```
+
+
+    Arena is installed from the commit pinned in `requirements.txt`. To use a
+    local checkout instead, set `ARENA_PATH`.
+  category: cat-agentic
+  tags:
+    - audit-trail
+    - human-in-the-loop
+    - langgraph
+    - llm-agents
+    - multi-agent
+    - python
+  url: https://github.com/camilbenameur/llm-veto-council
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/camilbenameur/llm-veto-council
+  github_url: https://github.com/camilbenameur/llm-veto-council
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-07T18:06:17.754Z
+    lane: extract

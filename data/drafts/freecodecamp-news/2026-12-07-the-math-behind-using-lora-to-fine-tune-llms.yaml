@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-math-behind-using-lora-to-fine-tune-llms
+  slug: the-math-behind-using-lora-to-fine-tune-llms
+  type: reference
+  title: The Math Behind Using LoRA to Fine-Tune LLMs
+  description: If you've been following the world of Large Language Models (LLMs),
+    one term you have likely come across is fine-tuning. But what actually
+    happens under the hood? What does it do to the LLM? In this a
+  category: cat-agentic
+  tags: []
+  url: https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-07T18:04:02.588Z
+    published: Wed, 02 Dec 2026 18:08:06 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

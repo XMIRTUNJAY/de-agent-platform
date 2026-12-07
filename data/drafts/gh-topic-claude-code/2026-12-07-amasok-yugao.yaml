@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-amasok-yugao
+  slug: amasok-yugao
+  type: skill
+  title: amasok/yugao
+  description: >-
+    GitHub PR review TUI / CLI / MCP: review locally with agents, then sync to
+    GitHub
+
+
+    Install (from source README):
+
+    A single Go binary that runs on macOS and Linux (amd64, arm64).
+
+
+    ```sh
+
+    brew install --cask amasok/tap/yugao                  # Homebrew (macOS,
+    Linux)
+
+    go install github.com/amasok/yugao/cmd/yugao@latest   # Go 1.27.4 or later
+
+    ```
+
+
+    If Homebrew refuses because it does not trust the tap, run `brew trust
+    --cask amasok/tap/yugao` and install again. Release binaries and how to
+    verify them are in [Install](docs/en/install.md). To open PRs and pull in
+    reviews, log in with [`gh`](https://cli.github.com/) (yugao borrows the
+    token from `gh auth token`).
+
+
+
+    ```sh
+
+    gh auth login                              
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - bubbletea
+    - claude-code
+    - cli
+    - code-review
+    - github
+    - golang
+    - mcp
+  url: https://github.com/amasok/yugao
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/amasok/yugao
+  github_url: https://github.com/amasok/yugao
+  license: MIT
+  install_command: brew install --cask
+  install_candidates:
+    - brew install --cask
+  skill_files:
+    - .claude/skills/issue/SKILL.md
+    - .claude/skills/land/SKILL.md
+    - .claude/skills/mutation/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-07T18:05:48.558Z
+    lane: extract

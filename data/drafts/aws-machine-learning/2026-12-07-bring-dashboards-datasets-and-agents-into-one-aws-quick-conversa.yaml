@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-bring-dashboards-datasets-and-agents-into-one-aws-quick-conversa
+  slug: bring-dashboards-datasets-and-agents-into-one-aws-quick-conversa
+  type: architecture
+  title: Bring dashboards, datasets, and agents into one AWS Quick conversation
+  description: Most organizations keep their numbers in vetted dashboards and
+    governed datasets, yet users still have to know which one holds the answer.
+    This post shows an architecture that brings dashboards, datasets, and agents
+    into one AWS Quick conversation, using MCP and Amazon Bedrock Ag
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-07T18:03:45.307Z
+    published: Mon, 07 Dec 2026 16:24:34 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+    suggested_type: architecture

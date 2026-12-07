@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-these-are-the-gifts-developers-will-actually-want
+  slug: these-are-the-gifts-developers-will-actually-want
+  type: reference
+  title: These are the gifts developers will actually want
+  description: The developer you’re shopping for hasn’t shared their holiday wish
+    list with you yet? Check out these gifts, plus our Black Friday discount all
+    week long. The post These are the gifts developers will actually want
+    appeared first on The GitHub Blog .
+  category: null
+  tags: []
+  url: https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-07T18:03:52.336Z
+    published: Tue, 24 Nov 2026 16:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

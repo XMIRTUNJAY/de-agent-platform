@@ -1,0 +1,59 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-moodtechbasti-agentbell
+  slug: moodtechbasti-agentbell
+  type: agent
+  title: MoodTechBasti/agentbell
+  description: >-
+    Push notifications and phone approvals for AI coding agents — free,
+    stdlib-only, no server or account.
+
+
+    Install (from source README):
+
+    You need Python 3.9+ and the free [ntfy phone
+    app](https://docs.ntfy.sh/subscribe/phone/).
+
+
+    ```bash
+
+    pipx install agentbell        # isolated install, available on your PATH
+
+    ```
+
+
+    <details>
+
+    <summary>Other install methods, including Windows</summary>
+
+
+    ```bash
+
+    pip install agentbell         # inside a virtual environment
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - ai-agents
+    - approval-workflow
+    - claude-code
+    - cli
+    - codex
+    - cursor
+    - developer-tools
+  url: https://github.com/MoodTechBasti/agentbell
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/MoodTechBasti/agentbell
+  github_url: https://github.com/MoodTechBasti/agentbell
+  license: MIT
+  install_command: pip install agentbell
+  install_candidates:
+    - pip install agentbell
+    - pip install --user
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-12-07T18:08:58.542Z
+    lane: extract

@@ -1,0 +1,51 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-umairbaig8-tapy
+  slug: umairbaig8-tapy
+  type: skill
+  title: UmairBaig8/tapy
+  description: >-
+    Tap into anything. Talk to it. 1.2 MB zero-dependency Rust sidecar agent ·
+    23+ drivers · App-Aware macOS Menu Bar HUD · Multi-Brain · 3-Tier Safety
+    Gate.
+
+
+    Install (from source README):
+
+    > [!TIP]
+
+    > No Python `venv`, no `node_modules`, and no API keys required to start —
+    `tapy` runs as a single native binary and auto-detects Apple Intelligence,
+    Ollama, or your existing coding CLIs (`agy`, `claude`, `codex`, `gemini`).
+
+
+
+    ```bash
+
+    tapy setup
+  category: cat-agentic
+  tags:
+    - ai-agent
+    - antigravity
+    - apple-intelligence
+    - automation
+    - claude-code
+    - cli
+    - codex
+    - developer-tools
+  url: https://github.com/UmairBaig8/tapy
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/UmairBaig8/tapy
+  github_url: https://github.com/UmairBaig8/tapy
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/tapy/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-07T18:05:46.802Z
+    lane: extract

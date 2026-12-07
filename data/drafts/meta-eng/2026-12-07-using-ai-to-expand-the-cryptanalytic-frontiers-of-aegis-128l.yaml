@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l
+  slug: using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l
+  type: reference
+  title: Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L
+  description: "We used AI to take a sharper measure of the safety margin of
+    AEGIS-128L, a fast industry-standard cipher. We beat the best published
+    cryptanalysis results on two distinct fronts: Our attacks went further into
+    the cipher than earlier published work, and they needed only a tiny fra"
+  category: null
+  tags: []
+  url: https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-12-07T18:03:52.882Z
+    published: Wed, 02 Dec 2026 18:00:15 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

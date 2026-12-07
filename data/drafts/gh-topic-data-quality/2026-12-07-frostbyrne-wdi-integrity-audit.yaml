@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-frostbyrne-wdi-integrity-audit
+  slug: frostbyrne-wdi-integrity-audit
+  type: reference
+  title: Frostbyrne/wdi-integrity-audit
+  description: "Integrity audit of all 9.05M values in the World Bank World
+    Development Indicators: 8 root causes verified against IEA, UNESCO UIS,
+    ILOSTAT and AQUASTAT, with a machine-readable corrections dataset"
+  category: cat-data-quality
+  tags:
+    - data-integrity
+    - data-quality
+    - economics
+    - open-data
+    - sdg
+    - world-bank
+    - world-development-indicators
+  url: https://github.com/Frostbyrne/wdi-integrity-audit
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/Frostbyrne/wdi-integrity-audit
+  github_url: https://github.com/Frostbyrne/wdi-integrity-audit
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-07T18:07:55.271Z
+    lane: extract

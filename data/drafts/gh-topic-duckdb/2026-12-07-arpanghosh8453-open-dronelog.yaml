@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-arpanghosh8453-open-dronelog
+  slug: arpanghosh8453-open-dronelog
+  type: reference
+  title: arpanghosh8453/open-dronelog
+  description: "Drone Log analyzer: A high-performance universal dashboard
+    application for organizing and analyzing DJI/Litchi flight logs privately in
+    one place. Supports plugin for custom flight log formats. Built "
+  category: cat-databases
+  tags: []
+  url: https://github.com/arpanghosh8453/open-dronelog
+  publisher: GitHub topic — DuckDB tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/arpanghosh8453/open-dronelog
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-07T18:07:29.470Z
+    published: 2026-12-07T17:52:48Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+    suggested_type: null

@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-power-bi-incremental-refresh-how-to-check-it-039-s-working-from-
+  slug: power-bi-incremental-refresh-how-to-check-it-039-s-working-from-
+  type: reference
+  title: "Power BI incremental refresh: how to check it&#039;s working from SQL
+    Server (and fix it when it isn&#039;t)"
+  description: "The morning refresh comes round and Power BI incremental refresh
+    isn't improving performance. This articles shows you how to detect and fix
+    this. The post Power BI incremental refresh: how to check it s working from
+    SQL Server (and fix it when it isn t) appeared first on SQLServe"
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/power-bi-incremental-refresh-how-to-check-its-working-from-sql-server-and-fix-it-when-it-isnt
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/power-bi-incremental-refresh-how-to-check-its-working-from-sql-server-and-fix-it-when-it-isnt
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-12-07T18:04:22.030Z
+    published: Fri, 04 Dec 2026 00:00:45 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

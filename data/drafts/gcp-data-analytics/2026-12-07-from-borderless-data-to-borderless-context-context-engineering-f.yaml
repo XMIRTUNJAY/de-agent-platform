@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-borderless-data-to-borderless-context-context-engineering-f
+  slug: from-borderless-data-to-borderless-context-context-engineering-f
+  type: reference
+  title: "From borderless data to borderless context: context engineering for
+    cross-cloud agents"
+  description: "In our previous post, Cross-cloud conversational analytics made
+    simple with open standards , we showed how Google Cloud's borderless
+    Lakehouse lets you query Snowflake, Databricks and AWS Glue data in place
+    from BigQuery. Once the data is reachable, the next step is to make sure "
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-07T18:03:47.275Z
+    published: Tue, 01 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-gcp
+      - cat-databricks
+    suggested_type: tutorial

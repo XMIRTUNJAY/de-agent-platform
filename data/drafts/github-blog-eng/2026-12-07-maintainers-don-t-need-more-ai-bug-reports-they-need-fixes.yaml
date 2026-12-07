@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-maintainers-don-t-need-more-ai-bug-reports-they-need-fixes
+  slug: maintainers-don-t-need-more-ai-bug-reports-they-need-fixes
+  type: reference
+  title: Maintainers don’t need more AI bug reports. They need fixes.
+  description: In the Codename MDASH pilot, GitHub and Microsoft turned thousands
+    of raw AI findings into 99 checked, private reports with suggested fixes for
+    six widely used open source projects. Maintainers have already fixed more
+    than half. The post Maintainers don’t need more AI bug reports
+  category: null
+  tags: []
+  url: https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-07T18:03:52.336Z
+    published: Tue, 17 Nov 2026 18:29:29 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

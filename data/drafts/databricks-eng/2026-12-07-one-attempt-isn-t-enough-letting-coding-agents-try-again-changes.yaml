@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-one-attempt-isn-t-enough-letting-coding-agents-try-again-changes
+  slug: one-attempt-isn-t-enough-letting-coding-agents-try-again-changes
+  type: reference
+  title: "One attempt isn't enough: Letting coding agents try again changes the
+    leaderboard"
+  description: Coding agents have become a massive productivity multiplier for
+    software engineering. At Databricks...
+  category: cat-agentic
+  tags: []
+  url: https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-12-07T18:03:48.710Z
+    published: Thu, 03 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-databricks
+    suggested_type: null

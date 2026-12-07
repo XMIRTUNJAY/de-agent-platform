@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai
+  slug: how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai
+  type: reference
+  title: How to use prompt caching for LLMs on Amazon SageMaker AI
+  description: Prompt caching is a property of the inference engine, not only a
+    managed-API feature. This post shows how to turn on SGLang prefix caching
+    for open-weight LLMs on Amazon SageMaker AI, and measures the
+    time-to-first-token, throughput, and cost savings on real-time endpoints.
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-07T18:03:45.312Z
+    published: Mon, 07 Dec 2026 16:19:03 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-cost-engineering
+    suggested_type: tutorial

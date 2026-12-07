@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-google-authenticator-libpam
+  slug: google-google-authenticator-libpam
+  type: reference
+  title: google/google-authenticator-libpam
+  description: |-
+    Google Authenticator PAM module
+
+    Install (from source README):
+    ```shell
+    ./bootstrap.sh
+    ./configure
+    make
+    sudo make install
+    ```
+
+    If you don't have access to "sudo", you have to manually become "root" prior
+    to calling "make install".
+  category: cat-agentic
+  tags:
+    - 2fa
+    - google-authenticator
+    - pam
+    - pam-module
+  url: https://github.com/google/google-authenticator-libpam
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/google-authenticator-libpam
+  github_url: https://github.com/google/google-authenticator-libpam
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-12-07T18:04:47.759Z
+    lane: extract

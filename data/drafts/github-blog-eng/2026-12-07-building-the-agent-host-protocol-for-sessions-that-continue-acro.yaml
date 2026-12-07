@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-building-the-agent-host-protocol-for-sessions-that-continue-acro
+  slug: building-the-agent-host-protocol-for-sessions-that-continue-acro
+  type: architecture
+  title: Building the Agent Host Protocol for sessions that continue across devices
+  description: Discover how we built the open Agent Host Protocol to keep your
+    agent sessions accessible across editors, apps, phones, and the cloud. The
+    post Building the Agent Host Protocol for sessions that continue across
+    devices appeared first on The GitHub Blog .
+  category: cat-agentic
+  tags: []
+  url: https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-07T18:03:52.336Z
+    published: Tue, 17 Nov 2026 18:20:40 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: architecture

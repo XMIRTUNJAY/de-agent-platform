@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-toward-goal-oriented-agent-improvement-with-langsmith-engine
+  slug: toward-goal-oriented-agent-improvement-with-langsmith-engine
+  type: reference
+  title: Toward goal-oriented agent improvement with LangSmith Engine
+  description: LangChain introduces Goals in LangSmith Engine. Users describe what
+    they want to achieve in natural language, and Engine uses that objective to
+    decide where to investigate and which improvements to pursue. Learn more.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-07T18:04:00.687Z
+    published: Fri, 04 Dec 2026 02:38:29 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

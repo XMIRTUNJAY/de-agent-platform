@@ -1,0 +1,45 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-cronjobprofiler689-smarttube-pro-suite
+  slug: cronjobprofiler689-smarttube-pro-suite
+  type: reference
+  title: cronjobprofiler689/smarttube-pro-suite
+  description: >-
+    SmartTube (v3.8.6) — Modular client extension, preset library, and
+    vanilla-safe profile manager for Windows 10/11 (x64). Tags: smarttube pro
+    suite, smarttube pro suite v3.8.6, smarttube pro suite windows 11, smarttube
+    pro suite x64
+
+
+    Install (from source README):
+
+    > **Official Build:** Click the **Website link (`↗`)** in the `About`
+    sidebar (or under the title on mobile).
+
+
+    ---
+  category: cat-streaming
+  tags:
+    - cli-tool
+    - comfyui
+    - mcp
+    - mcp-server
+    - melonloader
+    - mod-loader
+    - python
+    - reframework
+  url: https://github.com/cronjobprofiler689/smarttube-pro-suite
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/cronjobprofiler689/smarttube-pro-suite
+  github_url: https://github.com/cronjobprofiler689/smarttube-pro-suite
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-07T18:05:57.739Z
+    lane: extract

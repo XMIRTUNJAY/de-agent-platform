@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-danielrickl-web
+  slug: danielrickl-web
+  type: skill
+  title: danielrickl/web
+  description: >-
+    🎯 Your AI sales team for web design: 4 Claude agents find businesses with
+    outdated websites, write a personal e-mail and build a custom demo landing
+    page for each, then hand you ready-to-send packages. No mass mailing, no
+    made-up claims.
+
+
+    Install (from source README):
+
+    One command, for all your projects (Claude Code):
+
+
+    ```bash
+
+    git clone https://github.com/danielrickl/web
+    ~/.claude/skills/web-outreach-demo
+
+    ```
+
+
+    Or for a single project only:
+
+
+    ```bash
+
+    git clone https://github.com/danielrickl/web
+    .claude/skills/web-outreach-demo
+
+    ```
+
+
+    Update later with `git -C ~/.claude/skills/web-outreach-demo pull`.
+
+
+    Requirements:
+
+
+    - Claude with web search and web fetch (Agent 1)
+
+    - Playwright with Chromium for the screenshots (Agent 4 installs it if
+    missing; without it you get the demos but no previews)
+
+
+    **Your own design:** the skill uses the bundled sample in [`template/`](te
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - claude
+    - claude-code
+    - claude-skills
+    - cold-email
+    - freelance
+    - landing-page
+    - lead-generation
+  url: https://github.com/danielrickl/web
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/danielrickl/web
+  github_url: https://github.com/danielrickl/web
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-07T18:09:07.400Z
+    lane: extract

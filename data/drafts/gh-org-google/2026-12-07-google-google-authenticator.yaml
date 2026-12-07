@@ -1,0 +1,24 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-google-authenticator
+  slug: google-google-authenticator
+  type: reference
+  title: google/google-authenticator
+  description: Open source version of Google Authenticator (except the Android app)
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google/google-authenticator
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/google-authenticator
+  github_url: https://github.com/google/google-authenticator
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-12-07T18:04:48.707Z
+    lane: extract

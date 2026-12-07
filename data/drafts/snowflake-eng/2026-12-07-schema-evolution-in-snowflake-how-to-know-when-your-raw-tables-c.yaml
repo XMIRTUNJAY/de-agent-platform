@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-schema-evolution-in-snowflake-how-to-know-when-your-raw-tables-c
+  slug: schema-evolution-in-snowflake-how-to-know-when-your-raw-tables-c
+  type: reference
+  title: "Schema Evolution in Snowflake: How to Know When Your RAW Tables Change"
+  description: Summary pending review — see the source.
+  category: cat-data-contracts
+  tags: []
+  url: https://medium.com/snowflake/schema-evolution-in-snowflake-how-to-know-when-your-raw-tables-change-50abb93d72d9?source=rss----34b6daafc07---4
+  publisher: Snowflake Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://medium.com/snowflake/schema-evolution-in-snowflake-how-to-know-when-your-raw-tables-change-50abb93d72d9?source=rss----34b6daafc07---4
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: snowflake-eng
+    extracted_at: 2026-12-07T18:03:49.323Z
+    published: Mon, 07 Dec 2026 17:00:41 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-contracts
+      - cat-warehouses
+      - cat-snowflake
+    suggested_type: tutorial

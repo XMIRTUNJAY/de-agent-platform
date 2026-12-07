@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-sxp9387-market-data-etl
+  slug: sxp9387-market-data-etl
+  type: agent
+  title: sxp9387/market-data-etl
+  description: "Scheduled Python ETL: FRED macro series and sector ETF prices into
+    PostgreSQL with data-quality gates, APScheduler and a Streamlit dashboard."
+  category: cat-data-quality
+  tags:
+    - apscheduler
+    - data-engineering
+    - data-quality
+    - docker
+    - etl
+    - fintech
+    - fred-api
+    - pandas
+  url: https://github.com/sxp9387/market-data-etl
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/sxp9387/market-data-etl
+  github_url: https://github.com/sxp9387/market-data-etl
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-07T18:07:50.509Z
+    lane: extract

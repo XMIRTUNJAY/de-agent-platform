@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-amazon-s-central-data-team-lowers-redshift-costs-improves-slas-w
+  slug: amazon-s-central-data-team-lowers-redshift-costs-improves-slas-w
+  type: reference
+  title: Amazon’s central data team lowers Redshift costs, improves SLAs with RG
+  description: The Amazon BDT-Content team moved 14 production Amazon Redshift
+    clusters from RA3 to the new Graviton-based RG nodes. With 30% fewer nodes,
+    most jobs ran about 33% faster, and the team cut Amazon Redshift costs by
+    30%, with no query or endpoint changes. Here are their results and
+  category: cat-warehouses
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/amazons-central-data-team-lowers-redshift-costs-improves-slas-with-rg/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/amazons-central-data-team-lowers-redshift-costs-improves-slas-with-rg/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-12-07T18:03:44.775Z
+    published: Mon, 07 Dec 2026 16:36:41 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-warehouses
+      - cat-aws
+      - cat-cost-engineering
+    suggested_type: null

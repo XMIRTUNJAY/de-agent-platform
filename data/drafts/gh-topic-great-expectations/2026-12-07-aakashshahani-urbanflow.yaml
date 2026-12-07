@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-aakashshahani-urbanflow
+  slug: aakashshahani-urbanflow
+  type: agent
+  title: aakashshahani/urbanflow
+  description: >-
+    Batch data lakehouse for NYC taxi demand: Airflow, Apache Iceberg, dbt star
+    schema, Trino locally / Athena on AWS, Great Expectations gates, and a
+    public demand map. The full pipeline runs in CI on a real month.
+
+
+    Install (from source README):
+
+    ```bash
+
+    cp .env.example .env
+
+    make up          # local S3 store, Iceberg REST, Trino, Postgres, Airflow
+
+    make seed        # download a sample month of trips and weather into bronze
+
+    make build       # dbt build (staging to marts) on local Trino and Iceberg
+
+    make test        # pytest, dbt tests, Great Expectations
+
+    make metabase    # fetch the Trino driver, start Metabase, build the
+    dashboard
+
+    make demo        # the whole thing end to end on the sample slice
+
+    make down        # stop the stack
+
+    ```
+
+
+    Re-running a month is safe: ingestion replaces that month's bronze rows
+    instead of
+
+    appending duplicates, 
+  category: cat-data-quality
+  tags:
+    - amazon-athena
+    - apache-airflow
+    - apache-iceberg
+    - aws
+    - data-engineering
+    - data-lakehouse
+    - dbt
+    - dimensional-modeling
+  url: https://github.com/aakashshahani/urbanflow
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/aakashshahani/urbanflow
+  github_url: https://github.com/aakashshahani/urbanflow
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-12-07T18:08:39.811Z
+    lane: extract

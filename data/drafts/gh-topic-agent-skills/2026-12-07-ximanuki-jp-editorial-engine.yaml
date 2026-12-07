@@ -1,0 +1,41 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ximanuki-jp-editorial-engine
+  slug: ximanuki-jp-editorial-engine
+  type: skill
+  title: ximanuki/jp-editorial-engine
+  description: >-
+    Japanese editorial typesetting engine for Web (Next.js / Astro / React, 0KB
+    dict) & PDF (Pandoc + Chromium + PyMuPDF): morphological word-boundary
+    control, Hakogumi, and multi-viewport/bbox auditing
+
+
+    Install (from source README):
+
+    ```bash
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - astro
+    - claude-code
+    - editorial-design
+    - janome
+    - japanese
+    - kumihan
+    - nextjs
+  url: https://github.com/ximanuki/jp-editorial-engine
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/ximanuki/jp-editorial-engine
+  github_url: https://github.com/ximanuki/jp-editorial-engine
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-07T18:06:07.412Z
+    lane: extract

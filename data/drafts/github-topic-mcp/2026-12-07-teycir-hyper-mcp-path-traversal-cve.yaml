@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-teycir-hyper-mcp-path-traversal-cve
+  slug: teycir-hyper-mcp-path-traversal-cve
+  type: reference
+  title: Teycir/hyper-mcp-path-traversal-cve
+  description: "CVE-ready disclosure package: CWE-22 path traversal in hyper-mcp
+    HTTP/S3 plugin cache construction (arbitrary file write + .meta sidecar,
+    second-stage execution)"
+  category: cat-agentic
+  tags:
+    - arbitrary-file-write
+    - cve
+    - cwe-22
+    - hyper-mcp
+    - infosec
+    - mcp
+    - model-context-protocol
+    - path-traversal
+  url: https://github.com/Teycir/hyper-mcp-path-traversal-cve
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/Teycir/hyper-mcp-path-traversal-cve
+  github_url: https://github.com/Teycir/hyper-mcp-path-traversal-cve
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-07T18:06:35.842Z
+    lane: extract

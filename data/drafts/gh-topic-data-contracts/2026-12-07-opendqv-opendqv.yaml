@@ -1,0 +1,60 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-opendqv-opendqv
+  slug: opendqv-opendqv
+  type: agent
+  title: OpenDQV/OpenDQV
+  description: >-
+    OpenDQV Core — open-source (MIT), self-hosted, contract-driven data quality
+    validation. Blocks bad records at the point of write. Managed version:
+    OpenDQV Cloud, https://opendqv.com
+
+
+    Install (from source README):
+
+    | I have... | Command |
+
+    |-----------|---------|
+
+    | Python 3.11+ | `git clone https://github.com/OpenDQV/OpenDQV.git && cd
+    OpenDQV && bash install.sh` |
+
+    | Docker | `git clone https://github.com/OpenDQV/OpenDQV.git && cd OpenDQV
+    && cp .env.example .env && docker compose up -d` |
+
+    | Just the SDK/CLI | `pip install opendqv` then `opendqv init` to bootstrap
+    contracts |
+
+    | None of the above | [Beginner setup guide →](docs/beginner-quickstart.md)
+    |
+
+
+    `install.sh` creates a virtual environment, installs dependencies, and
+    launches the onboarding wizard. Docker pulls
+    `ghcr.io/opendqv/opendqv:latest` — no bu
+  category: cat-data-quality
+  tags:
+    - data-contracts
+    - data-governance
+    - data-quality
+    - data-validation
+    - fastapi
+    - mcp
+    - open-source
+    - python
+  url: https://github.com/OpenDQV/OpenDQV
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/OpenDQV/OpenDQV
+  github_url: https://github.com/OpenDQV/OpenDQV
+  license: MIT
+  install_command: pip install opendqv
+  install_candidates:
+    - pip install opendqv
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-07T18:08:01.099Z
+    lane: extract

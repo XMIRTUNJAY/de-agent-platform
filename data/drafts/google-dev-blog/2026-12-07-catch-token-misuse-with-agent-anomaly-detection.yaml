@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-catch-token-misuse-with-agent-anomaly-detection
+  slug: catch-token-misuse-with-agent-anomaly-detection
+  type: reference
+  title: Catch token misuse with Agent Anomaly Detection
+  description: This post introduces the Token Misuse detector in Agent Anomaly
+    Detection, designed to identify runaway AI agent token waste without
+    flagging legitimate power users. It details three common abuse
+    patterns—token spikes, recursive meta-summaries, and infinite loops—and
+    explains how
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-12-07T18:03:48.146Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

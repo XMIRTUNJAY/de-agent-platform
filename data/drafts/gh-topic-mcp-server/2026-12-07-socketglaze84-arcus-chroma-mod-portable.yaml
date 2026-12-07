@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-socketglaze84-arcus-chroma-mod-portable
+  slug: socketglaze84-arcus-chroma-mod-portable
+  type: reference
+  title: socketglaze84/arcus-chroma-mod-portable
+  description: "Arcus Chroma (v2.3.7) — Community plugin bundle, shader/FPS
+    presets, and automated configuration loader. Tags: arcus chroma mod, arcus
+    chroma mod v2.3.7, arcus chroma mod windows 11, arcus chroma mod x64"
+  category: cat-streaming
+  tags:
+    - comfyui
+    - config
+    - coop-game
+    - graphics
+    - harmony
+    - mcp-server
+    - plugin
+    - r2modman
+  url: https://github.com/socketglaze84/arcus-chroma-mod-portable
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/socketglaze84/arcus-chroma-mod-portable
+  github_url: https://github.com/socketglaze84/arcus-chroma-mod-portable
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-07T18:05:59.255Z
+    lane: extract

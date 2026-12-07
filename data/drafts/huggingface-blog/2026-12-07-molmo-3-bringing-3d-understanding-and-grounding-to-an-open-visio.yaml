@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-molmo-3-bringing-3d-understanding-and-grounding-to-an-open-visio
+  slug: molmo-3-bringing-3d-understanding-and-grounding-to-an-open-visio
+  type: reference
+  title: "Molmo 3: Bringing 3D understanding and grounding to an open
+    vision-language model"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/allenai/molmo3
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/allenai/molmo3
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-12-07T18:03:58.712Z
+    published: Thu, 03 Dec 2026 15:55:32 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

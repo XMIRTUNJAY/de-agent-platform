@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms
+  slug: visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms
+  type: reference
+  title: "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/qvac/visionpsy2-blog
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/qvac/visionpsy2-blog
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-12-07T18:03:58.712Z
+    published: Thu, 03 Dec 2026 05:01:31 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

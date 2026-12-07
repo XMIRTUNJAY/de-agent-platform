@@ -1,0 +1,64 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-lailarallc-product-data-health-audit
+  slug: lailarallc-product-data-health-audit
+  type: agent
+  title: lailarallc/product-data-health-audit
+  description: >-
+    A complete product data health audit for a fictional specialty food company.
+    Five artifacts (HTML report, executive tearsheet, dashboard, Excel workbook,
+    Shiny calculator) from one R+Quarto pipeline. Portfolio piece.
+
+
+    Install (from source README):
+
+    **Prerequisites:** [R](https://cran.r-project.org/) and
+    [Quarto](https://quarto.org/docs/get-started/).
+
+
+    ```bash
+
+    git clone https://github.com/MsShawnP/product-data-health-audit.git
+
+    cd product-data-health-audit
+
+    Rscript -e "renv::restore()"
+
+    Rscript R/run_all.R
+
+    ```
+
+
+    No database required. The repository includes a cached snapshot of all
+    source data (`output/frames/raw_tables.rds`). When `DATABASE_URL` is not
+    set, the pipeline builds everything from this cache: all canonical data
+    frames, 21 charts, the 8-tab Excel workbook, and the Quarto artifacts. Total
+    run time is approximately two minutes.
+
+
+    The
+  category: cat-data-quality
+  tags:
+    - cpg
+    - data-hygiene
+    - data-quality
+    - product-data
+    - quarto
+    - r
+    - shiny
+    - specialty-food
+  url: https://github.com/lailarallc/product-data-health-audit
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/lailarallc/product-data-health-audit
+  github_url: https://github.com/lailarallc/product-data-health-audit
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-07T18:07:53.190Z
+    lane: extract

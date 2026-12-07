@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-project-quantum-leap-cloudflare-will-be-fully-post-quantum-in-20
+  slug: project-quantum-leap-cloudflare-will-be-fully-post-quantum-in-20
+  type: reference
+  title: "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027"
+  description: Cloudflare spent almost a decade helping push the industry to
+    post-quantum cryptography. Now that AI-accelerated research has made the
+    move to post-quantum even more urgent we’ve moved our deadline to be fully
+    post-quantum from 2029 to 2027.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/project-quantum-leap/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/project-quantum-leap/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-07T18:03:51.690Z
+    published: Thu, 03 Dec 2026 12:13:29 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

@@ -1,0 +1,46 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-pankajsinghbargali-marketing-skills-for-marketers
+  slug: pankajsinghbargali-marketing-skills-for-marketers
+  type: skill
+  title: Pankajsinghbargali/marketing-skills-for-marketers
+  description: 🚀 81 original, advanced marketing skills for AI agents by Pankaj
+    Singh — Meta & Google Ads, SEO, CRO, copywriting, WhatsApp funnels,
+    analytics, n8n automation and more, from real campaigns in luxury real
+    estate, travel & B2B. Plus a 31-tool field guide. ⭐ Star it, steal the
+    playbooks, ship better marketing.
+  category: cat-agentic
+  tags:
+    - ai-skills
+    - automation
+    - claude-skills
+    - google-ads
+    - marketing
+    - meta-ads
+    - n8n
+    - seo
+  url: https://github.com/Pankajsinghbargali/marketing-skills-for-marketers
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/Pankajsinghbargali/marketing-skills-for-marketers
+  github_url: https://github.com/Pankajsinghbargali/marketing-skills-for-marketers
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/ab-testing/SKILL.md
+    - skills/ad-creative/SKILL.md
+    - skills/ads/SKILL.md
+    - skills/affiliate-marketing/SKILL.md
+    - skills/ai-campaign-types/SKILL.md
+    - skills/ai-seo/SKILL.md
+    - skills/analytics/SKILL.md
+    - skills/aso/SKILL.md
+    - skills/attribution/SKILL.md
+    - skills/automation-playbook/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-07T18:09:06.150Z
+    lane: extract

@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-read-unity-catalog-iceberg-tables-on-gcp
+  slug: how-to-read-unity-catalog-iceberg-tables-on-gcp
+  type: reference
+  title: How to read Unity Catalog Iceberg tables on GCP
+  description: Unity Catalog managed Iceberg tables are standard Apache Iceberg
+    metadata and Parquet...
+  category: cat-databricks
+  tags: []
+  url: https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-12-07T18:03:48.706Z
+    published: Fri, 04 Dec 2026 18:10:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databricks
+      - cat-data-formats
+      - cat-lakehouse
+    suggested_type: tutorial

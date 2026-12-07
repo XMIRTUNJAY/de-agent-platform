@@ -1,0 +1,64 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-raamana-distillrepo
+  slug: raamana-distillrepo
+  type: reference
+  title: raamana/distillrepo
+  description: >-
+    distills Python repositories into compact review bundles for LLMs and agents
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install distillrepo
+
+    ```
+
+
+    Core static analyzers (**Ruff**, **Jedi**, **Radon**, and **Vulture**) are
+    installed automatically with `distillrepo`.
+
+
+    For automatic static type checking as well (strongly recommended):
+
+
+    ```bash
+
+    pip install "distillrepo[typecheck]"   # installs Astral's `ty`
+
+    ```
+
+
+    ---
+
+
+
+    ```bash
+  category: cat-agentic
+  tags:
+    - agents
+    - ai-code-review
+    - code-representation
+    - context-optimization
+    - llm-agents
+    - llm-review
+    - openclaw
+    - repo-stats
+  url: https://github.com/raamana/distillrepo
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/raamana/distillrepo
+  github_url: https://github.com/raamana/distillrepo
+  license: Apache-2.0
+  install_command: pip install distillrepo
+  install_candidates:
+    - pip install distillrepo
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-07T18:06:18.717Z
+    lane: extract

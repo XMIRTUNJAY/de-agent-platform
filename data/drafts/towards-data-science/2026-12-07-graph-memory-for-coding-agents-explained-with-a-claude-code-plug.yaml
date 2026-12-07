@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-graph-memory-for-coding-agents-explained-with-a-claude-code-plug
+  slug: graph-memory-for-coding-agents-explained-with-a-claude-code-plug
+  type: reference
+  title: Graph Memory for Coding Agents, Explained With a Claude Code Plugin
+  description: Hooks push file- and command-specific knowledge into context, a
+    Haiku judge retires stale items. The post Graph Memory for Coding Agents,
+    Explained With a Claude Code Plugin appeared first on Towards Data Science .
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-07T18:04:04.025Z
+    published: Mon, 07 Dec 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

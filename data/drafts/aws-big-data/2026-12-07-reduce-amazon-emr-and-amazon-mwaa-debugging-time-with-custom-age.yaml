@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-age
+  slug: reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-age
+  type: reference
+  title: Reduce Amazon EMR and Amazon MWAA debugging time with custom agent skills
+  description: "Learn how to build custom AWS DevOps Agent skills for Amazon EMR
+    and Amazon MWAA. Encode your team's failure patterns as SKILL.md decision
+    trees, deploy them to your Agent Space, and validate them with induced
+    failures. At ZS Associates, a custom Amazon MWAA skill cut root cause "
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-12-07T18:03:44.770Z
+    published: Mon, 07 Dec 2026 16:46:38 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-aws
+      - cat-production-operations
+      - cat-agentic
+    suggested_type: tutorial

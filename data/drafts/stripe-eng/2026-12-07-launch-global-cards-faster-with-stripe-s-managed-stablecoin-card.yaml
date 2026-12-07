@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-launch-global-cards-faster-with-stripe-s-managed-stablecoin-card
+  slug: launch-global-cards-faster-with-stripe-s-managed-stablecoin-card
+  type: reference
+  title: Launch global cards faster with Stripe’s managed stablecoin card program
+  description: Today, we’re introducing a managed stablecoin card program that
+    gives businesses a faster, simpler way to offer branded virtual cards linked
+    to their customers’ stablecoin balances.
+  category: null
+  tags: []
+  url: https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-12-07T18:03:55.012Z
+    published: Wed, 02 Dec 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-unify-multi-service-authentication-for-ai-agents-with-agentcore-
+  slug: unify-multi-service-authentication-for-ai-agents-with-agentcore-
+  type: reference
+  title: Unify multi-service authentication for AI agents with AgentCore Gateway
+  description: If you build AI agents that reach multiple backend services, you
+    juggle a different credential for each one. Amazon Bedrock AgentCore Gateway
+    unifies them behind a single MCP endpoint using three outbound
+    authentication strategies (3LO, 2LO, and IAM), so your agent code handles n
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-07T18:03:45.305Z
+    published: Mon, 07 Dec 2026 16:54:18 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-security
+    suggested_type: null

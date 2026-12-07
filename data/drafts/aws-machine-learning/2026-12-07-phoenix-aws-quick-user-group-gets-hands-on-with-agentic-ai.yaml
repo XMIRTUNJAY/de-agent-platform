@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai
+  slug: phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai
+  type: reference
+  title: Phoenix AWS Quick User Group gets hands-on with agentic AI
+  description: The Phoenix Area AWS Quick User Group met at the Amazon PHX12
+    office in Tempe, Arizona for a live, hands-on workshop. Attendees built
+    agents, schedules, and workflows in AWS Quick, worked through the latest
+    releases, and shared their own use cases. This post recaps the day and sh
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-07T18:03:45.307Z
+    published: Mon, 07 Dec 2026 16:25:10 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+    suggested_type: tutorial

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-softmax-classifiers-never-say-none-until-you-train-on-no-ans
+  slug: why-softmax-classifiers-never-say-none-until-you-train-on-no-ans
+  type: reference
+  title: Why Softmax Classifiers Never Say "None" Until You Train on No-Answer Cases
+  description: An ablation on 7,537 cases shows a plain softmax with a threshold
+    falls to 61% right decisions, while models trained on no-answer cases reach
+    about 69%. The post Why Softmax Classifiers Never Say None Until You Train
+    on No-Answer Cases appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-07T18:04:04.026Z
+    published: Sat, 05 Dec 2026 15:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

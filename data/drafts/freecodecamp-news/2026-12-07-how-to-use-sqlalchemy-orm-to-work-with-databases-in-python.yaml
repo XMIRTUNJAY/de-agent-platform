@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-use-sqlalchemy-orm-to-work-with-databases-in-python
+  slug: how-to-use-sqlalchemy-orm-to-work-with-databases-in-python
+  type: reference
+  title: How to Use SQLAlchemy ORM to Work with Databases in Python
+  description: Python applications often store their data in relational databases.
+    When you write the SQL yourself, you also have to turn rows into objects,
+    link related records, and protect queries against SQL inje
+  category: cat-sql
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-07T18:04:02.588Z
+    published: Wed, 02 Dec 2026 16:40:20 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-python
+    suggested_type: tutorial

@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-high-performance-document-and-image-search-using-a-multi-tiered-
+  slug: high-performance-document-and-image-search-using-a-multi-tiered-
+  type: reference
+  title: High-performance document and image search using a multi-tiered cache
+    with Amazon Bedrock AgentCore and Amazon ElastiCache
+  description: "Conversational document agents re-download, re-extract, and
+    re-invoke vision models on every follow-up question, even when the document
+    has not changed. This post builds a multi-tiered cache on Amazon Bedrock
+    AgentCore and Amazon ElastiCache that processes each document once and "
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-07T18:03:45.305Z
+    published: Mon, 07 Dec 2026 17:08:31 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-expanding-ai-access-for-california-s-public-servants
+  slug: expanding-ai-access-for-california-s-public-servants
+  type: reference
+  title: Expanding AI access for California’s public servants
+  description: Eligible California state and local agencies can get ChatGPT
+    Enterprise with no monthly platform fee per user and 50% off usage. Learn
+    how to request a quote.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/expanding-ai-access-california-government
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/expanding-ai-access-california-government
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-07T18:03:57.647Z
+    published: Fri, 04 Dec 2026 16:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

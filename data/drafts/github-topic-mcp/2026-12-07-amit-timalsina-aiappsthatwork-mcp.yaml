@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-amit-timalsina-aiappsthatwork-mcp
+  slug: amit-timalsina-aiappsthatwork-mcp
+  type: mcp
+  title: amit-timalsina/aiappsthatwork-mcp
+  description: "Free MCP server for people building AI apps: real cost per AI
+    result, LLM prices, model switch costs, shutdown dates, A/B test sizes and
+    LLM-judge checks. No sign-up."
+  category: cat-agentic
+  tags:
+    - ai-costs
+    - claude-code
+    - cursor
+    - evals
+    - llm
+    - llm-as-a-judge
+    - llm-pricing
+    - mcp
+  url: https://github.com/amit-timalsina/aiappsthatwork-mcp
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/amit-timalsina/aiappsthatwork-mcp
+  github_url: https://github.com/amit-timalsina/aiappsthatwork-mcp
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-07T18:06:36.739Z
+    lane: extract

@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-phongguy-dbento
+  slug: phongguy-dbento
+  type: agent
+  title: PhongGuy/dbento
+  description: "Free, open-source native Rust database client: GPU-rendered
+    desktop app, CLI and read-only-by-default MCP server for Postgres, SQLite,
+    libSQL/Turso, MySQL/MariaDB, SQL Server, DuckDB, MongoDB, SurrealDB,
+    Redis/Valkey and DynamoDB, with S3 browsing and SSH tunnels."
+  category: cat-databases
+  tags:
+    - database-client
+    - database-gui
+    - desktop-app
+    - duckdb
+    - dynamodb
+    - gpui
+    - libsql
+    - mariadb
+  url: https://github.com/PhongGuy/dbento
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/PhongGuy/dbento
+  github_url: https://github.com/PhongGuy/dbento
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-07T18:07:34.944Z
+    lane: extract

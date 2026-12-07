@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-bkuriakose-labs-realtime-fraud-intelligence
+  slug: bkuriakose-labs-realtime-fraud-intelligence
+  type: reference
+  title: bkuriakose-labs/realtime-fraud-intelligence
+  description: "Streaming fraud-detection platform for card payments: real-time
+    features, risk scoring, account graph and an investigation dashboard. Kafka,
+    Spark/Flink, Iceberg, Redis, XGBoost, MLflow."
+  category: cat-streaming
+  tags: []
+  url: https://github.com/bkuriakose-labs/realtime-fraud-intelligence
+  publisher: GitHub topic — Iceberg tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/bkuriakose-labs/realtime-fraud-intelligence
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-12-07T18:07:11.051Z
+    published: 2026-12-07T18:03:01Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-streaming
+      - cat-lakehouse
+      - cat-spark
+    suggested_type: null

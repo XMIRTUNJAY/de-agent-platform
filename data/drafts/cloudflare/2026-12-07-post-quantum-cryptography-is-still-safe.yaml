@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-post-quantum-cryptography-is-still-safe
+  slug: post-quantum-cryptography-is-still-safe
+  type: reference
+  title: Post-quantum cryptography is still safe
+  description: Anthropic published new math on the lattice problems behind
+    post-quantum cryptography. The attacks need quantum computers that don't
+    exist, and runtimes longer than the life of the galaxy. Your encrypted data
+    and Internet connections are still safe. Here's what the research shows
+  category: cat-agentic
+  tags: []
+  url: https://blog.cloudflare.com/pq-is-still-safe/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/pq-is-still-safe/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-07T18:03:51.691Z
+    published: Tue, 01 Dec 2026 01:04:14 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

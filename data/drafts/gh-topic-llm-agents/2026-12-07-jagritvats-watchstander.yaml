@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jagritvats-watchstander
+  slug: jagritvats-watchstander
+  type: agent
+  title: jagritvats/watchstander
+  description: An AI on-call agent for Kubernetes that cites its evidence and acts
+    only within a written policy, and the fault-injection benchmark that grades
+    it.
+  category: cat-agentic
+  tags:
+    - benchmark
+    - incident-response
+    - kafka
+    - kubernetes
+    - llm-agents
+    - mcp
+    - on-call
+    - opentelemetry
+  url: https://github.com/jagritvats/watchstander
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/jagritvats/watchstander
+  github_url: https://github.com/jagritvats/watchstander
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-07T18:06:15.279Z
+    lane: extract

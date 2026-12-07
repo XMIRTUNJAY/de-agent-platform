@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-uniqaiapp-suno-producer
+  slug: uniqaiapp-suno-producer
+  type: skill
+  title: uniqaiapp/suno-producer
+  description: >-
+    Suno producer skill: write style prompts, meta-tags and lyric structure
+    ([Verse], [Chorus], [Bridge]) for Suno v4.5+ by genre, mood and language,
+    including Russian-language vocals. Claude Code skill + Cursor/Codex rules +
+    a stdlib lint for tag placement and prompt length. Промпты для Suno на
+    русском. By UniqAI.
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/uniqaiapp/suno-producer
+
+    cd suno-producer
+
+    python3 scripts/brief.py --genre synthwave --fuse "indie pop" --mood
+    melancholic --seed 7
+
+    python3 scripts/lyric_meter.py examples/lyrics/midnight-bus.txt
+
+    python3 scripts/suno_lint.py examples/lyrics/bad-tags.txt --style
+    examples/style/bad-style.txt
+
+    ```
+
+
+    The first command prints a style prompt with variants B and C, a `[Intro] …
+    [Outro]` structure and a lyric brief. The second prints syllables per line
+    and the rhyme scheme of every section of the sample song. The third fails
+    with three errors and nine warnings, each w
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-music
+    - claude-skills
+    - cursor-rules
+    - lyrics
+    - music-generation
+    - prompt-engineering
+    - russian
+  url: https://github.com/uniqaiapp/suno-producer
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/uniqaiapp/suno-producer
+  github_url: https://github.com/uniqaiapp/suno-producer
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-07T18:09:10.013Z
+    lane: extract

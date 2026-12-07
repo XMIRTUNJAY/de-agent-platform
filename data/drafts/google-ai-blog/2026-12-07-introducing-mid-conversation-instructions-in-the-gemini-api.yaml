@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-mid-conversation-instructions-in-the-gemini-api
+  slug: introducing-mid-conversation-instructions-in-the-gemini-api
+  type: reference
+  title: Introducing mid-conversation instructions in the Gemini API
+  description: Update system instructions and tools mid-conversation while
+    preserving your prompt cache.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-07T18:03:59.403Z
+    published: Thu, 03 Dec 2026 18:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

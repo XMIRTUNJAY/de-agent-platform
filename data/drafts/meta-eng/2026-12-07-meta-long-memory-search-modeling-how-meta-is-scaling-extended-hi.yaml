@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-meta-long-memory-search-modeling-how-meta-is-scaling-extended-hi
+  slug: meta-long-memory-search-modeling-how-meta-is-scaling-extended-hi
+  type: reference
+  title: "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History
+    Context for Ads Recommendation Modeling"
+  description: "Meta Long Memory Search Modeling is Meta’s machine learning (ML)
+    technology that leverages longer user engagement history to improve ads
+    recommendations and deliver value to people and our advertisers. This
+    modeling approach adapts retrieval-augmented generation (RAG) techniques "
+  category: cat-agentic
+  tags: []
+  url: https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-12-07T18:03:52.882Z
+    published: Fri, 04 Dec 2026 18:56:54 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

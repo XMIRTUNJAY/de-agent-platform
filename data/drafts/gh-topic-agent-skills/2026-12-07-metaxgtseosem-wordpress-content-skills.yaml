@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-metaxgtseosem-wordpress-content-skills
+  slug: metaxgtseosem-wordpress-content-skills
+  type: skill
+  title: METAXGTSEOSEM/wordpress-content-skills
+  description: >-
+    WordPress content skills for SEO and GEO: research, article writing,
+    fact-checking, and human editing. Product pages and case studies on the
+    roadmap.
+
+
+    Install (from source README):
+
+    1. Install the complete `skills/independent-site-article/` folder and the
+       required Language Editor listed below.
+    2. Copy the [example
+    brief](examples/project-management-tool-article/brief.md) or write
+       your own.
+    3. Ask the agent:
+
+
+    ```text
+
+    Use independent-site-article.
+
+
+    Brief: [paste or link your brief]
+
+    Market: [country]
+
+    Audience role/decision authority: [procurement, owner, engineer, operator,
+    end user]
+
+    Business model: [B2B or B2C]
+
+    Content type: [if known, or ask the Skill to infer one]
+
+    Competitor URL/brand: [optional reference, not a template to copy]
+
+    Existing cluster/pages: [sitemap or 
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-search
+    - case-studies
+    - content-marketing
+    - content-writing
+    - copywriting
+    - generative-engine-optimization
+    - geo
+  url: https://github.com/METAXGTSEOSEM/wordpress-content-skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/METAXGTSEOSEM/wordpress-content-skills
+  github_url: https://github.com/METAXGTSEOSEM/wordpress-content-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/cluster-architecture/SKILL.md
+    - skills/independent-site-article/SKILL.md
+    - skills/independent-site-product-page/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-07T18:06:13.348Z
+    lane: extract

@@ -1,0 +1,38 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-essentras-git-essentras-claude-plugin
+  slug: essentras-git-essentras-claude-plugin
+  type: skill
+  title: essentras-git/essentras-claude-plugin
+  description: "Essentras SEO plugin for Claude Code: 4 skills plus the Essentras
+    MCP server for AI visibility (GEO), domain authority, the sources AI answers
+    cite, keyword ideas and press placements. Read-only, no API key."
+  category: cat-agentic
+  tags:
+    - ai-visibility
+    - claude
+    - claude-code
+    - claude-plugin
+    - claude-skills
+    - digital-pr
+    - domain-authority
+    - geo
+  url: https://github.com/essentras-git/essentras-claude-plugin
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/essentras-git/essentras-claude-plugin
+  github_url: https://github.com/essentras-git/essentras-claude-plugin
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/ai-citable-article/SKILL.md
+    - skills/authority-check/SKILL.md
+    - skills/check-ai-visibility/SKILL.md
+    - skills/find-where-to-get-cited/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-07T18:09:05.324Z
+    lane: extract

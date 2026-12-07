@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-
+  slug: co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-
+  type: reference
+  title: Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS
+  description: "Memory caps and client priorities let Qwen3.8-27B run beside a ViT
+    training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less
+    training throughput. The post Co-Locate LLM Inference and Training on Shared
+    GPUs with NVIDIA MPS appeared first on Towards Data Science ."
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-07T18:04:04.025Z
+    published: Sun, 06 Dec 2026 15:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-production-operations
+    suggested_type: tutorial

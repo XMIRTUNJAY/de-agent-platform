@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-intuit-and-openai-build-nightfalcon-to-secure-complex-workflows
+  slug: intuit-and-openai-build-nightfalcon-to-secure-complex-workflows
+  type: reference
+  title: Intuit and OpenAI build NightFalcon to secure complex workflows
+  description: NightFalcon combines Intuit’s business context with OpenAI’s cyber
+    capabilities to automate investigations and guide remediation.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/intuit
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/intuit
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-07T18:03:57.647Z
+    published: Thu, 03 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

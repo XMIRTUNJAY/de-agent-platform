@@ -1,0 +1,70 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mullassery-statguardian
+  slug: mullassery-statguardian
+  type: agent
+  title: Mullassery/StatGuardian
+  description: >-
+    Fast, declarative data quality framework (Rust). Schema validation, drift
+    detection, anomaly detection. Pandas/Polars/DuckDB support.
+
+
+    Install (from source README):
+
+    ```python
+
+    import polars as pl
+
+    import statguardian
+
+
+    contract = statguardian.DataContract.from_dsl("""
+
+    dataset orders {
+        schema {
+            order_id: string, not_null, unique
+            amount:   float,  positive
+            status:   string, not_null, enum=["pending","paid","cancelled"]
+        }
+        quality {
+            completeness(order_id) > 0.999
+        }
+    }
+
+    """)
+
+
+    df = pl.read_parquet("orders.parquet")
+
+    report = statguardian.execute(contract, df)
+
+    print(report.summary())
+
+    print(f"Passed: {report.passed}")
+
+    ```
+  category: cat-governance
+  tags:
+    - anomaly-detection
+    - data-contracts
+    - data-engineering
+    - data-quality
+    - data-validation
+    - datacontract
+    - datacontracts
+    - datadrift
+  url: https://github.com/Mullassery/StatGuardian
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/Mullassery/StatGuardian
+  github_url: https://github.com/Mullassery/StatGuardian
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-07T18:08:00.078Z
+    lane: extract

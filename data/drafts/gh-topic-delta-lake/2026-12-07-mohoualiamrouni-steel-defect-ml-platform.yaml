@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mohoualiamrouni-steel-defect-ml-platform
+  slug: mohoualiamrouni-steel-defect-ml-platform
+  type: agent
+  title: mohoualiamrouni/steel-defect-ml-platform
+  description: >-
+    ML and MLOps platform for steel surface defect analytics: active learning
+    with a paired A/B promotion gate, defect regrouping, severity and
+    cutting-plan optimization, self-supervised open-set detection, coil flatness
+    clustering. Databricks, Delta Lake, MLflow. Evaluated on synthetic data and
+    NEU-DET.
+
+
+    Install (from source README):
+
+    On a machine without a GPU, install the CPU build of PyTorch first, as CI
+    does:
+
+    `pip install torch torchvision --index-url
+    https://download.pytorch.org/whl/cpu`. Then:
+
+
+    ```bash
+
+    pip install -r requirements.txt pytest   # core ML deps (pyspark/delta come
+    from the Databricks Runtime)
+
+    pytest -q                                # tests of every package; those
+    marked e2e run whole pipelines (-m "not e2e" skips them)
+
+    python -m steeldefect_platform.demo_industrialization
+
+    ```
+
+
+    The last command replays the platform's operational guarantees on synthetic
+    data:
+
+    data-quality gate and dead-letter, idempotent i
+  category: cat-lakehouse
+  tags:
+    - ab-testing
+    - active-learning
+    - clustering
+    - computer-vision
+    - databricks
+    - defect-detection
+    - delta-lake
+    - machine-learning
+  url: https://github.com/mohoualiamrouni/steel-defect-ml-platform
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/mohoualiamrouni/steel-defect-ml-platform
+  github_url: https://github.com/mohoualiamrouni/steel-defect-ml-platform
+  license: MIT
+  install_command: pip install torch
+  install_candidates:
+    - pip install torch
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-12-07T18:07:27.732Z
+    lane: extract

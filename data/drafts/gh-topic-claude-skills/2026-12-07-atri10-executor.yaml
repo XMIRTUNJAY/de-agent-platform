@@ -1,0 +1,78 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-atri10-executor
+  slug: atri10-executor
+  type: skill
+  title: Atri10/executor
+  description: >-
+    Agent-orchestration framework for coding agents: a journaled,
+    schema-enforced state machine that makes every claim carry evidence. 13
+    phase skills; Claude Code, Codex, Cursor, omp, Devin, and Pi adapters.
+
+
+    Install (from source README):
+
+    Distribution is an adapter over the runtime. The repository is an
+
+    [Agent Skill](https://agentskills.io/) bundle — 13 skills under `skills/`,
+    with
+
+    the Python engine shipped inside the `executor` skill at
+
+    `skills/executor/scripts/lib/executor/` — so installing for a skill harness
+    is
+
+    a copy, not a package build. Python 3.11+ is the only requirement; the
+    engine
+
+    is standard library only. The launcher resolves the engine relative to
+    itself,
+
+    so no `pip`, virtualenv, `PYTHONPATH`, or command on `PATH` is needed:
+
+
+    ```bash
+
+    python3 ~/.agents/skills/executor/scripts/executor --version   # 3.0.0
+
+    ```
+
+
+
+    ```b
+  category: cat-agentic
+  tags:
+    - agent-framework
+    - agent-orchestration
+    - agent-skills
+    - agentic-ai
+    - agentic-coding
+    - agentic-workflows
+    - ai-agents
+    - ai-coding-agent
+  url: https://github.com/Atri10/executor
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/Atri10/executor
+  github_url: https://github.com/Atri10/executor
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/executor-architecture/SKILL.md
+    - skills/executor-brainstorm/SKILL.md
+    - skills/executor-critique/SKILL.md
+    - skills/executor-discovery/SKILL.md
+    - skills/executor-execution/SKILL.md
+    - skills/executor-handoff/SKILL.md
+    - skills/executor-initiative/SKILL.md
+    - skills/executor-plan-regression/SKILL.md
+    - skills/executor-planning/SKILL.md
+    - skills/executor-review/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-07T18:09:04.411Z
+    lane: extract

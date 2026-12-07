@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-openalex-went-from-week-long-batches-to-daily-releases-on-da
+  slug: how-openalex-went-from-week-long-batches-to-daily-releases-on-da
+  type: reference
+  title: How OpenAlex went from week-long batches to daily releases on Databricks
+  description: OpenAlex is a non-profit that develops a free and open catalog of
+    the world's research...
+  category: cat-databricks
+  tags: []
+  url: https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/how-openalex-went-week-long-batches-daily-releases-databricks
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-12-07T18:03:48.709Z
+    published: Thu, 03 Dec 2026 17:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databricks
+    suggested_type: null

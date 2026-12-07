@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ycxialing-sys-fansai-taste-skills
+  slug: ycxialing-sys-fansai-taste-skills
+  type: skill
+  title: ycxialing-sys/fansai-taste-skills
+  description: >-
+    A cross-media brand taste agent: aesthetics, texture, emotional value.
+    跨媒介的品牌审美 agent。
+
+
+    Install (from source README):
+
+    **Claude Code**
+
+
+    ```
+
+    /plugin marketplace add ycxialing-sys/fansai-taste-skills
+
+    /plugin install fansai-taste-skills@fansai
+
+    ```
+
+
+    **Devin**
+
+
+    ```
+
+    devin plugins install ycxialing-sys/fansai-taste-skills
+
+    ```
+
+
+    **Any tool that reads `skills/<name>/SKILL.md`**: install from this repo, or
+    copy the three folders into your skills directory.
+  category: cat-agentic
+  tags:
+    - aesthetics
+    - agent-skills
+    - ai-design
+    - brand
+    - claude-code
+    - claude-skills
+    - design
+    - devin
+  url: https://github.com/ycxialing-sys/fansai-taste-skills
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/ycxialing-sys/fansai-taste-skills
+  github_url: https://github.com/ycxialing-sys/fansai-taste-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/fansai-design/SKILL.md
+    - skills/fansai-film/SKILL.md
+    - skills/fansai-taste/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-07T18:09:08.274Z
+    lane: extract

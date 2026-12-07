@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-tartinerlabs-skills
+  slug: tartinerlabs-skills
+  type: skill
+  title: tartinerlabs/skills
+  description: >+
+    20 free agent skills for Claude Code, Codex, Cursor, OpenCode and
+    Antigravity: design and accessibility reviews, App Store launches, safer
+    commits and PRs, security checks and tidier code.
+
+
+    Install (from source README):
+
+    Every channel except skills.sh installs a whole collection. The [directory
+    site](https://skills.tartinerlabs.com) reads these steps from
+    [`channels.ts`](apps/web/src/lib/channels.ts); change both together.
+
+
+    **[Claude Code](https://code.claude.com/docs/en/discover-plugins)**
+
+
+    ```bash
+
+    claude plugin marketplace add tartinerlabs/skills
+
+
+    claude plugin install workflow@tartinerlabs
+
+    claude plugin install quality@tartinerlabs
+
+    claude plugin install security@tartinerlabs
+
+    claude plugin install tooling@tartinerlabs
+
+    claude plugin install design@tartinerlabs
+
+    claude plugin install business@tartinerlabs
+
+    ```
+
+  category: cat-agentic
+  tags:
+    - accessibility
+    - agent-skills
+    - ai-agents
+    - automation
+    - claude
+    - claude-code
+    - claude-code-skills
+    - claude-skills
+  url: https://github.com/tartinerlabs/skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/tartinerlabs/skills
+  github_url: https://github.com/tartinerlabs/skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/next-performance/SKILL.md
+    - .agents/skills/portless/SKILL.md
+    - plugins/business/skills/business-report/SKILL.md
+    - plugins/business/skills/fact-check/SKILL.md
+    - plugins/business/skills/idea-validation/SKILL.md
+    - plugins/business/skills/monetisation/SKILL.md
+    - plugins/business/skills/pricing/SKILL.md
+    - plugins/business/skills/proposal/SKILL.md
+    - plugins/design/skills/accessibility/SKILL.md
+    - plugins/design/skills/apple-featuring/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-07T18:06:11.591Z
+    lane: extract

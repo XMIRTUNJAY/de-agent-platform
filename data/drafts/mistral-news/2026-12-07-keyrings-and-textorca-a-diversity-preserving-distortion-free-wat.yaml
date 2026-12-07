@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-keyrings-and-textorca-a-diversity-preserving-distortion-free-wat
+  slug: keyrings-and-textorca-a-diversity-preserving-distortion-free-wat
+  type: reference
+  title: "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark
+    and a stronger detector, served under speculative decoding"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://mistral.ai/news/keyrings-textorca-watermark/
+  publisher: Mistral AI News
+  kind: blog
+  why: null
+  source_url: https://mistral.ai/news/keyrings-textorca-watermark/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: mistral-news
+    extracted_at: 2026-12-07T18:03:58.146Z
+    published: Wed, 02 Dec 2026 10:46:44 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-streaming
+    suggested_type: null

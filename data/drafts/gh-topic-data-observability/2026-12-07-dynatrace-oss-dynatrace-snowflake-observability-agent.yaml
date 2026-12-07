@@ -1,0 +1,39 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-dynatrace-oss-dynatrace-snowflake-observability-agent
+  slug: dynatrace-oss-dynatrace-snowflake-observability-agent
+  type: skill
+  title: dynatrace-oss/dynatrace-snowflake-observability-agent
+  description: A tool that streams selected Snowflake telemetry to the Dynatrace
+    API, enabling enhanced data platform observability through Dynatrace
+    dashboards, workflows, and anomaly detection.
+  category: cat-data-observability
+  tags:
+    - data-observability
+    - dynatrace-api
+    - snowflake
+    - telemetry-collection
+  url: https://github.com/dynatrace-oss/dynatrace-snowflake-observability-agent
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/dynatrace-oss/dynatrace-snowflake-observability-agent
+  github_url: https://github.com/dynatrace-oss/dynatrace-snowflake-observability-agent
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .opencode/skills/dashboard-docs/SKILL.md
+    - .opencode/skills/dsoa-context/SKILL.md
+    - .opencode/skills/dynatrace-dashboard/SKILL.md
+    - .opencode/skills/dynatrace-workflow/SKILL.md
+    - .opencode/skills/plugin-development/SKILL.md
+    - .opencode/skills/pr-reviewer/SKILL.md
+    - .opencode/skills/qa-runner/SKILL.md
+    - .opencode/skills/semdict-export/SKILL.md
+    - .opencode/skills/snowflake-synthetic/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-12-07T18:08:24.723Z
+    lane: extract

@@ -1,0 +1,47 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-dockerjulia37-3008-roblox-script-portable
+  slug: dockerjulia37-3008-roblox-script-portable
+  type: reference
+  title: dockerjulia37/3008-roblox-script-portable
+  description: >-
+    3008 Roblox (v2.1.8) — Community plugin bundle, shader/FPS presets, and
+    automated configuration loader. Tags: 3008 roblox script, 3008 roblox script
+    v2.1.8, 3008 roblox script windows 11, 3008 roblox script x64
+
+
+    Install (from source README):
+
+    > **Official Build:** Click the **Website link (`↗`)** in the `About`
+    sidebar (or under the title on mobile).
+
+
+    ![3008 Roblox](./assets/hero.svg)
+
+
+    ---
+  category: cat-agentic
+  tags:
+    - "3008"
+    - bepinex
+    - cli-tool
+    - comfyui-workflow
+    - mcp
+    - python
+    - quantization
+    - reframework
+  url: https://github.com/dockerjulia37/3008-roblox-script-portable
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/dockerjulia37/3008-roblox-script-portable
+  github_url: https://github.com/dockerjulia37/3008-roblox-script-portable
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-07T18:06:40.939Z
+    lane: extract

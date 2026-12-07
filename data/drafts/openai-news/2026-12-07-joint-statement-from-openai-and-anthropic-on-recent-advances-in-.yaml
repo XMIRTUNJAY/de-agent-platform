@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-joint-statement-from-openai-and-anthropic-on-recent-advances-in-
+  slug: joint-statement-from-openai-and-anthropic-on-recent-advances-in-
+  type: reference
+  title: Joint statement from OpenAI and Anthropic on recent advances in cryptography
+  description: OpenAI and Anthropic report weaknesses in some cryptography used
+    online and support faster adoption of NIST’s post-quantum standards, which
+    are unaffected.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/joint-statement-recent-advances-cryptography
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/joint-statement-recent-advances-cryptography
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-07T18:03:57.646Z
+    published: Sat, 05 Dec 2026 09:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

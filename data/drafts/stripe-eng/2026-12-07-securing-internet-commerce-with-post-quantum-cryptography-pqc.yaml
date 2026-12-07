@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-securing-internet-commerce-with-post-quantum-cryptography-pqc
+  slug: securing-internet-commerce-with-post-quantum-cryptography-pqc
+  type: reference
+  title: Securing internet commerce with post-quantum cryptography (PQC)
+  description: To balance the urgency of PQC migration with the reliability Stripe
+    users expect, we’re accelerating our rollout of PQC support over the coming
+    weeks. Stripe expects to support post-quantum key exchange algorithms for
+    compatible clients across our customer-facing dashboard and AP
+  category: cat-reliability
+  tags: []
+  url: https://stripe.com/blog/pqc
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/pqc
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-12-07T18:03:55.011Z
+    published: Thu, 03 Dec 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-reliability
+    suggested_type: null

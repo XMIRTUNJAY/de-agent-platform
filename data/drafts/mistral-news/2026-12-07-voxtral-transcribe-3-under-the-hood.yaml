@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-voxtral-transcribe-3-under-the-hood
+  slug: voxtral-transcribe-3-under-the-hood
+  type: reference
+  title: "Voxtral Transcribe 3: Under the hood."
+  description: Voxtral Transcribe 3 achieves state-of-the-art transcription and
+    diarization with support for more than 50 languages. It provides fast,
+    accurate and realtime transcriptions to a global audience.
+  category: cat-agentic
+  tags: []
+  url: https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/
+  publisher: Mistral AI News
+  kind: blog
+  why: null
+  source_url: https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: mistral-news
+    extracted_at: 2026-12-07T18:03:58.146Z
+    published: Tue, 01 Dec 2026 12:00:23 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

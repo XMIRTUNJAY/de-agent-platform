@@ -1,0 +1,64 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-agent-station-herdr-orchestration
+  slug: agent-station-herdr-orchestration
+  type: skill
+  title: agent-station/herdr-orchestration
+  description: >-
+    Your coding agent leads a team of Claude Code and Codex workers. A herdr
+    plugin.
+
+
+    Install (from source README):
+
+    ```sh
+
+    herdr plugin install agent-station/herdr-orchestration
+
+    ```
+
+
+    Then, in a herdr pane, tell your agent what you want and that it should use
+    horch:
+
+
+    > Use horch to run this as a team (see `horch help`). Split it into tasks:
+    the API change, the form, and the e2e test that depends on both. Start Codex
+    workers in ~/src/app and keep me posted.
+
+
+    The lead runs `horch preflight` and asks you once for whatever needs a
+    person, then `horch init`, `horch add` and `horch start`, and ends its turn.
+    When a worker writes, horch types this into the lead's pane:
+
+
+    ```
+
+    [horch] 1 unread message(s) in run r1204-1
+  category: cat-agentic
+  tags:
+    - agent-orchestration
+    - ai-agents
+    - claude-code
+    - codex
+    - coding-agents
+    - git-worktree
+    - herdr-plugin
+    - multi-agent
+  url: https://github.com/agent-station/herdr-orchestration
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/agent-station/herdr-orchestration
+  github_url: https://github.com/agent-station/herdr-orchestration
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/verify/SKILL.md
+    - skills/herdr-orchestration/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-07T18:05:51.713Z
+    lane: extract

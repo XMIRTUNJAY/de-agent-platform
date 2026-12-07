@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-more-agents-fewer-blind-spots-inside-github-copilot-code-review
+  slug: more-agents-fewer-blind-spots-inside-github-copilot-code-review
+  type: reference
+  title: "More agents, fewer blind spots: Inside GitHub Copilot code review"
+  description: "How Copilot code review combines independent AI reviewers to find
+    more bugs with less noise. The post More agents, fewer blind spots: Inside
+    GitHub Copilot code review appeared first on The GitHub Blog ."
+  category: cat-agentic
+  tags: []
+  url: https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-07T18:03:52.335Z
+    published: Mon, 30 Nov 2026 17:30:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

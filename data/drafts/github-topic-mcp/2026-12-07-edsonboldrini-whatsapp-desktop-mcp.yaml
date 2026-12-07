@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-edsonboldrini-whatsapp-desktop-mcp
+  slug: edsonboldrini-whatsapp-desktop-mcp
+  type: mcp
+  title: edsonboldrini/whatsapp-desktop-mcp
+  description: |-
+    Read-only MCP server that lets Claude read your WhatsApp for Mac chats, photos and voice notes. One-line install, no QR code.
+
+    Install (from source README):
+    Run this in Terminal:
+
+    ```sh
+    curl -fsSL https://raw.githubusercontent.com/edsonboldrini/whatsapp-desktop-mcp/main/install.sh | sh
+    ```
+
+    The installer downloads `server.py` to `~/.local/share/whatsapp-desktop-mcp/`, checks that it can read your chats, and adds a `whatsapp` server to Claude Code and Claude Desktop. macOS may ask whether Terminal can access data from other apps: click **Allow**.
+
+    Then start a new Claude Code session, or quit and reopen Claude Desktop. macOS asks each app separately, so Claude Desktop shows the same prompt the first time it reads your chats.
+
+
+    To update, run the in
+  category: cat-agentic
+  tags:
+    - claude
+    - macos
+    - mcp
+    - whatsapp
+  url: https://github.com/edsonboldrini/whatsapp-desktop-mcp
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/edsonboldrini/whatsapp-desktop-mcp
+  github_url: https://github.com/edsonboldrini/whatsapp-desktop-mcp
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-07T18:06:41.623Z
+    lane: extract

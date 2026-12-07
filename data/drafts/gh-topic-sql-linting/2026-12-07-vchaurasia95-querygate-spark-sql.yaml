@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-vchaurasia95-querygate-spark-sql
+  slug: vchaurasia95-querygate-spark-sql
+  type: agent
+  title: vchaurasia95/querygate-spark-sql
+  description: >-
+    Catch Spark SQL bugs before they run: deterministic rules (~1 ms, no API
+    key) plus an optional LLM reviewer for silent wrong-answer bugs. CLI, Python
+    API and pre-commit hook.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install querygate-spark          # parser + rules only (no network, no
+    API key)
+
+    pip install "querygate-spark[llm]"   # adds the LLM reviewer (LiteLLM)
+
+    ```
+
+
+    Python 3.10+.
+
+
+    **LLM mode needs the `[llm]` extra.** The plain `pip install
+    querygate-spark` does not include LiteLLM, so even
+
+    with an API key set, `--mode auto` stays rules-only and `--mode llm` /
+    `validate(sql, mode="llm")` returns
+
+    `error` ("litellm is not installed"). Install `querygate-spark[llm]` (or
+    `pip install litellm`) to use the LLM
+
+    reviewer.
+
+
+
+
+    Needs [pipx](https://pipx.pypa.io) (or use `uvx --from querygate-spark que
+  category: cat-sql
+  tags:
+    - apache-spark
+    - ci-cd
+    - data-engineering
+    - data-quality
+    - linter
+    - llm
+    - pre-commit
+    - pre-commit-hook
+  url: https://github.com/vchaurasia95/querygate-spark-sql
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/vchaurasia95/querygate-spark-sql
+  github_url: https://github.com/vchaurasia95/querygate-spark-sql
+  license: Apache-2.0
+  install_command: pip install querygate-spark
+  install_candidates:
+    - pip install querygate-spark
+    - pip install litellm
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-12-07T18:09:21.353Z
+    lane: extract

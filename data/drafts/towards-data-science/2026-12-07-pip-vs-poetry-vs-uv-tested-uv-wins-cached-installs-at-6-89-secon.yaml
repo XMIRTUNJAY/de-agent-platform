@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-6-89-secon
+  slug: pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-6-89-secon
+  type: reference
+  title: "pip vs. Poetry vs. uv, Tested: uv Wins Cached Installs at 6.89 Seconds"
+  description: "Five runs on Windows 11 with Python 3.12 timed cold installs,
+    cached installs, and lockfile syncs for a NumPy, Pandas, and JupyterLab
+    project. The post pip vs. Poetry vs. uv, Tested: uv Wins Cached Installs at
+    6.89 Seconds appeared first on Towards Data Science ."
+  category: cat-python
+  tags: []
+  url: https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-07T18:04:04.024Z
+    published: Mon, 07 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+      - cat-streaming
+    suggested_type: tutorial

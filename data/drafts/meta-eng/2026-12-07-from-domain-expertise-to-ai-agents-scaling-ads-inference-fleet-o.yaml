@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-o
+  slug: from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-o
+  type: reference
+  title: "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet
+    Optimization at Meta"
+  description: We’re introducing the Ads Serving Efficiency Agent (ASEA), a
+    top-level orchestration agent that coordinates capacity optimization in
+    Meta’s ads inference fleet. ASEA empowers engineers to scale inference
+    optimization faster and more efficiently. In its first four months, ASEA con
+  category: cat-agentic
+  tags: []
+  url: https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-12-07T18:03:52.881Z
+    published: Mon, 07 Dec 2026 17:00:57 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-data-formats
+      - cat-airflow
+    suggested_type: null

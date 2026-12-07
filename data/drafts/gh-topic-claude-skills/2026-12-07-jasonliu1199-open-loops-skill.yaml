@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jasonliu1199-open-loops-skill
+  slug: jasonliu1199-open-loops-skill
+  type: skill
+  title: jasonliu1199/open-loops-skill
+  description: >-
+    Agent Skill that tracks what you still owe someone or are waiting on:
+    unanswered messages, promises, deadlines. Works with any SKILL.md-compatible
+    agent.
+
+
+    Install (from source README):
+
+    Copy the `open-loops` folder into the skills folder your agent reads. A few
+    examples:
+
+
+    | Agent | Where |
+
+    | --- | --- |
+
+    | Claude Code | `~/.claude/skills/open-loops/` (all projects) or
+    `.claude/skills/open-loops/` (one project) |
+
+    | Claude apps | Upload the folder as a zip under Settings → Capabilities →
+    Skills |
+
+    | Rakazo | Skills → **From GitHub**, then paste this repository's URL |
+
+    | Other agents | That agent's skills folder. Many read `~/.agents/skills/`
+    or `.agents/skills/`. Check its docs. |
+
+
+    Then ask, for example:
+
+
+    - "What do I still need to reply to?"
+
+    - "I'll send Bob the slides on Friday
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-skills
+    - productivity
+  url: https://github.com/jasonliu1199/open-loops-skill
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/jasonliu1199/open-loops-skill
+  github_url: https://github.com/jasonliu1199/open-loops-skill
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - open-loops/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-07T18:09:03.557Z
+    lane: extract

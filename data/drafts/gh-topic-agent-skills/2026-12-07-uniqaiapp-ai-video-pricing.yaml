@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-uniqaiapp-ai-video-pricing
+  slug: uniqaiapp-ai-video-pricing
+  type: reference
+  title: uniqaiapp/ai-video-pricing
+  description: "AI video pricing tracker: price per second and per clip for Kling
+    3.0, Veo 3, Runway, Luma, Pika, MiniMax Hailuo, Seedance, Higgsfield and
+    UniqAI, from each vendor's own pricing page with URL and chec"
+  category: cat-agentic
+  tags: []
+  url: https://github.com/uniqaiapp/ai-video-pricing
+  publisher: GitHub topic — agent-skills
+  kind: blog
+  why: null
+  source_url: https://github.com/uniqaiapp/ai-video-pricing
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-07T18:06:08.902Z
+    published: 2026-12-07T18:03:36Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

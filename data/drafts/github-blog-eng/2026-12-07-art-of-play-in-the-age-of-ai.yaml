@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-art-of-play-in-the-age-of-ai
+  slug: art-of-play-in-the-age-of-ai
+  type: reference
+  title: Art of play in the age of AI
+  description: Now that code ships faster than ever, you have more time to spend
+    on projects just for the fun of it. Here’s what we can learn through that
+    process as developers. The post Art of play in the age of AI appeared first
+    on The GitHub Blog .
+  category: null
+  tags: []
+  url: https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-07T18:03:52.335Z
+    published: Wed, 25 Nov 2026 16:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

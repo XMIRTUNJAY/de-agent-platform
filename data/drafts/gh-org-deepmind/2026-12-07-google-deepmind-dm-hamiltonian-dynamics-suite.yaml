@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-deepmind-dm-hamiltonian-dynamics-suite
+  slug: google-deepmind-dm-hamiltonian-dynamics-suite
+  type: reference
+  title: google-deepmind/dm_hamiltonian_dynamics_suite
+  description: >-
+    Install (from source README):
+
+    All package requirements are listed in `requirements.txt`. To install the
+    code
+
+    run in your shell the following commands:
+
+
+    ```shell
+
+    git clone https://github.com/deepmind/dm_hamiltonian_dynamics_suite
+
+    pip install -r ./dm_hamiltonian_dynamics_suite/requirements.txt
+
+    pip install ./dm_hamiltonian_dynamics_suite
+
+    pip install --upgrade "jax[XXX]"
+
+    ```
+
+
+    where `XXX` is the correct type of accelerator that you have on your
+    machine.
+
+    Note that if you are using a GPU you might need `XXX` to also include the
+
+    correct version of CUDA and cuDNN installed on your machine.
+
+    For more details please read [here](https:
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/dm_hamiltonian_dynamics_suite
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/dm_hamiltonian_dynamics_suite
+  github_url: https://github.com/google-deepmind/dm_hamiltonian_dynamics_suite
+  license: Apache-2.0
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+    - pip install ./dm_hamiltonian_dynamics_suite
+    - pip install --upgrade
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-12-07T18:04:42.531Z
+    lane: extract

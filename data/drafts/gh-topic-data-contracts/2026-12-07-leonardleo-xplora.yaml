@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-leonardleo-xplora
+  slug: leonardleo-xplora
+  type: reference
+  title: LeonardLeo/Xplora
+  description: A Python framework for auditable data readiness, combining data
+    investigation, validation, preprocessing, statistical analysis and
+    reproducible transformations with evidence-linked decisions, verifica
+  category: cat-python
+  tags: []
+  url: https://github.com/LeonardLeo/Xplora
+  publisher: GitHub topic — data contracts
+  kind: blog
+  why: null
+  source_url: https://github.com/LeonardLeo/Xplora
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-07T18:08:03.161Z
+    published: 2026-12-07T15:25:29Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: null

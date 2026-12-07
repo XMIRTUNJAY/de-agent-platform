@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-iamashraf-call-insights
+  slug: iamashraf-call-insights
+  type: mcp
+  title: iamashraf/call-insights
+  description: "Multi-model call analysis for FreeSWITCH, all local: Whisper
+    transcribes, an analyzer LLM scores the call with quoted evidence, and a
+    judge LLM reviews it."
+  category: cat-agentic
+  tags:
+    - call-analytics
+    - contact-center
+    - freeswitch
+    - kamailio
+    - llm-agents
+    - llm-as-a-judge
+    - llm-evaluation
+    - local-llm
+  url: https://github.com/iamashraf/call-insights
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/iamashraf/call-insights
+  github_url: https://github.com/iamashraf/call-insights
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-07T18:06:16.028Z
+    lane: extract

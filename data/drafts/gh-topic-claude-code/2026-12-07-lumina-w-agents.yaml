@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-lumina-w-agents
+  slug: lumina-w-agents
+  type: reference
+  title: lumina-w/agents
+  description: "Lúmina W Agents: reusable GitHub workflows for the Claude dev, QA,
+    code review and docs sync agents."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/lumina-w/agents
+  publisher: GitHub topic — claude-code
+  kind: blog
+  why: null
+  source_url: https://github.com/lumina-w/agents
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-07T18:05:55.024Z
+    published: 2026-12-07T18:04:43Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

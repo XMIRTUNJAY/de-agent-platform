@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-hund45-jam
+  slug: hund45-jam
+  type: reference
+  title: Hund45/jam
+  description: "Run the AI coding CLIs you already use (Claude Code, Codex,
+    Gemini, Copilot, OpenCode, Nemotron) as one team in one terminal: shared
+    chat, task board with dependencies and locks, live progress, cross-"
+  category: cat-agentic
+  tags: []
+  url: https://github.com/Hund45/jam
+  publisher: GitHub topic — claude-code
+  kind: blog
+  why: null
+  source_url: https://github.com/Hund45/jam
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-07T18:05:49.827Z
+    published: 2026-12-07T18:05:07Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-streaming
+    suggested_type: null

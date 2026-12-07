@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-know-before-you-alter-comparing-mysql-schemas-with-pt-schema-dif
+  slug: know-before-you-alter-comparing-mysql-schemas-with-pt-schema-dif
+  type: reference
+  title: "Know Before You ALTER: Comparing MySQL Schemas with pt-schema-diff"
+  description: Every MySQL team has more than one copy of its schema. There’s
+    production, a staging server, a QA box, a developer’s laptop, the schema
+    file in git and the dump someone took before last year’s migration. They’re
+    all supposed to match, and they never quite do. A column was widened
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/know-before-you-alter-comparing-mysql-schemas-with-pt-schema-diff/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/know-before-you-alter-comparing-mysql-schemas-with-pt-schema-diff/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-12-07T18:04:24.059Z
+    published: Fri, 04 Dec 2026 06:30:50 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-production-operations
+    suggested_type: runbook

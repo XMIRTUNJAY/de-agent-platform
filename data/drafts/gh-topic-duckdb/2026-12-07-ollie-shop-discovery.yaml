@@ -1,0 +1,53 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ollie-shop-discovery
+  slug: ollie-shop-discovery
+  type: skill
+  title: ollie-shop/discovery
+  description: |-
+    Experience discovery for checkouts and storefronts: reads your analytics, browses like your shoppers, and hands you sized, falsifiable, segment-targeted hypotheses. Rust CLI + TUI, any LLM.
+
+    Install (from source README):
+    macOS and Linux:
+
+    ```bash
+    curl -LsSf https://github.com/ollie-shop/discovery/releases/download/v0.1.0-rc.2/discovery-ai-installer.sh | sh
+    ```
+
+    Windows (PowerShell):
+
+    ```powershell
+    powershell -ExecutionPolicy Bypass -c "irm https://github.com/ollie-shop/discovery/releases/download/v0.1.0-rc.2/discovery-ai-installer.ps1 | iex"
+    ```
+
+    The installers put `discovery` in `~/.local/bin`. With Rust, `cargo install discovery-ai
+    --version 0.1.0-rc.2 --locked` works too, but compiles DuckDB from source (a few minutes).
+    Binaries and checksums for every release are on the
+    [releases page](https://github.com/o
+  category: cat-agentic
+  tags:
+    - ab-testing
+    - ai-agents
+    - analytics
+    - checkout
+    - cli
+    - conversion-optimization
+    - cro
+    - duckdb
+  url: https://github.com/ollie-shop/discovery
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/ollie-shop/discovery
+  github_url: https://github.com/ollie-shop/discovery
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - integrations/claude-code/skills/discovery/SKILL.md
+    - integrations/skills/discovery/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-07T18:07:33.948Z
+    lane: extract

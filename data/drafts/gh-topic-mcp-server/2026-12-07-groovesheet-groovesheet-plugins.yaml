@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-groovesheet-groovesheet-plugins
+  slug: groovesheet-groovesheet-plugins
+  type: skill
+  title: groovesheet/groovesheet-plugins
+  description: >-
+    GrooveSheet, the AI sheet music assistant, as a plugin for ChatGPT, Claude,
+    Claude Code, Codex, Gemini CLI, Cursor and Cline, with 17 free local music
+    tools (no account)
+
+
+    Install (from source README):
+
+    | App | How |
+
+    | --- | --- |
+
+    | ChatGPT | Settings > Apps > Advanced > Developer mode, create an app with
+    `https://api.groovesheet.net/mcp`, sign in. [Steps](docs/chatgpt.md) |
+
+    | Claude | Settings > Connectors > Add custom connector, paste
+    `https://api.groovesheet.net/mcp`, connect your account.
+    [Steps](docs/claude.md) |
+
+    | Claude Code | The two commands below |
+
+    | Codex | `codex mcp add groovesheet --url https://api.groovesheet.net/mcp`.
+    [Steps](docs/codex.md) |
+
+    | Gemini CLI | The command below |
+
+    | Cursor | The button above, or `.mcp.json` from this repo.
+    [Steps](docs/cursor.md) |
+
+    | VS Code | The
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - chatgpt-apps
+    - chords
+    - claude-code-plugin
+    - claude-plugin
+    - cline
+    - codex-plugin
+    - cursor
+  url: https://github.com/groovesheet/groovesheet-plugins
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/groovesheet/groovesheet-plugins
+  github_url: https://github.com/groovesheet/groovesheet-plugins
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/groovesheet-arrange-for-level/SKILL.md
+    - skills/groovesheet-find-sheet-music/SKILL.md
+    - skills/groovesheet-free-tools/SKILL.md
+    - skills/groovesheet-practice/SKILL.md
+    - skills/groovesheet-score-editor/SKILL.md
+    - skills/groovesheet-stems-and-midi/SKILL.md
+    - skills/groovesheet-transcribe/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-07T18:06:03.392Z
+    lane: extract

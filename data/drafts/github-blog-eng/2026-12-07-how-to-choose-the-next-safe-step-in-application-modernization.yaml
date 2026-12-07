@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-choose-the-next-safe-step-in-application-modernization
+  slug: how-to-choose-the-next-safe-step-in-application-modernization
+  type: reference
+  title: How to choose the next safe step in application modernization
+  description: Learn how to assess a legacy application, choose a bounded
+    modernization step, and reuse the method with a GitHub Copilot agent skill.
+    The post How to choose the next safe step in application modernization
+    appeared first on The GitHub Blog .
+  category: cat-agentic
+  tags: []
+  url: https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-07T18:03:52.335Z
+    published: Wed, 25 Nov 2026 15:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

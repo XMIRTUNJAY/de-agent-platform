@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-priyanshu3027-mandiflow
+  slug: priyanshu3027-mandiflow
+  type: agent
+  title: priyanshu3027/mandiflow
+  description: "Agri-commodity price lakehouse: Azure Data Factory, ADLS Gen2,
+    Databricks, PySpark, Delta Lake, Power BI"
+  category: cat-lakehouse
+  tags:
+    - adls-gen2
+    - azure-data-factory
+    - bicep
+    - data-engineering
+    - databricks
+    - delta-lake
+    - medallion-architecture
+    - power-bi
+  url: https://github.com/priyanshu3027/mandiflow
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/priyanshu3027/mandiflow
+  github_url: https://github.com/priyanshu3027/mandiflow
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-12-07T18:07:22.456Z
+    lane: extract

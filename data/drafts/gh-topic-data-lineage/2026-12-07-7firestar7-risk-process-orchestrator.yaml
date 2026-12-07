@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-7firestar7-risk-process-orchestrator
+  slug: 7firestar7-risk-process-orchestrator
+  type: reference
+  title: 7FireStar7/risk-process-orchestrator
+  description: MVP оркестратора бизнес-процессов для расчета рыночных рисков.
+    BPMN, сквозной process_id, ночная загрузка данных и Data Lineage
+  category: cat-data-observability
+  tags: []
+  url: https://github.com/7FireStar7/risk-process-orchestrator
+  publisher: GitHub topic — data lineage
+  kind: blog
+  why: null
+  source_url: https://github.com/7FireStar7/risk-process-orchestrator
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-07T18:08:09.517Z
+    published: 2026-12-07T16:11:32Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-data-lineage
+    suggested_type: null

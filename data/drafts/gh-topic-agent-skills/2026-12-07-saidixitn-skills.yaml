@@ -1,0 +1,82 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-saidixitn-skills
+  slug: saidixitn-skills
+  type: skill
+  title: saidixitn/skills
+  description: >-
+    Production-grade, zero-slop skills for autonomous AI coding agents
+    (Antigravity, ClawHub, Claude Code, Copilot)
+
+
+    Install (from source README):
+
+    Grab only the skill you need without cloning the entire repository:
+
+    ```bash
+
+    npx degit saidixitn/skills/skills/google-sheets
+    ~/.gemini/config/skills/google-sheets
+
+    ```
+
+
+    Clone the complete suite directly into your local agent's skills directory:
+
+    ```bash
+
+    git clone https://github.com/saidixitn/skills.git
+    ~/.gemini/config/skills/saidixit-skills
+
+    ```
+
+
+    ```bash
+
+    curl -fsSL
+    https://raw.githubusercontent.com/saidixitn/skills/main/install.sh | bash -s
+    google-sheets
+
+
+    curl -fsSL
+    https://raw.githubusercontent.com/saidixitn/skills/main/install.sh | bash -s
+    --all
+
+    ```
+
+
+    ---
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - antigravity
+    - automation
+    - claude-code
+    - developer-tools
+  url: https://github.com/saidixitn/skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/saidixitn/skills
+  github_url: https://github.com/saidixitn/skills
+  license: MIT
+  install_command: npx degit
+  install_candidates:
+    - npx degit
+  skill_files:
+    - skills/agent-rules/SKILL.md
+    - skills/analytics-tracker/SKILL.md
+    - skills/animations/SKILL.md
+    - skills/api-builder/SKILL.md
+    - skills/api-testing/SKILL.md
+    - skills/automated-backups/SKILL.md
+    - skills/bigquery/SKILL.md
+    - skills/cloudflare-proxy/SKILL.md
+    - skills/data-pipelines/SKILL.md
+    - skills/docker-microservices/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-07T18:06:08.272Z
+    lane: extract

@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-ai-agents-for-beginners-from-architecture-to-a-working-sales-lea
+  slug: ai-agents-for-beginners-from-architecture-to-a-working-sales-lea
+  type: reference
+  title: AI Agents for Beginners – From Architecture to a Working Sales & Lead
+    Enrichment Agent
+  description: An AI agent is an LLM that is given a goal, a set of tools, and the
+    autonomy to decide which tools to use in a loop until the goal is complete.
+    The agent built in this course researches each new sales
+  category: cat-agentic
+  tags: []
+  url: https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-07T18:04:02.588Z
+    published: Thu, 03 Dec 2026 15:50:52 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

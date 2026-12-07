@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-max-roi-llct-tool-offer-agent-concordium-trusted-agents
+  slug: max-roi-llct-tool-offer-agent-concordium-trusted-agents
+  type: reference
+  title: Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS
+  description: "Tool Offer Agent by Kingan Logic: source-attributed API/MCP offer
+    drafting, review, readiness and export. Public judging snapshot; optional
+    buyer-authorized FAHCE evaluation."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS
+  publisher: GitHub topic — agent-skills
+  kind: blog
+  why: null
+  source_url: https://github.com/Max-ROI-LLCt/TOOL-OFFER-AGENT-CONCORDIUM-TRUSTED-AGENTS
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-07T18:06:10.480Z
+    published: 2026-12-07T18:02:31Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

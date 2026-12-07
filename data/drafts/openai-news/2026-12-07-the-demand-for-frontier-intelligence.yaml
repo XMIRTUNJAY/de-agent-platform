@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-demand-for-frontier-intelligence
+  slug: the-demand-for-frontier-intelligence
+  type: reference
+  title: The demand for frontier intelligence
+  description: OpenAI Economic Research examines how business use of frontier
+    reasoning models is growing and how usage varies across roles and
+    capabilities.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/the-demand-for-frontier-intelligence
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/the-demand-for-frontier-intelligence
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-07T18:03:57.648Z
+    published: Wed, 02 Dec 2026 20:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

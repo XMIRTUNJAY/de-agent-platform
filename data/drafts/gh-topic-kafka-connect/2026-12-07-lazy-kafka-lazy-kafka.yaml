@@ -1,0 +1,39 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-lazy-kafka-lazy-kafka
+  slug: lazy-kafka-lazy-kafka
+  type: agent
+  title: lazy-kafka/lazy-kafka
+  description: |-
+    kafka tui - topics, schema registry, kafka connect, admin panel
+
+    Install (from source README):
+    ```console
+    pip install lazy-kafka
+    ```
+  category: cat-streaming
+  tags:
+    - kafka
+    - kafka-client
+    - kafka-connect
+    - kafka-connector
+    - kafka-topic
+    - python
+    - textual
+    - tui
+  url: https://github.com/lazy-kafka/lazy-kafka
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/lazy-kafka/lazy-kafka
+  github_url: https://github.com/lazy-kafka/lazy-kafka
+  license: MIT
+  install_command: pip install lazy-kafka
+  install_candidates:
+    - pip install lazy-kafka
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-12-07T18:08:34.359Z
+    lane: extract

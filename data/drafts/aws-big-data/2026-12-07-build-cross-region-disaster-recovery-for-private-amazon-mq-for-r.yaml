@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-build-cross-region-disaster-recovery-for-private-amazon-mq-for-r
+  slug: build-cross-region-disaster-recovery-for-private-amazon-mq-for-r
+  type: architecture
+  title: Build cross-Region disaster recovery for private Amazon MQ for RabbitMQ
+  description: "Set up cross-Region disaster recovery for private Amazon MQ for
+    RabbitMQ brokers without public endpoints. This post walks through an
+    active-passive architecture that uses Amazon MQ Private Networking, VPC
+    Lattice, and AWS RAM with RabbitMQ federation and a message TTL policy to "
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/build-cross-region-disaster-recovery-for-private-amazon-mq-for-rabbitmq/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/build-cross-region-disaster-recovery-for-private-amazon-mq-for-rabbitmq/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-12-07T18:03:44.774Z
+    published: Mon, 07 Dec 2026 16:38:09 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+    suggested_type: architecture

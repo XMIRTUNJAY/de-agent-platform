@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-cranewright-kontakt-7-vst3-pro-mod
+  slug: cranewright-kontakt-7-vst3-pro-mod
+  type: reference
+  title: cranewright/kontakt-7-vst3-pro-mod
+  description: "Kontakt 7 (v3.4.8) — Preconfigured plugin pack, module loader, and
+    configuration manager for Windows 10/11 x64. Tags: kontakt 7 vst3 pro,
+    kontakt 7 vst3 pro v3.4.8, kontakt 7 vst3 pro windows 11, kontakt 7 vst3 pro
+    x64"
+  category: cat-streaming
+  tags:
+    - comfyui
+    - config
+    - graphics
+    - mcp-server
+    - melonloader
+    - mod-loader
+    - plugin
+    - r2modman
+  url: https://github.com/cranewright/kontakt-7-vst3-pro-mod
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/cranewright/kontakt-7-vst3-pro-mod
+  github_url: https://github.com/cranewright/kontakt-7-vst3-pro-mod
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-07T18:06:00.688Z
+    lane: extract

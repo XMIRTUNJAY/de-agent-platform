@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-eledoranda-athena-duckdb-benchmark
+  slug: eledoranda-athena-duckdb-benchmark
+  type: reference
+  title: eledoranda/athena-duckdb-benchmark
+  description: Benchmarks and tests for the DuckDB engine in Amazon Athena at
+    scale; from GB to TB
+  category: cat-warehouses
+  tags: []
+  url: https://github.com/eledoranda/athena-duckdb-benchmark
+  publisher: GitHub topic — Trino tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/eledoranda/athena-duckdb-benchmark
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-12-07T18:07:44.536Z
+    published: 2026-12-07T08:37:40Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databases
+      - cat-aws
+    suggested_type: null

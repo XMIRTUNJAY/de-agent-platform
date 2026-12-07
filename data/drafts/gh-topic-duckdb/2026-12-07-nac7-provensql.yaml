@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-nac7-provensql
+  slug: nac7-provensql
+  type: agent
+  title: nac7/provensql
+  description: >-
+    Sound-by-construction semantic diff for SQL: know whether a query edit
+    changes the answer.
+
+
+    Install (from source README):
+
+    ```
+
+    pip install provensql
+
+    provensql diff base.sql head.sql [--catalog schema.yml] [--json]
+
+    ```
+
+
+    (Or `pip install -e ".[dev]"` from a clone to run the test suite.)
+
+
+    Exit codes are CI-friendly: `0` = proven safe, `1` = needs human review, `2`
+    = proven or flagged as a behavior change. `--json` emits a machine-checkable
+    audit certificate (verdict, reason, assumptions, and — for `DIFFERENT` — the
+    replayable witness) for archival or PR automation.
+  category: cat-sql
+  tags:
+    - ci
+    - data-engineering
+    - database
+    - duckdb
+    - formal-methods
+    - query-equivalence
+    - semantic-diff
+    - smt
+  url: https://github.com/nac7/provensql
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/nac7/provensql
+  github_url: https://github.com/nac7/provensql
+  license: Apache-2.0
+  install_command: pip install provensql
+  install_candidates:
+    - pip install provensql
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-07T18:07:32.915Z
+    lane: extract

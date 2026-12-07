@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock
+  slug: governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock
+  type: reference
+  title: "Governed AI at scale: How CNX built Dwight on Amazon Bedrock"
+  description: CNX Resources built governed enterprise AI on Amazon Bedrock with
+    AWS Partner Pariveda. Its first workload, an assistant called Dwight,
+    answers plain-language questions across 76 TB of documents and a Snowflake
+    data lake with citations, while content stays inside CNX's own enviro
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-07T18:03:45.311Z
+    published: Mon, 07 Dec 2026 16:20:15 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-lakes
+      - cat-warehouses
+      - cat-aws
+    suggested_type: null

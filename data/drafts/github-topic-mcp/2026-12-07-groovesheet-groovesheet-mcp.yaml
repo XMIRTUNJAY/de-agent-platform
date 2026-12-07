@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-groovesheet-groovesheet-mcp
+  slug: groovesheet-groovesheet-mcp
+  type: skill
+  title: groovesheet/groovesheet-mcp
+  description: >-
+    GrooveSheet, the AI sheet music assistant, as an MCP server and plugin for
+    ChatGPT, Claude, Claude Code, Codex, Gemini CLI, Cursor and Cline: sheet
+    music, MIDI and stems for any song, no sign-in
+
+
+    Install (from source README):
+
+    The server address, no sign-in:
+
+
+    ```
+
+    https://api.groovesheet.net/mcp/public
+
+    ```
+
+
+    | App | How |
+
+    | --- | --- |
+
+    | ChatGPT | Settings > Apps > Advanced > **Developer mode**, create an app
+    with the address, **No authentication** |
+
+    | Claude | Settings > Connectors > **Add custom connector**, paste the
+    address |
+
+    | Claude Code | The two commands below, or `claude mcp add --transport http
+    groovesheet https://api.groovesheet.net/mcp/public` |
+
+    | Codex | `codex mcp add groovesheet --url
+    https://api.groovesheet.net/mcp/public` |
+
+    | Gemini CLI | The command below |
+
+    | Cursor | The button above, or the server 
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - chatgpt
+    - chatgpt-apps
+    - claude
+    - claude-code-plugin
+    - claude-plugin
+    - cline
+    - codex-plugin
+  url: https://github.com/groovesheet/groovesheet-mcp
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/groovesheet/groovesheet-mcp
+  github_url: https://github.com/groovesheet/groovesheet-mcp
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - chatgpt-plugin/skills/get-started/SKILL.md
+    - skills/groovesheet-api/SKILL.md
+    - skills/groovesheet/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-07T18:06:38.298Z
+    lane: extract

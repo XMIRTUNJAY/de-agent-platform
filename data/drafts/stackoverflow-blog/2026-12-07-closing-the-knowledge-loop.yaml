@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-closing-the-knowledge-loop
+  slug: closing-the-knowledge-loop
+  type: reference
+  title: Closing the knowledge loop
+  description: Check out the new features and capabilities now available in Stack
+    Internal and Stack Internal Community. Try Stack Internal for free by
+    visiting stackinternal.com.
+  category: null
+  tags: []
+  url: https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-12-07T18:04:01.243Z
+    published: Wed, 02 Dec 2026 18:19:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

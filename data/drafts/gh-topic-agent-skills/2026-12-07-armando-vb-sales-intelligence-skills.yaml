@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-armando-vb-sales-intelligence-skills
+  slug: armando-vb-sales-intelligence-skills
+  type: skill
+  title: Armando-VB/sales-intelligence-skills
+  description: >-
+    15 AI-agnostic Agent Skills for commercial and revenue analytics —
+    evidence-graded rules, statistical guardrails, and executable action
+    contracts.
+
+
+    Install (from source README):
+
+    Each folder in `skills/` is self-contained (shared references, `sicore`, and
+    shared scripts are vendored inside each skill). Copy one or all folders into
+    your agent's skills directory:
+
+
+    - **Antigravity / Gemini:** copy `skills/<name>` into
+    `<workspace>/.agent/skills/` or `~/.gemini/antigravity/skills/`.
+
+    - **Claude Code / Claude.ai:** copy `skills/<name>` into `.claude/skills/`,
+    or run `python3 tools/package_skills.py` and upload the zips from `dist/`.
+
+    - **Codex / Cursor / Open Agent Skills:** copy `skills/<name>` into
+    `.agents/skills/` (or your client's configured skills path).
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude
+    - forecasting
+    - gemini
+    - python
+    - revops
+    - sales-analytics
+  url: https://github.com/Armando-VB/sales-intelligence-skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/Armando-VB/sales-intelligence-skills
+  github_url: https://github.com/Armando-VB/sales-intelligence-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/sales-intelligence-account-prioritization/SKILL.md
+    - skills/sales-intelligence-crm-data-readiness/SKILL.md
+    - skills/sales-intelligence-discount-leakage-analysis/SKILL.md
+    - skills/sales-intelligence-executive-sales-brief/SKILL.md
+    - skills/sales-intelligence-forecast-accuracy-audit/SKILL.md
+    - skills/sales-intelligence-forecast-call/SKILL.md
+    - skills/sales-intelligence-incentive-plan-review/SKILL.md
+    - skills/sales-intelligence-market-scenario-planning/SKILL.md
+    - skills/sales-intelligence-pipeline-review/SKILL.md
+    - skills/sales-intelligence-quota-capacity-planning/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-07T18:06:12.394Z
+    lane: extract

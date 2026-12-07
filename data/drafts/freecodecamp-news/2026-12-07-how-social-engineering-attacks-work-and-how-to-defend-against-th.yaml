@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-social-engineering-attacks-work-and-how-to-defend-against-th
+  slug: how-social-engineering-attacks-work-and-how-to-defend-against-th
+  type: reference
+  title: How Social Engineering Attacks work and How to Defend Against Them
+  description: Developers spend a lot of time making sure their code is secure.
+    They check dependencies, fix vulnerabilities, review pull requests, and try
+    to catch anything that could put their applications at risk
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/social-engineering-attacks-developers/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/social-engineering-attacks-developers/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-07T18:04:02.588Z
+    published: Tue, 01 Dec 2026 17:01:07 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

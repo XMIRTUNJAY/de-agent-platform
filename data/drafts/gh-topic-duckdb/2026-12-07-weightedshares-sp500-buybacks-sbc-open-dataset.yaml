@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-weightedshares-sp500-buybacks-sbc-open-dataset
+  slug: weightedshares-sp500-buybacks-sbc-open-dataset
+  type: agent
+  title: weightedshares/sp500-buybacks-sbc-open-dataset
+  description: Full 498-constituent S&P 500 SEC EDGAR 10-K Buybacks vs. SBC & True
+    FCF open dataset (2,476 annual filings, 11 GICS sector medians, CSV + Snappy
+    Parquet, 1,121-formula workbook, Google Sheets IMPORTDATA,
+    DuckDB/Python/MCP).
+  category: cat-warehouses
+  tags:
+    - duckdb
+    - financial-data
+    - mcp
+    - open-dataset
+    - parquet
+    - sbc
+    - sec-edgar
+    - sp500
+  url: https://github.com/weightedshares/sp500-buybacks-sbc-open-dataset
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/weightedshares/sp500-buybacks-sbc-open-dataset
+  github_url: https://github.com/weightedshares/sp500-buybacks-sbc-open-dataset
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-07T18:07:35.774Z
+    lane: extract

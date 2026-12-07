@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-robust-pca-needs-more-than-covariance-a-0-25-error-flips-the
+  slug: why-robust-pca-needs-more-than-covariance-a-0-25-error-flips-the
+  type: reference
+  title: "Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line"
+  description: "Using a 2026 arXiv paper on infinity-Wasserstein PCA, two sensor
+    batches show mean absolute distance, not just variance, decides the
+    worst-case fit. The post Why Robust PCA Needs More Than Covariance: A 0.25°
+    Error Flips the Line appeared first on Towards Data Science ."
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-07T18:04:04.026Z
+    published: Sat, 05 Dec 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

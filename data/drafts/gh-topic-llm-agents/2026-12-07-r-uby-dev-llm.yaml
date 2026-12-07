@@ -1,0 +1,53 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-r-uby-dev-llm
+  slug: r-uby-dev-llm
+  type: agent
+  title: r-uby-dev/llm
+  description: |-
+    An agentic runtime for system programmers - in Ruby.
+
+    Install (from source README):
+    ##### v17
+
+    The v17 series requires Ruby 3.4 or later. <br>
+    This version works with older rubies and dependencies (ie: json v2).
+
+    ```bash
+    gem install llm.rb -v 17.0.1
+    ```
+
+    ##### Latest (v22)
+
+    v22 is the recommended release.  
+    Requires Ruby4+, JSON v3, and the latest versions of 
+    ActiveRecord|Sequel (optional).
+
+    ```bash
+    gem install llm.rb
+    ```
+  category: cat-agentic
+  tags:
+    - a2a
+    - a2a-client
+    - agent
+    - agent2agent
+    - agents
+    - ai
+    - ai-runtime
+    - llm
+  url: https://github.com/r-uby-dev/llm
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/r-uby-dev/llm
+  github_url: https://github.com/r-uby-dev/llm
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-07T18:06:16.985Z
+    lane: extract

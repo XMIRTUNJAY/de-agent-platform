@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-leave-a-nest-s-cio-caught-an-outdated-slide-with-his-dot
+  slug: how-leave-a-nest-s-cio-caught-an-outdated-slide-with-his-dot
+  type: reference
+  title: How Leave a Nest’s CIO caught an outdated slide with his dot
+  description: The day before a seminar, George Yoshida’s dot spotted an outdated
+    slide. The CIO of Leave a Nest shares how his dot also helps him handle IT
+    requests in Slack.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/leave-a-nest
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/leave-a-nest
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-07T18:03:57.648Z
+    published: Wed, 02 Dec 2026 20:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

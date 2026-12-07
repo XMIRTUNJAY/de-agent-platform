@@ -1,0 +1,24 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-anthropics-html-effectiveness
+  slug: anthropics-html-effectiveness
+  type: reference
+  title: anthropics/html-effectiveness
+  description: HTML effectiveness examples
+  category: cat-agentic
+  tags: []
+  url: https://github.com/anthropics/html-effectiveness
+  publisher: GitHub org — Anthropic (claude, agents, skills)
+  source_url: https://github.com/anthropics/html-effectiveness
+  github_url: https://github.com/anthropics/html-effectiveness
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-anthropic
+    extracted_at: 2026-12-07T18:04:34.525Z
+    lane: extract

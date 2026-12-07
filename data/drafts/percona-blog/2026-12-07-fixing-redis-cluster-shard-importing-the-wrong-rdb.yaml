@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-fixing-redis-cluster-shard-importing-the-wrong-rdb
+  slug: fixing-redis-cluster-shard-importing-the-wrong-rdb
+  type: reference
+  title: Fixing Redis cluster shard importing the wrong RDB
+  description: "During your daily life managing Redis clusters, you might
+    encounter the issue where a shard in your cluster grabs the RDB file meant
+    for single instances or other shards during startup. So the node will have
+    data meant for other shards. For example, when scanning the cluster for "
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/fixing-redis-cluster-shard-importing-the-wrong-rdb/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/fixing-redis-cluster-shard-importing-the-wrong-rdb/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-12-07T18:04:24.060Z
+    published: Fri, 04 Dec 2026 03:35:25 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

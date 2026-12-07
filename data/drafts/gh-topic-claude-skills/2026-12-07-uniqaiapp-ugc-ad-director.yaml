@@ -1,0 +1,60 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-uniqaiapp-ugc-ad-director
+  slug: uniqaiapp-ugc-ad-director
+  type: skill
+  title: uniqaiapp/ugc-ad-director
+  description: >-
+    UGC ad script checker and AI video prompt generator for Kling and Veo 3:
+    lints hook, AI label, claims, fake testimonials. Free, open source,
+    in-browser.
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/uniqaiapp/ugc-ad-director && cd ugc-ad-director
+
+    python3 scripts/ugc_script.py lint examples/scripts/skincare-serum.json
+
+    python3 scripts/ugc_script.py render examples/scripts/skincare-serum.json
+    --out serum.md
+
+    ```
+
+
+    The first command prints `ok, 0 errors, 0 warnings`; the second writes a
+    script sheet with the timeline table, voiceover, captions, shot prompts,
+    claims and a compliance checklist. In an agent, say "write a 30-second UGC
+    ad for <product URL>" and the skill does the same from your brief.
+
+
+
+    Works with every agent that reads instruction files. Pick y
+  category: cat-agentic
+  tags:
+    - ad-creative
+    - ad-script
+    - agent-skills
+    - ai-ads
+    - ai-video
+    - claude-skills
+    - copywriting
+    - cursor-rules
+  url: https://github.com/uniqaiapp/ugc-ad-director
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/uniqaiapp/ugc-ad-director
+  github_url: https://github.com/uniqaiapp/ugc-ad-director
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-07T18:09:10.893Z
+    lane: extract

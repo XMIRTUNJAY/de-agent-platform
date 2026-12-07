@@ -1,0 +1,37 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ttezer-gtfs-analyzer
+  slug: ttezer-gtfs-analyzer
+  type: skill
+  title: ttezer/gtfs-analyzer
+  description: "EN: Browser-based open-source GTFS validator & feed quality
+    analyzer; data stays on-device. TR: Tarayıcıda çalışan açık kaynak GTFS
+    doğrulayıcı ve kalite analiz aracı; veri cihazınızda kalır. JP:
+    ブラウザで動作するオープンソースGTFSバリデーター・品質分析ツール。データは端末内で処理されます。"
+  category: cat-data-quality
+  tags:
+    - analyzer
+    - data-quality
+    - data-validation
+    - gtfs
+    - gtfs-analysis
+    - gtfs-feed
+    - gtfs-jp
+    - gtfs-static
+  url: https://github.com/ttezer/gtfs-analyzer
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/ttezer/gtfs-analyzer
+  github_url: https://github.com/ttezer/gtfs-analyzer
+  license: MIT
+  install_command: pip install gtfs-analyzer
+  install_candidates:
+    - pip install gtfs-analyzer
+  skill_files:
+    - plugin/skills/gtfs-validator/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-07T18:07:54.565Z
+    lane: extract

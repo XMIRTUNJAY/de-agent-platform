@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-migrate-your-microsoft-copilot-agents-to-aws-quick
+  slug: migrate-your-microsoft-copilot-agents-to-aws-quick
+  type: reference
+  title: Migrate your Microsoft Copilot agents to AWS Quick
+  description: "If you have built agents in Microsoft Copilot, that investment
+    doesn't have to be stranded when you move to AWS Quick. This post shows how
+    to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS
+    Quick: choosing a skill or an agent, capturing the source configura"
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-07T18:03:45.308Z
+    published: Mon, 07 Dec 2026 16:24:27 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+    suggested_type: tutorial

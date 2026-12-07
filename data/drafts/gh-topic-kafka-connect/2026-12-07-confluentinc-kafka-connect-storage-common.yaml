@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-confluentinc-kafka-connect-storage-common
+  slug: confluentinc-kafka-connect-storage-common
+  type: reference
+  title: confluentinc/kafka-connect-storage-common
+  description: Shared software among connectors that target distributed
+    filesystems and cloud storage.
+  category: cat-streaming
+  tags: []
+  url: https://github.com/confluentinc/kafka-connect-storage-common
+  publisher: GitHub topic — Kafka connectors
+  kind: blog
+  why: null
+  source_url: https://github.com/confluentinc/kafka-connect-storage-common
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-12-07T18:08:35.876Z
+    published: 2026-12-07T04:06:17Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-kafka
+      - cat-agentic
+    suggested_type: null

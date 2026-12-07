@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-enforce-content-safety-with-guardrails-with-policy-in-amazon-bed
+  slug: enforce-content-safety-with-guardrails-with-policy-in-amazon-bed
+  type: reference
+  title: Enforce content safety with guardrails with Policy in Amazon Bedrock
+    AgentCore
+  description: Learn how to enforce content safety on an agent and a tool behind
+    an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native
+    Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the
+    gateway boundary and block harmful content before it reaches your ag
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-07T18:03:45.309Z
+    published: Mon, 07 Dec 2026 16:22:10 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-agentic
+    suggested_type: tutorial

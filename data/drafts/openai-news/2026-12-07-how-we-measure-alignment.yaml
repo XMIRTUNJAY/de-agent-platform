@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-we-measure-alignment
+  slug: how-we-measure-alignment
+  type: reference
+  title: How we measure alignment
+  description: We measure alignment through static evals, monitoring during
+    training and deployment, and adversarial auditing. We explain what each
+    approach can reveal and where it falls short.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/how-we-measure-alignment
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/how-we-measure-alignment
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-07T18:03:57.647Z
+    published: Thu, 03 Dec 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

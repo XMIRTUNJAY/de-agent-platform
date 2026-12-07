@@ -1,0 +1,38 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-tolgerx-lakehouse-doctor
+  slug: tolgerx-lakehouse-doctor
+  type: skill
+  title: tolgerx/lakehouse-doctor
+  description: 面向 Apache Doris / StarRocks / Paimon / Flink SQL 的离线 SQL
+    静态审计、字段级血缘分析、Query Profile 诊断、DQC 生成与 MCP 工具
+  category: cat-sql
+  tags:
+    - agent-skills
+    - ai-agents
+    - apache-doris
+    - apache-paimon
+    - big-data
+    - cli
+    - data-engineering
+    - data-lineage
+  url: https://github.com/tolgerx/lakehouse-doctor
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/tolgerx/lakehouse-doctor
+  github_url: https://github.com/tolgerx/lakehouse-doctor
+  license: MIT
+  install_command: pip install lakehouse-doctor
+  install_candidates:
+    - pip install lakehouse-doctor
+  skill_files:
+    - skills/doris-starrocks-modeling/SKILL.md
+    - skills/lakehouse-lineage-and-dqc/SKILL.md
+    - skills/lakehouse-sql-and-profile-tuning/SKILL.md
+    - skills/paimon-flink-lakehouse/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-12-07T18:09:17.015Z
+    lane: extract

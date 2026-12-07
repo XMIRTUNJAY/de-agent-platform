@@ -1,0 +1,35 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-best-practices-for-reducing-image-summarization-costs-with-promp
+  slug: best-practices-for-reducing-image-summarization-costs-with-promp
+  type: reference
+  title: Best practices for reducing image summarization costs with prompt
+    engineering strategies
+  description: "These prompt engineering strategies reduced image summarization
+    inference costs while improving quality: task decomposition,
+    anti-fabrication guardrails, and tier-specific prompt tuning. The post also
+    shares a multi-judge evaluation framework for validating quality
+    improvements i"
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-07T18:03:45.310Z
+    published: Mon, 07 Dec 2026 16:20:50 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-azure
+      - cat-cost-engineering
+      - cat-agentic
+    suggested_type: null

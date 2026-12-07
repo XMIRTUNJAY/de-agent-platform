@@ -1,0 +1,81 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-extelligence-ai-bagel
+  slug: extelligence-ai-bagel
+  type: skill
+  title: Extelligence-ai/bagel
+  description: >-
+    Query robotics, drone, and IoT data in plain English through an MCP server,
+    with an intelligent edge data reduction pipeline that keeps only the data
+    that matters.
+
+
+    Install (from source README):
+
+    Bagel is on PyPI as [`bagel-mcp`](https://pypi.org/project/bagel-mcp/). No
+    Docker
+
+    and no ROS install needed for recorded data.
+
+
+    **Claude Code**, one line (needs
+    [uv](https://docs.astral.sh/uv/getting-started/installation/)):
+
+
+    ```bash
+
+    claude mcp add bagel -- uvx --from "bagel-mcp[ros]" bagel-mcp --transport
+    stdio
+
+    ```
+
+
+    **pip**, into any Python 3.10 to 3.12 environment:
+
+
+    ```bash
+
+    pip install "bagel-mcp[ros]"
+
+    ```
+
+
+    Then point your MCP client at the `bagel-mcp` command it installed (setup
+    for
+
+    Claude Desktop, Cursor and Codex is in the
+    [Quickstart](#%EF%B8%8F-quickstart)).
+
+    Open your agent and ask:
+
+
+    > 
+  category: cat-agentic
+  tags:
+    - ardupilot
+    - betaflight
+    - claude
+    - data-reduction
+    - drone
+    - duckdb
+    - iot
+    - mcap
+  url: https://github.com/Extelligence-ai/bagel
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/Extelligence-ai/bagel
+  github_url: https://github.com/Extelligence-ai/bagel
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugin/skills/authoring-pipelines/SKILL.md
+    - plugin/skills/exporting-visualizations/SKILL.md
+    - plugin/skills/operating-live-sinks/SKILL.md
+    - plugin/skills/triaging-robot-logs/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-07T18:06:02.457Z
+    lane: extract

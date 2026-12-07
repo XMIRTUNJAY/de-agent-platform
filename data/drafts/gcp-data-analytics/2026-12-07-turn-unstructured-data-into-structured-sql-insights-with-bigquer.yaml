@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-turn-unstructured-data-into-structured-sql-insights-with-bigquer
+  slug: turn-unstructured-data-into-structured-sql-insights-with-bigquer
+  type: reference
+  title: Turn unstructured data into structured SQL insights with BigQuery AI.AGG
+    (now GA)
+  description: "Since we first introduced AI.AGG() in Preview , data teams have
+    used it to synthesize millions of rows of unstructured text and multimodal
+    data directly in SQL, from distilling product feedback to investigating
+    application logs. The AI.AGG() function in BigQuery recently reached "
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-07T18:03:47.274Z
+    published: Tue, 01 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-production-operations
+      - cat-sql
+    suggested_type: tutorial

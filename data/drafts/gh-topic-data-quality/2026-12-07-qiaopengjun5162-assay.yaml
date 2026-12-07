@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-qiaopengjun5162-assay
+  slug: qiaopengjun5162-assay
+  type: agent
+  title: qiaopengjun5162/assay
+  description: 数验 Assay｜面向 AI 的高质量数据集测评：不评好坏，只回答「它说的和它给的是不是一回事」，每条结论你自己能验
+  category: cat-data-quality
+  tags:
+    - audit
+    - data-freshness
+    - data-governance
+    - data-quality
+    - evidence-chain
+    - gb-t-36344
+    - lean
+    - lean4
+  url: https://github.com/qiaopengjun5162/assay
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/qiaopengjun5162/assay
+  github_url: https://github.com/qiaopengjun5162/assay
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-07T18:07:52.146Z
+    lane: extract
