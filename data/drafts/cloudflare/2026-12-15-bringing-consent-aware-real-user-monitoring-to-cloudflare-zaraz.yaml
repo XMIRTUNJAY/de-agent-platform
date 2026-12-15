@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-bringing-consent-aware-real-user-monitoring-to-cloudflare-zaraz
+  slug: bringing-consent-aware-real-user-monitoring-to-cloudflare-zaraz
+  type: reference
+  title: Bringing consent-aware real user monitoring to Cloudflare Zaraz
+  description: Cloudflare RUM now integrates with our tag manager Zaraz, letting
+    you collect performance data with visitor consent, including in the European
+    Economic Area, the UK, and Switzerland. RUM excludes these regions by
+    default on Free plans.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/consent-aware-rum-zaraz/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/consent-aware-rum-zaraz/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-15T00:05:32.006Z
+    published: Wed, 09 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

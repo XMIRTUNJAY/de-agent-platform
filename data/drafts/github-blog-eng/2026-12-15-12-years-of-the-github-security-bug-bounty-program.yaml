@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-12-years-of-the-github-security-bug-bounty-program
+  slug: 12-years-of-the-github-security-bug-bounty-program
+  type: reference
+  title: 12 years of the GitHub Security Bug Bounty program
+  description: 2026 was a year of change for our bug bounty program. From our
+    highest bounty ever to a restructured program built around the researchers
+    we work with most, here's a look back at what we accomplished together. The
+    post 12 years of the GitHub Security Bug Bounty program appeared f
+  category: null
+  tags: []
+  url: https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-15T00:05:32.691Z
+    published: Wed, 09 Dec 2026 17:01:50 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

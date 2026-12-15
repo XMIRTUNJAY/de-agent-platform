@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-create-and-edit-images-in-search-with-nano-banana-3-our-best-ima
+  slug: create-and-edit-images-in-search-with-nano-banana-3-our-best-ima
+  type: reference
+  title: Create and edit images in Search with Nano Banana 3, our best image model
+    yet.
+  description: Create and edit images in Google Search with Nano Banana 3. Enjoy
+    precise step-by-step editing and transparent backgrounds. See what's new.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-15T00:05:39.287Z
+    published: Tue, 08 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-disaster-recovery-takes-longer-than-your-rto-9-hidden-causes
+  slug: why-disaster-recovery-takes-longer-than-your-rto-9-hidden-causes
+  type: reference
+  title: Why disaster recovery takes longer than your RTO (9 hidden causes)
+  description: Most organizations struggle to set an RTO that’s both meaningful
+    and realistic, and even those that do often find their processes don’t
+    support it. In this article, I’ll walk through nine common reasons recovery
+    takes longer than expected – and the actions you should take as a re
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/why-disaster-recovery-takes-longer-than-your-rto-9-hidden-causes-2
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/why-disaster-recovery-takes-longer-than-your-rto-9-hidden-causes-2
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-12-15T00:05:52.676Z
+    published: Mon, 14 Dec 2026 00:00:15 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: runbook

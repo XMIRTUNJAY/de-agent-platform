@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-batch-to-streaming-reusing-a-migration-methodology-at-meta-
+  slug: from-batch-to-streaming-reusing-a-migration-methodology-at-meta-
+  type: reference
+  title: "From Batch to Streaming: Reusing a Migration Methodology at Meta Scale"
+  description: "We’re sharing how we applied the methodology we recently used to
+    migrate Meta’s data ingestion system to the migration of our ads ranking
+    data pipelines. This post covers what we reused, what we had to build from
+    scratch, and where we see opportunities to make the next migration "
+  category: cat-streaming
+  tags: []
+  url: https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-12-15T00:05:33.286Z
+    published: Mon, 14 Dec 2026 16:59:59 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-streaming
+      - cat-ingestion
+    suggested_type: tutorial

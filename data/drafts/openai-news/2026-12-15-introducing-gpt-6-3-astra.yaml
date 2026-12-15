@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-gpt-6-3-astra
+  slug: introducing-gpt-6-3-astra
+  type: reference
+  title: Introducing GPT‑6.3 Astra
+  description: We’re introducing GPT‑6.3 Astra, our new flagship model for your
+    hardest work.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/introducing-gpt-6-3-astra
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/introducing-gpt-6-3-astra
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-15T00:05:37.424Z
+    published: Fri, 11 Dec 2026 19:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

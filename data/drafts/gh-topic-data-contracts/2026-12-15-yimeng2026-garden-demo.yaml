@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-yimeng2026-garden-demo
+  slug: yimeng2026-garden-demo
+  type: reference
+  title: yimeng2026/garden-demo
+  description: 端到端演示：一条完整主张从提出→预注册→实验→判 null→登记→元审计
+  category: cat-governance
+  tags: []
+  url: https://github.com/yimeng2026/garden-demo
+  publisher: GitHub topic — data contracts
+  kind: blog
+  why: null
+  source_url: https://github.com/yimeng2026/garden-demo
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-15T00:09:06.652Z
+    published: 2026-12-14T23:21:44Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

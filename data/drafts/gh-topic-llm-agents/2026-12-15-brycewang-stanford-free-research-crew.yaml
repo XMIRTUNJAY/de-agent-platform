@@ -1,0 +1,38 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-brycewang-stanford-free-research-crew
+  slug: brycewang-stanford-free-research-crew
+  type: skill
+  title: brycewang-stanford/Free-Research-Crew
+  description: "Free-Research-Crew (免费助研团): a crew of RA agents that works under
+    you as PI on CS & social-science papers, running real experiments and data
+    models, built on a curated hub of 6,000+ research skills. | 多智能体助研团队：你做
+    PI，助研团跑真实验、真数据，协作完成计算机与社科论文。"
+  category: cat-agentic
+  tags:
+    - academic-research
+    - agent-skills
+    - ai-agents
+    - ai-scientist
+    - auto-research
+    - autonomous-agents
+    - awesome-list
+    - causal-inference
+  url: https://github.com/brycewang-stanford/Free-Research-Crew
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/brycewang-stanford/Free-Research-Crew
+  github_url: https://github.com/brycewang-stanford/Free-Research-Crew
+  license: CC0-1.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - crew/skills/gate/SKILL.md
+    - crew/skills/start/SKILL.md
+    - crew/skills/status/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-15T00:07:41.584Z
+    lane: extract

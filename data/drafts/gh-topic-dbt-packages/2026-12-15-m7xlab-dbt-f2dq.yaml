@@ -1,0 +1,75 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-m7xlab-dbt-f2dq
+  slug: m7xlab-dbt-f2dq
+  type: agent
+  title: m7xlab/dbt-f2dq
+  description: >-
+    f2dq — data quality for dbt: metrics, anomaly detection, schema changes and
+    test history. Part of fast2.dev.
+
+
+    Install (from source README):
+
+    **1. Install** — add the package to `packages.yml` and run `dbt deps`:
+
+
+    ```yaml
+
+    packages:
+      - tarball: https://github.com/m7xlab/dbt-f2dq/archive/refs/tags/v1.2.0.tar.gz
+        name: f2dq
+    ```
+
+
+    **2. Choose what to monitor** in `dbt_project.yml`:
+
+
+    ```yaml
+
+    models:
+      my_project:
+        staging:
+          +meta:
+            f2dq_monitored: true
+            f2dq_time_filter: created_at   # timestamp used to bucket metrics; null = whole table
+
+    vars:
+      f2dq:save_test_history: true
+      f2dq:store_table_samples: true
+    ```
+
+
+    **3. Run it:**
+
+
+    ```bash
+
+    dbt run --select package:f2dq
+
+    ```
+
+
+    Results land in the `f2dq` and `f2dq_intern
+  category: cat-data-quality
+  tags:
+    - anomaly-detection
+    - data-quality
+    - dbt
+    - dbt-package
+    - fast2dev
+  url: https://github.com/m7xlab/dbt-f2dq
+  publisher: GitHub topic — dbt packages
+  source_url: https://github.com/m7xlab/dbt-f2dq
+  github_url: https://github.com/m7xlab/dbt-f2dq
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-dbt-packages
+    extracted_at: 2026-12-15T00:08:11.096Z
+    lane: extract

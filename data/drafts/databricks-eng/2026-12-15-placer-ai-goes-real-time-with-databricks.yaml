@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-placer-ai-goes-real-time-with-databricks
+  slug: placer-ai-goes-real-time-with-databricks
+  type: reference
+  title: Placer.ai goes real-time with Databricks
+  description: Placer.ai helps retailers, commercial real estate firms and local
+    governments understand...
+  category: cat-databricks
+  tags: []
+  url: https://www.databricks.com/blog/placerai-goes-real-time-databricks
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/placerai-goes-real-time-databricks
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-12-15T00:05:28.789Z
+    published: Sun, 13 Dec 2026 05:19:24 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databricks
+    suggested_type: null

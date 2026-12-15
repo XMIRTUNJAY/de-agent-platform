@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in
+  slug: see-what-worked-in-2026-before-you-plan-2027-with-ask-advisor-in
+  type: reference
+  title: See what worked in 2026 before you plan 2027, with Ask Advisor in Google
+    Analytics.
+  description: Review your 2026 results with Ask Advisor in Google Analytics. Use
+    conversational Gemini insights to diagnose performance. Get the details.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-15T00:05:39.287Z
+    published: Tue, 08 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

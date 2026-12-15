@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-job-queue-table-in-sql-server-six-ways-to-claim-a-job-measured
+  slug: a-job-queue-table-in-sql-server-six-ways-to-claim-a-job-measured
+  type: reference
+  title: "A Job Queue Table in SQL Server: Six Ways to Claim a Job, Measured"
+  description: "This article is about how to claim a job from a queue table in SQL
+    Server. The queue table is easy to write. It is the claim that is hard. The
+    post A Job Queue Table in SQL Server: Six Ways to Claim a Job, Measured
+    appeared first on SQLServerCentral ."
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/a-job-queue-table-in-sql-server-six-ways-to-claim-a-job-measured
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/a-job-queue-table-in-sql-server-six-ways-to-claim-a-job-measured
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-12-15T00:05:52.676Z
+    published: Fri, 11 Dec 2026 00:00:17 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

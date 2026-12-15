@@ -1,0 +1,91 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ymorningstar-sovereignbi-duck
+  slug: ymorningstar-sovereignbi-duck
+  type: agent
+  title: ymorningstar/sovereignbi-duck
+  description: >-
+    Zero-upload bilingual BI workbench over DuckDB-WASM with replayable SQL
+    proofs
+
+
+    Install (from source README):
+
+    Requires Node.js 22.12 or newer (tested on 24.11).
+
+
+    Windows PowerShell:
+
+
+    ```powershell
+
+    git clone https://github.com/ymorningstar/sovereignbi-duck.git
+
+    cd sovereignbi-duck
+
+    npm ci
+
+    npm run dev
+
+    ```
+
+
+    macOS / Linux:
+
+
+    ```bash
+
+    git clone https://github.com/ymorningstar/sovereignbi-duck.git
+
+    cd sovereignbi-duck
+
+    npm ci
+
+    npm run dev
+
+    ```
+
+
+    Open the printed localhost URL. The demo dashboard loads on its own; use
+    **Upload CSV** for your own export, or open
+    `examples/mena-subscriptions.csv` from the clone.
+
+
+    Production build:
+
+
+    ```bash
+
+    npm run build
+
+    npm run preview
+
+    ```
+
+
+    `dist/` is a static site. `npm run preview` i
+  category: cat-warehouses
+  tags:
+    - arabic
+    - business-intelligence
+    - data-visualization
+    - duckdb
+    - duckdb-wasm
+    - local-first
+    - privacy
+    - react
+  url: https://github.com/ymorningstar/sovereignbi-duck
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/ymorningstar/sovereignbi-duck
+  github_url: https://github.com/ymorningstar/sovereignbi-duck
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-15T00:08:46.116Z
+    lane: extract

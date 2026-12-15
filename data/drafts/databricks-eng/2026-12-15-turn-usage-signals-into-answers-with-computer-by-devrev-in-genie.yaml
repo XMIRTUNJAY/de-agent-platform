@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-turn-usage-signals-into-answers-with-computer-by-devrev-in-genie
+  slug: turn-usage-signals-into-answers-with-computer-by-devrev-in-genie
+  type: reference
+  title: Turn usage signals into answers with Computer, by DevRev, in Genie One
+  description: From signal to story in Genie OneGenie One gives business teams
+    plain-language answers from their governed data...
+  category: null
+  tags: []
+  url: https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/turn-usage-signals-answers-computer-devrev-genie-one
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-12-15T00:05:28.790Z
+    published: Thu, 10 Dec 2026 23:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

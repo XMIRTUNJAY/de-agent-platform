@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-bryanacevedo-crm-trust-audit
+  slug: bryanacevedo-crm-trust-audit
+  type: agent
+  title: bryanacevedo/crm-trust-audit
+  description: How much of your open pipeline do the records support? Reads a
+    HubSpot or Salesforce deals export, in your browser.
+  category: cat-data-formats
+  tags:
+    - crm
+    - data-quality
+    - gtm-engineering
+    - hubspot
+    - revops
+    - sales-ops
+    - salesforce
+  url: https://github.com/bryanacevedo/crm-trust-audit
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/bryanacevedo/crm-trust-audit
+  github_url: https://github.com/bryanacevedo/crm-trust-audit
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-15T00:09:02.237Z
+    lane: extract

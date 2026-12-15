@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-aogz-webmcpinspector
+  slug: aogz-webmcpinspector
+  type: agent
+  title: aogz/webmcpinspector
+  description: "Inspect, run and score the WebMCP tools of any web page with
+    nothing to install: schema-driven argument editor, lint score, prompt
+    debugger and evals across LLMs, form-to-tool builder with export, and
+    one-click handoff of the live page to your own agent. Runs in a Webfuse
+    session."
+  category: cat-agentic
+  tags:
+    - mcp
+    - mcp-client
+    - mcp-server
+    - mcp-tool
+    - webmcp
+  url: https://github.com/aogz/webmcpinspector
+  publisher: GitHub topic — MCP tools
+  source_url: https://github.com/aogz/webmcpinspector
+  github_url: https://github.com/aogz/webmcpinspector
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-tools
+    extracted_at: 2026-12-15T00:09:51.314Z
+    lane: extract

@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-s-new-with-google-data-cloud
+  slug: what-s-new-with-google-data-cloud
+  type: reference
+  title: What’s new with Google Data Cloud
+  description: "December 7 - December 11 Automating CI/CD and AgentOps for
+    BigQuery data agents : A new AgentOps blueprint shows how to bring DevOps
+    rigor to no-code BigQuery data agents built with Conversational Analytics
+    (GA). Teams can export published agent configurations via the Conversatio"
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-15T00:05:27.492Z
+    published: Thu, 10 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-warehouses
+      - cat-gcp
+    suggested_type: tutorial

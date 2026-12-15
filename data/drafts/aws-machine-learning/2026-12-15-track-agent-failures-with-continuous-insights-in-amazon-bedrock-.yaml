@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-track-agent-failures-with-continuous-insights-in-amazon-bedrock-
+  slug: track-agent-failures-with-continuous-insights-in-amazon-bedrock-
+  type: reference
+  title: Track agent failures with continuous insights in Amazon Bedrock AgentCore
+  description: Continuous insights is a new capability in Amazon Bedrock AgentCore
+    that tracks recurring agent failures over time. Starting from your first
+    evaluated sessions, it groups failures into named insights with stable IDs,
+    so you can see which problems recur and whether a prompt, tool,
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-15T00:05:21.058Z
+    published: Thu, 10 Dec 2026 19:11:01 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

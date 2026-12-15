@@ -1,0 +1,72 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ontology-of-everything-handy-skills
+  slug: ontology-of-everything-handy-skills
+  type: architecture
+  title: ontology-of-everything/handy-skills
+  description: >-
+    Agent Skills for office workflows, developer productivity, reading notes,
+    English vocabulary learning, UI design, and architecture review. English and
+    Simplified Chinese editions for Claude Code, Codex, and Cursor.
+
+
+    Install (from source README):
+
+    Node.js 22.20+ and Git. Run from the project directory. This installs into
+    Codex for that project. Use `--agent claude-code` or `--agent cursor` for
+    another agent, and `--global` for every project. [Installer
+    options](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
+
+
+    English:
+
+
+    ```bash
+
+    npx --yes skills add ontology-of-everything/handy-skills --skill mintrim arb
+    source-brief word-aha --agent codex --copy --yes
+
+    ```
+
+
+    Simplified Chinese: the same command with `mintrim-cn arb-cn source-brief-cn
+    word-aha-cn principle-thin-wrapper-cn`.
+
+
+    One skill: replace that list with one name. Lis
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - architecture-review
+    - bilingual
+    - claude-code
+    - claude-code-skill
+    - claude-skills
+    - cli
+    - codex-skills
+  url: https://github.com/ontology-of-everything/handy-skills
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/ontology-of-everything/handy-skills
+  github_url: https://github.com/ontology-of-everything/handy-skills
+  license: Apache-2.0
+  install_command: npx --yes
+  install_candidates:
+    - npx --yes
+  skill_files:
+    - skills/en/arb/SKILL.md
+    - skills/en/bro-what/SKILL.md
+    - skills/en/code-walkthrough/SKILL.md
+    - skills/en/cut-copy/SKILL.md
+    - skills/en/fable-explanation/SKILL.md
+    - skills/en/mintrim/SKILL.md
+    - skills/en/pokeholes/SKILL.md
+    - skills/en/security-and-hardening/SKILL.md
+    - skills/en/source-brief/SKILL.md
+    - skills/en/ui-elevate/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-15T00:10:04.387Z
+    lane: extract

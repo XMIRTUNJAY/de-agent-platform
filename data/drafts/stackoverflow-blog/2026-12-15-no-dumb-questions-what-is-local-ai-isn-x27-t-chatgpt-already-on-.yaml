@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-no-dumb-questions-what-is-local-ai-isn-x27-t-chatgpt-already-on-
+  slug: no-dumb-questions-what-is-local-ai-isn-x27-t-chatgpt-already-on-
+  type: reference
+  title: "No Dumb Questions: What is local AI? Isn&#x27;t ChatGPT already on my
+    laptop?"
+  description: Welcome back to No Dumb Questions, a column where our least
+    technical writer asks technical experts the simple, basic tech questions
+    people are afraid to ask. In this installment, Parth Sareen, a member of
+    technical staff at Ollama, teaches Phoebe the basics of local AI and why r
+  category: cat-agentic
+  tags: []
+  url: https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-12-15T00:05:41.148Z
+    published: Thu, 10 Dec 2026 18:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

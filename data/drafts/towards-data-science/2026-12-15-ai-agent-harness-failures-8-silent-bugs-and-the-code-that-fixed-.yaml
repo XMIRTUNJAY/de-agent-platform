@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-
+  slug: ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-
+  type: reference
+  title: "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them"
+  description: "Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat
+    loop, a hung call, and leaked YAML criteria, each caught by a check in code.
+    The post AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed
+    Them appeared first on Towards Data Science ."
+  category: cat-agentic
+  tags: []
+  url: https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-15T00:05:44.301Z
+    published: Thu, 10 Dec 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

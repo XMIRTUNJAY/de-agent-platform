@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-transform-data-lakes-in-place-with-amazon-redshift-and-apache-ic
+  slug: transform-data-lakes-in-place-with-amazon-redshift-and-apache-ic
+  type: reference
+  title: Transform data lakes in place with Amazon Redshift and Apache Iceberg v3
+  description: "Amazon Redshift now supports Apache Iceberg v3, so you can evolve,
+    track, and update open data lake tables in place with SQL. This post walks
+    through default column values, row lineage, and deletion vectors, and shows
+    how to read the same tables from engines such as Apache Spark "
+  category: cat-lakes
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-12-15T00:05:20.575Z
+    published: Thu, 10 Dec 2026 16:59:44 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-lakes
+      - cat-sql
+      - cat-warehouses
+    suggested_type: tutorial

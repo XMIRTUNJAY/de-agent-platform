@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-s-new-with-cortex-framework-build-gemini-agents-faster-with
+  slug: what-s-new-with-cortex-framework-build-gemini-agents-faster-with
+  type: reference
+  title: "What's new with Cortex Framework: Build Gemini agents faster with ERP,
+    CRM and edge data"
+  description: Enterprises running core operations on SAP need cross-domain AI
+    agents that can anticipate supply disruptions, optimize working capital, and
+    resolve customer service issues before they escalate. Today, to accelerate
+    this transition, we are announcing Google Cloud Cortex Framework
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-15T00:05:27.486Z
+    published: Thu, 10 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-gcp
+      - cat-governance
+    suggested_type: tutorial

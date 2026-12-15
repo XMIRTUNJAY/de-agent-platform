@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-tryu-ai-robot-data-planner
+  slug: tryu-ai-robot-data-planner
+  type: reference
+  title: tryu-ai/robot-data-planner
+  description: >-
+    LeRobot dataset checker and collection planner. Compare v3.0 headers,
+    reconcile Parquet row counts and find long zero runs locally. Browser + CLI
+    · 机器人数据检查与配单
+
+
+    Install (from source README):
+
+    Open any example above, or download the repository, extract it and open
+    `index.html`. The main page links to the bundled offline tools. For an
+    individual checker, save its standalone HTML from the tool’s page. Serving
+    pages, following links or choosing public lookups makes network requests.
+    The local checkers do not transmit recordings, alter files or track usage.
+    Use a stable trusted copy. The browser may describe folder permission as an
+    upload.
+
+
+    With Node.js 20+ available, check a local copy from the repository root.
+
+
+    ```sh
+
+    node receipt/check.cjs path/to/dataset/meta
+
+    node receipt/check.cjs p
+  category: cat-data-formats
+  tags:
+    - data-collection
+    - data-quality
+    - dataset-validation
+    - embodied-ai
+    - lerobot
+    - max-flow
+    - offline-first
+    - optimization
+  url: https://github.com/tryu-ai/robot-data-planner
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/tryu-ai/robot-data-planner
+  github_url: https://github.com/tryu-ai/robot-data-planner
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-15T00:09:00.587Z
+    lane: extract

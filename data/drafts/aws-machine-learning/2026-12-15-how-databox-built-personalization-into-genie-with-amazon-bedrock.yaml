@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-databox-built-personalization-into-genie-with-amazon-bedrock
+  slug: how-databox-built-personalization-into-genie-with-amazon-bedrock
+  type: reference
+  title: How Databox built personalization into Genie with Amazon Bedrock
+    AgentCore Memory
+  description: Databox gave Genie, its AI analyst, long-term memory with Amazon
+    Bedrock AgentCore Memory, so it carries each user's context from one
+    conversation to the next. See why a small team chose a managed memory
+    service, how Genie loads memory before each turn, and the results after laun
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-15T00:05:21.058Z
+    published: Thu, 10 Dec 2026 20:12:17 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

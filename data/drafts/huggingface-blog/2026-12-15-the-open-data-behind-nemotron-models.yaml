@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-open-data-behind-nemotron-models
+  slug: the-open-data-behind-nemotron-models
+  type: reference
+  title: The Open Data Behind Nemotron Models
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-12-15T00:05:38.587Z
+    published: Thu, 10 Dec 2026 19:15:09 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

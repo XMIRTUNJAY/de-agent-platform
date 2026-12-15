@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-an-agentic-home-network-security-system-with-a2a-a2
+  slug: how-to-build-an-agentic-home-network-security-system-with-a2a-a2
+  type: reference
+  title: How to Build an Agentic Home Network Security System with A2A, A2UI,
+    Flutter, Serverpod 4 and Antigravity
+  description: If you find it hard to imagine that you can build and deploy a
+    full-stack app in 10 minutes with a working back-end, then this tutorial is
+    for you. Here, we'll work through a practical example and bui
+  category: cat-agentic
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-15T00:05:42.811Z
+    published: Tue, 08 Dec 2026 19:01:44 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

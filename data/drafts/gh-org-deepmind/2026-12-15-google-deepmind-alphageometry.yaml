@@ -1,0 +1,50 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-deepmind-alphageometry
+  slug: google-deepmind-alphageometry
+  type: reference
+  title: google-deepmind/alphageometry
+  description: |-
+    Install (from source README):
+    Installation is done in a virtual environment:
+
+    ```
+    virtualenv -p python3 .
+    source ./bin/activate
+    pip install --require-hashes -r requirements.txt
+    ```
+
+    Download weights and vocabulary:
+
+    ```
+    bash download.sh
+    DATA=ag_ckpt_vocab
+    ```
+
+    Finally, install `meliad` separately as it is not
+    registered with `pip`:
+
+    ```
+    MELIAD_PATH=meliad_lib/meliad
+    mkdir -p $MELIAD_PATH
+    git clone https://github.com/google-research/meliad $MELIAD_PATH
+    export PYTHONPATH=$PYTHONPATH:$MELIAD_PATH
+    ```
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/alphageometry
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/alphageometry
+  github_url: https://github.com/google-deepmind/alphageometry
+  license: Apache-2.0
+  install_command: pip install --require-hashes
+  install_candidates:
+    - pip install --require-hashes
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-12-15T00:06:12.304Z
+    lane: extract

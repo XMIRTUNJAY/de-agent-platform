@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-material-and-cupertino-decoupling-in-flutter-how-to-migrate-with
+  slug: material-and-cupertino-decoupling-in-flutter-how-to-migrate-with
+  type: reference
+  title: "Material and Cupertino Decoupling in Flutter: How to Migrate Without
+    Breaking Your Dependencies"
+  description: Every Flutter app I have written starts the same way. The first
+    import in almost every file is import 'package:flutter/material.dart';, and
+    I've never thought twice about it. Then the Flutter team ann
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-15T00:05:42.811Z
+    published: Tue, 08 Dec 2026 19:08:25 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

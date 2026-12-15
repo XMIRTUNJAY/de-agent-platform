@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-atlas-infinite-what-it-really-costs
+  slug: atlas-infinite-what-it-really-costs
+  type: architecture
+  title: "Atlas Infinite: What It Really Costs"
+  description: "MongoDB announced Atlas Infinite in public preview on 29 September
+    2026. The pitch is elasticity: compute and storage are separated, you scale
+    without moving data, and you pay for what you use instead of what you
+    provision for peak. The existing Atlas architecture has been rename"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/atlas-infinite-what-it-really-costs/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/atlas-infinite-what-it-really-costs/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-12-15T00:05:54.948Z
+    published: Mon, 14 Dec 2026 11:09:01 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-cost-engineering
+      - cat-agentic
+    suggested_type: architecture

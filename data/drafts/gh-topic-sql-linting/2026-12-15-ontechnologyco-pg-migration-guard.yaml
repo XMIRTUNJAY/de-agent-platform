@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-ontechnologyco-pg-migration-guard
+  slug: ontechnologyco-pg-migration-guard
+  type: reference
+  title: OnTechnologyCo/pg-migration-guard
+  description: Zero-dependency PostgreSQL 15-19 zero-downtime SQL migration &
+    table-lock safety linter (CLI + 100% client-side web auditor).
+  category: cat-sql
+  tags:
+    - database-migrations
+    - devsecops
+    - drizzle
+    - postgresql
+    - prisma
+    - sql-linter
+    - supabase
+    - trash-to-delete
+  url: https://github.com/OnTechnologyCo/pg-migration-guard
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/OnTechnologyCo/pg-migration-guard
+  github_url: https://github.com/OnTechnologyCo/pg-migration-guard
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-12-15T00:10:33.962Z
+    lane: extract

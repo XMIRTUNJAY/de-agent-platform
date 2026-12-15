@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-meet-skydive
+  slug: meet-skydive
+  type: reference
+  title: Meet Skydive
+  description: Skydive lets ChatGPT see and operate your Mac in real time. Give it
+    typed or voice instructions and guide it while it works.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/meet-skydive
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/meet-skydive
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-15T00:05:37.423Z
+    published: Mon, 14 Dec 2026 18:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

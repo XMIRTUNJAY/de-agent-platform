@@ -1,0 +1,38 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-meritxellsarda-context-layer-poc
+  slug: meritxellsarda-context-layer-poc
+  type: skill
+  title: meritxellsarda/context-layer-poc
+  description: "Proof of concept: a governed context layer for AI agents —
+    semantic layer, ontology, data contracts and a context graph served over
+    MCP, on open air-quality data. Work in progress."
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - data-contracts
+    - data-products
+    - dbt
+    - duckdb
+    - knowledge-graph
+    - mcp
+    - metricflow
+  url: https://github.com/meritxellsarda/context-layer-poc
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/meritxellsarda/context-layer-poc
+  github_url: https://github.com/meritxellsarda/context-layer-poc
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/governance-checks/SKILL.md
+    - .claude/skills/governed-metric/SKILL.md
+    - .claude/skills/publish-site/SKILL.md
+    - .claude/skills/threshold-update/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-15T00:09:14.235Z
+    lane: extract

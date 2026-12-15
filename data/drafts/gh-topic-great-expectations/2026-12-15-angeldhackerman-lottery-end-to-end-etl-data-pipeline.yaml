@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-angeldhackerman-lottery-end-to-end-etl-data-pipeline
+  slug: angeldhackerman-lottery-end-to-end-etl-data-pipeline
+  type: agent
+  title: AngelDHackerman/Lottery_End_To_End_ETL_Data_Pipeline
+  description: >-
+    Serverless AWS data pipeline for two national lotteries, Guatemala's Santa
+    Lucía and Uruguay's DNLQ: scraping into bronze/silver/gold on S3 with
+    Lambda, Glue, Step Functions, Athena and Lake Formation; Great Expectations
+    quality gates, CloudWatch alarms, all in Terraform with CI. Runs unattended
+    on schedule.
+
+
+    Install (from source README):
+
+    You need an AWS account, Terraform, Python 3.12 and a
+    [scrape.do](https://scrape.do) token
+
+    (the lottery's site sits behind Cloudflare and only answers through a
+    proxy).
+
+
+    ```bash
+
+    python -m venv .venv && source .venv/bin/activate && pip install -e
+    ".[dev,dq]"
+
+    make bootstrap    # the remote Terraform state (S3 bucket + lock table)
+
+    cp terraform/backend.hcl.example terraform/backend.hcl && cp
+    terraform/terraform.tfvars.example terraform/terraform.tfvars
+
+    make secrets      # the one secret: the bucket name and the scrape.do token
+
+    make deploy       # build the artifacts, terraform apply, upload the Gl
+  category: cat-aws
+  tags:
+    - amazon-athena
+    - aws
+    - aws-glue
+    - aws-lambda
+    - aws-step-functions
+    - data-engineering
+    - etl
+    - great-expectations
+  url: https://github.com/AngelDHackerman/Lottery_End_To_End_ETL_Data_Pipeline
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/AngelDHackerman/Lottery_End_To_End_ETL_Data_Pipeline
+  github_url: https://github.com/AngelDHackerman/Lottery_End_To_End_ETL_Data_Pipeline
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-12-15T00:09:47.379Z
+    lane: extract

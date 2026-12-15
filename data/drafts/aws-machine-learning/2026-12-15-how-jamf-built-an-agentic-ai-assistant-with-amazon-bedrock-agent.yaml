@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agent
+  slug: how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agent
+  type: reference
+  title: How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore
+  description: Jamf built a production agentic AI assistant on AWS that lets IT
+    administrators query their Apple device fleet in natural language. This post
+    walks through how Jamf built, migrated, and scaled it using Amazon Bedrock,
+    Strands Agents SDK, and Amazon Bedrock AgentCore, with the mul
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-15T00:05:21.057Z
+    published: Thu, 10 Dec 2026 22:29:27 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+      - cat-data-observability
+    suggested_type: null

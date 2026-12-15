@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-signalco-io-kolek
+  slug: signalco-io-kolek
+  type: reference
+  title: signalco-io/kolek
+  description: An open-source software inventory for people and AI agents. Track
+    apps, infrastructure and project knowledge in one place.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/signalco-io/kolek
+  publisher: GitHub topic — mcp
+  kind: blog
+  why: null
+  source_url: https://github.com/signalco-io/kolek
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-15T00:07:55.818Z
+    published: 2026-12-15T00:06:16Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-infrastructure
+    suggested_type: tutorial

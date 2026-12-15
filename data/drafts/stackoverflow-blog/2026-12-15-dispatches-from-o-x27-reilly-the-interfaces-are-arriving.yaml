@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-dispatches-from-o-x27-reilly-the-interfaces-are-arriving
+  slug: dispatches-from-o-x27-reilly-the-interfaces-are-arriving
+  type: reference
+  title: "Dispatches from O&#x27;Reilly: The interfaces are arriving"
+  description: What agent interoperability standards change.
+  category: cat-agentic
+  tags: []
+  url: https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-12-15T00:05:41.148Z
+    published: Fri, 11 Dec 2026 16:26:38 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-cloudflare-s-forced-withdrawal-of-1-1-1-1-from-belgium
+  slug: cloudflare-s-forced-withdrawal-of-1-1-1-1-from-belgium
+  type: reference
+  title: Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium
+  description: On January 2, 2027, as a result of a recent court order, Cloudflare
+    will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We
+    have serious concerns about the impact this will have on Internet users in
+    Belgium, and about the broader implications for the open Inter
+  category: cat-data-formats
+  tags: []
+  url: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/1111-withdrawal-from-belgium/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-15T00:05:32.006Z
+    published: Thu, 10 Dec 2026 10:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-data-formats
+    suggested_type: null

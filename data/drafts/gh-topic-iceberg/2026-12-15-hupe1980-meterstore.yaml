@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hupe1980-meterstore
+  slug: hupe1980-meterstore
+  type: agent
+  title: hupe1980/meterstore
+  description: >-
+    Hot/cold tiered storage for metering time series. PostgreSQL holds the
+    recent interval window at low latency; Apache Iceberg holds the history at
+    analytical scale. A single explicit timestamp separates them, and one SQL
+    statement spans both.
+
+
+    Install (from source README):
+
+    Without writing a program:
+
+
+    ```bash
+
+    cargo install meterstore --features cli
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - metering
+    - postgresql
+    - rust
+    - time-series
+  url: https://github.com/hupe1980/meterstore
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/hupe1980/meterstore
+  github_url: https://github.com/hupe1980/meterstore
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-12-15T00:08:30.883Z
+    lane: extract

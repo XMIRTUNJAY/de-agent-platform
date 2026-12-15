@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-danhper-company-hiring-signals
+  slug: danhper-company-hiring-signals
+  type: skill
+  title: danhper/company-hiring-signals
+  description: Check current openings by employer domain and title with a free
+    API, a read-only agent skill and a Node.js client. Includes an optional
+    company research workflow for n8n and Clay.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - apify
+    - ashby
+    - claude-skills
+    - company-research
+    - gemini-cli-extension
+    - greenhouse
+    - hiring
+  url: https://github.com/danhper/company-hiring-signals
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/danhper/company-hiring-signals
+  github_url: https://github.com/danhper/company-hiring-signals
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/company-hiring-signals/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-15T00:10:09.156Z
+    lane: extract

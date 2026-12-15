@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-ai-won-x27-t-replace-project-managers-but-it-is-reshaping-how-wo
+  slug: ai-won-x27-t-replace-project-managers-but-it-is-reshaping-how-wo
+  type: reference
+  title: AI won&#x27;t replace project managers, but it is reshaping how work gets
+    done
+  description: Your friendly neighborhood TPM is evolving from a Gantt chart
+    warrior to an AI-augmented systems architect.
+  category: null
+  tags: []
+  url: https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-12-15T00:05:41.149Z
+    published: Mon, 07 Dec 2026 17:57:41 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

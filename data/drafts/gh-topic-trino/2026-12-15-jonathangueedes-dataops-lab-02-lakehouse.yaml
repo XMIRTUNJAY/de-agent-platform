@@ -1,0 +1,46 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-jonathangueedes-dataops-lab-02-lakehouse
+  slug: jonathangueedes-dataops-lab-02-lakehouse
+  type: reference
+  title: jonathangueedes/dataops-lab-02-lakehouse
+  description: |-
+    DataOps Lab 02: local lakehouse with MinIO, Iceberg, Trino, and dbt.
+
+    Install (from source README):
+    ```bash
+    make up     # render Trino catalog config, start services, wait for health
+    make test   # seed raw data, dbt build/docs, pytest smoke + quality gate
+    make down   # stop services and remove volumes
+    ```
+
+    Manual steps:
+
+    ```bash
+    make seed
+    make dbt-build
+    ```
+  category: cat-lakehouse
+  tags:
+    - data-engineering
+    - dataops
+    - dbt
+    - iceberg
+    - lakehouse
+    - minio
+    - trino
+  url: https://github.com/jonathangueedes/dataops-lab-02-lakehouse
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/jonathangueedes/dataops-lab-02-lakehouse
+  github_url: https://github.com/jonathangueedes/dataops-lab-02-lakehouse
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-12-15T00:08:57.496Z
+    lane: extract

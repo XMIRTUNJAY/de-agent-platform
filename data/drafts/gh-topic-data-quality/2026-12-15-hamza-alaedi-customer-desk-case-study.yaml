@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-hamza-alaedi-customer-desk-case-study
+  slug: hamza-alaedi-customer-desk-case-study
+  type: reference
+  title: hamza-alaedi/customer-desk-case-study
+  description: "Case study (in progress): turning WhatsApp sales conversations
+    into a clean, verified, privacy-safe dataset for training multilingual
+    customer-facing models. Clean-room Python demo of the verified-outcome
+    layer."
+  category: cat-python
+  tags:
+    - case-study
+    - data-cleaning
+    - data-quality
+    - llm
+    - pii-masking
+    - python
+    - training-data
+    - whatsapp
+  url: https://github.com/hamza-alaedi/customer-desk-case-study
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/hamza-alaedi/customer-desk-case-study
+  github_url: https://github.com/hamza-alaedi/customer-desk-case-study
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-15T00:09:04.409Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-three-conferences-three-countries-and-one-raspberry-pi-cluster
+  slug: three-conferences-three-countries-and-one-raspberry-pi-cluster
+  type: reference
+  title: Three Conferences, Three Countries, and one Raspberry Pi Cluster
+  description: While packing for three conferences in three countries, I decide to
+    bring a Raspberry Pi cluster I’ve been using for demos. I ll be meeting
+    coworkers I usually only see online, and I want to show them what I ve been
+    building. That decision is about to snowball, but we’ll get to t
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/three-conferences-three-countries-and-one-raspberry-pi-cluster/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/three-conferences-three-countries-and-one-raspberry-pi-cluster/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-12-15T00:05:54.949Z
+    published: Fri, 04 Dec 2026 17:11:35 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested
+  slug: duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested
+  type: reference
+  title: DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested
+  description: A reproducible PowerShell harness compares the DuckDB-powered
+    Athena preview with Athena v3 on a dedicated 16-DPU reservation across 1,837
+    Parquet files. The post DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS
+    Parquet, Tested appeared first on Towards Data Science .
+  category: cat-data-formats
+  tags: []
+  url: https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-15T00:05:44.301Z
+    published: Fri, 11 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-formats
+      - cat-databases
+      - cat-aws
+    suggested_type: tutorial

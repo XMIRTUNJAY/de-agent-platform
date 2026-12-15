@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-on-device-structured-decisions-in-google-ai-edge-gallery
+  slug: on-device-structured-decisions-in-google-ai-edge-gallery
+  type: reference
+  title: On-device structured decisions in Google AI Edge Gallery
+  description: Discover how to run single-pass, on-device structured decisions
+    (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe
+    Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases
+    in Google AI Edge Gallery to evaluate decisions offline without per-t
+  category: cat-cost-engineering
+  tags: []
+  url: https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-12-15T00:05:28.312Z
+    published: null
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-cost-engineering
+    suggested_type: tutorial

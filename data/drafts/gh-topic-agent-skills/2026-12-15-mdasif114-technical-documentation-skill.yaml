@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-mdasif114-technical-documentation-skill
+  slug: mdasif114-technical-documentation-skill
+  type: architecture
+  title: mdasif114/technical-documentation-skill
+  description: >-
+    AI agent skill for technical writing, software architecture documentation,
+    system design, Mermaid flowcharts, C4 models and sequence diagrams.
+
+
+    Install (from source README):
+
+    From your project directory, use Node.js 22.20 or later to install the skill
+    for Codex.
+
+
+    ```sh
+
+    npx skills add mdasif114/technical-documentation-skill -a codex
+
+    ```
+
+
+    This installs the public skill in
+    `.agents/skills/technical-documentation-skill` for the current project.
+    Review the [instructions](SKILL.md) and [scripts](scripts/) before use. The
+    CLI records the source in `skills-lock.json`. See [manual
+    installation](#try-it-in-codex) for other options.
+
+
+    Open a fresh Codex session and try this prompt.
+
+
+    > Use $technical-documentation-skill to trace a request from API entry to
+    storage. Draw a Merma
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - architecture-diagrams
+    - book-publishing
+    - c4-model
+    - codex-skills
+    - developer-tools
+    - docs-as-code
+  url: https://github.com/mdasif114/technical-documentation-skill
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/mdasif114/technical-documentation-skill
+  github_url: https://github.com/mdasif114/technical-documentation-skill
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-15T00:07:29.862Z
+    lane: extract

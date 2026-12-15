@@ -1,0 +1,45 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-openivm-openivm-spark
+  slug: openivm-openivm-spark
+  type: skill
+  title: openivm/openivm-spark
+  description: |-
+    OpenIVM Spark Extension
+
+    Install (from source README):
+    | Target | Spark | Delta Lake | Scala | Java |
+    | --- | --- | --- | --- | --- |
+    | `spark-3.5` | 3.5.1 | 3.2.0 | 2.12.17 | 17 |
+    | `spark-4.1` | 4.1.0 | 4.2.0 | 2.13.17 | 21 |
+
+    Build the extension in the pinned devcontainer, then
+    [activate it in Spark](spark-ext/docs/ACTIVATION.md). Set
+    `spark.sql.extensions=org.openivm.spark.OpenIvmSparkExtensions` and
+    `spark.openivm.enabled=true`; the feature gate is off by default. See the
+    [extension guide](spark-ext/README.md) for runtime and artifact details.
+
+    With the extension enabled and a Delta table named `sales` with columns
+    `region STRING` and `amount
+  category: cat-spark
+  tags:
+    - apache-spark
+    - delta-lake
+    - incremental-view-maintenance
+  url: https://github.com/openivm/openivm-spark
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/openivm/openivm-spark
+  github_url: https://github.com/openivm/openivm-spark
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .github/skills/docs-markdown-lint/SKILL.md
+    - .github/skills/ivm-investigation/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-12-15T00:08:33.908Z
+    lane: extract

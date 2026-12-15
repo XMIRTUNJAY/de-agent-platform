@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-hamza-alaedi-sentinel-case-study
+  slug: hamza-alaedi-sentinel-case-study
+  type: reference
+  title: hamza-alaedi/sentinel-case-study
+  description: "Case study: fleet telematics, risk and parts intelligence for a
+    rental fleet. Clean-room TypeScript demo: GPS validation (12 checks,
+    two-clock rule) and a data-completeness audit."
+  category: cat-data-quality
+  tags:
+    - case-study
+    - data-quality
+    - fleet-management
+    - gps
+    - risk-management
+    - telematics
+    - typescript
+  url: https://github.com/hamza-alaedi/sentinel-case-study
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/hamza-alaedi/sentinel-case-study
+  github_url: https://github.com/hamza-alaedi/sentinel-case-study
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-15T00:09:05.103Z
+    lane: extract

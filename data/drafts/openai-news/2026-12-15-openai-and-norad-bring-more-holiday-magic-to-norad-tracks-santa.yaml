@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa
+  slug: openai-and-norad-bring-more-holiday-magic-to-norad-tracks-santa
+  type: reference
+  title: OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”
+  description: Explore three holiday activities from OpenAI and NORAD in the
+    Holiday Workshop. Dress up an elf, design your own toy, or put your own spin
+    on a classic holiday story.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/norad-tracks-santa-2026
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/norad-tracks-santa-2026
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-15T00:05:37.423Z
+    published: Mon, 14 Dec 2026 20:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

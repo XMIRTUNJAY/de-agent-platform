@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-top-10-sql-server-wait-types-worldwide
+  slug: the-top-10-sql-server-wait-types-worldwide
+  type: reference
+  title: The Top 10 SQL Server Wait Types, Worldwide
+  description: SQL Server uses wait stats to track what queries are waiting on.
+    Rather than monitoring gazillions of Perfmon counters and DMV objects, the
+    easiest way to make your queries go faster is to ask, “What is my server
+    waiting on?” Then, focus your efforts on your server’s top wait typ
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/the-top-10-sql-server-wait-types-worldwide
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/the-top-10-sql-server-wait-types-worldwide
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-12-15T00:05:52.678Z
+    published: Mon, 07 Dec 2026 00:00:53 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

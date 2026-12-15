@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-is-insurance-the-answer
+  slug: is-insurance-the-answer
+  type: reference
+  title: Is insurance the answer?
+  description: Dean Ball explores how insurers could use independent assessments
+    to price the risk of losing control of frontier AI agents inside research
+    labs.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/is-insurance-the-answer
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/is-insurance-the-answer
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-15T00:05:37.423Z
+    published: Mon, 14 Dec 2026 18:00:00 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

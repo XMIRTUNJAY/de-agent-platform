@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-build-ai-agents-from-scratch-with-javascript
+  slug: build-ai-agents-from-scratch-with-javascript
+  type: reference
+  title: Build AI Agents from Scratch with JavaScript
+  description: An AI agent is a model that can request actions, plus your code,
+    which runs those actions in a loop until the task is done. In this course,
+    that loop is written by hand with the OpenAI API and no fram
+  category: cat-agentic
+  tags: []
+  url: https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-15T00:05:42.810Z
+    published: Wed, 09 Dec 2026 17:42:07 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

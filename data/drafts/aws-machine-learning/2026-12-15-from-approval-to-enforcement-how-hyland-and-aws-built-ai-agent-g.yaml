@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-g
+  slug: from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-g
+  type: reference
+  title: "From approval to enforcement: How Hyland and AWS built AI agent
+    governance with AgentCore"
+  description: Hyland and AWS built and tested a prototype on Amazon Bedrock
+    AgentCore that gives each AI agent version a signed, committee-approved
+    passport and checks it on every call. See what a passport is, how a call
+    passes two governance checkpoints, and how to pause or revoke one agent v
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-15T00:05:21.059Z
+    published: Thu, 10 Dec 2026 17:02:23 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-data-formats
+      - cat-aws
+    suggested_type: tutorial

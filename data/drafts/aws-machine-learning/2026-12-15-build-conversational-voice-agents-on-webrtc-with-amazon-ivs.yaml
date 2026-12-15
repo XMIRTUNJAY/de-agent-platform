@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-build-conversational-voice-agents-on-webrtc-with-amazon-ivs
+  slug: build-conversational-voice-agents-on-webrtc-with-amazon-ivs
+  type: reference
+  title: Build conversational voice agents on WebRTC with Amazon IVS
+  description: Learn how to build a conversational voice agent on WebRTC with
+    Amazon IVS Real-Time Streaming and Amazon Nova 2.5 Sonic. A headless Linux
+    Go service joins an Amazon IVS stage, receives browser audio over WebRTC,
+    and connects to Nova 2.5 Sonic through Amazon Bedrock to deliver low
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-15T00:05:21.057Z
+    published: Thu, 10 Dec 2026 21:29:28 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-streaming
+    suggested_type: tutorial

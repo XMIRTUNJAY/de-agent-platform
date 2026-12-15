@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jiahong-que-9527-sololakehouse
+  slug: jiahong-que-9527-sololakehouse
+  type: agent
+  title: Jiahong-Que-9527/SoloLakehouse
+  description: A Git-first Data & AI engineering initiative across Google Cloud,
+    Databricks, and self-hosted infrastructure. One source of truth for
+    independent projects, reproducible workflows, and automated delivery.
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - apache-superset
+    - aviation
+    - dagster
+    - data-engineering
+    - data-platform
+    - docker-compose
+    - hive-metastore
+  url: https://github.com/Jiahong-Que-9527/SoloLakehouse
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/Jiahong-Que-9527/SoloLakehouse
+  github_url: https://github.com/Jiahong-Que-9527/SoloLakehouse
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-12-15T00:08:26.890Z
+    lane: extract

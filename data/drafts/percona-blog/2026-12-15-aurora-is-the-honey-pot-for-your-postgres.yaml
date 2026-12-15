@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-aurora-is-the-honey-pot-for-your-postgres
+  slug: aurora-is-the-honey-pot-for-your-postgres
+  type: reference
+  title: Aurora Is The Honey Pot for Your Postgres
+  description: The following thoughts and comments are completely my personal
+    opinion and do not reflect my employer s thoughts or beliefs. If you don t
+    like anything in this post, reach out to me directly so we can officially
+    agree to disagree ;-). Let me start with something that might surpri
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/aurora-is-the-honey-pot-for-your-postgres/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/aurora-is-the-honey-pot-for-your-postgres/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-12-15T00:05:54.948Z
+    published: Tue, 08 Dec 2026 07:52:27 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+    suggested_type: null

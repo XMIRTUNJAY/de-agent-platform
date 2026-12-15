@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-longitudinal-simulations-for-evaluating-ai-health-agents
+  slug: longitudinal-simulations-for-evaluating-ai-health-agents
+  type: reference
+  title: Longitudinal simulations for evaluating AI health agents
+  description: This post explores an evaluation framework for personal AI health
+    agents that runs unmodified production code across simulated weeks and
+    months using virtual clocks and stateful simulated users. Developers can
+    leverage code-blind agentic judges guided by product guidelines to aud
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-12-15T00:05:28.312Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

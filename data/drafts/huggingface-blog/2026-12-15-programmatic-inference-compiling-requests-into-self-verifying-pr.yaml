@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-programmatic-inference-compiling-requests-into-self-verifying-pr
+  slug: programmatic-inference-compiling-requests-into-self-verifying-pr
+  type: reference
+  title: "Programmatic Inference: Compiling Requests into Self-Verifying Programs"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/ibm-research/programmatic-inference
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/ibm-research/programmatic-inference
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-12-15T00:05:38.586Z
+    published: Mon, 14 Dec 2026 21:49:44 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

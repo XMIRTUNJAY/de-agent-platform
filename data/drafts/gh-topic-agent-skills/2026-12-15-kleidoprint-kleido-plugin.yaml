@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-kleidoprint-kleido-plugin
+  slug: kleidoprint-kleido-plugin
+  type: skill
+  title: kleidoprint/kleido-plugin
+  description: >-
+    Kleido Print plugin: design and order printed business cards from Claude,
+    ChatGPT, Codex, Cursor, and other AI agents
+
+
+    Install (from source README):
+
+    **Claude Code**
+
+
+    ```sh
+
+    claude plugin install kleido-print --marketplace kleidoprint/kleido-plugin
+
+    ```
+
+
+    Then run `/mcp`, choose `plugin:kleido-print:kleido`, and sign in.
+
+
+    **Antigravity**
+
+
+    ```sh
+
+    agy plugin install https://github.com/kleidoprint/kleido-plugin
+
+    ```
+
+
+    Use the full URL; `agy` doesn't accept `kleidoprint/kleido-plugin`. Then
+    open `/plugin`, expand kleido-print under Installed, and choose Sign in.
+    Sign in there before you use one-shot `agy -p` runs, which can't open the
+    sign-in page.
+
+
+    **Claude (claude.ai, desktop, Cowork), ChatGPT, Codex, and Cursor**: install
+    Kleido Print from the app
+  category: cat-agentic
+  tags:
+    - agent-plugins
+    - agent-skills
+    - business-cards
+    - claude-plugin
+    - mcp
+  url: https://github.com/kleidoprint/kleido-plugin
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/kleidoprint/kleido-plugin
+  github_url: https://github.com/kleidoprint/kleido-plugin
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/business-cards/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-15T00:07:32.196Z
+    lane: extract

@@ -1,0 +1,64 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-funkadelic-claude-nomad
+  slug: funkadelic-claude-nomad
+  type: agent
+  title: funkadelic/claude-nomad
+  description: >-
+    Sync your full Claude Code setup across machines: skills, settings, and
+    session history, with path remapping and per-host overrides
+
+
+    Install (from source README):
+
+    nomad works with two directories:
+
+
+    - **`~/claude-nomad/`** is your private sync repo. This is the one you edit.
+
+    - **`~/.claude/`** is Claude Code's live config. nomad regenerates it on
+    every `pull`.
+
+
+    Edit the repo, never the live config. In particular, never hand-edit
+    `~/.claude/settings.json`: it
+
+    is rebuilt from the repo on every pull and your changes are lost. Change
+    `shared/settings.base.json`
+
+    (or `hosts/<HOST>.json`) in the repo instead, or run `nomad
+    capture-settings` to pull local changes
+
+    back into the repo (see [Changing settings](#changing-settings)).
+
+
+    **First host** (once, ever):
+
+
+    ```
+  category: cat-agentic
+  tags:
+    - anthropic
+    - claude
+    - claude-code
+    - claudecode
+    - cli
+    - config-sync
+    - developer-tools
+    - dotfiles
+  url: https://github.com/funkadelic/claude-nomad
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/funkadelic/claude-nomad
+  github_url: https://github.com/funkadelic/claude-nomad
+  license: MIT
+  install_command: npm i -g claude-nomad
+  install_candidates:
+    - npm i -g claude-nomad
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-15T00:07:13.770Z
+    lane: extract

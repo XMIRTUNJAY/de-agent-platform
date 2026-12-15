@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-new-updates-to-synthid-detector
+  slug: new-updates-to-synthid-detector
+  type: reference
+  title: New updates to SynthID Detector
+  description: Google updates SynthID Detector to check C2PA Content Credentials
+    and launches the Verify AI API. See what's new.
+  category: cat-security
+  tags: []
+  url: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-15T00:05:39.285Z
+    published: Thu, 10 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-security
+    suggested_type: null

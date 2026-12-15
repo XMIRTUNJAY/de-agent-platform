@@ -1,0 +1,37 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-kishanraj41-autolineage
+  slug: kishanraj41-autolineage
+  type: agent
+  title: kishanraj41/autolineage
+  description: |-
+    Automatic ML data lineage tracking — zero manual logging
+
+    Install (from source README):
+    ```bash
+    pip install autolineage
+  category: cat-data-lineage
+  tags:
+    - data-lineage
+    - eu-ai-act
+    - machine
+    - machine-learning
+    - mlops
+    - python
+    - reproducibility
+  url: https://github.com/kishanraj41/autolineage
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/kishanraj41/autolineage
+  github_url: https://github.com/kishanraj41/autolineage
+  license: MIT
+  install_command: pip install autolineage
+  install_candidates:
+    - pip install autolineage
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-15T00:09:19.439Z
+    lane: extract

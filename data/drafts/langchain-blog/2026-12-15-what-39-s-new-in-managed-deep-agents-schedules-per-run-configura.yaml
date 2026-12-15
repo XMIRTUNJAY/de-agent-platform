@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-39-s-new-in-managed-deep-agents-schedules-per-run-configura
+  slug: what-39-s-new-in-managed-deep-agents-schedules-per-run-configura
+  type: reference
+  title: "What&#39;s New in Managed Deep Agents: schedules, per-run configuration,
+    and Slack reactions"
+  description: LangChain just released new capabilities in Managed Deep Agents.
+    Agents can now schedule follow-ups, reconfigure themselves on every run, and
+    react to Slack messages.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/managed-deep-agents-schedules-per-run-configuration-slack
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-15T00:05:40.600Z
+    published: Mon, 14 Dec 2026 18:19:22 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

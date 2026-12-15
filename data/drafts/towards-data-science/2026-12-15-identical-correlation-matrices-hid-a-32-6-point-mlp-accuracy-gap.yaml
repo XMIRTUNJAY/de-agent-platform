@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-identical-correlation-matrices-hid-a-32-6-point-mlp-accuracy-gap
+  slug: identical-correlation-matrices-hid-a-32-6-point-mlp-accuracy-gap
+  type: reference
+  title: Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap
+  description: Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed data shared
+    one Pearson matrix, yet an MLP hit 66.33% on Gaussian and 98.96% on
+    XOR-like. The post Identical Correlation Matrices Hid a 32.6-Point MLP
+    Accuracy Gap appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-15T00:05:44.300Z
+    published: Mon, 14 Dec 2026 19:00:13 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

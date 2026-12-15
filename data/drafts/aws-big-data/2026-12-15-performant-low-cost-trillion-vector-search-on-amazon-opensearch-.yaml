@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-performant-low-cost-trillion-vector-search-on-amazon-opensearch-
+  slug: performant-low-cost-trillion-vector-search-on-amazon-opensearch-
+  type: reference
+  title: Performant, low-cost trillion-vector search on Amazon OpenSearch Service
+  description: Amazon OpenSearch Service now stores and searches trillion-scale
+    vectors in a single domain, with p90 latency under 25 ms and recall above
+    90%. This post covers why large-scale vector data is costly, how
+    cost-optimized vector storage keeps searches fast and accurate at lower cost
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/performant-low-cost-trillion-vector-search-on-amazon-opensearch-service/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-12-15T00:05:20.572Z
+    published: Fri, 11 Dec 2026 20:51:21 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-cost-engineering
+    suggested_type: null

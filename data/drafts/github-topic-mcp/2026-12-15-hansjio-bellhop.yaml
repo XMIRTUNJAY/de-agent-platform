@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hansjio-bellhop
+  slug: hansjio-bellhop
+  type: agent
+  title: hansjio/bellhop
+  description: >-
+    Fast, zero-token Rust safety gate for AI-written code: catches test
+    tampering, writes <2 KB handoffs, and runs cross-family blind reviews.
+
+
+    Install (from source README):
+
+    bellhop-ai setup
+
+    bellhop-ai providers
+
+    bellhop-ai roles --resolved
+
+    bellhop-ai delegate t01 --prompt "Implement X" --role builder --scope
+    worktree-write
+
+    bellhop-ai delegate t01 --from-branch bellhop/t01 --prompt "Fix review
+    feedback" --scope worktree-write
+
+    bellhop-ai review "<worktree-path>" --base main --builder-provider agy
+
+    bellhop-ai land t01 --target main --delete-branch
+
+    ```
+
+
+    bellhop-ai install-hooks --harness claude --scope project
+
+
+    bellhop-ai verify --rules-only --staged
+
+    bellhop-ai install-hooks --harness git
+  category: cat-agentic
+  tags:
+    - ai-coding
+    - cli
+    - code-review
+    - developer-tools
+    - github-actions
+    - mcp
+    - rust
+    - static-analysis
+  url: https://github.com/hansjio/bellhop
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/hansjio/bellhop
+  github_url: https://github.com/hansjio/bellhop
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-15T00:07:52.468Z
+    lane: extract

@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-qvac-transcribepsy2-more-accurate-multilingual-speech-recognitio
+  slug: qvac-transcribepsy2-more-accurate-multilingual-speech-recognitio
+  type: reference
+  title: "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from
+    Phone to GPU"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/qvac/transcribepsy2
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/qvac/transcribepsy2
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-12-15T00:05:38.587Z
+    published: Thu, 10 Dec 2026 09:18:08 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

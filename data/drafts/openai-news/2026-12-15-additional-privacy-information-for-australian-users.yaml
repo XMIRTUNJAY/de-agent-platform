@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-additional-privacy-information-for-australian-users
+  slug: additional-privacy-information-for-australian-users
+  type: reference
+  title: Additional privacy information for Australian users
+  description: Learn what personal information OpenAI’s computer programs may use
+    to manage accounts and personalise services for Australian users.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/policies/au-privacy-information
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/policies/au-privacy-information
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-15T00:05:37.424Z
+    published: Thu, 10 Dec 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

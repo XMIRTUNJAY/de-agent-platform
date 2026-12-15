@@ -1,0 +1,58 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-adityamunot-preembed
+  slug: adityamunot-preembed
+  type: agent
+  title: AdityaMunot/preembed
+  description: >-
+    Find and remove duplicate, near-duplicate and boilerplate chunks before
+    embedding. Rust-fast clean, chunk, dedupe and score for RAG pipelines. Try:
+    uvx preembed check ./docs
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install preembed
+
+    ```
+
+
+    Wheels are published for CPython 3.10-3.14 on Linux (glibc and musl, x86_64
+    and aarch64), macOS, and Windows x64, with no required dependencies.
+    Optional extras: `[tiktoken]` (chunk sizes in OpenAI tokens),
+    `[trafilatura]` or `[resiliparse]` (main-content extraction for web pages),
+    `[langchain]`, `[llamaindex]`, `[progress]`, `[yaml]`. To try it without
+    installing, run `uvx preembed check path/to/docs`.
+
+
+    Documentation:
+    [adityamunot.github.io/preembed](https://adityamunot.github.io/preembed/).
+    Tutorial notebook: [examples/tutorial.ipynb](https://github.com/Adit
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - chunking
+    - data-cleaning
+    - data-quality
+    - deduplication
+    - document-processing
+    - embeddings
+    - langchain
+  url: https://github.com/AdityaMunot/preembed
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/AdityaMunot/preembed
+  github_url: https://github.com/AdityaMunot/preembed
+  license: MIT
+  install_command: pip install preembed
+  install_candidates:
+    - pip install preembed
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-15T00:09:02.952Z
+    lane: extract

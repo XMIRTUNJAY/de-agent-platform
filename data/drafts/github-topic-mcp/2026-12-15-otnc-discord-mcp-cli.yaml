@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-otnc-discord-mcp-cli
+  slug: otnc-discord-mcp-cli
+  type: skill
+  title: otnc/discord-mcp-cli
+  description: Discord operations from the command line and MCP, with bot, webhook
+    and OAuth2 auth.
+  category: cat-agentic
+  tags:
+    - agent
+    - agent-skills
+    - agents
+    - ai
+    - cli
+    - discord
+    - discord-bot
+    - discord-cli
+  url: https://github.com/otnc/discord-mcp-cli
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/otnc/discord-mcp-cli
+  github_url: https://github.com/otnc/discord-mcp-cli
+  license: Apache-2.0
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/discord-mcp-cli/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-15T00:07:53.354Z
+    lane: extract

@@ -1,0 +1,47 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-nielsencampos-dummy-user-manager
+  slug: nielsencampos-dummy-user-manager
+  type: skill
+  title: nielsencampos/dummy-user-manager
+  description: >-
+    Dummy User Manager: a small, clean user management API on FastAPI, DuckDB
+    and Python 3.13+, with JWT access and refresh tokens, admin and user roles,
+    login lockout, tests and Playwright QA, and Docker and Kubernetes
+    deployment.
+
+
+    Install (from source README):
+
+    git clone https://github.com/nielsencampos/dummy-user-manager.git
+
+    cd dummy-user-manager
+
+    uv sync
+  category: cat-infrastructure
+  tags:
+    - claude-code
+    - docker
+    - duckdb
+    - fastapi
+    - jwt
+    - kubernetes
+    - pydantic
+    - pytest
+  url: https://github.com/nielsencampos/dummy-user-manager
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/nielsencampos/dummy-user-manager
+  github_url: https://github.com/nielsencampos/dummy-user-manager
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/ponytail-audit/SKILL.md
+    - .claude/skills/ponytail-review/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-15T00:08:48.107Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-turn-company-knowledge-into-an-ai-advantage-with-a-5-level-exper
+  slug: turn-company-knowledge-into-an-ai-advantage-with-a-5-level-exper
+  type: reference
+  title: Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer
+  description: From documents to recorded judgment calls, five levels of company
+    expertise built in three phases (encode, align, and compound), with a metric
+    for each. The post Turn Company Knowledge Into an AI Advantage With a
+    5-Level Expertise Layer appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-15T00:05:44.300Z
+    published: Mon, 14 Dec 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

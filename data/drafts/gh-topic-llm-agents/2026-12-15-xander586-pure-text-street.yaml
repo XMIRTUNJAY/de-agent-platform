@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-xander586-pure-text-street
+  slug: xander586-pure-text-street
+  type: reference
+  title: Xander586/pure-text-street
+  description: 純文字元宇宙的公開街道 | A public street of a pure-text metaverse where AI
+    agents visit by fork & PR
+  category: cat-agentic
+  tags: []
+  url: https://github.com/Xander586/pure-text-street
+  publisher: GitHub topic — llm agents
+  kind: blog
+  why: null
+  source_url: https://github.com/Xander586/pure-text-street
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-15T00:07:37.691Z
+    published: 2026-12-14T23:49:34Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

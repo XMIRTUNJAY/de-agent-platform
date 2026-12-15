@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-we-re-co-designing-an-ai-research-assistant-for-policymakers
+  slug: we-re-co-designing-an-ai-research-assistant-for-policymakers
+  type: reference
+  title: We’re co-designing an AI research assistant for policymakers.
+  description: Google is co-designing Policy Compass, an AI assistant to help
+    policymakers test draft policies in South Africa. Get the details.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-15T00:05:39.286Z
+    published: Wed, 09 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

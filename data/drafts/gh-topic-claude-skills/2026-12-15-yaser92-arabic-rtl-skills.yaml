@@ -1,0 +1,46 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-yaser92-arabic-rtl-skills
+  slug: yaser92-arabic-rtl-skills
+  type: skill
+  title: yaser92/arabic-rtl-skills
+  description: |-
+    Claude Code skills for building Arabic and right-to-left (RTL) software
+
+    Install (from source README):
+    Inside Claude Code:
+
+    ```
+    /plugin marketplace add yaser92/arabic-rtl-skills
+    /plugin install arabic-rtl-skills@arabic-rtl-skills
+    ```
+  category: cat-agentic
+  tags:
+    - arabic
+    - bidi
+    - claude-code
+    - claude-skills
+    - hijri
+    - localization
+    - rtl
+    - saudi-arabia
+  url: https://github.com/yaser92/arabic-rtl-skills
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/yaser92/arabic-rtl-skills
+  github_url: https://github.com/yaser92/arabic-rtl-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/arabic-typography/SKILL.md
+    - skills/arabic-ui-copy-review/SKILL.md
+    - skills/bidi-text-bugs/SKILL.md
+    - skills/rtl-layout-audit/SKILL.md
+    - skills/saudi-localization/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-15T00:10:08.324Z
+    lane: extract

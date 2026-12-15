@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-try-your-google-ai-ultra-plan-in-eligible-coding-agents
+  slug: try-your-google-ai-ultra-plan-in-eligible-coding-agents
+  type: reference
+  title: Try your Google AI Ultra plan in eligible coding agents
+  description: Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel,
+    Hermes Agent, omp, OpenClaw, OpenCode, and Pi.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-15T00:05:39.286Z
+    published: Wed, 09 Dec 2026 22:30:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

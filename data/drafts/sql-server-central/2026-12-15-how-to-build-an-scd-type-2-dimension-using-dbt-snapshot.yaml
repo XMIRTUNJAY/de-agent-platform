@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-an-scd-type-2-dimension-using-dbt-snapshot
+  slug: how-to-build-an-scd-type-2-dimension-using-dbt-snapshot
+  type: reference
+  title: How to build an SCD Type 2 dimension using dbt snapshot
+  description: An SCD Type 2 dimension preserves history by inserting a new record
+    every time a tracked column changes, rather than overwriting the old value.
+    Building one by hand usually means writing custom merge logic, but dbt’s
+    built-in dbt snapshot feature can do this for you without any e
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/how-to-build-an-scd-type-2-dimension-using-dbt-snapshot
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/how-to-build-an-scd-type-2-dimension-using-dbt-snapshot
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-12-15T00:05:52.677Z
+    published: Wed, 09 Dec 2026 00:00:30 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-dbt
+    suggested_type: tutorial

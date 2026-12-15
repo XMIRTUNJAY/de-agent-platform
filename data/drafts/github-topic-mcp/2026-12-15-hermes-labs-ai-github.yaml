@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hermes-labs-ai-github
+  slug: hermes-labs-ai-github
+  type: agent
+  title: hermes-labs-ai/.github
+  description: AI reliability engineering for production AI agents and LLM
+    applications. Open-source tools and research to diagnose AI agent failures
+    and find silent errors in prompts, tools, retrieval, memory, policies,
+    runtime controls, agent evaluation, and evidence.
+  category: cat-agentic
+  tags:
+    - activepieces
+    - agent-evaluation
+    - ai-agents
+    - ai-audit
+    - ai-reliability
+    - ai-safety
+    - claude-managed-agents
+    - dify-plugin
+  url: https://github.com/hermes-labs-ai/.github
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/hermes-labs-ai/.github
+  github_url: https://github.com/hermes-labs-ai/.github
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-15T00:07:54.826Z
+    lane: extract

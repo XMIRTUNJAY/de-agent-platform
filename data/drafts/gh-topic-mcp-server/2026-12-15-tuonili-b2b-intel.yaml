@@ -1,0 +1,52 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-tuonili-b2b-intel
+  slug: tuonili-b2b-intel
+  type: agent
+  title: tuonili/b2b-intel
+  description: >-
+    Daily compliance-clean B2B intelligence data packs (SEC Form D leads,
+    US/EU/UK government tenders, Chrome Web Store market signals) with Base USDC
+    checkout & llms.txt.
+
+
+    Install (from source README):
+
+    Requires Python 3.9+. No third-party dependencies.
+
+
+    ```bash
+
+    pipx run --spec git+https://github.com/tuonili/b2b-intel.git b2b-intel mcp
+
+
+    pipx install git+https://github.com/tuonili/b2b-intel.git
+
+    b2b-intel --version   # b2b-intel-mcp 0.2.0
+
+    ```
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - b2b-leads
+    - base
+    - chrome-web-store
+    - cli
+    - govtech
+    - llms-txt
+    - mcp
+  url: https://github.com/tuonili/b2b-intel
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/tuonili/b2b-intel
+  github_url: https://github.com/tuonili/b2b-intel
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-15T00:07:25.771Z
+    lane: extract

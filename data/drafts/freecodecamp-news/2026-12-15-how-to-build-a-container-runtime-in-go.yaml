@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-a-container-runtime-in-go
+  slug: how-to-build-a-container-runtime-in-go
+  type: reference
+  title: How to Build a Container Runtime in Go
+  description: When you run docker run alpine sh, it feels like you just booted
+    into a tiny virtual machine. You get a new hostname, a new filesystem, the
+    shell is PID 1, and the rest of your system seems to have di
+  category: cat-infrastructure
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-15T00:05:42.811Z
+    published: Mon, 07 Dec 2026 22:53:45 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-infrastructure
+    suggested_type: tutorial

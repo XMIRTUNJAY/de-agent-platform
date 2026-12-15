@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-you-can-build-in-24-hours-with-small-language-models-on-a-l
+  slug: what-you-can-build-in-24-hours-with-small-language-models-on-a-l
+  type: reference
+  title: What You Can Build in 24 Hours with Small Language Models on a Lenovo
+    ThinkStation PGX (NVIDIA GB10)
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-12-15T00:05:38.587Z
+    published: Wed, 09 Dec 2026 19:14:53 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

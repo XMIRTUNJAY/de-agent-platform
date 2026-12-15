@@ -1,0 +1,64 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-datenwissenschaften-retro-speedlab-suite
+  slug: datenwissenschaften-retro-speedlab-suite
+  type: skill
+  title: datenwissenschaften/retro-speedlab-suite
+  description: >-
+    RetroSpeedLab: a game studio run by AI agents. 24 original 8-bit games, an
+    AI that speedruns them live, humans racing it on replay-verified boards.
+
+
+    Install (from source README):
+
+    Python 3.12, [uv](https://docs.astral.sh/uv/) and Node 22; run Python in WSL
+    or Linux.
+
+
+    ```bash
+
+    uv sync --locked
+
+    uv run pre-commit install
+
+    uv run python -m retrospeedlab.arcade.play comet_courier
+
+    uv run --locked pytest -q
+
+    npm --prefix web ci
+
+    uv run zensical serve --config-file docs-site/mkdocs.yml
+
+    ```
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - delta-lake
+    - fastapi
+    - game-studio
+    - pyxel
+    - reinforcement-learning
+    - speedrun
+  url: https://github.com/datenwissenschaften/retro-speedlab-suite
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/datenwissenschaften/retro-speedlab-suite
+  github_url: https://github.com/datenwissenschaften/retro-speedlab-suite
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/kanso/SKILL.md
+    - .claude/skills/lab24-game/SKILL.md
+    - deploy/maintainer/skills/failure-patterns/SKILL.md
+    - deploy/maintainer/skills/lakehouse/SKILL.md
+    - deploy/maintainer/skills/music-round/SKILL.md
+    - deploy/maintainer/skills/platform/SKILL.md
+    - deploy/maintainer/skills/servers/SKILL.md
+    - deploy/maintainer/skills/speedrun/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-12-15T00:08:40.661Z
+    lane: extract

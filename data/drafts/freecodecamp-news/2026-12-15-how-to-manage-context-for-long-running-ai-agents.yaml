@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-manage-context-for-long-running-ai-agents
+  slug: how-to-manage-context-for-long-running-ai-agents
+  type: reference
+  title: How to Manage Context for Long-Running AI Agents
+  description: If your agent has ever forgotten one of your earlier requirements,
+    then you'll know how much of a pain it is to have to repeat yourself. You
+    could just paste the instruction back into the chat to remi
+  category: cat-agentic
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-15T00:05:42.810Z
+    published: Tue, 08 Dec 2026 19:09:42 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

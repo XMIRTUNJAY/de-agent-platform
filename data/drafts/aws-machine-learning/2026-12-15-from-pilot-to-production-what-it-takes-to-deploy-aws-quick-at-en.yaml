@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-en
+  slug: from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-en
+  type: reference
+  title: "From pilot to production: What it takes to deploy AWS Quick at
+    enterprise scale"
+  description: "After a successful AWS Quick pilot, taking it to production is a
+    different challenge: more people, more data, and higher expectations for
+    security and real results. This post organizes the lessons into four
+    dimensions you revisit for every new team or use case: Govern, Integrate,"
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-15T00:05:21.055Z
+    published: Mon, 14 Dec 2026 20:02:11 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+    suggested_type: null

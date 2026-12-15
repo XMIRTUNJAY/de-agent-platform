@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-search-live-adds-new-visual-responses-for-your-voice-conversatio
+  slug: search-live-adds-new-visual-responses-for-your-voice-conversatio
+  type: reference
+  title: Search Live adds new visual responses for your voice conversations.
+  description: Google Search Live now delivers visual responses to support voice
+    conversations. Get the details.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-15T00:05:39.286Z
+    published: Thu, 10 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

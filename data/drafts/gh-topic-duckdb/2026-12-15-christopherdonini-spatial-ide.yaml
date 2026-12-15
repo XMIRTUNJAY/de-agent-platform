@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-christopherdonini-spatial-ide
+  slug: christopherdonini-spatial-ide
+  type: reference
+  title: christopherdonini/spatial-ide
+  description: "An AI-native spatial computing platform: a headless spatial
+    kernel, designed so that the UI, CLI, notebooks and AI are all clients of
+    it. v0.1.0 is a Windows prototype — open a GeoParquet, filter it i"
+  category: cat-data-formats
+  tags: []
+  url: https://github.com/christopherdonini/spatial-ide
+  publisher: GitHub topic — DuckDB tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/christopherdonini/spatial-ide
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-15T00:08:46.420Z
+    published: 2026-12-15T00:07:20Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-data-formats
+      - cat-sql
+      - cat-streaming
+    suggested_type: null

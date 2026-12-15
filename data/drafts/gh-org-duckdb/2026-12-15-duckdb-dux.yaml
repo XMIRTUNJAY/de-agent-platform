@@ -1,0 +1,51 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckdb-dux
+  slug: duckdb-dux
+  type: agent
+  title: duckdb/dux
+  description: >-
+    Prototype builds of the DUX desktop app and their update feeds
+
+
+    Install (from source README):
+
+    1. Open the disk image and drag DUX to the Applications folder.
+
+    2. Open DUX from Applications. If you open it from the disk image instead,
+    it offers to
+       move itself to Applications.
+
+    The app and the disk image are signed with the Developer ID of the Stichting
+    DuckDB
+
+    Foundation and notarized by Apple.
+
+
+    **The model for Ask.** Asking questions in plain language needs a model
+    file, which is not
+
+    part of the download. The app offers to get one ("Get a Model…"; later under
+    Models… in the
+
+    menu with the DuckDB mark, or in Settings > Ask). The recommended model,
+    Qwen3.5 9B, is a
+
+    download of about 5.7 
+  category: cat-databases
+  tags: []
+  url: https://github.com/duckdb/dux
+  publisher: GitHub org — DuckDB
+  source_url: https://github.com/duckdb/dux
+  github_url: https://github.com/duckdb/dux
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-12-15T00:11:11.422Z
+    lane: extract

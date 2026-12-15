@@ -1,0 +1,51 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-contrastdata-lakeserve
+  slug: contrastdata-lakeserve
+  type: agent
+  title: contrastdata/lakeserve
+  description: >-
+    Ultrafast, realtime SQL engine for Apache Iceberg. Faster than ClickHouse,
+    DuckDB and Snowflake. Spark Connect compatible, written in Rust.
+
+
+    Install (from source README):
+
+    Install the latest build for macOS on Apple silicon or Linux on x86-64 or
+    ARM64:
+
+
+    ```sh
+
+    curl -fsSL https://lakeserve.contrastdb.com | sh
+
+    ```
+
+
+    The installer checks the download's SHA-256 and puts `lakeserve` in
+    `~/.local/bin`.
+  category: cat-lakehouse
+  tags:
+    - analytics
+    - apache-arrow
+    - apache-iceberg
+    - apache-spark
+    - data-lake
+    - database
+    - datafusion
+    - iceberg
+  url: https://github.com/contrastdata/lakeserve
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/contrastdata/lakeserve
+  github_url: https://github.com/contrastdata/lakeserve
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-12-15T00:08:26.176Z
+    lane: extract

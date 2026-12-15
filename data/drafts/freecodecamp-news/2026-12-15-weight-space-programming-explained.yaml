@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-weight-space-programming-explained
+  slug: weight-space-programming-explained
+  type: reference
+  title: Weight Space Programming Explained
+  description: 'On November 2, 2026, 4 researchers at MIT CSAIL published a blog
+    post with a bold title: "Sparks of Weight-Space Programming: LLMs can
+    natively read & write neural network weights". This title is hard'
+  category: cat-spark
+  tags: []
+  url: https://www.freecodecamp.org/news/weight-space-programming-explained/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/weight-space-programming-explained/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-15T00:05:42.810Z
+    published: Fri, 11 Dec 2026 17:06:20 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-spark
+      - cat-agentic
+    suggested_type: tutorial

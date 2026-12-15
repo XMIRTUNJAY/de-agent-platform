@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-conduitio-conduit
+  slug: conduitio-conduit
+  type: agent
+  title: ConduitIO/conduit
+  description: >-
+    Conduit streams data between data stores. Kafka Connect replacement. No JVM
+    required.
+
+
+    Install (from source README):
+
+    The fastest way to see Conduit working — scaffold and run a demo pipeline
+    with a
+
+    single command:
+
+
+    ```sh
+
+    conduit quickstart
+
+    ```
+
+
+    Sample records flow to your console within seconds. State is in-memory and
+    nothing
+
+    is written to your working directory; press Ctrl-C to stop. For a full
+    walkthrough,
+
+    see <https://conduitdata.io/docs/getting-started>.
+
+
+
+
+    The install script detects your platform and installs Conduit through the
+    native
+
+    package manager for it — Homebrew on macOS, `dpkg` or `rpm` on Linux:
+
+
+    ```sh
+
+    curl https://conduitdata.io/install.sh | bash
+
+    ```
+
+
+    This is the route the [documentation site]
+  category: cat-kafka
+  tags:
+    - conduit
+    - data-engineering
+    - data-integration
+    - data-pipeline
+    - data-stream
+    - etl
+    - go
+    - kafka
+  url: https://github.com/ConduitIO/conduit
+  publisher: GitHub topic — data-engineering
+  source_url: https://github.com/ConduitIO/conduit
+  github_url: https://github.com/ConduitIO/conduit
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-de
+    extracted_at: 2026-12-15T00:07:44.722Z
+    lane: extract

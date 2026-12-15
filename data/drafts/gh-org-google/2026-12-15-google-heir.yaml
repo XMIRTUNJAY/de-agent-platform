@@ -1,0 +1,48 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-heir
+  slug: google-heir
+  type: skill
+  title: google/heir
+  description: >-
+    The compiler for homomorphic encryption
+
+
+    Install (from source README):
+
+    There are currently three ways to use HEIR:
+
+
+    - Use [`bazel`](https://bazel.build/) and
+      [`rules_heir`](https://registry.bazel.build/modules/rules_heir/) with either
+      the [OpenFHE](https://openfhe.org/) or
+      [Lattigo](https://github.com/tuneinsight/lattigo) backends.
+    - Use the [`heir_py`](https://pypi.org/project/heir-py/) Python package,
+    which
+      exposes HEIR's dialects, passes, and code emitters via Python bindings.
+    - Install HEIR from source and invoke the `heir-opt` and `heir-translate`
+      binaries directly, extracting the generated backend code and integrating it
+      into your project manual
+  category: cat-security
+  tags:
+    - homomorphic-encryption
+    - mlir
+  url: https://github.com/google/heir
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/heir
+  github_url: https://github.com/google/heir
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/dump_intermediate_ir/SKILL.md
+    - .agents/skills/e2e_to_bazel/SKILL.md
+    - .agents/skills/lit_to_bazel/SKILL.md
+    - .agents/skills/reproduce_failure/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-12-15T00:06:21.277Z
+    lane: extract

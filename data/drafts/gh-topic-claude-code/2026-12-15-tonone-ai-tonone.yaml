@@ -1,0 +1,81 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-tonone-ai-tonone
+  slug: tonone-ai-tonone
+  type: skill
+  title: tonone-ai/tonone
+  description: >-
+    140 Claude Code specialist agents. Tell the lead what you're building, it
+    proposes S/M/L scope with cost before running. MIT.
+
+
+    Install (from source README):
+
+    **Prerequisites:** [Claude
+    Code](https://docs.anthropic.com/en/docs/claude-code) v1.0+
+
+
+    From your terminal:
+
+
+    ```bash
+
+    claude plugin marketplace add tonone-ai/tonone
+
+    claude plugin install tonone@tonone-ai
+
+    ```
+
+
+    Or inside an active Claude Code session:
+
+
+    ```text
+
+    /plugin marketplace add tonone-ai/tonone
+
+    /plugin install tonone@tonone-ai
+
+    ```
+
+
+    Installing the full roster pulls in all 140 agents, and every skill and
+    agent description is listed at session start: ~37,500 tokens (estimated
+    chars/4 via `scripts/measure-context.py`).
+
+    **Recommended next step: run `/apex-profile`** to scope the roster to what t
+  category: cat-agentic
+  tags:
+    - agentic-ai
+    - ai-agents
+    - anthropic
+    - claude
+    - claude-code
+    - claude-code-plugin
+    - claude-code-skills
+    - claude-code-subagents
+  url: https://github.com/tonone-ai/tonone
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/tonone-ai/tonone
+  github_url: https://github.com/tonone-ai/tonone
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - bundle/engineering-team/skills/apex-decisions/SKILL.md
+    - bundle/engineering-team/skills/apex-guard/SKILL.md
+    - bundle/engineering-team/skills/apex-plan/SKILL.md
+    - bundle/engineering-team/skills/apex-recon/SKILL.md
+    - bundle/engineering-team/skills/apex-retro/SKILL.md
+    - bundle/engineering-team/skills/apex-review/SKILL.md
+    - bundle/engineering-team/skills/apex-second-opinion/SKILL.md
+    - bundle/engineering-team/skills/apex-skillify/SKILL.md
+    - bundle/engineering-team/skills/apex-status/SKILL.md
+    - bundle/engineering-team/skills/apex-takeover/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-15T00:07:13.001Z
+    lane: extract

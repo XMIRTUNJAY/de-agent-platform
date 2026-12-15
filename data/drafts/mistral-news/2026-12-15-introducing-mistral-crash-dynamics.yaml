@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-mistral-crash-dynamics
+  slug: introducing-mistral-crash-dynamics
+  type: reference
+  title: Introducing Mistral Crash Dynamics.
+  description: Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash
+    trajectories in seconds with millimeter-scale accuracy.
+  category: cat-agentic
+  tags: []
+  url: https://mistral.ai/news/mistral-crash-dynamics/
+  publisher: Mistral AI News
+  kind: blog
+  why: null
+  source_url: https://mistral.ai/news/mistral-crash-dynamics/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: mistral-news
+    extracted_at: 2026-12-15T00:05:38.002Z
+    published: Thu, 03 Dec 2026 12:00:09 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

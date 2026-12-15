@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-polly-your-ai-agent-engineer
+  slug: introducing-polly-your-ai-agent-engineer
+  type: reference
+  title: "Introducing Polly: Your AI Agent Engineer"
+  description: Meet Polly, your AI agent engineer in LangSmith. Debug traces,
+    analyze conversations, and optimize prompts to ship better agents faster.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-15T00:05:40.599Z
+    published: Mon, 14 Dec 2026 23:07:01 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

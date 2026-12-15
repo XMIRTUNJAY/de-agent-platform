@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-yimeng2026-garden-templates
+  slug: yimeng2026-garden-templates
+  type: reference
+  title: yimeng2026/garden-templates
+  description: 领域专用模板包：材料/器件/AI/审计四大领域各一套可 fork 的全套模板
+  category: cat-governance
+  tags: []
+  url: https://github.com/yimeng2026/garden-templates
+  publisher: GitHub topic — data contracts
+  kind: blog
+  why: null
+  source_url: https://github.com/yimeng2026/garden-templates
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-15T00:09:06.366Z
+    published: 2026-12-14T23:24:58Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,38 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-picnicsupermarket-dbt-score
+  slug: picnicsupermarket-dbt-score
+  type: agent
+  title: PicnicSupermarket/dbt-score
+  description: |-
+    Linter for dbt metadata
+
+    Install (from source README):
+    ```shell
+    pip install dbt-score
+    ```
+
+    > **Note**: Install `dbt-score` in the same environment as `dbt-core`.
+  category: cat-dbt
+  tags:
+    - dbt
+    - dbt-core
+    - linter
+    - metadata
+    - python
+  url: https://github.com/PicnicSupermarket/dbt-score
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/PicnicSupermarket/dbt-score
+  github_url: https://github.com/PicnicSupermarket/dbt-score
+  license: MIT
+  install_command: pip install dbt-score
+  install_candidates:
+    - pip install dbt-score
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-12-15T00:08:05.590Z
+    lane: extract

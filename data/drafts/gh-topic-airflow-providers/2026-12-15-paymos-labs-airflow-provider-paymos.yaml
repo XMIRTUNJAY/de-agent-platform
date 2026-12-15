@@ -1,0 +1,92 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-paymos-labs-airflow-provider-paymos
+  slug: paymos-labs-airflow-provider-paymos
+  type: agent
+  title: Paymos-labs/airflow-provider-paymos
+  description: "Paymos provider for Apache Airflow — Hook, Operators, and Sensor
+    for USDT, USDC, USD1, DAI, and XAUT
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install airflow-provider-paymos
+
+    ```
+
+
+    To install alongside Apache Airflow:
+
+
+    ```bash
+
+    pip install \"airflow-provider-paymos[airflow]\"
+
+    ```
+
+
+    Requires Python 3.10+ and `httpx>=0.27.0`.
+
+
+    ---
+
+
+
+    See [`examples/paymos_checkout_dag.py`](examples/paymos_checkout_dag.py) for
+    a complete runnable DAG:
+
+
+    ```python
+
+    from datetime import datetime
+
+    from airflow import DAG
+
+    from paymos_airflow import (
+
+    \    PaymosCreateInvoiceOperator,
+
+    \    PaymosGetBalancesOperator,
+
+    \    PaymosInvoiceStatusSensor,
+
+    )
+
+
+    with DAG(
+
+    \    dag_id=\"paymos_invoice_settlement\",
+
+    \    start_date=datetime(2026, 1, 1),
+
+    \    schedule=None,
+
+    \   "
+  category: cat-airflow
+  tags:
+    - airflow-provider
+    - apache-airflow
+    - crypto-payments
+    - paymos
+    - python
+    - stablecoins
+    - usdc
+    - usdt
+  url: https://github.com/Paymos-labs/airflow-provider-paymos
+  publisher: GitHub topic — airflow providers
+  source_url: https://github.com/Paymos-labs/airflow-provider-paymos
+  github_url: https://github.com/Paymos-labs/airflow-provider-paymos
+  license: MIT
+  install_command: pip install airflow-provider-paymos
+  install_candidates:
+    - pip install airflow-provider-paymos
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-airflow-providers
+    extracted_at: 2026-12-15T00:08:20.588Z
+    lane: extract

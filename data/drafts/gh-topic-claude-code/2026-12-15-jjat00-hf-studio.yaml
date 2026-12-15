@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jjat00-hf-studio
+  slug: jjat00-hf-studio
+  type: skill
+  title: Jjat00/hf-studio
+  description: "Self-hosted AI video, image and audio studio on the Higgsfield and
+    ElevenLabs APIs: MCP server for Claude Code, Codex and ChatGPT, REST API and
+    web UI. Runs on Windows, macOS and Linux."
+  category: cat-agentic
+  tags:
+    - ai-image
+    - ai-video
+    - claude-code
+    - codex
+    - elevenlabs
+    - fastapi
+    - generative-ai
+    - higgsfield
+  url: https://github.com/Jjat00/hf-studio
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/Jjat00/hf-studio
+  github_url: https://github.com/Jjat00/hf-studio
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - src/hf_studio/builtin_skills/biblia-continuidad/SKILL.md
+    - src/hf_studio/builtin_skills/character-sheet/SKILL.md
+    - src/hf_studio/builtin_skills/desglose-guion/SKILL.md
+    - src/hf_studio/builtin_skills/entregables-plataforma/SKILL.md
+    - src/hf_studio/builtin_skills/lista-de-tomas/SKILL.md
+    - src/hf_studio/builtin_skills/look-y-color/SKILL.md
+    - src/hf_studio/builtin_skills/plan-de-cobertura/SKILL.md
+    - src/hf_studio/builtin_skills/puesta-en-escena/SKILL.md
+    - src/hf_studio/builtin_skills/revision-dailies/SKILL.md
+    - src/hf_studio/builtin_skills/spot-publicitario/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-15T00:07:10.280Z
+    lane: extract

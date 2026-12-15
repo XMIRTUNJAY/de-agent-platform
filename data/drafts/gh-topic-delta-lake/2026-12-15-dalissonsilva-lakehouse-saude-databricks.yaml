@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-dalissonsilva-lakehouse-saude-databricks
+  slug: dalissonsilva-lakehouse-saude-databricks
+  type: reference
+  title: DalissonSilva/lakehouse-saude-databricks
+  description: "Lakehouse de dados públicos da ANS no Databricks: beneficiários de
+    planos de saúde por operadora, UF e competência, com SDP, Unity Catalog,
+    metric views, dashboard AI/BI e CI/CD com Asset Bundles."
+  category: cat-databricks
+  tags: []
+  url: https://github.com/DalissonSilva/lakehouse-saude-databricks
+  publisher: GitHub topic — Delta Lake tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/DalissonSilva/lakehouse-saude-databricks
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-12-15T00:08:41.012Z
+    published: 2026-12-14T22:39:28Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databricks
+      - cat-lakehouse
+      - cat-cicd
+    suggested_type: null

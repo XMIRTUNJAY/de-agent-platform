@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-playground-is-expanding-to-more-countries-and-languages-around-t
+  slug: playground-is-expanding-to-more-countries-and-languages-around-t
+  type: reference
+  title: Playground is expanding to more countries and languages around the world.
+  description: Google Playground expands to 30+ new countries and 40+ languages.
+    Build and share browser games without writing code. See what's new.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-15T00:05:39.285Z
+    published: Thu, 10 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

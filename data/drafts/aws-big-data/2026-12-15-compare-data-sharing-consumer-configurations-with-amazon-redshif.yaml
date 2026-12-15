@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-compare-data-sharing-consumer-configurations-with-amazon-redshif
+  slug: compare-data-sharing-consumer-configurations-with-amazon-redshif
+  type: reference
+  title: Compare data sharing consumer configurations with Amazon Redshift Test Drive
+  description: With Amazon Redshift data sharing, you can isolate a workload onto
+    its own consumer warehouse, but sizing that consumer is guesswork. The new
+    datashare mode in NodeConfigCompare, part of Amazon Redshift Test Drive,
+    replays your real workload against multiple provisioned and serve
+  category: cat-warehouses
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-12-15T00:05:20.579Z
+    published: Mon, 07 Dec 2026 16:37:24 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-warehouses
+      - cat-aws
+    suggested_type: null

@@ -1,0 +1,25 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-deepseek-ai-open-infra-index
+  slug: deepseek-ai-open-infra-index
+  type: reference
+  title: deepseek-ai/open-infra-index
+  description: Production-tested AI infrastructure tools for efficient AGI
+    development and community-driven innovation
+  category: cat-agentic
+  tags: []
+  url: https://github.com/deepseek-ai/open-infra-index
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/open-infra-index
+  github_url: https://github.com/deepseek-ai/open-infra-index
+  license: CC0-1.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-12-15T00:06:26.522Z
+    lane: extract

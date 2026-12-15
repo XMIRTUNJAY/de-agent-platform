@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-inference-in-netflix-s-model-serving-from-classical-ml-to-llms
+  slug: inference-in-netflix-s-model-serving-from-classical-ml-to-llms
+  type: reference
+  title: "Inference in Netflix’s Model Serving: From Classical ML to LLMs"
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4
+  publisher: Netflix TechBlog (data platform posts)
+  kind: blog
+  why: null
+  source_url: https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: netflix-techblog
+    extracted_at: 2026-12-15T00:05:33.970Z
+    published: Fri, 11 Dec 2026 17:01:03 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

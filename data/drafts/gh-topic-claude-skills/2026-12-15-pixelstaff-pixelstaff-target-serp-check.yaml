@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-pixelstaff-pixelstaff-target-serp-check
+  slug: pixelstaff-pixelstaff-target-serp-check
+  type: skill
+  title: PixelStaff/pixelstaff-target-serp-check
+  description: >-
+    Clean-browser Target.com SERP snapshot: organic vs sponsored slots, share of
+    shelf, badges and competitors, with a week-over-week diff.
+
+
+    Install (from source README):
+
+    Claude Code:
+
+
+    ```sh
+
+    git clone https://github.com/PixelStaff/pixelstaff-target-serp-check
+    ~/.claude/skills/target-serp-check
+
+    ```
+
+
+    Then ask your agent for the job, for example: "Target.com search results
+    check".
+  category: cat-production-operations
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - claude-skills
+    - marketing
+  url: https://github.com/PixelStaff/pixelstaff-target-serp-check
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/PixelStaff/pixelstaff-target-serp-check
+  github_url: https://github.com/PixelStaff/pixelstaff-target-serp-check
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-15T00:10:10.864Z
+    lane: extract

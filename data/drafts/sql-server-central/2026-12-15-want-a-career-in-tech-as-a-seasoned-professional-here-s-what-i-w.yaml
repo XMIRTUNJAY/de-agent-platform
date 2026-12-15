@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-want-a-career-in-tech-as-a-seasoned-professional-here-s-what-i-w
+  slug: want-a-career-in-tech-as-a-seasoned-professional-here-s-what-i-w
+  type: reference
+  title: Want a career in tech? As a seasoned professional, here’s what I wish I’d
+    known
+  description: "The question was recently asked of me: “What advice would you give
+    someone starting out in technology?” In this article, I’m going to do my
+    best to answer that. Some of this is advice I got when I was just starting
+    out, and some of it I got – or didn’t get – until much later (som"
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/want-a-career-in-tech-as-a-seasoned-professional-heres-what-i-wish-id-known
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/want-a-career-in-tech-as-a-seasoned-professional-heres-what-i-wish-id-known
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-12-15T00:05:52.679Z
+    published: Fri, 04 Dec 2026 00:00:19 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

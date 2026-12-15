@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-join-google-and-kaggle-s-new-ai-evaluation-intensive
+  slug: join-google-and-kaggle-s-new-ai-evaluation-intensive
+  type: reference
+  title: Join Google and Kaggle’s new AI Evaluation Intensive
+  description: Google is launching a new 5-Day AI Evaluation Intensive course with
+    Kaggle, and registration is now open.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-15T00:05:39.287Z
+    published: Mon, 07 Dec 2026 18:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

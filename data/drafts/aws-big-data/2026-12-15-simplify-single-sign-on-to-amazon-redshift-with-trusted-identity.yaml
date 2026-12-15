@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-simplify-single-sign-on-to-amazon-redshift-with-trusted-identity
+  slug: simplify-single-sign-on-to-amazon-redshift-with-trusted-identity
+  type: reference
+  title: Simplify single sign-on to Amazon Redshift with trusted identity
+    propagation for IAM federation
+  description: Amazon Redshift now supports single sign-on through your existing
+    IAM federation (Okta, Microsoft Entra ID, Ping) using trusted identity
+    propagation. Turn it on once in IAM, and each user signs in as themselves,
+    with per-user auditing, automatic user creation, and group-based acc
+  category: cat-warehouses
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/simplify-single-sign-on-to-amazon-redshift-with-trusted-identity-propagation-for-iam-federation/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/simplify-single-sign-on-to-amazon-redshift-with-trusted-identity-propagation-for-iam-federation/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-12-15T00:05:20.577Z
+    published: Mon, 07 Dec 2026 23:52:44 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-warehouses
+      - cat-aws
+      - cat-security
+    suggested_type: null

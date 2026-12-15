@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-real-economics-of-ai-inference
+  slug: the-real-economics-of-ai-inference
+  type: reference
+  title: The real economics of AI inference
+  description: Ryan chats with Dan Fu, Senior Vice President of Research at
+    Together AI, about why running AI day-to-day costs so much more than
+    building it in the first place, how servers divide up the work of reading
+    prompts and writing answers, and how smart shortcuts—like shrinking data, gu
+  category: cat-cost-engineering
+  tags: []
+  url: https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-12-15T00:05:41.148Z
+    published: Tue, 08 Dec 2026 08:40:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-cost-engineering
+      - cat-agentic
+    suggested_type: null

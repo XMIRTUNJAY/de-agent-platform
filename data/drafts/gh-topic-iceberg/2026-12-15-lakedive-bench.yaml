@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-lakedive-bench
+  slug: lakedive-bench
+  type: agent
+  title: LakeDive/bench
+  description: Benchmarks that let AI agents and developers improve Trino and
+    other query engines
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - apache-iceberg
+    - benchmark
+    - clickbench
+    - lakehouse
+    - performance
+    - query-engine
+    - tpc-ds
+  url: https://github.com/LakeDive/bench
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/LakeDive/bench
+  github_url: https://github.com/LakeDive/bench
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-12-15T00:08:28.991Z
+    lane: extract

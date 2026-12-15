@@ -1,0 +1,31 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-jahin00-integrityiq-intelligent-data-quality-observability-platf
+  slug: jahin00-integrityiq-intelligent-data-quality-observability-platf
+  type: reference
+  title: jahin00/IntegrityIQ-Intelligent-Data-Quality-Observability-Platform
+  description: An evidence-driven platform for detecting, investigating, scoring,
+    and monitoring data-quality issues using statistical analysis, machine
+    learning, SQL validation, and data contracts.
+  category: cat-data-observability
+  tags:
+    - data-observability
+    - data-quality
+    - power-bi
+    - python
+    - streamlit
+  url: https://github.com/jahin00/IntegrityIQ-Intelligent-Data-Quality-Observability-Platform
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/jahin00/IntegrityIQ-Intelligent-Data-Quality-Observability-Platform
+  github_url: https://github.com/jahin00/IntegrityIQ-Intelligent-Data-Quality-Observability-Platform
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-12-15T00:09:30.009Z
+    lane: extract

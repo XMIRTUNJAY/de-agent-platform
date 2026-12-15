@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-synchronizing-data-between-delta-lake-and-borderless-lakehouse-u
+  slug: synchronizing-data-between-delta-lake-and-borderless-lakehouse-u
+  type: reference
+  title: Synchronizing Data between Delta Lake and Borderless Lakehouse using
+    Cloud Dataflow
+  description: As modern data architectures evolve, organizations often need to
+    migrate or continuously synchronize data between Lakehouse type storage
+    solutions. One common scenario is syncing data between a Delta Lake
+    lakehouse and Google's Apache Iceberg-powered borderless Lakehouse . Existi
+  category: cat-lakehouse
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-15T00:05:27.495Z
+    published: Wed, 09 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-lakehouse
+      - cat-lakes
+      - cat-cdc
+    suggested_type: tutorial

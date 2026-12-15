@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-imjustprism-borer
+  slug: imjustprism-borer
+  type: reference
+  title: imjustprism/borer
+  description: "Blazing fast, Rust-based reverse engineering tool built for humans
+    and AI. Next-generation binary analysis in pure Rust: desktop app, CLI and
+    MCP server."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/imjustprism/borer
+  publisher: GitHub topic — mcp-server
+  kind: blog
+  why: null
+  source_url: https://github.com/imjustprism/borer
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-15T00:07:25.101Z
+    published: 2026-12-15T00:05:20Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

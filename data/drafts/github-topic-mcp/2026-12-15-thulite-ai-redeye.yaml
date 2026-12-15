@@ -1,0 +1,58 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-thulite-ai-redeye
+  slug: thulite-ai-redeye
+  type: agent
+  title: thulite-ai/redeye
+  description: >-
+    Local, zero-dependency, pure-Rust firewall for AI-agent tool traffic (MCP
+    servers, Claude Code hooks, CLI pipes)
+
+
+    Install (from source README):
+
+    **Prebuilt binaries:** each tagged release on the GitHub Releases page
+    carries reproducible `redeye-<version>-<platform>.tar.gz` tarballs for
+    `linux-x86_64`, `macos-arm64`, and `macos-x86_64`, plus a `SHA256SUMS` over
+    them (built by `.github/workflows/release.yml` with
+    `scripts/build-release.sh`):
+
+
+    ```sh
+
+    sha256sum -c SHA256SUMS --ignore-missing      # macOS: shasum -a 256 -c
+    SHA256SUMS --ignore-missing
+
+    tar xzf redeye-<version>-linux-x86_64.tar.gz
+
+    install -m 0755 redeye-<version>-linux-x86_64/redeye ~/.local/bin/
+
+    ```
+
+
+    **From source (offline, zero external crates):** all dependencies are
+    in-tree
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - firewall
+    - mcp
+    - no-std
+    - prompt-injection
+    - rust
+    - security
+  url: https://github.com/thulite-ai/redeye
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/thulite-ai/redeye
+  github_url: https://github.com/thulite-ai/redeye
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-15T00:07:55.486Z
+    lane: extract

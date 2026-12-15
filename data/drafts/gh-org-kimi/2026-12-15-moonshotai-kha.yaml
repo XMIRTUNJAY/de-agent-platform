@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-moonshotai-kha
+  slug: moonshotai-kha
+  type: reference
+  title: MoonshotAI/kha
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/MoonshotAI/kha
+  publisher: GitHub org — MoonshotAI (Kimi)
+  kind: blog
+  why: null
+  source_url: https://github.com/MoonshotAI/kha
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-kimi
+    extracted_at: 2026-12-15T00:06:35.571Z
+    published: 2026-12-03T05:47:12Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

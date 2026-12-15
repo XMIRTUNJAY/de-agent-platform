@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-hansard-text-analysis-shows-how-representation-changed-1830-1928
+  slug: hansard-text-analysis-shows-how-representation-changed-1830-1928
+  type: reference
+  title: Hansard Text Analysis Shows How 'Representation' Changed, 1830–1928
+  description: Using Python and TF-IDF on the Historic Hansard archive, the
+    analysis finds property-qualification language fell from 2.42% to 0.41% of
+    mentions. The post Hansard Text Analysis Shows How 'Representation' Changed,
+    1830–1928 appeared first on Towards Data Science .
+  category: cat-python
+  tags: []
+  url: https://towardsdatascience.com/hansard-text-analysis-shows-how-representation-changed-18301928/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/hansard-text-analysis-shows-how-representation-changed-18301928/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-15T00:05:44.302Z
+    published: Wed, 09 Dec 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

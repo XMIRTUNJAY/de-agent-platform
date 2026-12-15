@@ -1,0 +1,45 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ontology-of-everything-concept-skills
+  slug: ontology-of-everything-concept-skills
+  type: skill
+  title: ontology-of-everything/concept-skills
+  description: Agent Skills for concept-driven software design, semantic modeling,
+    ontology, knowledge management, and visual learning. English and Simplified
+    Chinese editions for Claude Code, Codex, and Cursor.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - bilingual
+    - claude-code
+    - claude-code-skill
+    - claude-skills
+    - codex-skills
+    - concept-design
+    - cursor
+  url: https://github.com/ontology-of-everything/concept-skills
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/ontology-of-everything/concept-skills
+  github_url: https://github.com/ontology-of-everything/concept-skills
+  license: Apache-2.0
+  install_command: npx --yes
+  install_candidates:
+    - npx --yes
+  skill_files:
+    - skills/en/agent-dx-cli/SKILL.md
+    - skills/en/architect-4c/SKILL.md
+    - skills/en/architect-4r/SKILL.md
+    - skills/en/architect-frontend-feature-first/SKILL.md
+    - skills/en/architect-frontend-fsd/SKILL.md
+    - skills/en/code-readability/SKILL.md
+    - skills/en/component-first-ui/SKILL.md
+    - skills/en/concept-design/SKILL.md
+    - skills/en/concept-model/SKILL.md
+    - skills/en/data-knowledge-architect/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-15T00:10:05.168Z
+    lane: extract

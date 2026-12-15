@@ -1,0 +1,41 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-dcc-mcp-dcc-mcp-speedtree
+  slug: dcc-mcp-dcc-mcp-speedtree
+  type: skill
+  title: dcc-mcp/dcc-mcp-speedtree
+  description: SpeedTree MCP adapter in source preview for AI agents to edit
+    experimental native generator graphs, run the licensed Modeler CLI, and
+    verify vegetation exports in the DCC-MCP ecosystem.
+  category: cat-agentic
+  tags:
+    - 3d-modeling
+    - agent-skills
+    - ai-agents
+    - asset-pipeline
+    - dcc-mcp
+    - experimental
+    - game-development
+    - mcp
+  url: https://github.com/dcc-mcp/dcc-mcp-speedtree
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/dcc-mcp/dcc-mcp-speedtree
+  github_url: https://github.com/dcc-mcp/dcc-mcp-speedtree
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/speedtree-official/SKILL.md
+    - src/dcc_mcp_speedtree/skills/speedtree-discovery/SKILL.md
+    - src/dcc_mcp_speedtree/skills/speedtree-export/SKILL.md
+    - src/dcc_mcp_speedtree/skills/speedtree-live/SKILL.md
+    - src/dcc_mcp_speedtree/skills/speedtree-nodes/SKILL.md
+    - src/dcc_mcp_speedtree/skills/speedtree-official/SKILL.md
+    - src/dcc_mcp_speedtree/skills/speedtree-production/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-15T00:07:30.642Z
+    lane: extract

@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-accurate-trustworthy-agents-via-okf-concepts-and-apache-ossie-mo
+  slug: accurate-trustworthy-agents-via-okf-concepts-and-apache-ossie-mo
+  type: reference
+  title: Accurate, trustworthy agents via OKF concepts and Apache Ossie models
+  description: If you’ve started to use agents to report on business metrics, you
+    know that agents often struggle with metrics that aren’t numerically
+    defined, but simply described with text; when agents have a lot of room for
+    interpretation, things can go sideways, fast. Alongside Open Knowled
+  category: cat-gcp
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-15T00:05:27.494Z
+    published: Wed, 09 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-agentic
+      - cat-dbt
+      - cat-data-contracts
+    suggested_type: tutorial

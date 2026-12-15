@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs
+  slug: how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs
+  type: reference
+  title: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
+  description: Mozilla reported finding 146 Firefox bugs in about three weeks of
+    testing with GPT-6 Cyber. Its browser engineers assess the findings and
+    review fixes before they reach users.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/mozilla-firefox-security
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/mozilla-firefox-security
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-15T00:05:37.424Z
+    published: Fri, 11 Dec 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

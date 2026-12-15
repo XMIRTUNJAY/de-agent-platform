@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-expanding-stripe-radar-to-protect-ai-companies-from-token-abuse
+  slug: expanding-stripe-radar-to-protect-ai-companies-from-token-abuse
+  type: reference
+  title: Expanding Stripe Radar to protect AI companies from token abuse
+  description: You can now more easily add abuse checks to your sign-up and login
+    flows and block abuse across more payment methods and checkout surfaces. You
+    can also evaluate a customer’s overall risk of fraud and abuse for the first
+    time rather than assessing risk at the payment level alone.
+  category: null
+  tags: []
+  url: https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/expanding-stripe-radar-to-protect-ai-companies-from-token-abuse
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-12-15T00:05:35.090Z
+    published: Mon, 14 Dec 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

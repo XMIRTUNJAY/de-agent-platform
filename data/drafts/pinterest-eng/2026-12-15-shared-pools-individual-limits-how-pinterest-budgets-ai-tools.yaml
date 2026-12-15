@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-shared-pools-individual-limits-how-pinterest-budgets-ai-tools
+  slug: shared-pools-individual-limits-how-pinterest-budgets-ai-tools
+  type: reference
+  title: "Shared Pools, Individual Limits: How Pinterest Budgets AI Tools"
+  description: Summary pending review — see the source.
+  category: null
+  tags: []
+  url: https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4
+  publisher: Pinterest Engineering
+  kind: blog
+  why: null
+  source_url: https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae?source=rss----4c5a5f6279b6---4
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: pinterest-eng
+    extracted_at: 2026-12-15T00:05:36.163Z
+    published: Tue, 01 Dec 2026 20:31:01 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

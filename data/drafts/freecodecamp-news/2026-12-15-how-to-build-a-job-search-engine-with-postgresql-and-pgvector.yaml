@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-a-job-search-engine-with-postgresql-and-pgvector
+  slug: how-to-build-a-job-search-engine-with-postgresql-and-pgvector
+  type: reference
+  title: How to Build a Job Search Engine with PostgreSQL and pgvector
+  description: Job boards allow you to search through their listings for a role
+    that you like and want to apply for. They often do this with a plain old
+    keyword search or the relatively new vector (semantic) search.
+  category: cat-sql
+  tags: []
+  url: https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-15T00:05:42.811Z
+    published: Tue, 08 Dec 2026 17:45:06 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-agentic
+    suggested_type: tutorial

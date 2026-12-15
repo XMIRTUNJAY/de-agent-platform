@@ -1,0 +1,73 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-chirpthecool-master-prompt
+  slug: chirpthecool-master-prompt
+  type: plugin
+  title: chirpthecool/master-prompt
+  description: >-
+    A lightweight prompt enhancer for Claude Code: one press turns your rough
+    prompt into a clearer, more complete one.
+
+
+    Install (from source README):
+
+    **1. Install it.** In Claude Code in a terminal, type:
+
+
+    ```text
+
+    /plugin install master-prompt --marketplace chirpthecool/master-prompt
+
+    ```
+
+
+    Answer `y`, then pick a scope. The user scope turns it on for every session.
+
+
+    <details>
+
+    <summary>Other ways to install</summary>
+
+
+    From a shell (a command window):
+
+
+    ```sh
+
+    claude plugin install master-prompt --marketplace chirpthecool/master-prompt
+
+    ```
+
+
+    The Desktop app doesn't run `/plugin`. Click **+** next to the prompt box,
+    then **Plugins**, **Add marketplace** with `chirpthecool/master-prompt`,
+    then **Add plugin**.
+
+
+    </details>
+
+
+    **2. Open a new session** 
+  category: cat-agentic
+  tags:
+    - claude
+    - claude-code
+    - lightweight
+    - prompt-engineering
+    - prompt-enhancer
+    - usage-limits
+  url: https://github.com/chirpthecool/master-prompt
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/chirpthecool/master-prompt
+  github_url: https://github.com/chirpthecool/master-prompt
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-15T00:07:17.111Z
+    lane: extract

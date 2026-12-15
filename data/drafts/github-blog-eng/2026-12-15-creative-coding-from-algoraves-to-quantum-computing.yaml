@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-creative-coding-from-algoraves-to-quantum-computing
+  slug: creative-coding-from-algoraves-to-quantum-computing
+  type: reference
+  title: Creative coding from algoraves to quantum computing
+  description: We sat down with computational artist and developer Char Stiles to
+    discuss what it means to keep learning without limiting yourself. The post
+    Creative coding from algoraves to quantum computing appeared first on The
+    GitHub Blog .
+  category: null
+  tags: []
+  url: https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-15T00:05:32.690Z
+    published: Wed, 09 Dec 2026 18:29:37 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

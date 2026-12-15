@@ -1,0 +1,74 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-a79-ai-ampup-memory
+  slug: a79-ai-ampup-memory
+  type: skill
+  title: A79-ai/ampup-memory
+  description: >2-
+     Memory for AI agents that learns from successful runs ·  +28.9 pts
+    root-cause accuracy on ORCA-bench ·  Facts that cite their source, with read
+    permissions ·  Rust · MCP · Claude Code plugin · your laptop or your Iceberg
+    bucket
+
+    Install (from source README):
+
+    ```bash
+
+    curl -fsSL
+    https://raw.githubusercontent.com/A79-ai/ampup-memory/main/install.sh | sh
+
+    ```
+
+
+    This puts `ampup-memory` (the server and CLI) and `ampup-memory-client` (the
+    agent side) in `~/.local/bin`. It runs
+
+    on macOS 13.4 or newer (Apple Silicon or Intel) and on Linux with glibc 2.39
+    or newer (Ubuntu 24.04, Debian 13, or
+
+    newer). Other ways to install, including Windows, are
+    [below](#other-ways-to-install).
+
+
+
+    <details>
+
+    <summary>PyPI, Windows, the Python and TypeScript clients, and building from
+    source</summary>
+
+
+    **PyPI.** The same server and client, as [`ampup-memory-cli`](https://pypi.o
+  category: cat-agentic
+  tags:
+    - agent-memory
+    - ai-agents
+    - ai-memory
+    - apache-iceberg
+    - claude-code
+    - coding-agents
+    - llm
+    - llm-agents
+  url: https://github.com/A79-ai/ampup-memory
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/A79-ai/ampup-memory
+  github_url: https://github.com/A79-ai/ampup-memory
+  license: Apache-2.0
+  install_command: pip install ampup-memory
+  install_candidates:
+    - pip install ampup-memory
+    - npm install ampup-memory
+  skill_files:
+    - .claude/skills/aws-marketplace-e2e/SKILL.md
+    - clients/plugins/ampup-memory-grok/skills/ampup-memory-recall/SKILL.md
+    - clients/plugins/ampup-memory-grok/skills/ampup-memory-remember/SKILL.md
+    - clients/plugins/ampup-memory-grok/skills/ampup-memory-session/SKILL.md
+    - clients/plugins/ampup-memory/skills/ampup-memory-advice/SKILL.md
+    - clients/plugins/ampup-memory/skills/ampup-memory-recall/SKILL.md
+    - clients/plugins/ampup-memory/skills/ampup-memory-remember/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-12-15T00:08:31.880Z
+    lane: extract

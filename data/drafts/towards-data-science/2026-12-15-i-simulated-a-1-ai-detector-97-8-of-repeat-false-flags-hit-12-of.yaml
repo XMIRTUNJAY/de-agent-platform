@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-i-simulated-a-1-ai-detector-97-8-of-repeat-false-flags-hit-12-of
+  slug: i-simulated-a-1-ai-detector-97-8-of-repeat-false-flags-hit-12-of
+  type: reference
+  title: I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers
+  description: Using Turnitin's claimed 1% rate as a given, the simulation gave
+    predictable writers a 69.5% chance of a false flag across 20 essays, versus
+    3.4% for others. The post I Simulated a 1% AI Detector. 97.8% of Repeat
+    False Flags Hit 12% of Writers appeared first on Towards Data Scien
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-15T00:05:44.300Z
+    published: Sun, 13 Dec 2026 15:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

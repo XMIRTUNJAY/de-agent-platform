@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-soundza-soundza-mcp
+  slug: soundza-soundza-mcp
+  type: skill
+  title: soundza/soundza-mcp
+  description: |-
+    Free sound effects, music, ambience and producer loops for your AI assistant: 20,000+ sounds, free for commercial use, no attribution. Search with no key; sign in free to download, generate SFX and music with AI, remove vocals, split stems, master songs, and trim or mix audio.
+
+    Install (from source README):
+    **Claude** (web, desktop, phone): [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Soundza&connectorUrl=https%3A%2F%2Fmcp.soundza.com%2Fmcp%2Foauth), then sign in to Soundza. Or add a custom connector with the server URL above.
+
+    **ChatGPT**: Plugins → add a custom MCP server with the same URL and keep OAuth. Some plans need Developer mode turned on.
+
+    **Claude Code**:
+
+    ```sh
+    claude mcp add --transport http soundza https://mcp.soundza.com/mcp/oauth
+    ```
+
+    Then run `/mcp`, choose soundza and sign in in the browser.
+
+    **Cursor** and **VS Code**: use the 
+  category: cat-agentic
+  tags:
+    - ai-audio
+    - audio
+    - audio-mastering
+    - chatgpt
+    - claude
+    - cursor
+    - free-sounds
+    - game-audio
+  url: https://github.com/soundza/soundza-mcp
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/soundza/soundza-mcp
+  github_url: https://github.com/soundza/soundza-mcp
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/soundza/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-15T00:07:23.175Z
+    lane: extract

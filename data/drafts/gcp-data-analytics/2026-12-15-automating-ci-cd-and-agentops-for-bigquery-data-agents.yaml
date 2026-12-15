@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-automating-ci-cd-and-agentops-for-bigquery-data-agents
+  slug: automating-ci-cd-and-agentops-for-bigquery-data-agents
+  type: reference
+  title: Automating CI/CD and AgentOps for BigQuery data agents
+  description: With Conversational Analytics in BigQuery generally available (GA),
+    domain experts and analysts can build and publish no-code data agents in
+    minutes. Putting those agents into production across an enterprise, however,
+    requires more than manual console updates. In this post, we sh
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-15T00:05:27.496Z
+    published: Mon, 07 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-gcp
+      - cat-python
+    suggested_type: tutorial

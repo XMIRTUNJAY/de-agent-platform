@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-cloud-workload-security-a-policy-check-before-cloud-
+  slug: introducing-cloud-workload-security-a-policy-check-before-cloud-
+  type: reference
+  title: "Introducing Cloud Workload Security: A policy check before cloud changes"
+  description: Most tools find cloud misconfigurations after they're live. Cloud
+    Workload Security prevents them, blocking risky AWS, Google Cloud, and
+    Cloudflare API calls before they take effect.
+  category: cat-gcp
+  tags: []
+  url: https://blog.cloudflare.com/introducing-cloud-workload-security/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/introducing-cloud-workload-security/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-15T00:05:32.005Z
+    published: Thu, 10 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-gcp
+      - cat-aws
+    suggested_type: null

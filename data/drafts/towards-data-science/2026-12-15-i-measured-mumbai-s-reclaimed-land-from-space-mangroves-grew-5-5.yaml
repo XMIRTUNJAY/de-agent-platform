@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-i-measured-mumbai-s-reclaimed-land-from-space-mangroves-grew-5-5
+  slug: i-measured-mumbai-s-reclaimed-land-from-space-mangroves-grew-5-5
+  type: reference
+  title: I Measured Mumbai's Reclaimed Land From Space. Mangroves Grew 5.5× More
+  description: Using Sentinel-2, four Landsat satellites, and MNDWI, a 36-year
+    count finds about 150 hectares built on water, more than half of it the
+    Coastal Road. The post I Measured Mumbai's Reclaimed Land From Space.
+    Mangroves Grew 5.5× More appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-15T00:05:44.301Z
+    published: Thu, 10 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-pixelstaff-pixelstaff-social-media-content
+  slug: pixelstaff-pixelstaff-social-media-content
+  type: skill
+  title: PixelStaff/pixelstaff-social-media-content
+  description: >-
+    Plan, draft and measure organic social: pillars, calendar, hooks, formats
+    and cadence for LinkedIn, X, YouTube, Instagram and TikTok.
+
+
+    Install (from source README):
+
+    Claude Code:
+
+
+    ```sh
+
+    git clone https://github.com/PixelStaff/pixelstaff-social-media-content
+    ~/.claude/skills/social-media-content
+
+    ```
+
+
+    Then ask your agent for the job, for example: "Social media content
+    playbook".
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - claude-skills
+    - marketing
+  url: https://github.com/PixelStaff/pixelstaff-social-media-content
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/PixelStaff/pixelstaff-social-media-content
+  github_url: https://github.com/PixelStaff/pixelstaff-social-media-content
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-15T00:10:11.633Z
+    lane: extract

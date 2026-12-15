@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-deploy-a-docker-data-science-app-on-aws-fargate
+  slug: how-to-deploy-a-docker-data-science-app-on-aws-fargate
+  type: reference
+  title: How to Deploy a Docker Data Science App on AWS Fargate
+  description: "Deploying Data Science Tools, Part 2: A stock-cutting optimizer
+    goes from local Docker image to public web app. The post How to Deploy a
+    Docker Data Science App on AWS Fargate appeared first on Towards Data
+    Science ."
+  category: cat-aws
+  tags: []
+  url: https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-15T00:05:44.301Z
+    published: Wed, 09 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-aws
+      - cat-infrastructure
+    suggested_type: tutorial

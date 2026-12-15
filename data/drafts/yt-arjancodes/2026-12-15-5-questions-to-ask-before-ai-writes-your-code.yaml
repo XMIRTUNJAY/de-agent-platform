@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-5-questions-to-ask-before-ai-writes-your-code
+  slug: 5-questions-to-ask-before-ai-writes-your-code
+  type: reference
+  title: 5 questions to ask before AI writes your code
+  description: Summary pending review — see the source.
+  category: cat-python
+  tags: []
+  url: https://www.youtube.com/shorts/RWbWcSGIma8
+  publisher: ArjanCodes (software design, Python)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/shorts/RWbWcSGIma8
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-arjancodes
+    extracted_at: 2026-12-15T00:05:55.391Z
+    published: 2026-12-10T16:00:04+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

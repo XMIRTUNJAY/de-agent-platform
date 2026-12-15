@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-debugging-deep-agents-with-langsmith
+  slug: debugging-deep-agents-with-langsmith
+  type: reference
+  title: Debugging Deep Agents with LangSmith
+  description: Debug deep agents with LangSmith s tracing and analysis. Analyze
+    complex traces, optimize prompts with Polly, and improve performance.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/debugging-deep-agents-with-langsmith
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/debugging-deep-agents-with-langsmith
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-15T00:05:40.599Z
+    published: Mon, 14 Dec 2026 21:51:06 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

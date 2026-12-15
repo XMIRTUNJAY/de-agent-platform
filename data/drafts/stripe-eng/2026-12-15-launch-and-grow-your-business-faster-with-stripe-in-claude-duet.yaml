@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-launch-and-grow-your-business-faster-with-stripe-in-claude-duet
+  slug: launch-and-grow-your-business-faster-with-stripe-in-claude-duet
+  type: reference
+  title: Launch and grow your business faster with Stripe in Claude Duet
+  description: Today, we’re expanding what you can delegate to Claude Duet with
+    Stripe so you can build, launch, and run your business faster. Describe what
+    you want to achieve, like building an app, setting up your business’s tax
+    ID, or managing your business finances. Then, let Claude Duet pl
+  category: cat-agentic
+  tags: []
+  url: https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-12-15T00:05:35.090Z
+    published: Thu, 10 Dec 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

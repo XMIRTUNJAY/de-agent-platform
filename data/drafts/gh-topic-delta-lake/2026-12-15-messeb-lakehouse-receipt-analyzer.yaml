@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-messeb-lakehouse-receipt-analyzer
+  slug: messeb-lakehouse-receipt-analyzer
+  type: agent
+  title: messeb/lakehouse-receipt-analyzer
+  description: "Receipt reimbursement as a lakehouse data product: a vision LLM
+    extracts receipts, versioned rules validate them against date, grocery and
+    hotel policies, and a status workflow drives payouts. Runs locally on DuckDB
+    and on Databricks (Asset Bundle, Jobs, App)."
+  category: cat-lakehouse
+  tags:
+    - data-contracts
+    - data-engineering
+    - data-product
+    - databricks
+    - databricks-asset-bundles
+    - delta-lake
+    - document-ai
+    - duckdb
+  url: https://github.com/messeb/lakehouse-receipt-analyzer
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/messeb/lakehouse-receipt-analyzer
+  github_url: https://github.com/messeb/lakehouse-receipt-analyzer
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-12-15T00:08:39.756Z
+    lane: extract

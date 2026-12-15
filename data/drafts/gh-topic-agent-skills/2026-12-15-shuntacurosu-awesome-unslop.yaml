@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-shuntacurosu-awesome-unslop
+  slug: shuntacurosu-awesome-unslop
+  type: reference
+  title: shuntacurosu/awesome-unslop
+  description: Skills, rules and tools that make AI agents produce less slop, and
+    a benchmark that checks whether they work.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - ai-slop
+    - anti-slop
+    - awesome
+    - awesome-list
+    - benchmark
+    - claude-code
+  url: https://github.com/shuntacurosu/awesome-unslop
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/shuntacurosu/awesome-unslop
+  github_url: https://github.com/shuntacurosu/awesome-unslop
+  license: CC0-1.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-15T00:07:31.387Z
+    lane: extract

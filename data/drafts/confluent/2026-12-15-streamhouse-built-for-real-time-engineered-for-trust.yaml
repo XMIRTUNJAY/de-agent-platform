@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-streamhouse-built-for-real-time-engineered-for-trust
+  slug: streamhouse-built-for-real-time-engineered-for-trust
+  type: reference
+  title: "Streamhouse: Built for Real Time. Engineered for Trust"
+  description: See how Streamhouse on Confluent Cloud secures data and AI agents
+    with least-privilege access, customer-held keys, data residency, and audit
+    trails.
+  category: cat-agentic
+  tags: []
+  url: https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/
+  publisher: Confluent Blog (Kafka/Flink/Streaming)
+  kind: blog
+  why: null
+  source_url: https://www.confluent.io/blog/streamhouse-built-for-real-time-engineered-for-trust/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: confluent
+    extracted_at: 2026-12-15T00:05:30.422Z
+    published: Wed, 02 Dec 2026 14:49:38 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

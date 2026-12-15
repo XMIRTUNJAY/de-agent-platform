@@ -1,0 +1,41 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-gromer-gromer-skills
+  slug: gromer-gromer-skills
+  type: skill
+  title: gromer/gromer-skills
+  description: >-
+    Agent skills I write, installable in Claude, ChatGPT/Codex and GitHub
+    Copilot
+
+
+    Install (from source README):
+
+    Read a skill before you install it. A skill's instructions run with your
+
+    agent's permissions.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-code
+    - claude-skills
+    - codex
+    - github-copilot
+    - skills
+  url: https://github.com/gromer/gromer-skills
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/gromer/gromer-skills
+  github_url: https://github.com/gromer/gromer-skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/context-audit/SKILL.md
+    - skills/issue-flow/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-15T00:07:11.986Z
+    lane: extract

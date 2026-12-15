@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-november-2026-langchain-newsletter-our-300m-series-c-and-what-39
+  slug: november-2026-langchain-newsletter-our-300m-series-c-and-what-39
+  type: reference
+  title: "November 2026 LangChain Newsletter: Our $300M Series C and what&#39;s
+    next for agents"
+  description: "LangChain raised a $300M Series C led by CapitalG. This month: a
+    live session with Harrison on the future of agents and a new LangChain
+    Academy course on Managed Agents."
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/november-2026-langchain-newsletter
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/november-2026-langchain-newsletter
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-15T00:05:40.600Z
+    published: Mon, 14 Dec 2026 21:14:34 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

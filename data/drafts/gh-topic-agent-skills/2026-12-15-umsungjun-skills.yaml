@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-umsungjun-skills
+  slug: umsungjun-skills
+  type: skill
+  title: umsungjun/skills
+  description: >-
+    Free Agent Skills for Claude Code and other SKILL.md assistants. Lyrics
+    originality check for AI-written songs.
+
+
+    Install (from source README):
+
+    ```shell
+
+    claude plugin marketplace add umsungjun/skills
+
+    claude plugin install lyrics-originality@umsungjun-skills
+
+    ```
+
+
+    Or copy a skill folder from `plugins/<plugin>/skills/` into
+    `~/.claude/skills/`.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-code
+    - claude-code-plugin
+    - claude-skills
+    - lyrics
+    - songwriting
+    - suno
+  url: https://github.com/umsungjun/skills
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/umsungjun/skills
+  github_url: https://github.com/umsungjun/skills
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugins/lyrics-originality/skills/lyrics-originality-check/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-15T00:07:33.983Z
+    lane: extract

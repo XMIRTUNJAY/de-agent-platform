@@ -1,0 +1,37 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-xo-dbimp
+  slug: xo-dbimp
+  type: skill
+  title: xo/dbimp
+  description: Pure Go database/sql drivers for databases queried over HTTP,
+    standard library only
+  category: cat-sql
+  tags:
+    - bigquery
+    - clickhouse
+    - couchbase
+    - database
+    - database-sql
+    - databricks
+    - dynamodb
+    - elasticsearch
+  url: https://github.com/xo/dbimp
+  publisher: GitHub topic — Trino tooling
+  source_url: https://github.com/xo/dbimp
+  github_url: https://github.com/xo/dbimp
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/go-pedantry/SKILL.md
+    - .agents/skills/simple-english/SKILL.md
+    - .claude/skills/go-pedantry/SKILL.md
+    - .claude/skills/simple-english/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-trino
+    extracted_at: 2026-12-15T00:08:53.216Z
+    lane: extract

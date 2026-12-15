@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of
+  slug: a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of
+  type: reference
+  title: A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products
+  description: Three ways to forecast a two-day order's 90th percentile, scored
+    with pinball loss on UCI Online Retail data, with Python to rerun the test.
+    The post A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5
+    Products appeared first on Towards Data Science .
+  category: cat-python
+  tags: []
+  url: https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-15T00:05:44.300Z
+    published: Sat, 12 Dec 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-python
+    suggested_type: tutorial

@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-claude-managed-agents-for-amazon-bedrock-preview
+  slug: introducing-claude-managed-agents-for-amazon-bedrock-preview
+  type: reference
+  title: Introducing Claude Managed Agents for Amazon Bedrock (preview)
+  description: "Claude Managed Agents for Amazon Bedrock is now in preview.
+    Anthropic's managed agent loop runs as an AWS service: model calls run under
+    an IAM role in your account, tools run in an environment you control, and
+    private systems are reached through AgentCore Gateway. We explain how"
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-15T00:05:21.056Z
+    published: Fri, 11 Dec 2026 16:12:47 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-aws
+      - cat-security
+    suggested_type: null

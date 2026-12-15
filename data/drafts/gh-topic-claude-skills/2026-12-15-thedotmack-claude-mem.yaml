@@ -1,0 +1,60 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-thedotmack-claude-mem
+  slug: thedotmack-claude-mem
+  type: skill
+  title: thedotmack/claude-mem
+  description: >-
+    Persistent Context Across Sessions for Every Agent –  Captures everything
+    your agent does during sessions, compresses it with AI, and injects relevant
+    context back into future sessions. Works with Claude Code, OpenClaw, Codex,
+    Gemini, Hermes, Copilot, OpenCode + More
+
+
+    Install (from source README):
+
+    **Installing for someone as an AI agent?** If the user is available, run
+    `npx claude-mem install --setup browser` on their computer and keep it
+    running. In an interactive terminal, they can enter a work email and an
+    optional message, or press Enter to skip. An unattended terminal skips both
+    prompts. The installer prepares the local runtime, then opens the browser
+    for the user to choose agents, integrations, skills, model, and usage
+    analytics. If the page doesn't open, give them the printed URL. If the user
+    is away, run `npx claude-mem install --setup defer` to prepare the runtime
+    and leave set
+  category: cat-agentic
+  tags:
+    - ai
+    - ai-agents
+    - ai-memory
+    - anthropic
+    - artificial-intelligence
+    - chromadb
+    - claude
+    - claude-agent-sdk
+  url: https://github.com/thedotmack/claude-mem
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/thedotmack/claude-mem
+  github_url: https://github.com/thedotmack/claude-mem
+  license: Apache-2.0
+  install_command: npx claude-mem
+  install_candidates:
+    - npx claude-mem
+  skill_files:
+    - .claude/skills/community-sweep/SKILL.md
+    - claude-mem-cursor/skills/agent-cost-report/SKILL.md
+    - claude-mem-cursor/skills/install/SKILL.md
+    - claude-mem-cursor/skills/mem-search/SKILL.md
+    - claude-mem-grok-bot/skills/agent-cost-report/SKILL.md
+    - claude-mem-grok-bot/skills/host-observer/SKILL.md
+    - claude-mem-grok-bot/skills/install/SKILL.md
+    - claude-mem-grok-bot/skills/mem-search/SKILL.md
+    - cowork/skills/agent-cost-report/SKILL.md
+    - cowork/skills/mem-search/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-15T00:10:07.522Z
+    lane: extract

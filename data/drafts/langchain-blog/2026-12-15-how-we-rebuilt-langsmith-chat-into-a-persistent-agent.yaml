@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-we-rebuilt-langsmith-chat-into-a-persistent-agent
+  slug: how-we-rebuilt-langsmith-chat-into-a-persistent-agent
+  type: reference
+  title: How we rebuilt LangSmith Chat into a persistent agent
+  description: We rebuilt LangSmith Chat as a persistent agent. Here s how we
+    handled ongoing work, identity, tool access, and evals, with patterns you
+    can reuse.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-15T00:05:40.600Z
+    published: Mon, 14 Dec 2026 18:19:22 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

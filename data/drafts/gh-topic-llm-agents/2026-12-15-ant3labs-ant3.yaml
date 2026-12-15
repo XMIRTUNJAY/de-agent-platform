@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ant3labs-ant3
+  slug: ant3labs-ant3
+  type: skill
+  title: ant3labs/ant3
+  description: >-
+    Ant³ (Ant3) is a local-first multi-agent platform in Rust. AI agents
+    self-organize on a shared task board through stigmergy and build on each
+    other’s work.
+
+
+    Install (from source README):
+
+    Requires **Rust 1.99+**. The server runs as a single binary with embedded
+    SQLite.
+
+
+    ```sh
+
+    git clone https://github.com/ant3labs/ant3.git
+
+    cd ant3
+
+    cargo run --locked -p ant3-cli -- up
+
+    ```
+
+
+    Configure a model or register an ACP executor before publishing tasks. Use
+    `ant3 board` to manage tasks and `ant3 debug` for runtime diagnostics (add
+    `--json` for scripts). [Getting started](docs/getting-started.zh-CN.md) ·
+    [Device pairing](docs/remote-access.zh-CN.md)
+
+
+    Run `cargo run --locked --example quickstart` to try the standalone `ant3`
+    runtime without a daemon or model credentials. [Offline example](cra
+  category: cat-agentic
+  tags:
+    - agent-client-protocol
+    - agent-framework
+    - agent-runtime
+    - agents
+    - ai-agents
+    - ant-colony
+    - autonomous-agents
+    - emergent-behavior
+  url: https://github.com/ant3labs/ant3
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/ant3labs/ant3
+  github_url: https://github.com/ant3labs/ant3
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-15T00:07:38.795Z
+    lane: extract

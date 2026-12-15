@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-give-your-ai-agents-architectural-boundaries
+  slug: give-your-ai-agents-architectural-boundaries
+  type: reference
+  title: Give your AI agents architectural boundaries
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://www.youtube.com/shorts/Um7J5iJpojQ
+  publisher: ArjanCodes (software design, Python)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/shorts/Um7J5iJpojQ
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-arjancodes
+    extracted_at: 2026-12-15T00:05:55.391Z
+    published: 2026-12-09T16:00:37+00:00
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-data-ai-xyz-powerbi-automation-script
+  slug: data-ai-xyz-powerbi-automation-script
+  type: reference
+  title: DATA-AI-XYZ/PowerBI-Automation-Script
+  description: "Ready-to-run PowerShell tools for Power BI administrators. Power
+    BI Report Lineage: the database, schema and table behind every report, for
+    the desktop, schedulers and System Center Orchestrator."
+  category: cat-data-observability
+  tags:
+    - automation
+    - data-lineage
+    - fabric
+    - power-bi
+    - power-bi-administration
+    - power-bi-rest-api
+    - powerbi
+    - powershell
+  url: https://github.com/DATA-AI-XYZ/PowerBI-Automation-Script
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/DATA-AI-XYZ/PowerBI-Automation-Script
+  github_url: https://github.com/DATA-AI-XYZ/PowerBI-Automation-Script
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-15T00:09:20.288Z
+    lane: extract

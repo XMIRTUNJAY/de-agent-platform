@@ -1,0 +1,38 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-myashwanthreddy-ecommerce-streaming-analytics
+  slug: myashwanthreddy-ecommerce-streaming-analytics
+  type: agent
+  title: MYASHWANTHREDDY/ecommerce-streaming-analytics
+  description: >-
+    Real-time e-commerce order analytics pipeline: Kafka, Spark Structured
+    Streaming, Airflow, Great Expectations, Postgres, Streamlit
+
+
+    Install (from source README):
+
+    ```bash
+  category: cat-data-quality
+  tags:
+    - airflow
+    - data-engineering
+    - dbt
+    - great-expectations
+    - kafka
+    - spark-structured-streaming
+    - streaming
+  url: https://github.com/MYASHWANTHREDDY/ecommerce-streaming-analytics
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/MYASHWANTHREDDY/ecommerce-streaming-analytics
+  github_url: https://github.com/MYASHWANTHREDDY/ecommerce-streaming-analytics
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-12-15T00:09:43.690Z
+    lane: extract

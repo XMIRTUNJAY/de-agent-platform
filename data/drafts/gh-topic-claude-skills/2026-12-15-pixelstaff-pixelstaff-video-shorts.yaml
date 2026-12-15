@@ -1,0 +1,48 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-pixelstaff-pixelstaff-video-shorts
+  slug: pixelstaff-pixelstaff-video-shorts
+  type: skill
+  title: PixelStaff/pixelstaff-video-shorts
+  description: >-
+    Script, voice, animate, caption and render original vertical shorts for
+    TikTok, Reels and YouTube Shorts with Remotion or ffmpeg.
+
+
+    Install (from source README):
+
+    Claude Code:
+
+
+    ```sh
+
+    git clone https://github.com/PixelStaff/pixelstaff-video-shorts
+    ~/.claude/skills/video-shorts
+
+    ```
+
+
+    Then ask your agent for the job, for example: "Video shorts maker".
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - claude-skills
+    - marketing
+  url: https://github.com/PixelStaff/pixelstaff-video-shorts
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/PixelStaff/pixelstaff-video-shorts
+  github_url: https://github.com/PixelStaff/pixelstaff-video-shorts
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-15T00:10:10.000Z
+    lane: extract

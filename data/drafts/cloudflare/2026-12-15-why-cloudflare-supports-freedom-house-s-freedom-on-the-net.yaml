@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-cloudflare-supports-freedom-house-s-freedom-on-the-net
+  slug: why-cloudflare-supports-freedom-house-s-freedom-on-the-net
+  type: reference
+  title: Why Cloudflare supports Freedom House's Freedom on the Net
+  description: Global Internet freedom has declined for 16 consecutive years, and
+    funding cuts threaten independent monitoring. Starting in 2027, Cloudflare
+    will become the first private-sector lead sponsor of Freedom House’s Freedom
+    on the Net report.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/freedom-on-the-net/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/freedom-on-the-net/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-15T00:05:32.006Z
+    published: Wed, 09 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

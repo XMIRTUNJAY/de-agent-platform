@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-polly-is-generally-available-everywhere-you-work-in-langsmith
+  slug: polly-is-generally-available-everywhere-you-work-in-langsmith
+  type: reference
+  title: Polly is generally available everywhere you work in LangSmith
+  description: Polly LangSmith integration now available everywhere. Debug complex
+    agent traces, write evaluators, compare experiments, and get insights
+    instantly.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/polly-langsmith-ga
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/polly-langsmith-ga
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-15T00:05:40.599Z
+    published: Mon, 14 Dec 2026 23:07:01 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

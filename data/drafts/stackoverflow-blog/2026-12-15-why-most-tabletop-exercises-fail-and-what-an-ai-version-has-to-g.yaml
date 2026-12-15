@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-g
+  slug: why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-g
+  type: reference
+  title: Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right
+  description: Summary pending review — see the source.
+  category: null
+  tags: []
+  url: https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-12-15T00:05:41.149Z
+    published: Mon, 07 Dec 2026 17:47:39 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

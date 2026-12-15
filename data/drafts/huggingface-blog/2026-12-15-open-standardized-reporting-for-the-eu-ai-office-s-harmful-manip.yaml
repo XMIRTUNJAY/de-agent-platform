@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-open-standardized-reporting-for-the-eu-ai-office-s-harmful-manip
+  slug: open-standardized-reporting-for-the-eu-ai-office-s-harmful-manip
+  type: reference
+  title: Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation
+    Evaluations
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/evaleval-eu-ai-office
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/evaleval-eu-ai-office
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-12-15T00:05:38.587Z
+    published: Thu, 10 Dec 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

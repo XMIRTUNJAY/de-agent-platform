@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimiz
+  slug: accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimiz
+  type: reference
+  title: Accelerate data preparation with the Amazon SageMaker AI optimizer
+  description: "Amazon SageMaker AI optimizer is an agent-guided experience that
+    takes you from a task description to training-ready data. This post walks
+    through the data preparation stage: generating synthetic labeled data,
+    scoring its quality, labeling with confidence, deduplicating and forma"
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-15T00:05:21.058Z
+    published: Thu, 10 Dec 2026 17:09:29 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

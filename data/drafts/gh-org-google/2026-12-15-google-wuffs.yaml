@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-google-wuffs
+  slug: google-wuffs
+  type: reference
+  title: google/wuffs
+  description: Wrangling Untrusted File Formats Safely
+  category: cat-data-formats
+  tags: []
+  url: https://github.com/google/wuffs
+  publisher: GitHub org — Google (incl. Gemini samples)
+  kind: blog
+  why: null
+  source_url: https://github.com/google/wuffs
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-12-15T00:06:22.930Z
+    published: 2026-12-14T00:46:35Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-data-formats
+    suggested_type: null

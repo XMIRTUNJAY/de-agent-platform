@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-runtime-behind-production-deep-agents
+  slug: the-runtime-behind-production-deep-agents
+  type: reference
+  title: The Runtime Behind Production Deep Agents
+  description: Deploying long horizon agents in production requires purpose-built
+    infrastructure. This guide covers durable execution, memory, HITL,
+    observability, and how deepagents deploy ships it all to production.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/runtime-behind-production-deep-agents
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/runtime-behind-production-deep-agents
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-15T00:05:40.600Z
+    published: Mon, 14 Dec 2026 20:46:36 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-data-observability
+      - cat-infrastructure
+    suggested_type: null

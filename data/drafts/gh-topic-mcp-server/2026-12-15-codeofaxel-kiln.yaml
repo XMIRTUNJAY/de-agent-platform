@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-codeofaxel-kiln
+  slug: codeofaxel-kiln
+  type: reference
+  title: codeofaxel/Kiln
+  description: "From idea to object, and every version in between. Kiln is the
+    open-source MCP server for 3D printing: AI agents (ChatGPT, Claude, Gemini,
+    GitHub Copilot, Codex, Cursor, Grok, Hermes Agent, or any MCP"
+  category: cat-agentic
+  tags: []
+  url: https://github.com/codeofaxel/Kiln
+  publisher: GitHub topic — mcp-server
+  kind: blog
+  why: null
+  source_url: https://github.com/codeofaxel/Kiln
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-15T00:07:24.801Z
+    published: 2026-12-15T00:05:37Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

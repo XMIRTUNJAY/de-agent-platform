@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-caffiene0079-dsh-renpy-l10n
+  slug: caffiene0079-dsh-renpy-l10n
+  type: skill
+  title: caffiene0079/dsh-renpy-l10n
+  description: 面向 DeepSeek Harness（DSH）的 Ren'Py 游戏汉化套件：4 个 skill + localmt 预设 + 3
+    个 DSH 插件，涵盖反编译、场景提取、Index-Translate 批量翻译、术语与校对、回填和验收的完整流程。
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - dsh
+    - game-localization
+    - l10n
+    - localization
+    - renpy
+    - translation
+  url: https://github.com/caffiene0079/dsh-renpy-l10n
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/caffiene0079/dsh-renpy-l10n
+  github_url: https://github.com/caffiene0079/dsh-renpy-l10n
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/localization-director/SKILL.md
+    - skills/proofreading-pipeline/SKILL.md
+    - skills/renpy-reverse-localization/SKILL.md
+    - skills/story-translation-pipeline/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-15T00:07:27.806Z
+    lane: extract

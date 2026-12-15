@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data
+  slug: amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data
+  type: reference
+  title: Amazon SageMaker AI now announces integration with AWS Glue Data Catalog
+    and AWS Context
+  description: Amazon SageMaker AI now integrates with AWS Glue Data Catalog and
+    AWS Context. Teams can discover, govern, and reuse models, feature groups,
+    evaluators, and datasets alongside their data assets, using the same
+    catalog, permissions, and lineage they already use for analytics.
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-15T00:05:21.058Z
+    published: Thu, 10 Dec 2026 18:52:09 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-aws
+      - cat-data-catalog
+      - cat-data-lineage
+    suggested_type: null
