@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-github-copilot-fusion-picks-a-model-and-other-questions-from
+  slug: how-github-copilot-fusion-picks-a-model-and-other-questions-from
+  type: reference
+  title: How GitHub Copilot Fusion picks a model, and other questions from GitHub
+    Copilot Day
+  description: Get answers to your top questions from GitHub Copilot Day, from how
+    Copilot Fusion picks models to fine-tuning code reviews, building
+    automations, and keeping AI costs predictable. The post How GitHub Copilot
+    Fusion picks a model, and other questions from GitHub Copilot Day appea
+  category: cat-agentic
+  tags: []
+  url: https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-21T13:56:52.444Z
+    published: Thu, 17 Dec 2026 23:34:10 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-cost-engineering
+    suggested_type: null

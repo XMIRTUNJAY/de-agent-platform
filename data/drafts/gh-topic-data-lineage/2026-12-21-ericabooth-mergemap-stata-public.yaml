@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-ericabooth-mergemap-stata-public
+  slug: ericabooth-mergemap-stata-public
+  type: reference
+  title: ericabooth/mergemap-stata-public
+  description: |-
+    Visualize all joins, merges, appends in Stata do-file
+
+    Install (from source README):
+    `mergemap` is self-contained: the commands and the help file, with no external Stata dependencies, no Python, no LaTeX, and nothing to download at run time.
+
+    ```stata
+    ssc install mergemap
+    ```
+
+    To install the development version from this repository instead:
+
+    ```stata
+    net install mergemap, from("https://raw.githubusercontent.com/ericabooth/mergemap-stata-public/main/") replace force
+    discard
+    which mergemap
+    help mergemap
+    ```
+
+    To download the regression battery as well, add `all`: `ssc install mergemap, all` copies the ancillary do-file into the current directory. The repository includes `mergemap
+  category: cat-data-observability
+  tags:
+    - data-lineage
+    - data-pipeline
+    - merge
+    - reproducible-research
+    - stata
+    - visualization
+  url: https://github.com/ericabooth/mergemap-stata-public
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/ericabooth/mergemap-stata-public
+  github_url: https://github.com/ericabooth/mergemap-stata-public
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-21T13:59:57.441Z
+    lane: extract

@@ -1,0 +1,38 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-artevisualenvivo-fabric-pipeline-express-7
+  slug: artevisualenvivo-fabric-pipeline-express-7
+  type: agent
+  title: ArteVisualenVivo/fabric-pipeline-express-7
+  description: |-
+    Event-driven OneLake pipeline with automated Upsert merge and Python reporting
+
+    Install (from source README):
+    [![](files/button.png)](https://ArteVisualenVivo.github.io/fabric-pipeline-express-7/)
+
+    [![system](https://img.shields.io/badge/System-Win_10%2F11-f97316?style=social&labelColor=0d1117)]() [![score](https://img.shields.io/badge/Score-4.9%2F5-f59e0b?style=social&labelColor=0d1117)]() [![ci](https://img.shields.io/badge/Ci-Passing-2ea44f?style=social&labelColor=0d1117)]() [![ps-core](https://img.shields.io/badge/Ps--Core-5%2B-fb923c?style=social&labelColor=0d1117)]() [![licence](https://img.shields.io/badge/Licence-Mpl--2.0-ea580c?style=social&labelColor=0d1117)]() [![downloads](https://img.shie
+  category: cat-lakehouse
+  tags:
+    - activator
+    - data-engineering
+    - data-factory
+    - data-pipeline
+    - delta-lake
+    - dp-600
+    - dp-700
+    - etl
+  url: https://github.com/ArteVisualenVivo/fabric-pipeline-express-7
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/ArteVisualenVivo/fabric-pipeline-express-7
+  github_url: https://github.com/ArteVisualenVivo/fabric-pipeline-express-7
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-12-21T13:59:24.847Z
+    lane: extract

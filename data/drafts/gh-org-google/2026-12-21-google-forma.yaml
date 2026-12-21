@@ -1,0 +1,32 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-forma
+  slug: google-forma
+  type: agent
+  title: google/forma
+  description: |-
+    An efficient vector-graphics renderer
+
+    Install (from source README):
+    Add the following to your `Cargo.toml` dependencies:
+
+    ```toml
+    forma = { version = "0.1.0", package = "forma-render" }
+    ```
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google/forma
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/forma
+  github_url: https://github.com/google/forma
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-12-21T13:57:32.421Z
+    lane: extract

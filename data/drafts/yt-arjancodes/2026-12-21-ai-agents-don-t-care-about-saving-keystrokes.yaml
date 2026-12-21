@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-ai-agents-don-t-care-about-saving-keystrokes
+  slug: ai-agents-don-t-care-about-saving-keystrokes
+  type: reference
+  title: AI agents don't care about saving keystrokes
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://www.youtube.com/shorts/5dfrLQyVQ4Q
+  publisher: ArjanCodes (software design, Python)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/shorts/5dfrLQyVQ4Q
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-arjancodes
+    extracted_at: 2026-12-21T13:57:11.876Z
+    published: 2026-12-16T16:00:22+00:00
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

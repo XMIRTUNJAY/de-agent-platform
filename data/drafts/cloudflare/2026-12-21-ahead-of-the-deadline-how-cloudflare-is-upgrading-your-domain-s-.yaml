@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-ahead-of-the-deadline-how-cloudflare-is-upgrading-your-domain-s-
+  slug: ahead-of-the-deadline-how-cloudflare-is-upgrading-your-domain-s-
+  type: reference
+  title: "Ahead of the deadline: How Cloudflare is upgrading your domain's
+    cryptography"
+  description: Newly disclosed cryptographic weaknesses are driving an urgent
+    migration to post-quantum cryptography, and browsers will start rejecting
+    P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting
+    your domains today and steps you can take for better security.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/pq-your-domain/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/pq-your-domain/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-21T13:56:51.863Z
+    published: Fri, 11 Dec 2026 15:59:41 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

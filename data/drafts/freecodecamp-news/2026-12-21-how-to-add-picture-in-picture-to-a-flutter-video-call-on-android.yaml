@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-add-picture-in-picture-to-a-flutter-video-call-on-android
+  slug: how-to-add-picture-in-picture-to-a-flutter-video-call-on-android
+  type: reference
+  title: How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS
+  description: Picture-in-picture (PiP) lets users keep watching a video call in a
+    small floating window when they switch to another app. It's a modern feature
+    that people have come to expect in any Android or iOS a
+  category: cat-streaming
+  tags: []
+  url: https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-21T13:57:01.211Z
+    published: Mon, 21 Dec 2026 02:41:09 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-streaming
+    suggested_type: tutorial

@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-osv-scanner
+  slug: google-osv-scanner
+  type: agent
+  title: google/osv-scanner
+  description: |-
+    Vulnerability scanner written in Go which uses the data provided by https://osv.dev
+
+    Install (from source README):
+    We recommend downloading a prebuilt binary for your platform from the [releases page](https://github.com/google/osv-scanner/releases).
+    Alternatively, [install from source](https://google.github.io/osv-scanner/installation/#install-from-source) with cgo disabled to match our release builds:
+
+    ```bash
+    CGO_ENABLED=0 go install github.com/google/osv-scanner/v2/cmd/osv-scanner@latest
+    ```
+  category: cat-agentic
+  tags:
+    - osv
+    - osv-scanner
+    - osv-schema
+    - scanner
+    - security-audit
+    - security-tools
+    - vulnerability-scanner
+  url: https://github.com/google/osv-scanner
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/osv-scanner
+  github_url: https://github.com/google/osv-scanner
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-12-21T13:57:35.529Z
+    lane: extract

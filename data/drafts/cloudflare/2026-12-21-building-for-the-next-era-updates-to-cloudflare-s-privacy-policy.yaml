@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-building-for-the-next-era-updates-to-cloudflare-s-privacy-policy
+  slug: building-for-the-next-era-updates-to-cloudflare-s-privacy-policy
+  type: reference
+  title: "Building for the next era: Updates to Cloudflare’s Privacy Policy and
+    Subscription Agreements"
+  description: AI-driven attacks now move in minutes. We’ve updated our
+    agreements, including to clarify how we power real-time defenses while
+    keeping our customer privacy commitments intact.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/terms-and-privacy-policy-update/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/terms-and-privacy-policy-update/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-21T13:56:51.862Z
+    published: Mon, 14 Dec 2026 17:16:25 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

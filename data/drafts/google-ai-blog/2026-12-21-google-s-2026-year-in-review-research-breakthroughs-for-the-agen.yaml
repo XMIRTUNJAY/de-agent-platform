@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-google-s-2026-year-in-review-research-breakthroughs-for-the-agen
+  slug: google-s-2026-year-in-review-research-breakthroughs-for-the-agen
+  type: reference
+  title: "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+  description: Look back on a year of progress at Google that transformed how
+    people work, create, and solve problems.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-21T13:56:58.325Z
+    published: Fri, 18 Dec 2026 16:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

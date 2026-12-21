@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jonas-grgt-ktea
+  slug: jonas-grgt-ktea
+  type: agent
+  title: jonas-grgt/ktea
+  description: >-
+    Kafka TUI client
+
+
+    Install (from source README):
+
+    ```sh
+
+    ktea
+
+    ```
+
+
+    When no cluster is configured, ktea prompts you to add one. All cluster
+    configurations, the initial one
+
+    included, can be managed through the TUI.
+
+
+    ```
+
+    Usage:
+      ktea [flags]
+      ktea confluent [flags]    start by adding a Confluent Cloud cluster using the Confluent CLI
+      ktea key-map              print the default keys for key-map.yaml
+
+    Flags:
+      --debug        enable debug logging (see Debug logging)
+      --logoless     hide the ktea logo
+      --plain-fonts  disable Nerd Fonts (if you see weird icons)
+      --version      print the version and exit
+    ```
+
+
+    curl -sL --http1.1 https://cnfl.io/cl
+  category: cat-kafka
+  tags:
+    - avro
+    - bubbletea
+    - golang
+    - huh
+    - kafka
+    - kafka-cli
+    - kafka-client
+    - kafka-connect
+  url: https://github.com/jonas-grgt/ktea
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/jonas-grgt/ktea
+  github_url: https://github.com/jonas-grgt/ktea
+  license: Apache-2.0
+  install_command: brew install ktea
+  install_candidates:
+    - brew install ktea
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-12-21T14:00:12.281Z
+    lane: extract

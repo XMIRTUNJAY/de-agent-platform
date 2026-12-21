@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-lother13501350-throughline
+  slug: lother13501350-throughline
+  type: skill
+  title: Lother13501350/throughline
+  description: >-
+    A Claude skill that makes a brand film from one idea: research, metaphor,
+    storyboard, footage, motion, sound, preview, final
+
+
+    Install (from source README):
+
+    You need [Node](https://nodejs.org) 20.9 or later,
+    [Python](https://www.python.org) 3.10 or later,
+
+    [ffmpeg](https://ffmpeg.org) and Claude Code.
+
+
+    **1. Install the skill**, once:
+
+
+    ```sh
+
+    git clone https://github.com/Lother13501350/throughline
+    ~/.claude/skills/throughline
+
+    node ~/.claude/skills/throughline/tools/tl.mjs setup
+
+    ```
+
+
+    `setup` installs the tools' packages into the skill folder and a Python
+    environment into `~/.throughline`. It
+
+    downloads a headless Chromium only if it finds no Chrome or Edge.
+
+
+    **2. Check the computer.** `selftest` makes a four-second film with every
+    tool and checks each 
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - brand-film
+    - claude-code
+    - motion-graphics
+    - video
+  url: https://github.com/Lother13501350/throughline
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/Lother13501350/throughline
+  github_url: https://github.com/Lother13501350/throughline
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-21T13:58:17.097Z
+    lane: extract

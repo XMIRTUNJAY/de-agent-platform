@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-deepseek-ai-deepseek-ocr-2
+  slug: deepseek-ai-deepseek-ocr-2
+  type: reference
+  title: deepseek-ai/DeepSeek-OCR-2
+  description: >-
+    Visual Causal Flow
+
+
+    Install (from source README):
+
+    >Our environment is cuda11.8+torch2.6.0.
+
+    1. Clone this repository and navigate to the DeepSeek-OCR-2 folder
+
+    ```bash
+
+    git clone https://github.com/deepseek-ai/DeepSeek-OCR-2.git
+
+    ```
+
+    2. Conda
+
+    ```Shell
+
+    conda create -n deepseek-ocr2 python=3.12.9 -y
+
+    conda activate deepseek-ocr2
+
+    ```
+
+    3. Packages
+
+
+    - download the vllm-0.8.5
+    [whl](https://github.com/vllm-project/vllm/releases/tag/v0.8.5) 
+
+    ```Shell
+
+    pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url
+    https://download.pytorch.org/whl/cu118
+
+    pip install vllm-0.8.5+cu118-cp38-abi3-manylinux1_x86_64.whl
+
+    pip install -r requirements.txt
+
+    pi
+  category: cat-agentic
+  tags: []
+  url: https://github.com/deepseek-ai/DeepSeek-OCR-2
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/DeepSeek-OCR-2
+  github_url: https://github.com/deepseek-ai/DeepSeek-OCR-2
+  license: Apache-2.0
+  install_command: pip install torch==2.6.0
+  install_candidates:
+    - pip install torch==2.6.0
+    - pip install vllm-0.8.5+cu118-cp38-abi3-manylinux1_x86_64.whl
+    - pip install -r
+    - pip install flash-attn==2.7.3
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-12-21T13:57:41.861Z
+    lane: extract

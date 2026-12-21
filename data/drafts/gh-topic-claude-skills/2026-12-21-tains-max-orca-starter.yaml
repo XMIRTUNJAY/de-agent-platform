@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-tains-max-orca-starter
+  slug: tains-max-orca-starter
+  type: skill
+  title: Tains-Max/orca-starter
+  description: >-
+    Plain-text SKILL.md pack for Claude Code, Codex, Cursor & Orca: stop quota
+    burn, cut approval spam, remember rules. 轻量防烧额 AI 助手起步包
+
+
+    Install (from source README):
+
+    ```bash
+
+    npx skills add Tains-Max/orca-starter
+
+    ```
+
+
+    > **Zero-dependency offline install**: No Node, restricted intranet, or
+    prefer not to install third-party CLI tools? Just copy the plain-text
+    `skills/orca-starter/` folder directly into your assistant's skills
+    directory—works out of the box with zero external dependencies.
+
+
+    Then tell your assistant:
+
+    - **"Run a 3-question leak check"** (Mode 0: get a **30-second first
+    win**—plug 1 real quota-burning leak in 3 sentences, or finish 1 tiny task
+    like setting tomorrow's reminder or circling a UI tweak in the built-in
+    browser)
+
+    - **"Set up orca-starte
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - agentskills
+    - ai-agents
+    - ai-coding-assistant
+    - antigravity
+    - claude-code
+    - claude-code-skills
+    - claude-skills
+  url: https://github.com/Tains-Max/orca-starter
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/Tains-Max/orca-starter
+  github_url: https://github.com/Tains-Max/orca-starter
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/orca-for-everyone/SKILL.md
+    - skills/orca-starter/SKILL.md
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-21T14:00:42.078Z
+    lane: extract

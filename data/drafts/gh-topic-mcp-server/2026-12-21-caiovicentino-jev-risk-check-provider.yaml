@@ -1,0 +1,55 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-caiovicentino-jev-risk-check-provider
+  slug: caiovicentino-jev-risk-check-provider
+  type: agent
+  title: caiovicentino/jev-risk-check-provider
+  description: >-
+    x402 risk-check provider: signed pre-payment verdicts — OFAC, phishing
+    feeds, transaction simulation, drainer-kit code, and our own EIP-7702 kit
+    watch (poisoners, sweepers). $0.001 per check with prepaid credits; per call
+    via x402 from $0.0035.
+
+
+    Install (from source README):
+
+    Every evaluation is paid; there is no free tier. There are two ways to pay:
+
+
+    - **Prepaid credits:** one x402 payment buys a balance, and each check then
+    costs $0.001 with no payment round trip. This is the cheapest and fastest
+    option.
+
+    - **Per call:** an x402 client pays when it gets the 402 and retries.
+
+
+    1. **See the price.** An unpaid call returns `402` with the accepted mainnet
+    options in the `PAYMENT-REQUIRED` header:
+
+       ```bash
+       curl -si -X POST https://x402check.xyz/v1/risk-check -H "Content-Type: application/json" -d '{"wallet":"0x7a3e8f0c2b1d4e5f6a7b8c9d0e1f2a3b4c5d6e7f","chain":"bas
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - attestation
+    - base
+    - cloudflare-workers
+    - drainer-detection
+    - ethereum
+    - guardrails
+    - jev
+  url: https://github.com/caiovicentino/jev-risk-check-provider
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/caiovicentino/jev-risk-check-provider
+  github_url: https://github.com/caiovicentino/jev-risk-check-provider
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-21T13:58:26.640Z
+    lane: extract

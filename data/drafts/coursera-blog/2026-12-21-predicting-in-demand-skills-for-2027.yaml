@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-predicting-in-demand-skills-for-2027
+  slug: predicting-in-demand-skills-for-2027
+  type: reference
+  title: Predicting in-demand skills for 2027
+  description: "This has been an extraordinary year, with jobs and skills changing
+    faster than ever. That’s driving two major shifts: First, amid this rapid
+    change, your career progression will increasingly depend on the skills you
+    can demonstrate today along with how quickly you can learn and a"
+  category: null
+  tags: []
+  url: https://blog.coursera.org/predicting-in-demand-skills-for-2027/
+  publisher: Coursera Blog
+  kind: blog
+  why: null
+  source_url: https://blog.coursera.org/predicting-in-demand-skills-for-2027/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: coursera-blog
+    extracted_at: 2026-12-21T13:57:00.729Z
+    published: Tue, 15 Dec 2026 12:30:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-closing-the-loop-from-ai-insights-to-action-with-one-semantic-mo
+  slug: closing-the-loop-from-ai-insights-to-action-with-one-semantic-mo
+  type: reference
+  title: Closing the loop from AI insights to action with one semantic model
+  description: "Many enterprises are ready to move beyond having AI answer
+    questions to actually helping run the business. Yet the hardest part is
+    still unsolved: taking an insight from an AI agent and using it to safely
+    change live business systems. If you ask an AI agent today why deliveries s"
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-21T13:56:48.067Z
+    published: Wed, 16 Dec 2026 18:30:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-gcp
+      - cat-data-formats
+    suggested_type: tutorial

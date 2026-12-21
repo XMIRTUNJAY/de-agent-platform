@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigque
+  slug: thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigque
+  type: reference
+  title: "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery
+    Conversational Analytics with Tunix on TPUs"
+  description: This post details how Google used end-to-end reinforcement learning
+    (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B
+    for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e
+    (Trillium), the team achieved a 44.4% reduction in mean thin
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-12-21T13:56:48.820Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-data-formats
+      - cat-warehouses
+    suggested_type: tutorial

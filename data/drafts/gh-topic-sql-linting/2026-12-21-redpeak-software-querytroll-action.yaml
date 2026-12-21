@@ -1,0 +1,77 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-redpeak-software-querytroll-action
+  slug: redpeak-software-querytroll-action
+  type: agent
+  title: redpeak-software/querytroll-action
+  description: >-
+    Free MIT SQL cost-gate GitHub Action for Snowflake and BigQuery dbt models.
+    Offline static analysis, zero warehouse credentials.
+
+
+    Install (from source README):
+
+    Install the Python CLI and local stdio MCP server from PyPI:
+
+
+    ```bash
+
+    pip install querytroll
+
+    querytroll --help
+
+    ```
+
+
+    Or run directly with `uvx` without installing globally:
+
+
+    ```bash
+
+    uvx querytroll --help
+
+    uvx --from querytroll querytroll-mcp
+
+    ```
+
+
+    Or add the [QueryTroll SQL Cost
+    Gate](https://github.com/marketplace/actions/querytroll-sql-cost-gate)
+    GitHub Action to your pull-request workflow:
+
+
+    ```yaml
+
+    - name: QueryTroll SQL Cost Gate
+      uses: redpeak-software/querytroll-action@v1
+      with:
+        mode: advisory
+        manifest: target/manifest.json
+        base-manifest: base/manifest.json
+        metadata: metad
+  category: cat-warehouses
+  tags:
+    - bigquery
+    - cost-optimization
+    - data-engineering
+    - dbt
+    - finops
+    - github-actions
+    - snowflake
+    - sql
+  url: https://github.com/redpeak-software/querytroll-action
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/redpeak-software/querytroll-action
+  github_url: https://github.com/redpeak-software/querytroll-action
+  license: MIT
+  install_command: pip install querytroll
+  install_candidates:
+    - pip install querytroll
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-12-21T14:00:50.310Z
+    lane: extract

@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-dux-local-user-interface-for-duckdb-preview
+  slug: the-dux-local-user-interface-for-duckdb-preview
+  type: reference
+  title: The dux Local User Interface for DuckDB (Preview)
+  description: "We're previewing dux, a new native DuckDB app for macOS and
+    Windows. It bundles DuckDB with a local AI, so you can drag in a data file
+    and ask questions in plain language while your data never leaves your
+    laptop. dux also includes a modern SQL editor with instant execution and a "
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/12/16/dux-preview.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/12/16/dux-preview.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-12-21T13:56:51.372Z
+    published: 2026-12-16T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-streaming
+    suggested_type: null

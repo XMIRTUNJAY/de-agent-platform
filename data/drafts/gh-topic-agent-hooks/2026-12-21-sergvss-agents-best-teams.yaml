@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-sergvss-agents-best-teams
+  slug: sergvss-agents-best-teams
+  type: skill
+  title: sergvss/agents-best-teams
+  description: >-
+    Methodology for building a team of AI agents: explicit roles, tier routing,
+    triangulated review, and tested protective hooks. Works with Claude Code,
+    Codex, Cursor, Cline, Aider. Docs and role templates are in Russian.
+
+
+    Install (from source README):
+
+    Six steps from nothing to a working team. Each one is explained below — if
+    something goes wrong, the answer is there.
+
+
+    | | What to do |
+
+    |---|---|
+
+    | 1 | `/plugin marketplace add sergvss/agents-best-teams` |
+
+    | 2 | `/plugin install agents-best-teams@sergvss` |
+
+    | 3 | `/reload-plugins` — **only if** Claude Code printed `Run
+    /reload-plugins to activate.` Until then nothing works |
+
+    | 4 | Hook messages are in English. For Russian: `mkdir -p .claude && printf
+    'ru\n' > .claude/.abt-lang` |
+
+    | 5 | Paste into the chat: `Разверни команду агентов в этом проекте через
+    скилл agents-best-teams:setup-agent-team`
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - agent-team
+    - agentic-workflows
+    - agents
+    - ai-agents
+    - aider
+    - anthropic
+    - claude-code
+  url: https://github.com/sergvss/agents-best-teams
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/sergvss/agents-best-teams
+  github_url: https://github.com/sergvss/agents-best-teams
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - codex/agents-best-teams/skills/clarify-task/SKILL.md
+    - codex/agents-best-teams/skills/context-checklist/SKILL.md
+    - codex/agents-best-teams/skills/debug-root-cause/SKILL.md
+    - codex/agents-best-teams/skills/finish-branch/SKILL.md
+    - codex/agents-best-teams/skills/implementation-path/SKILL.md
+    - codex/agents-best-teams/skills/planning-checklist/SKILL.md
+    - codex/agents-best-teams/skills/start-branch/SKILL.md
+    - codex/agents-best-teams/skills/test-first/SKILL.md
+    - codex/agents-best-teams/skills/tool-checklist/SKILL.md
+    - skills/clarify-task/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-12-21T14:00:37.301Z
+    lane: extract

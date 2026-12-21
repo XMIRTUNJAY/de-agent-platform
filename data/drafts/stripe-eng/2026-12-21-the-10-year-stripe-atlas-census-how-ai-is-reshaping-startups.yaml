@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-10-year-stripe-atlas-census-how-ai-is-reshaping-startups
+  slug: the-10-year-stripe-atlas-census-how-ai-is-reshaping-startups
+  type: reference
+  title: "The 10-year Stripe Atlas census: How AI is reshaping startups"
+  description: We asked more than 1,000 Stripe Atlas founders who started
+    companies over the past decade how AI has affected their decisions across
+    hiring, fundraising, and spending. The data shows how much the work of
+    starting and running a company has changed.
+  category: null
+  tags: []
+  url: https://stripe.com/blog/atlas-10-year-census
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/atlas-10-year-census
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-12-21T13:56:54.606Z
+    published: Thu, 17 Dec 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

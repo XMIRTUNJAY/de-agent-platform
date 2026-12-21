@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-more-helpful-creative-agent-in-google-flow
+  slug: a-more-helpful-creative-agent-in-google-flow
+  type: reference
+  title: A more helpful creative agent in Google Flow
+  description: Google Flow agent enters experimental preview for AI Ultra, helping
+    turn briefs into finished multi-shot videos in one workspace.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-21T13:56:58.327Z
+    published: Tue, 15 Dec 2026 18:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

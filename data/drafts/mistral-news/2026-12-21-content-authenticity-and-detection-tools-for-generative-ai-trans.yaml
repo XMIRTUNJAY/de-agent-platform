@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-content-authenticity-and-detection-tools-for-generative-ai-trans
+  slug: content-authenticity-and-detection-tools-for-generative-ai-trans
+  type: reference
+  title: Content authenticity and detection tools for generative AI transparency
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://mistral.ai/news/content-authenticity/
+  publisher: Mistral AI News
+  kind: blog
+  why: null
+  source_url: https://mistral.ai/news/content-authenticity/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: mistral-news
+    extracted_at: 2026-12-21T13:56:57.255Z
+    published: Wed, 02 Dec 2026 10:43:32 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

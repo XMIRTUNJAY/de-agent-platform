@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-nadayossef-open-payments-governance
+  slug: nadayossef-open-payments-governance
+  type: reference
+  title: nadaYossef/open-payments-governance
+  description: "Data governance on CMS Open Payments PY2025 + NPPES: dbt, Great
+    Expectations, Splink, Presidio, OpenLineage"
+  category: cat-data-quality
+  tags: []
+  url: https://github.com/nadaYossef/open-payments-governance
+  publisher: GitHub topic — Great Expectations ecosystem
+  kind: blog
+  why: null
+  source_url: https://github.com/nadaYossef/open-payments-governance
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-12-21T14:00:25.181Z
+    published: 2026-12-19T18:28:59Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-data-lineage
+      - cat-data-quality
+      - cat-dbt
+    suggested_type: null

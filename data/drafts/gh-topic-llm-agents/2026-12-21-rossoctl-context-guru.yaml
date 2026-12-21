@@ -1,0 +1,67 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-rossoctl-context-guru
+  slug: rossoctl-context-guru
+  type: skill
+  title: rossoctl/context-guru
+  description: >-
+    Context optimization for AI coding agents — lower token cost and latency
+    without sacrificing accuracy.
+
+
+    Install (from source README):
+
+    Choose your setup. Each button opens only the instructions for that path.
+
+
+    <table>
+      <thead>
+        <tr>
+          <th></th>
+          <th>Personal use</th>
+          <th>Enterprise use</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th>Claude Code</th>
+          <td align="center">
+            <a href="docs/how-to/install-plugin.md"><img alt="Install locally" src="https://img.shields.io/badge/install-locally-009688?style=for-the-badge&amp;logo=anthropic&amp;logoColor=white"></a>
+          </td>
+          <td align="center" rowspan="2">
+            <a href="docs/hosted.md#user-setup"><img alt="Connect to your organization" 
+  category: cat-agentic
+  tags:
+    - agentic-ai
+    - ai
+    - ai-agents
+    - claude-code
+    - claude-code-plugin
+    - codex
+    - codex-plugin
+    - context-engineering
+  url: https://github.com/rossoctl/context-guru
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/rossoctl/context-guru
+  github_url: https://github.com/rossoctl/context-guru
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .claude/skills/central/SKILL.md
+    - .claude/skills/offload-review/SKILL.md
+    - .claude/skills/refactor-scan/SKILL.md
+    - bob-plugin/context-guru/skills/cache-strategy-picker/SKILL.md
+    - bob-plugin/context-guru/skills/doctor/SKILL.md
+    - bob-plugin/context-guru/skills/preset-picker/SKILL.md
+    - bob-plugin/context-guru/skills/setup/SKILL.md
+    - bob-plugin/context-guru/skills/status/SKILL.md
+    - bob-plugin/context-guru/skills/uninstall/SKILL.md
+    - bob-plugin/context-guru/skills/update/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-21T13:58:37.295Z
+    lane: extract

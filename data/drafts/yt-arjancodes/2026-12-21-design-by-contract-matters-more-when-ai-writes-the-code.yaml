@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-design-by-contract-matters-more-when-ai-writes-the-code
+  slug: design-by-contract-matters-more-when-ai-writes-the-code
+  type: reference
+  title: Design by contract matters more when AI writes the code
+  description: Summary pending review — see the source.
+  category: cat-python
+  tags: []
+  url: https://www.youtube.com/shorts/u9z4IkAdsBk
+  publisher: ArjanCodes (software design, Python)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/shorts/u9z4IkAdsBk
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-arjancodes
+    extracted_at: 2026-12-21T13:57:11.875Z
+    published: 2026-12-17T16:00:22+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-discover-the-checkpoint-lab-discover-your-2026-stats-cook-up-a-u
+  slug: discover-the-checkpoint-lab-discover-your-2026-stats-cook-up-a-u
+  type: reference
+  title: "Discover the Checkpoint Lab: Discover Your 2026 Stats & Cook Up a Unique
+    Character"
+  description: Get cooking in the Checkpoint Lab! Discover your stats and assemble
+    a unique character with unlockable traits like hats, outfits, and auras!
+    Available until January 15, 2027.
+  category: null
+  tags: []
+  url: https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character
+  publisher: Discord Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://discord.com/blog/checkpoint-2026-discover-your-stats-cook-up-a-unique-character
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: discord-eng
+    extracted_at: 2026-12-21T13:56:55.093Z
+    published: Tue, 08 Dec 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

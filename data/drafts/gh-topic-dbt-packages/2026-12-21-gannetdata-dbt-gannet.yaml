@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-gannetdata-dbt-gannet
+  slug: gannetdata-dbt-gannet
+  type: reference
+  title: gannetdata/dbt-gannet
+  description: >-
+    The Gannet dbt package: keeps your test, model and lineage results in your
+    own warehouse.
+
+
+    Install (from source README):
+
+    1. Add the package to your project's `packages.yml`:
+
+       ```yaml
+       packages:
+         - git: "https://github.com/gannetdata/dbt-gannet.git"
+           revision: v0.1.0
+       ```
+
+       Or clone it beside your dbt project and use the clone:
+
+       ```
+       git clone https://github.com/gannetdata/dbt-gannet.git
+       ```
+
+       ```yaml
+       packages:
+         - local: ../dbt-gannet
+       ```
+
+    2. Add this to your `dbt_project.yml`:
+
+       ```yaml
+       flags:
+         require_explicit_package_overrides_for_builtin_materializations: false
+
+       models:
+         gannet:
+           +schema: gannet
+       ```
+
+       The flag is for dbt 1.x. Without it, no sam
+  category: cat-data-quality
+  tags:
+    - analytics-engineering
+    - anomaly-detection
+    - data-engineering
+    - data-lineage
+    - data-monitoring
+    - data-observability
+    - data-quality
+    - data-testing
+  url: https://github.com/gannetdata/dbt-gannet
+  publisher: GitHub topic — dbt packages
+  source_url: https://github.com/gannetdata/dbt-gannet
+  github_url: https://github.com/gannetdata/dbt-gannet
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-dbt-packages
+    extracted_at: 2026-12-21T13:59:03.064Z
+    lane: extract

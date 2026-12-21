@@ -1,0 +1,77 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-nightmoose-contractgate
+  slug: nightmoose-contractgate
+  type: skill
+  title: nightmoose/contractgate
+  description: >-
+    DataContractGate: trust-but-verify data contracts at every pipeline boundary
+    (ingest, between stages, egress). Open-source Rust gateway, public contract
+    catalog, MIT.
+
+
+    Install (from source README):
+
+    **Docker (gateway + Postgres only):**
+
+    ```bash
+
+    docker compose up
+
+    ```
+
+
+    **Python SDK** (`pip install contractgate` installs this library and a
+    `contractgate-py` command, not the Rust `contractgate` CLI):
+
+    ```bash
+
+    pip install contractgate
+
+    ```
+
+    ```python
+
+    from contractgate import Client
+
+    client = Client(base_url="http://localhost:8080", api_key="cg_demo_key")
+
+    client.ingest(contract_id="...", events={"user_id": "u1", "event_type":
+    "click"})
+
+    ```
+
+
+    **CLI** (`contractgate test` is the Rust binary):
+
+
+    Prebuilt binary (fastest, no Rust toolchain needed). Pick a target:
+
+    `x86_64-unknown-linux-gnu`, `aarch64-unkn
+  category: cat-data-contracts
+  tags:
+    - data-contracts
+    - data-engineering
+    - data-quality
+    - dbt
+    - kafka-connect
+    - llm
+    - mcp
+    - odcs
+  url: https://github.com/nightmoose/contractgate
+  publisher: GitHub topic — Kafka connectors
+  source_url: https://github.com/nightmoose/contractgate
+  github_url: https://github.com/nightmoose/contractgate
+  license: MIT
+  install_command: pip install contractgate
+  install_candidates:
+    - pip install contractgate
+  skill_files:
+    - plugins/contractgate/skills/contractgate/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-kafka-connect
+    extracted_at: 2026-12-21T14:00:19.480Z
+    lane: extract

@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-insogao-a-stock-quark
+  slug: insogao-a-stock-quark
+  type: reference
+  title: insogao/a-stock-quark
+  description: >-
+    免费免积分 A 股历史行情与高频量化数据集（含退市，方便回测）：2011 年至今分钟级/日线
+    Parquet、复权因子、沪深300/中证500/中证1000/科创50/创业板指数，另附 Level-2 十档盘口与逐笔 tick（CSV 含 ETF
+    与可转债），离线下载无需 API Key | Free China A-share minute, daily & Level-2
+    tick/order-book data (CSV incl. ETF/CB), offline Parquet, updated daily
+
+
+    Install (from source README):
+
+    import polars as pl
+
+
+    import polars as pl
+  category: cat-data-formats
+  tags:
+    - a-share
+    - a-stock
+    - ai-agent
+    - backtesting
+    - china-stock
+    - china-stock-market
+    - dataset
+    - duckdb
+  url: https://github.com/insogao/a-stock-quark
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/insogao/a-stock-quark
+  github_url: https://github.com/insogao/a-stock-quark
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-21T13:59:29.200Z
+    lane: extract

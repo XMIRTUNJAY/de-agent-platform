@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-microsoft-s-ai-skills-repo-has-a-lot-of-potential
+  slug: microsoft-s-ai-skills-repo-has-a-lot-of-potential
+  type: reference
+  title: Microsoft’s AI Skills Repo Has a Lot of Potential
+  description: "AI models were trained on the entire contents of the Internet:
+    Stack Overflow answers, tutorials on web sites, the contents of open source
+    apps, and so on. Some of that stuff hasn't been updated in decades, and some
+    of it wasn't even right in the first place. The post Microsoft’s"
+  category: cat-sql
+  tags: []
+  url: https://www.sqlservercentral.com/articles/microsofts-ai-skills-repo-has-a-lot-of-potential
+  publisher: SQLServerCentral (tutorials)
+  kind: blog
+  why: null
+  source_url: https://www.sqlservercentral.com/articles/microsofts-ai-skills-repo-has-a-lot-of-potential
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: sql-server-central
+    extracted_at: 2026-12-21T13:57:09.442Z
+    published: Mon, 21 Dec 2026 00:00:41 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-sql
+    suggested_type: tutorial

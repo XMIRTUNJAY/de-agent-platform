@@ -1,0 +1,54 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-aerosstube-codehare
+  slug: aerosstube-codehare
+  type: skill
+  title: aerosstube/codehare
+  description: >-
+    Local, model-agnostic AI code review skill with call-graph analysis,
+    on-demand LSP, falsification critic, and native GitHub PR workflows
+
+
+    Install (from source README):
+
+    ```sh
+
+    git clone https://github.com/aerosstube/codehare.git
+
+    cd codehare
+
+    ./scripts/install.sh --agent claude
+
+    ```
+
+
+    Supported `--agent` targets: `claude`, `cursor`, `codex`, `gemini`,
+    `opencode`, `all` (or `--dest /custom/path`). By default `install.sh`
+    creates a symlink so `git pull` keeps your skill up to date; pass `--copy`
+    to copy files instead.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - call-graph
+    - claude-code
+    - code-review
+    - codex
+    - developer-tools
+    - gemini-cli
+    - github-pr
+  url: https://github.com/aerosstube/codehare
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/aerosstube/codehare
+  github_url: https://github.com/aerosstube/codehare
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/code-review/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-21T13:58:17.746Z
+    lane: extract

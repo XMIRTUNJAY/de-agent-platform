@@ -1,0 +1,52 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-anthropics-anthropic-sdk-rust
+  slug: anthropics-anthropic-sdk-rust
+  type: skill
+  title: anthropics/anthropic-sdk-rust
+  description: |-
+    Anthropic's client library for the Claude API (public beta)
+
+    Install (from source README):
+    ```sh
+    cargo add anthropic
+    ```
+
+
+    ```rust,no_run
+    use anthropic::{
+        Client,
+        types::messages::{MessageCreateParams, MessageParam, Model},
+    };
+
+    #[tokio::main]
+    async fn main() -> anthropic::Result<()> {
+        let client = Client::from_env()?; // reads ANTHROPIC_API_KEY
+
+        let params = MessageCreateParams::new(
+            Model::ClaudeOpus5_5,
+            [MessageParam::user("Hello, Claude")],
+            1024,
+        );
+        let message = client.messages().create(params).await?;
+        println!("{}", message.text());
+        Ok(())
+    }
+    ```
+  category: cat-agentic
+  tags: []
+  url: https://github.com/anthropics/anthropic-sdk-rust
+  publisher: GitHub org — Anthropic (claude, agents, skills)
+  source_url: https://github.com/anthropics/anthropic-sdk-rust
+  github_url: https://github.com/anthropics/anthropic-sdk-rust
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-anthropic
+    extracted_at: 2026-12-21T13:57:17.382Z
+    lane: extract

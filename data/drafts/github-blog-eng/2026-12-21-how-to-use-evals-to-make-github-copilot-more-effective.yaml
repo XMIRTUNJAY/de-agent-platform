@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-use-evals-to-make-github-copilot-more-effective
+  slug: how-to-use-evals-to-make-github-copilot-more-effective
+  type: reference
+  title: How to use evals to make GitHub Copilot more effective
+  description: This step-by-step guide will help you make and improve the skills
+    you use every day. The post How to use evals to make GitHub Copilot more
+    effective appeared first on The GitHub Blog .
+  category: cat-agentic
+  tags: []
+  url: https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-21T13:56:52.444Z
+    published: Wed, 16 Dec 2026 17:31:44 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

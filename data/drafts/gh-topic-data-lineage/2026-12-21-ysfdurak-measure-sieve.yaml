@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ysfdurak-measure-sieve
+  slug: ysfdurak-measure-sieve
+  type: agent
+  title: ysfdurak/measure-sieve
+  description: Find and safely remove unused measures, columns and tables in Power
+    BI (PBIX/PBIT/PBIP). Lineage and handover docs. Files never leave your PC.
+    MCP server included.
+  category: cat-data-observability
+  tags:
+    - data-lineage
+    - dax
+    - mcp-server
+    - pbip
+    - pbix
+    - power-bi
+    - powerbi
+    - tmdl
+  url: https://github.com/ysfdurak/measure-sieve
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/ysfdurak/measure-sieve
+  github_url: https://github.com/ysfdurak/measure-sieve
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-21T14:00:01.733Z
+    lane: extract

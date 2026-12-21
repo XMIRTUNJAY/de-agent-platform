@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-jcm-developer-liquid-glass-components
+  slug: jcm-developer-liquid-glass-components
+  type: skill
+  title: jcm-developer/liquid-glass-components
+  description: "Liquid Glass for the web, inspired by Apple's design language:
+    real SVG refraction, specular light and spring motion. Accessible copy-paste
+    CSS components plus an AI skill for Claude Code, Cursor, Copilot and more.
+    Zero dependencies.
+
+
+    Install (from source README):
+
+    1. Copy `skills/liquid-glass/snippets/tokens.css` and the component files
+    you need.
+
+    2. Optionally copy `liquid-glass.js` for refraction and behaviours, or only
+    the modules you
+
+    \   use from `snippets/js/` (`core.js` first, see below).
+
+    3. Use the markup from the docblock at the top of each CSS file.
+
+
+    ```html
+
+    <link rel=\"stylesheet\" href=\"tokens.css\">
+
+    <link rel=\"stylesheet\" href=\"glass-tab-bar.css\">
+
+    <script src=\"liquid-glass.js\" defer></script>
+
+
+    <nav class=\"glass-tabs\" role=\"tablist\" aria-label=\"Main\" data-refract>
+
+    \  <button class=\"glass-tabs__tab\" type=\"button\" role=\"tab\"
+    aria-selected=\"true\">
+
+    \   "
+  category: cat-agentic
+  tags:
+    - accessibility
+    - ai-skill
+    - claude-code
+    - css
+    - design-system
+    - glassmorphism
+    - liquid-glass
+    - vanilla-js
+  url: https://github.com/jcm-developer/liquid-glass-components
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/jcm-developer/liquid-glass-components
+  github_url: https://github.com/jcm-developer/liquid-glass-components
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/liquid-glass/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-21T13:58:18.398Z
+    lane: extract

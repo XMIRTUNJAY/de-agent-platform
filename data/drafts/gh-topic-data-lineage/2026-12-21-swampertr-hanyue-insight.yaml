@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-swampertr-hanyue-insight
+  slug: swampertr-hanyue-insight
+  type: agent
+  title: SwampertR/hanyue-insight
+  description: 越界问数 Hanyue Insight｜企业级金融 ChatBI、数据中台治理（血缘/SQL沙箱/脱敏）与混合 RAG 知识图谱平台
+    (FastAPI + React + MySQL + Milvus + MCP)
+  category: cat-agentic
+  tags:
+    - chatbi
+    - data-governance
+    - data-lineage
+    - fastapi
+    - fintech
+    - knowledge-graph
+    - langgraph
+    - mcp
+  url: https://github.com/SwampertR/hanyue-insight
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/SwampertR/hanyue-insight
+  github_url: https://github.com/SwampertR/hanyue-insight
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-21T13:59:56.878Z
+    lane: extract

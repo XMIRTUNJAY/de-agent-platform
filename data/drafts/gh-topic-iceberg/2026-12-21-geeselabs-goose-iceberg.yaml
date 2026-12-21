@@ -1,0 +1,30 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-geeselabs-goose-iceberg
+  slug: geeselabs-goose-iceberg
+  type: agent
+  title: GeeseLabs/goose-iceberg
+  description: Shared Apache Iceberg v2/v3 Rust crates for GeeseLabs (GooseDB,
+    Postberg, GooseFlow)
+  category: cat-lakehouse
+  tags:
+    - apache-iceberg
+    - arrow
+    - lakehouse
+    - parquet
+    - rust
+  url: https://github.com/GeeseLabs/goose-iceberg
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/GeeseLabs/goose-iceberg
+  github_url: https://github.com/GeeseLabs/goose-iceberg
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-12-21T13:59:17.573Z
+    lane: extract

@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-query-google-maps-platform-geospatial-analytics-in-bigquery-with
+  slug: query-google-maps-platform-geospatial-analytics-in-bigquery-with
+  type: reference
+  title: Query Google Maps Platform Geospatial Analytics in BigQuery with AI
+    agents and skills
+  description: BigQuery allows LLMs to query massive spatial datasets with ease.
+    And with Google Maps Platform Geospatial Analytics datasets, you can unlock
+    the full value of geospatial insights that involve workflows that go beyond
+    generating a single SQL query. Geospatial Analytics brings thr
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-21T13:56:48.071Z
+    published: Tue, 15 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-streaming
+      - cat-sql
+    suggested_type: tutorial

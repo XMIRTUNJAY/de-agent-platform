@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-
+  slug: 10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-
+  type: reference
+  title: 10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%
+  description: On a simulated birthday-recall test, standard 0/1 grading scored
+    both near 90%, while a -1 penalty for wrong answers ranked the abstaining
+    model first. The post 10x More Data Cut a Simulated AI Hallucination Floor
+    by Just 34% to 54% appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-21T13:57:02.318Z
+    published: Sat, 19 Dec 2026 13:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

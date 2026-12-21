@@ -1,0 +1,48 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-leonardomb1-basalt
+  slug: leonardomb1-basalt
+  type: agent
+  title: leonardomb1/basalt
+  description: |
+    A single-binary engine that moves data with SQL scripts: reads and writes many sources, including files, object storage, file servers, databases and APIs, and joins and transforms them with a parallel, vectorized query engine.
+
+    Install (from source README):
+    A prebuilt binary for Linux, statically linked; pick the one for your CPU:
+
+    | Binary | CPU |
+    |---|---|
+    | `basalt-x86_64-linux` | x86-64 with AVX2 (Haswell, Zen and on): the default |
+    | `basalt-x86_64-linux-baseline` | any x86-64, for CPUs and VMs without AVX2 |
+    | `basalt-x86_64-linux-avx512` | x86-64 with AVX-512 (Skylake-SP, Ice Lake, Zen 4 and on) |
+    | `basalt-aarch64-linux` | 64-bit ARM (Graviton, Ampere, Raspberry Pi 4, Docker on Apple silicon) |
+
+    ```console
+    curl -fsSL -o basalt https://github.com/leonardomb1/basalt/releases/latest/download/basalt-x86_64-linux
+    chmod +x basalt
+    ./basalt help
+  category: cat-lakehouse
+  tags:
+    - cdc
+    - csv
+    - data-engineering
+    - data-integration
+    - data-movement
+    - data-pipeline
+    - delta-lake
+    - elt
+  url: https://github.com/leonardomb1/basalt
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/leonardomb1/basalt
+  github_url: https://github.com/leonardomb1/basalt
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-12-21T13:59:26.360Z
+    lane: extract

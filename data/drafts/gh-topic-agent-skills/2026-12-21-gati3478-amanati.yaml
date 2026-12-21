@@ -1,0 +1,38 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-gati3478-amanati
+  slug: gati3478-amanati
+  type: skill
+  title: gati3478/amanati
+  description: Your coding agent declares your parcels to Georgian customs and
+    files them with Boxette, Camex or USA2Georgia, on your yes. A Claude Code
+    plugin.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - bun
+    - claude-code
+    - claude-code-plugin
+    - customs
+    - georgia
+    - parcel-forwarding
+    - typescript
+  url: https://github.com/gati3478/amanati
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/gati3478/amanati
+  github_url: https://github.com/gati3478/amanati
+  license: MIT
+  install_command: brew install proton-pass-cli
+  install_candidates:
+    - brew install proton-pass-cli
+    - brew install himalaya
+    - brew install poppler
+  skill_files:
+    - plugin/skills/amanati/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-21T13:58:32.017Z
+    lane: extract

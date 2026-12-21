@@ -1,0 +1,87 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-gjoranv-daim
+  slug: gjoranv-daim
+  type: skill
+  title: gjoranv/daim
+  description: >-
+    Durable AI memory that outlives the session and stays under your control
+
+
+    Install (from source README):
+
+    With [Homebrew](https://brew.sh) on macOS or Linux, install the latest
+    release
+
+    from the project's tap:
+
+
+    ```sh
+
+    brew install gjoranv/tap/daim
+
+    daim version
+
+    ```
+
+
+    Homebrew installs the CLI and the agent skills, but does not activate the
+
+    skills; [Install the agent skills](#install-the-agent-skills) does that.
+
+
+    To modify daim or follow its main branch, install it from a clone instead.
+    You
+
+    need Go 1.26.1 or newer:
+
+
+    ```sh
+
+    git clone https://github.com/gjoranv/daim.git ~/git/daim
+
+    go -C ~/git/daim install ./cmd/daim
+
+    ```
+
+
+    Make sure `~/go/bin` is on `PATH`. Keep the clone: setup links the agent
+    skills
+
+    from 
+  category: cat-agentic
+  tags:
+    - agent-memory
+    - agent-skills
+    - ai-memory
+    - claude-code
+    - codex
+    - knowledge-management
+    - local-first
+    - markdown
+  url: https://github.com/gjoranv/daim
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/gjoranv/daim
+  github_url: https://github.com/gjoranv/daim
+  license: MIT
+  install_command: brew install gjoranv/tap/daim
+  install_candidates:
+    - brew install gjoranv/tap/daim
+  skill_files:
+    - internal/payload/testdata/package/share/daim/skills/daim-audit/SKILL.md
+    - internal/payload/testdata/package/share/daim/skills/daim-capture/SKILL.md
+    - internal/payload/testdata/package/share/daim/skills/daim-promote/SKILL.md
+    - internal/payload/testdata/package/share/daim/skills/daim-recall/SKILL.md
+    - internal/payload/testdata/package/share/daim/skills/daim-triage/SKILL.md
+    - skills/daim-audit/SKILL.md
+    - skills/daim-capture/SKILL.md
+    - skills/daim-promote/SKILL.md
+    - skills/daim-recall/SKILL.md
+    - skills/daim-triage/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-21T13:58:31.402Z
+    lane: extract

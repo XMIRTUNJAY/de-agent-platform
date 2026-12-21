@@ -1,0 +1,46 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-lukeforce561-query-desk
+  slug: lukeforce561-query-desk
+  type: agent
+  title: LukeForce561/query_desk
+  description: >-
+    Local-first agentic BI harness — chat with your databases, layered SQL
+    safety, supervised plugins. Streamlit UI migrating to React + FastAPI.
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/LukeForce561/query_desk.git
+
+    cd query_desk
+
+    pip install -e .
+
+
+    pip install -e ".[dev]"
+  category: cat-agentic
+  tags:
+    - agentic-bi
+    - duckdb
+    - llm
+    - local-first
+    - sql
+  url: https://github.com/LukeForce561/query_desk
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/LukeForce561/query_desk
+  github_url: https://github.com/LukeForce561/query_desk
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-21T13:59:28.152Z
+    lane: extract

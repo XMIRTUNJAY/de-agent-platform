@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta
+  slug: oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta
+  type: reference
+  title: "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta"
+  description: As part of our ongoing commitment to enhancing privacy across our
+    products and services, we use Oblivious HTTP (OHTTP) for select features in
+    WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the
+    requests they make on WhatsApp and Messenger to help ensure t
+  category: null
+  tags: []
+  url: https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-12-21T13:56:53.002Z
+    published: Thu, 10 Dec 2026 18:00:32 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

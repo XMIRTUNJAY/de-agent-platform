@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-speedykom-speedymesh-core
+  slug: speedykom-speedymesh-core
+  type: agent
+  title: Speedykom/speedymesh-core
+  description: >-
+    SpeedyMesh Core, an open source data mesh platform
+
+
+    Install (from source README):
+
+    Install Docker with Compose v2, GNU Make and OpenSSL, then run:
+
+
+    ```sh
+
+    make dev
+
+    ```
+
+
+    This creates `.env` with random local secrets, builds the application
+    images, imports the development realm, initializes object storage, applies
+    database migrations and starts the services. The command waits for the
+    application health checks. The first run can take several minutes while
+    images, packages and virus definitions download.
+
+
+    Open <http://localhost:3000>. Choose **Sign in** and use:
+
+
+    - Username: `admin`
+
+    - Password: the `DEV_ADMIN_PASSWORD` value in `.env`
+
+
+    The first realm import creates this developm
+  category: cat-governance
+  tags:
+    - data-contracts
+    - data-mesh
+    - data-platform
+    - data-products
+    - digital-public-goods
+    - django
+    - health-data
+    - nextjs
+  url: https://github.com/Speedykom/speedymesh-core
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/Speedykom/speedymesh-core
+  github_url: https://github.com/Speedykom/speedymesh-core
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-21T13:59:50.770Z
+    lane: extract

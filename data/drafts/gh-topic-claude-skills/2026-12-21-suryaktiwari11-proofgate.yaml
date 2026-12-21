@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-suryaktiwari11-proofgate
+  slug: suryaktiwari11-proofgate
+  type: skill
+  title: SuryaKTiwari11/proofgate
+  description: >-
+    Multi-Agent Coding Workflow for Claude Code and Antigravity CLI
+
+
+    Install (from source README):
+
+    You need Git, Python 3.10 or later, and Claude Code or Antigravity CLI with
+    subagents enabled. Make sure `python --version` reports Python 3.10 or
+    later. For the Antigravity build command and manual checks, `python3` or `py
+    -3` also works.
+  category: cat-agentic
+  tags:
+    - claude-skills
+  url: https://github.com/SuryaKTiwari11/proofgate
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/SuryaKTiwari11/proofgate
+  github_url: https://github.com/SuryaKTiwari11/proofgate
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/build/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-21T14:00:44.395Z
+    lane: extract

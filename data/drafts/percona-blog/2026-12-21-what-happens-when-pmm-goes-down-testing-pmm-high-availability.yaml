@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-happens-when-pmm-goes-down-testing-pmm-high-availability
+  slug: what-happens-when-pmm-goes-down-testing-pmm-high-availability
+  type: reference
+  title: What Happens When PMM Goes Down? Testing PMM High Availability
+  description: The Problem Your MySQL has replication, your MongoDB is a replica
+    set, your PostgreSQL runs with Patroni. Everything in your stack is highly
+    available. Except the thing watching it. Until PMM 3.10.0, a production PMM
+    Server was one container. If the node under it went down, you l
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/what-happens-when-pmm-goes-down-testing-pmm-high-availability/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/what-happens-when-pmm-goes-down-testing-pmm-high-availability/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-12-21T13:57:11.375Z
+    published: Thu, 17 Dec 2026 13:43:28 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-databases
+      - cat-sql
+    suggested_type: null

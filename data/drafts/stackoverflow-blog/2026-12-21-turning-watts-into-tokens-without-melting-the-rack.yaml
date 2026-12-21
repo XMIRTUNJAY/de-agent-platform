@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-turning-watts-into-tokens-without-melting-the-rack
+  slug: turning-watts-into-tokens-without-melting-the-rack
+  type: reference
+  title: Turning watts into tokens without melting the rack
+  description: Ryan chats with Mike Freedman, co-founder and CTO at Tiger Data,
+    about why rising rack densities are pushing data centers from air to liquid
+    cooling, how energy bottlenecks and reindustrialization are shaping AI
+    infrastructure, and why real-time industrial telemetry requires oper
+  category: cat-infrastructure
+  tags: []
+  url: https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/
+  publisher: Stack Overflow Blog (AI + devops essays)
+  kind: blog
+  why: null
+  source_url: https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stackoverflow-blog
+    extracted_at: 2026-12-21T13:57:00.199Z
+    published: Fri, 11 Dec 2026 08:40:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-infrastructure
+    suggested_type: null

@@ -1,0 +1,35 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-rmodi-dev-regional-pathology-data-warehouse
+  slug: rmodi-dev-regional-pathology-data-warehouse
+  type: agent
+  title: rmodi-dev/regional-pathology-data-warehouse
+  description: "Regional pathology data warehouse and Power BI suite: SQL Server
+    2022 Express star schema, Python + dbt-sqlserver ETL, Great Expectations
+    data quality, synthetic multi-site data. Staged delivery with per-stage
+    evidence."
+  category: cat-data-quality
+  tags:
+    - alembic
+    - business-intelligence
+    - data-analytics
+    - data-quality
+    - data-warehouse
+    - dbt
+    - docker
+    - docker-compose
+  url: https://github.com/rmodi-dev/regional-pathology-data-warehouse
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/rmodi-dev/regional-pathology-data-warehouse
+  github_url: https://github.com/rmodi-dev/regional-pathology-data-warehouse
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-12-21T14:00:21.968Z
+    lane: extract

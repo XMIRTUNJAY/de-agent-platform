@@ -1,0 +1,28 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckdb-duckdb-odbc
+  slug: duckdb-duckdb-odbc
+  type: agent
+  title: duckdb/duckdb-odbc
+  description: ODBC Driver for DuckDB
+  category: cat-databases
+  tags:
+    - duckdb
+    - odbc
+    - olap
+    - sql
+  url: https://github.com/duckdb/duckdb-odbc
+  publisher: GitHub org — DuckDB
+  source_url: https://github.com/duckdb/duckdb-odbc
+  github_url: https://github.com/duckdb/duckdb-odbc
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-12-21T14:01:27.738Z
+    lane: extract

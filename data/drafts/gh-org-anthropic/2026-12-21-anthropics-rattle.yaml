@@ -1,0 +1,39 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-anthropics-rattle
+  slug: anthropics-rattle
+  type: reference
+  title: anthropics/rattle
+  description: >-
+    Install (from source README):
+
+    - To write Rattle programs, [build the
+    compiler](rattle/README.md#building-from-source) and read [the
+    guide](rattle/docs/GUIDE.md).
+
+    - To learn AnTT, read [the primer](antt/docs/primer.md).
+
+    - To work with an AI model, give it [the two skills](skills). They follow
+    the Agent Skills format, so you can copy them into your tool's folder of
+    skills.
+
+    - To run binaries on the x86 processor model, follow [its build
+    instructions](x86-model/README.md#building) and look at [the demo
+    applications](x86-model/x86-examples/README.md).
+  category: cat-agentic
+  tags: []
+  url: https://github.com/anthropics/rattle
+  publisher: GitHub org — Anthropic (claude, agents, skills)
+  source_url: https://github.com/anthropics/rattle
+  github_url: https://github.com/anthropics/rattle
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-anthropic
+    extracted_at: 2026-12-21T13:57:15.657Z
+    lane: extract

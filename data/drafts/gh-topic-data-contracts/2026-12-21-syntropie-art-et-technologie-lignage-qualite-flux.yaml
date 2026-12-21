@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-syntropie-art-et-technologie-lignage-qualite-flux
+  slug: syntropie-art-et-technologie-lignage-qualite-flux
+  type: reference
+  title: Syntropie-art-et-technologie/lignage-qualite-flux
+  description: "Audit de données de billetterie. Retrouvez comment une erreur de
+    saisie traverse plusieurs systèmes et modifie un indicateur financier.
+    Démonstration : 7 anomalies et 57 456 € d’écart fictif retracé jusqu’aux
+    sources."
+  category: cat-governance
+  tags:
+    - data-contracts
+    - data-governance
+    - data-lineage
+    - data-quality
+    - openlineage
+    - syntropie
+  url: https://github.com/Syntropie-art-et-technologie/lignage-qualite-flux
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/Syntropie-art-et-technologie/lignage-qualite-flux
+  github_url: https://github.com/Syntropie-art-et-technologie/lignage-qualite-flux
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-21T13:59:49.860Z
+    lane: extract

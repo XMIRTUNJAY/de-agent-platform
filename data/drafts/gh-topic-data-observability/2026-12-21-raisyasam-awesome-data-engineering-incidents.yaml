@@ -1,0 +1,61 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-raisyasam-awesome-data-engineering-incidents
+  slug: raisyasam-awesome-data-engineering-incidents
+  type: agent
+  title: RaisyaSam/awesome-data-engineering-incidents
+  description: >-
+    Reproduce data engineering failures, investigate root causes and verify safe
+    recovery with hands-on Python, SQL, DuckDB, Spark, Kafka and Airflow labs.
+
+
+    Install (from source README):
+
+    All cases use **synthetic data**. Each includes a broken job, diagnostic
+    SQL, a correction, a bounded replay and a regression test. Follow the
+    investigation in Markdown, run the CLI offline after installation or use the
+    browser playground.
+
+
+    Use Git, Python 3.12 and Make on macOS or Linux. Clone the repository and
+    install the CLI in its own virtual environment. If you already have a
+    checkout, start with `make setup`.
+
+
+    ```sh
+
+    git clone
+    https://github.com/RaisyaSam/awesome-data-engineering-incidents.git
+
+    cd awesome-data-engineering-incidents
+
+    make setup
+
+    source .venv/bin/activate
+
+    incident-lab start D
+  category: cat-data-observability
+  tags:
+    - apache-airflow
+    - apache-kafka
+    - apache-spark
+    - data-engineering
+    - data-observability
+    - data-pipelines
+    - data-quality
+    - data-reconciliation
+  url: https://github.com/RaisyaSam/awesome-data-engineering-incidents
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/RaisyaSam/awesome-data-engineering-incidents
+  github_url: https://github.com/RaisyaSam/awesome-data-engineering-incidents
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-12-21T14:00:06.242Z
+    lane: extract

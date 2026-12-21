@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-popular-scripting-languages-with-mysql
+  slug: popular-scripting-languages-with-mysql
+  type: reference
+  title: Popular scripting languages with MySQL
+  description: "How popular programming languages perform with MySQL: Scripting
+    languages PHP and Lua keep pace with C on MySQL. JavaScript and TypeScript
+    reach half. Python and Ruby fall far behind. We had thirteen languages read
+    rows from MySQL and add them up, with up to 512 workers at once. "
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/popular-scripting-languages-with-mysql/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/popular-scripting-languages-with-mysql/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-12-21T13:57:11.371Z
+    published: Mon, 21 Dec 2026 10:49:05 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-python
+      - cat-databases
+    suggested_type: null

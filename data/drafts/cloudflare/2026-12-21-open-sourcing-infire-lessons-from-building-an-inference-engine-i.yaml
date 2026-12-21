@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-open-sourcing-infire-lessons-from-building-an-inference-engine-i
+  slug: open-sourcing-infire-lessons-from-building-an-inference-engine-i
+  type: reference
+  title: "Open-sourcing Infire: Lessons from building an inference engine in Rust"
+  description: We built Infire in Rust with disaggregated prefill over RDMA to
+    push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi
+    K2.7 Code. Now, we’re open-sourcing it as a reference implementation and
+    sharing what we learned.
+  category: cat-agentic
+  tags: []
+  url: https://blog.cloudflare.com/open-sourcing-infire/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/open-sourcing-infire/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-21T13:56:51.864Z
+    published: Fri, 11 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

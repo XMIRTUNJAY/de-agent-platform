@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-joe-shenouda-pg-migration-skill
+  slug: joe-shenouda-pg-migration-skill
+  type: skill
+  title: joe-shenouda/pg-migration-skill
+  description: >-
+    Stop AI coding agents from shipping table-locking PostgreSQL migrations.
+    Agent Skill + deterministic SQL analyzer + read-only MCP v2 server. 100%
+    local.
+
+
+    Install (from source README):
+
+    Works across **Claude Code, OpenAI Codex CLI, Cursor, GitHub Copilot, Gemini
+    CLI, and Windsurf** through the open skills CLI:
+
+
+    ```bash
+
+    npx skills add joe-shenouda/pg-migration-skill
+
+    ```
+
+
+    > The skill itself is plain Markdown, Python, and Bash with no Node runtime
+    requirement. The current `skills` CLI release requires Node 22.20+ (npm may
+    warn on older versions), and the bundled analyzer needs Python 3.10+.
+
+
+    Then ask your agent in natural language:
+
+
+    > Audit my latest migration for production lock hazards and rewrite it
+    safely.
+
+
+    The skill discovers `skills/pg-migration-skill/SKILL.md` automatical
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - agents-md
+    - ai-agents
+    - claude-code
+    - codex
+    - codex-cli
+    - copilot
+    - cursor
+  url: https://github.com/joe-shenouda/pg-migration-skill
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/joe-shenouda/pg-migration-skill
+  github_url: https://github.com/joe-shenouda/pg-migration-skill
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/pg-migration-skill/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-12-21T14:00:53.655Z
+    lane: extract

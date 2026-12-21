@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3
+  slug: adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3
+  type: reference
+  title: Adding segmentation and text-free pointing to vLLM for Molmo 3
+  description: Summary pending review — see the source.
+  category: cat-agentic
+  tags: []
+  url: https://huggingface.co/blog/allenai/molmo3-vllm
+  publisher: Hugging Face Blog
+  kind: blog
+  why: null
+  source_url: https://huggingface.co/blog/allenai/molmo3-vllm
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: huggingface-blog
+    extracted_at: 2026-12-21T13:56:57.713Z
+    published: Thu, 17 Dec 2026 19:24:18 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

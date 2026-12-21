@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-vector-search-in-percona-server-for-mysql
+  slug: introducing-vector-search-in-percona-server-for-mysql
+  type: reference
+  title: Introducing Vector Search in Percona Server for MySQL
+  description: "TL;DR Percona Server for MySQL 9.7.4-4 now supports vector search
+    with distance functions and HNSW indexes. Please give the tech preview a try
+    and share your feedback! Closing the vector search gap MySQL 9.0 gave AI
+    workloads a starting point by introducing the VECTOR data type. "
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-12-21T13:57:11.377Z
+    published: Thu, 17 Dec 2026 09:20:13 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-agentic
+    suggested_type: null

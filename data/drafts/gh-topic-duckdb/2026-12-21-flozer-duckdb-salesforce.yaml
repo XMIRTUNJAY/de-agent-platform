@@ -1,0 +1,85 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-flozer-duckdb-salesforce
+  slug: flozer-duckdb-salesforce
+  type: agent
+  title: flozer/duckdb-salesforce
+  description: >-
+    Query Salesforce directly from DuckDB — read-only federated analytics over
+    the REST/Bulk APIs (OAuth/JWT, native ATTACH, pushdown, metadata engine).
+
+
+    Install (from source README):
+
+    Install the signed community artifact:
+
+
+    ```sql
+
+    INSTALL salesforce FROM community;
+
+    LOAD salesforce;
+
+    ```
+
+
+    For local builds, see [docs/INSTALL.md](docs/INSTALL.md).
+
+
+    ```sql
+
+    SET allow_unsigned_extensions = true;
+
+    LOAD '/path/to/salesforce.duckdb_extension';
+
+    ```
+
+
+    Attach an org with inline options:
+
+
+    ```sql
+
+    ATTACH 'salesforce://production' AS sf (TYPE salesforce,
+      client_id '...',
+      client_secret '...',
+      refresh_token '...',
+      login_url 'https://login.salesforce.com');
+    ```
+
+
+    Or keep secrets out of SQL with environment variables:
+
+
+    ```powershell
+
+    $env:SF_CLIENT_ID='...'
+
+    $env:SF_CLIENT_SECRET='...'
+
+    $env:
+  category: cat-warehouses
+  tags:
+    - analytics
+    - cpp
+    - duckdb
+    - duckdb-extension
+    - etl
+    - salesforce
+    - soql
+    - sql
+  url: https://github.com/flozer/duckdb-salesforce
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/flozer/duckdb-salesforce
+  github_url: https://github.com/flozer/duckdb-salesforce
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-21T13:59:28.668Z
+    lane: extract

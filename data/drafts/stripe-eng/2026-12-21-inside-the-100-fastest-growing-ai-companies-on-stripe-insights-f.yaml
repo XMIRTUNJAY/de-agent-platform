@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-inside-the-100-fastest-growing-ai-companies-on-stripe-insights-f
+  slug: inside-the-100-fastest-growing-ai-companies-on-stripe-insights-f
+  type: reference
+  title: "Inside the 100 fastest-growing AI companies on Stripe: Insights from our
+    data"
+  description: To see which products and business models are outpacing the market,
+    we ranked AI companies on Stripe using a composite score that combines
+    year-over-year payment volume growth, recent payment volume growth, and
+    total payment volume. Here’s what sets the fastest-growing AI compani
+  category: null
+  tags: []
+  url: https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/inside-the-100-fastest-growing-ai-companies-on-stripe-insights-from-our-data
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-12-21T13:56:54.607Z
+    published: Thu, 10 Dec 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

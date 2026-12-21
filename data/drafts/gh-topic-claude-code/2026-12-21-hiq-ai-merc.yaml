@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hiq-ai-merc
+  slug: hiq-ai-merc
+  type: skill
+  title: HiQ-AI/merc
+  description: >-
+    Local multi-worker CLI session pool and shared message board for AI agents
+    (Apache-2.0)
+
+
+    Install (from source README):
+
+    macOS / Linux:
+
+
+    ```sh
+
+    curl -fsSL https://download.hiq.earth/cli/merc/latest/install.sh | sh
+
+    ```
+
+
+    Windows 11 (PowerShell 7.2+):
+
+
+    ```powershell
+
+    irm https://download.hiq.earth/cli/merc/latest/install.ps1 | iex
+
+    ```
+
+
+    Fallback: [GitHub Releases](https://github.com/HiQ-AI/merc/releases/latest).
+    Set `MERC_RELEASE_BASE_URL` to
+    `https://github.com/HiQ-AI/merc/releases/latest/download` to download
+    packages from GitHub.
+
+
+    Add `~/.local/bin` to `PATH` and run `merc version`. The installer puts the
+    skill in `${CLAUDE_CONFIG_DIR:-$HOME/.claude}/skills/merc/` and preserves
+    any nonempty `SKILL.md`. Use `merc sk
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - apache-2
+    - claude-code
+    - cli
+    - tmux
+  url: https://github.com/HiQ-AI/merc
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/HiQ-AI/merc
+  github_url: https://github.com/HiQ-AI/merc
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/merc/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-21T13:58:19.867Z
+    lane: extract

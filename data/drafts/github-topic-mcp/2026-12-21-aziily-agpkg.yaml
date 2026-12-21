@@ -1,0 +1,41 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-aziily-agpkg
+  slug: aziily-agpkg
+  type: skill
+  title: Aziily/agpkg
+  description: >-
+    Conda-style isolated environments and native subagent execution for
+    specialist AI coding workflows
+
+
+    Install (from source README):
+
+    Requires Python 3.11+, a Git repo, and any configured harness (`claude`,
+    `codex`, `opencode`, `dsh`, or `agy`). Project-local only — never edits
+    `~/.claude`, `~/.codex`, `~/.config/opencode`, `~/.dsh`, or `~/.gemini`.
+  category: cat-agentic
+  tags:
+    - agent-workflow
+    - ai-agents
+    - bubblewrap
+    - claude-code
+    - codex
+    - developer-tools
+    - macos-seatbelt
+    - mcp
+  url: https://github.com/Aziily/agpkg
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/Aziily/agpkg
+  github_url: https://github.com/Aziily/agpkg
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-21T13:58:49.859Z
+    lane: extract

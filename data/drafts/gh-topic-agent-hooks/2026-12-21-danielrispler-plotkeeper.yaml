@@ -1,0 +1,57 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-danielrispler-plotkeeper
+  slug: danielrispler-plotkeeper
+  type: skill
+  title: danielrispler/plotkeeper
+  description: >-
+    A local control room for coding agents that explains what your prompts
+    changed.
+
+
+    Install (from source README):
+
+    Run `npx plotkeeper` with Node.js. First start lists detected agents and
+    asks `Wire these? [Y/n]`. Yes wires them and opens the page (Codex: run
+    `/hooks` once); No starts without recording. Answers are kept per agent;
+    `Ctrl+C` stops plotkeeper.
+
+
+    No map yet? [Click **Build my map**](#build-your-first-map).
+
+
+    - **Daily use:** `npm i -g plotkeeper && plotkeeper`.
+
+    - **CLI:** `plotkeeper install [--yes]`, `plotkeeper uninstall` (keeps
+    history; [details](docs/studio/plugin.md)), `plotkeeper map check` (for CI),
+    `plotkeeper ruled-out <session> [--redo]`, `plotkeeper --version`.
+
+    - **From source** (with
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - agy
+    - ai-agents
+    - antigravity
+    - claude-code
+    - code-review
+    - codex
+    - coding-agents
+  url: https://github.com/danielrispler/plotkeeper
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/danielrispler/plotkeeper
+  github_url: https://github.com/danielrispler/plotkeeper
+  license: MIT
+  install_command: npx plotkeeper
+  install_candidates:
+    - npx plotkeeper
+    - npm i -g plotkeeper
+  skill_files:
+    - .agents/skills/web-design-guidelines/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-12-21T14:00:33.479Z
+    lane: extract

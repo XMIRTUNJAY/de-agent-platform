@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-jzz201413-create-quant-data
+  slug: jzz201413-create-quant-data
+  type: reference
+  title: jzz201413-create/Quant_Data
+  description: >-
+    A modular financial data infrastructure for quantitative research, providing
+    multi-source data ingestion, validation, normalization, adjustment, storage,
+    and framework-compatible data exports, including Qlib.
+
+
+    Install (from source README):
+
+    Open PowerShell in the repository directory.
+
+
+
+    For development and testing:
+
+
+    ```powershell
+
+    python -m pip install -r requirements-dev.txt
+
+    ```
+
+
+    For runtime-only use:
+
+
+    ```powershell
+
+    python -m pip install -r requirements.txt
+
+    ```
+
+
+    ---
+  category: cat-data-quality
+  tags:
+    - akshare
+    - china-stock-market
+    - data-engineering
+    - data-infrastructure
+    - data-ingestion
+    - data-pipeline
+    - data-quality
+    - data-transformation
+  url: https://github.com/jzz201413-create/Quant_Data
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/jzz201413-create/Quant_Data
+  github_url: https://github.com/jzz201413-create/Quant_Data
+  license: MIT
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-21T13:59:46.615Z
+    lane: extract

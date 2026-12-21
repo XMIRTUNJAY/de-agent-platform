@@ -1,0 +1,29 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-sreenivas-sadhu-prabhakara-crossread-explained
+  slug: sreenivas-sadhu-prabhakara-crossread-explained
+  type: reference
+  title: Sreenivas-Sadhu-Prabhakara/crossread-explained
+  description: How crossread works, written out in full.
+  category: cat-data-quality
+  tags:
+    - csv
+    - data-quality
+    - flutter
+    - go
+    - parsing
+  url: https://github.com/Sreenivas-Sadhu-Prabhakara/crossread-explained
+  publisher: GitHub topic — data quality frameworks
+  source_url: https://github.com/Sreenivas-Sadhu-Prabhakara/crossread-explained
+  github_url: https://github.com/Sreenivas-Sadhu-Prabhakara/crossread-explained
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-quality
+    extracted_at: 2026-12-21T13:59:41.645Z
+    lane: extract

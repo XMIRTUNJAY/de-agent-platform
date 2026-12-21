@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-xstanler-stanler-skills
+  slug: xstanler-stanler-skills
+  type: reference
+  title: xStanler/stanler-skills
+  description: "My agent skill pack: 48 picked skills for Claude Code, Codex,
+    Cursor and Gemini CLI, in groups you choose and modes you switch (project,
+    hackathon, planning, video). One-command installer for Windows,"
+  category: cat-agentic
+  tags: []
+  url: https://github.com/xStanler/stanler-skills
+  publisher: GitHub topic — agent-skills
+  kind: blog
+  why: null
+  source_url: https://github.com/xStanler/stanler-skills
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-21T13:58:32.314Z
+    published: 2026-12-21T13:55:58Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-streaming
+    suggested_type: tutorial

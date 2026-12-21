@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-we-learned-from-scaling-git-to-40-million-repos-in-3-months
+  slug: what-we-learned-from-scaling-git-to-40-million-repos-in-3-months
+  type: reference
+  title: What we learned from scaling Git to 40 million repos in 3 months
+  description: Cloudflare Artifacts is now Generally Available (GA) and on the
+    free tier. Here's what we learned from scaling it to more than 40 million
+    repos.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-21T13:56:51.865Z
+    published: Thu, 10 Dec 2026 14:02:57 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

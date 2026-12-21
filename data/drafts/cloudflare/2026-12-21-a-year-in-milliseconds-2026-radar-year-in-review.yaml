@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-year-in-milliseconds-2026-radar-year-in-review
+  slug: a-year-in-milliseconds-2026-radar-year-in-review
+  type: reference
+  title: "A year in milliseconds: 2026 Radar Year in Review"
+  description: Bots became the majority of HTML requests, a World Cup final moved
+    global traffic, Starlink reached remote corners of the map, and the Internet
+    got more secure. Here's what Cloudflare Radar saw in 2026.
+  category: null
+  tags: []
+  url: https://blog.cloudflare.com/radar-2026-year-in-review/
+  publisher: Cloudflare Blog (platform + data infra)
+  kind: blog
+  why: null
+  source_url: https://blog.cloudflare.com/radar-2026-year-in-review/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: cloudflare
+    extracted_at: 2026-12-21T13:56:51.861Z
+    published: Wed, 16 Dec 2026 14:01:07 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

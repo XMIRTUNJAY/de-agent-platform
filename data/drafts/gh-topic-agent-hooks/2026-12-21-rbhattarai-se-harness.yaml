@@ -1,0 +1,87 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-rbhattarai-se-harness
+  slug: rbhattarai-se-harness
+  type: skill
+  title: rbhattarai/se-harness
+  description: >-
+    Bootstrap an AI-agentic SDLC harness around any software project — new or
+    existing, any stack, single- or multi-repo. Dual-ecosystem plugin
+    marketplace: se-harness for Claude Code, se-harness-copilot for GitHub
+    Copilot CLI.
+
+
+    Install (from source README):
+
+    **Claude Code** (inside a session):
+
+
+    ```
+
+    /plugin marketplace add rbhattarai/se-harness
+
+    /plugin install se-harness
+
+    ```
+
+
+    **GitHub Copilot CLI**:
+
+
+    ```bash
+
+    copilot plugin marketplace add rbhattarai/se-harness
+
+    copilot plugin install se-harness-copilot@se-harness
+
+    ```
+
+
+    **Update later:** `/harness-update` (Claude Code) or `copilot
+    harness-update` — updates the
+
+    plugin, then migrates this project's `.harness/` data; safe to re-run around
+    the restart it
+
+    needs.
+
+
+    **Plugin installs restricted in your org?** Both setup guides cover the
+    alternatives —
+
+    internal GitHub Enterprise import (preferred, updates stay
+  category: cat-agentic
+  tags:
+    - agent-hooks
+    - ai-agents
+    - ai-agents-memory
+    - claude-code
+    - claude-plugin
+    - copilot-cli
+    - developer-tools
+    - github-copilot
+  url: https://github.com/rbhattarai/se-harness
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/rbhattarai/se-harness
+  github_url: https://github.com/rbhattarai/se-harness
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - plugins/se-harness-copilot/skills/coding-discipline/SKILL.md
+    - plugins/se-harness-copilot/skills/context-injector/SKILL.md
+    - plugins/se-harness-copilot/skills/harness-bootstrap/SKILL.md
+    - plugins/se-harness-copilot/skills/harness-conventions/SKILL.md
+    - plugins/se-harness-copilot/skills/harness-eval-improve/SKILL.md
+    - plugins/se-harness-copilot/skills/harness-eval/SKILL.md
+    - plugins/se-harness-copilot/skills/harness-export/SKILL.md
+    - plugins/se-harness-copilot/skills/harness-goal/SKILL.md
+    - plugins/se-harness-copilot/skills/harness-init/SKILL.md
+    - plugins/se-harness-copilot/skills/harness-mem-codebase-memory/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-12-21T14:00:34.176Z
+    lane: extract

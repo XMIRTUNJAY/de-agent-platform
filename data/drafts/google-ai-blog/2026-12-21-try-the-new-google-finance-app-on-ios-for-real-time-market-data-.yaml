@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-try-the-new-google-finance-app-on-ios-for-real-time-market-data-
+  slug: try-the-new-google-finance-app-on-ios-for-real-time-market-data-
+  type: reference
+  title: Try the new Google Finance app on iOS for real-time market data and
+    instant insights.
+  description: The new Google Finance app is now on iOS. Track portfolios with
+    real-time data and get instant AI insights. Download the app today.
+  category: cat-agentic
+  tags: []
+  url: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/
+  publisher: Google Blog — AI
+  kind: blog
+  why: null
+  source_url: https://blog.google/products-and-platforms/products/search/google-finance-ios-app/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-ai-blog
+    extracted_at: 2026-12-21T13:56:58.326Z
+    published: Thu, 17 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

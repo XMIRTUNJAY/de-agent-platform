@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-introducing-lightning-tables-just-ask-the-stream
+  slug: introducing-lightning-tables-just-ask-the-stream
+  type: reference
+  title: "Introducing Lightning Tables: Just Ask the Stream"
+  description: Discover Lightning Tables, a managed serving layer that turns Kafka
+    topics into read-only tables with new data queryable in 100 ms, powering
+    real-time AI agents and apps without a second serving database.
+  category: cat-agentic
+  tags: []
+  url: https://www.confluent.io/blog/introducing-lightning-tables/
+  publisher: Confluent Blog (Kafka/Flink/Streaming)
+  kind: blog
+  why: null
+  source_url: https://www.confluent.io/blog/introducing-lightning-tables/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: confluent
+    extracted_at: 2026-12-21T13:56:50.373Z
+    published: Fri, 18 Dec 2026 23:38:31 GMT
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-kafka
+    suggested_type: null

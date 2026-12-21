@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-arid-g1ft-ctx-handoff-sentinel
+  slug: arid-g1ft-ctx-handoff-sentinel
+  type: skill
+  title: Arid-G1FT/ctx-handoff-sentinel
+  description: >-
+    Behavioral context self-check before a handoff: DeepSeek Harness plugin +
+    portable Agent Skill for Claude Code / Codex.
+
+
+    Install (from source README):
+
+    插件已上架 [awesome-dsh-plugin](https://awesome-dsh-plugin.com)（DSH 市场的数据源）：
+
+
+    ```sh
+
+    install.cmd -Force
+
+    ```
+
+
+    **No git? Download the ZIP**: GitHub → **Code → Download ZIP** → extract →
+    run
+
+    `install.sh` / `install.cmd` from the extracted folder.
+
+
+    **No installer needed**: the skill is just files. Copy `skill/` into
+
+    `~/.claude/skills/ctx-guard` (Claude Code) or `~/.codex/skills/ctx-guard`
+
+    (Codex). No Node, no npm — Python 3.9+ is optional (only for the verdict
+
+    script; the skill falls back to applying the policy by hand).
+
+
+    **DeepSeek Harness plugin**:
+
+
+    ```sh
+
+    dsh plugin --profile desktop add link:"$PWD/ds
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-code
+    - codex
+    - context-management
+    - deepseek-harness
+    - dsh
+    - dsh-plugin
+    - handoff
+  url: https://github.com/Arid-G1FT/ctx-handoff-sentinel
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/Arid-G1FT/ctx-handoff-sentinel
+  github_url: https://github.com/Arid-G1FT/ctx-handoff-sentinel
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - codex-plugin/skill/SKILL.md
+    - skill/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-21T13:58:34.108Z
+    lane: extract

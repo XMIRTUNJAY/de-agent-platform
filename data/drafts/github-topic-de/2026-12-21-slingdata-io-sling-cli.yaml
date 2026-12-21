@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-slingdata-io-sling-cli
+  slug: slingdata-io-sling-cli
+  type: reference
+  title: slingdata-io/sling-cli
+  description: "Sling is a fast, open-source data movement tool: ELT across 34
+    databases, 5 lake endpoints, 10 file systems and 125 API specs, with an MCP
+    server for AI agents."
+  category: cat-agentic
+  tags: []
+  url: https://github.com/slingdata-io/sling-cli
+  publisher: GitHub topic — data-engineering
+  kind: blog
+  why: null
+  source_url: https://github.com/slingdata-io/sling-cli
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-topic-de
+    extracted_at: 2026-12-21T13:58:45.859Z
+    published: 2026-12-21T11:52:13Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

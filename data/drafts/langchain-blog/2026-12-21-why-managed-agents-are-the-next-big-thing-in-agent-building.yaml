@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-managed-agents-are-the-next-big-thing-in-agent-building
+  slug: why-managed-agents-are-the-next-big-thing-in-agent-building
+  type: reference
+  title: Why managed agents are the next big thing in agent building
+  description: Managed Agents gives developers a managed way to build, run, and
+    deploy Deep Agents with built-in runtime, streaming, sandboxes, evals,
+    memory, and auth.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-21T13:56:59.749Z
+    published: Fri, 18 Dec 2026 16:18:24 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-streaming
+    suggested_type: null

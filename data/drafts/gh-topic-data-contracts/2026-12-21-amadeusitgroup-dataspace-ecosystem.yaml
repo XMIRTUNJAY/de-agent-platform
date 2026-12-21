@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-amadeusitgroup-dataspace-ecosystem
+  slug: amadeusitgroup-dataspace-ecosystem
+  type: agent
+  title: AmadeusITGroup/dataspace-ecosystem
+  description: Amadeus Dataspace Connector built on top of the Eclipse EDC
+    components to support distributed data exchange ecosystems
+  category: cat-governance
+  tags:
+    - data-contracts
+    - data-sharing
+    - dataspace
+    - edc
+    - gaia-x
+    - gradle
+    - identity-management
+    - java
+  url: https://github.com/AmadeusITGroup/dataspace-ecosystem
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/AmadeusITGroup/dataspace-ecosystem
+  github_url: https://github.com/AmadeusITGroup/dataspace-ecosystem
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-21T13:59:53.553Z
+    lane: extract

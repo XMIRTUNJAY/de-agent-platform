@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-siyamathe-siyamathe
+  slug: siyamathe-siyamathe
+  type: reference
+  title: SiyaMathe/SiyaMathe
+  description: Data Engineer | Azure Databricks · PySpark · Delta Lake · dbt ·
+    Streaming & CDC | Ex-Mercedes-Benz MO360
+  category: cat-lakehouse
+  tags: []
+  url: https://github.com/SiyaMathe/SiyaMathe
+  publisher: GitHub topic — Delta Lake tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/SiyaMathe/SiyaMathe
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-12-21T13:59:20.115Z
+    published: 2026-12-21T13:25:04Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-spark
+      - cat-lakehouse
+      - cat-dbt
+    suggested_type: null

@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-announcing-adk-for-java-2-0-graph-based-workflows-for-production
+  slug: announcing-adk-for-java-2-0-graph-based-workflows-for-production
+  type: reference
+  title: "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM
+    Agents"
+  description: Agent Development Kit (ADK) for Java 2.0 brings graph-based
+    workflow orchestration to Java with a fluent builder DSL, strongly typed
+    function and tool nodes, ClassifierNode routing, declarative retries, and
+    human-in-the-loop pause and resume. Alongside workflow graphs, the releas
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-12-21T13:56:48.825Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-data-formats
+      - cat-airflow
+    suggested_type: null

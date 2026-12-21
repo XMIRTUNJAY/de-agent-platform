@@ -1,0 +1,36 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-deepseek-ai-3fs
+  slug: deepseek-ai-3fs
+  type: mcp
+  title: deepseek-ai/3FS
+  description: >2-
+     A high-performance distributed file system designed to address the
+    challenges of AI training and inference workloads. 
+
+    Install (from source README):
+
+    Target hosts require SSE4.2 and AVX2 on x86_64, or ARMv8-A with LSE on
+    ARM64.
+  category: cat-agentic
+  tags:
+    - ai-infra
+    - distributed-file-system
+    - erasure-coding
+    - kvcache
+    - rdma
+  url: https://github.com/deepseek-ai/3FS
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/3FS
+  github_url: https://github.com/deepseek-ai/3FS
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-12-21T13:57:36.957Z
+    lane: extract

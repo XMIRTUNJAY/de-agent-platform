@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-streamline-analytics-streamline-studio
+  slug: streamline-analytics-streamline-studio
+  type: reference
+  title: Streamline-Analytics/streamline-studio
+  description: "Native pure-Rust 13-engine SQL & DAX Management Studio: End-to-End
+    Data Lineage, ERD & ER Diagrams, 36-Rule BPA, VertiPaq (.vpax), CLI, MCP &
+    VS Code/Cursor"
+  category: cat-data-observability
+  tags: []
+  url: https://github.com/Streamline-Analytics/streamline-studio
+  publisher: GitHub topic — data lineage
+  kind: blog
+  why: null
+  source_url: https://github.com/Streamline-Analytics/streamline-studio
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-21T13:59:58.344Z
+    published: 2026-12-21T13:12:02Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-data-lineage
+      - cat-agentic
+    suggested_type: tutorial

@@ -1,0 +1,64 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-carlosandreferreira-ai-quality-pack
+  slug: carlosandreferreira-ai-quality-pack
+  type: skill
+  title: CarlosAndreFerreira/ai-quality-pack
+  description: >-
+    Quality layer for AI coding agents: completion gate, independent evaluator,
+    long-horizon memory, measured skill evolution
+
+
+    Install (from source README):
+
+    Requires Python 3.9+ and git. No other dependencies. Works on Linux, macOS
+    and Windows.
+
+
+    ```bash
+
+    git clone https://github.com/CarlosAndreFerreira/ai-quality-pack
+
+    python3 ai-quality-pack/install.py project /path/to/your/repo          # the
+    core; auto-detects python / typescript / go / rust
+
+    python3 ai-quality-pack/install.py project . --secure                   # +
+    Stop gate, guard, sandbox and CI gate, with one option
+
+    python3 ai-quality-pack/install.py project . --full                     # +
+    the other skills of the pack and the upstream skills
+
+    python3 ai-quality-pack/install.py project . --wit
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - claude-code
+    - code-quality
+    - developer-tools
+    - llm-evaluation
+  url: https://github.com/CarlosAndreFerreira/ai-quality-pack
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/CarlosAndreFerreira/ai-quality-pack
+  github_url: https://github.com/CarlosAndreFerreira/ai-quality-pack
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/aqp-code-review/SKILL.md
+    - skills/aqp-security-review/SKILL.md
+    - skills/evaluator/SKILL.md
+    - skills/learn-from-mistakes/SKILL.md
+    - skills/long-horizon/SKILL.md
+    - skills/plan-before-code/SKILL.md
+    - skills/skill-eval/SKILL.md
+    - skills/skill-evolve/SKILL.md
+    - skills/ste-writing/SKILL.md
+    - skills/tdd-loop/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-21T13:58:16.130Z
+    lane: extract

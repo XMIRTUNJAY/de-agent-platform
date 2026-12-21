@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-lostlight530-assets-knowwhere
+  slug: lostlight530-assets-knowwhere
+  type: agent
+  title: lostlight530/assets-knowwhere
+  description: >-
+    Independent knowledge asset infrastructure for immutable revisions, guarded
+    activation, scoped retrieval, historical citations, optional Knowhere
+    interoperability, and evidence-bound generative engine optimization
+    research.
+
+
+    Install (from source README):
+
+    With an existing local Wheel, install it in an isolated environment from any
+    directory. The example needs only a text file you create, not a repository
+    checkout / 用已有的本地 Wheel 在虚拟环境中安装，示例无需克隆仓库
+
+
+    ```sh
+
+    python -m pip install /path/to/assets_knowwhere-0.1.0-py3-none-any.whl
+
+    printf '%s\n' 'A local knowledge asset' > guide.txt
+
+    assets-knowwhere --db notes.sqlite --namespace notes prepare guide --title
+    Guide --file guide.txt --source urn:example:guide
+
+    assets-knowwhere --db notes.sqlite --namespace notes head guide
+
+    ```
+
+
+    On a new database, use the revision from `prepare` and generation `0` from
+    `head`:
+  category: cat-governance
+  tags:
+    - data-contracts
+    - evidence-engineering
+    - generative-engine-optimization
+    - information-retrieval
+    - knowledge-assets
+    - knowledge-infrastructure
+    - knowledge-lifecycle
+    - python
+  url: https://github.com/lostlight530/assets-knowwhere
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/lostlight530/assets-knowwhere
+  github_url: https://github.com/lostlight530/assets-knowwhere
+  license: MIT
+  install_command: pip install /path/to/assets_knowwhere-0.1.0-py3-none-any.whl
+  install_candidates:
+    - pip install /path/to/assets_knowwhere-0.1.0-py3-none-any.whl
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-21T13:59:52.939Z
+    lane: extract

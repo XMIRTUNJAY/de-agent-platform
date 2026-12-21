@@ -1,0 +1,29 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-ishandutta2007-awesome-operational-audit-usage-telemetry
+  slug: ishandutta2007-awesome-operational-audit-usage-telemetry
+  type: reference
+  title: ishandutta2007/Awesome-Operational-Audit-Usage-Telemetry
+  description: "Top Operational Audit Usage Telemetry (Opensource)  Star if you like it! "
+  category: cat-data-observability
+  tags:
+    - awesome-list
+    - cost-optimization
+    - curated-list
+    - data-observability
+    - finops
+  url: https://github.com/ishandutta2007/Awesome-Operational-Audit-Usage-Telemetry
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/ishandutta2007/Awesome-Operational-Audit-Usage-Telemetry
+  github_url: https://github.com/ishandutta2007/Awesome-Operational-Audit-Usage-Telemetry
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-12-21T14:00:07.542Z
+    lane: extract

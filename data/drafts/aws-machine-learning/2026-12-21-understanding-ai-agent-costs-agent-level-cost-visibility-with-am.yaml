@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-understanding-ai-agent-costs-agent-level-cost-visibility-with-am
+  slug: understanding-ai-agent-costs-agent-level-cost-visibility-with-am
+  type: reference
+  title: "Understanding AI agent costs: Agent-level cost visibility with Amazon
+    Bedrock AgentCore"
+  description: "AI agents choose their execution paths at runtime, which makes
+    their costs hard to predict. This first post in a series explores agent cost
+    visibility in Amazon Bedrock AgentCore Observability: how to attribute
+    estimated costs to agents, sessions, traces, and spans, set Amazon Cl"
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-21T13:56:46.230Z
+    published: Fri, 18 Dec 2026 18:17:12 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-data-observability
+      - cat-cost-engineering
+    suggested_type: tutorial

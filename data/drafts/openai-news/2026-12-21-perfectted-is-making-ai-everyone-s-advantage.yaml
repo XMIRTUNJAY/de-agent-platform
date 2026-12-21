@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-perfectted-is-making-ai-everyone-s-advantage
+  slug: perfectted-is-making-ai-everyone-s-advantage
+  type: reference
+  title: PerfectTed is making AI everyone’s advantage
+  description: Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to
+    unlock creativity, automate workflows and empower its team to scale a global
+    matcha brand.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/business/customer-stories/perfectted
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/business/customer-stories/perfectted
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-21T13:56:56.763Z
+    published: Thu, 17 Dec 2026 00:00:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

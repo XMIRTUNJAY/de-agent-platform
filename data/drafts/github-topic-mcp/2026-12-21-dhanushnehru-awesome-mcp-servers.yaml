@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-dhanushnehru-awesome-mcp-servers
+  slug: dhanushnehru-awesome-mcp-servers
+  type: agent
+  title: DhanushNehru/awesome-mcp-servers
+  description: A curated list of awesome Model Context Protocol (MCP) servers,
+    tools, SDKs and resources for AI assistants like Claude.
+  category: cat-agentic
+  tags:
+    - ai
+    - ai-agents
+    - ai-assistant
+    - ai-tools
+    - anthropic
+    - awesome
+    - awesome-list
+    - claude
+  url: https://github.com/DhanushNehru/awesome-mcp-servers
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/DhanushNehru/awesome-mcp-servers
+  github_url: https://github.com/DhanushNehru/awesome-mcp-servers
+  license: MIT
+  install_command: npx -y
+  install_candidates:
+    - npx -y
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-21T13:58:50.337Z
+    lane: extract

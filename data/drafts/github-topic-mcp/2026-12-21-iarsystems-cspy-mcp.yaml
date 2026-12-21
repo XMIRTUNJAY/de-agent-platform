@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-iarsystems-cspy-mcp
+  slug: iarsystems-cspy-mcp
+  type: agent
+  title: iarsystems/cspy-mcp
+  description: |-
+    MCP Connector to use with IAR C-SPY Debugger
+
+    Install (from source README):
+    Install the server (it brings the `iar-cspy` API along) and point it at your
+    IAR installation, the directory with `common/bin` under it:
+
+    ```sh
+    pip install "iar-cspy-mcp @ git+https://github.com/iarsystems/cspy-mcp"
+    iar-cspy-mcp --iar-path /opt/iar/ewarm       # or: python -m iar_cspy_mcp
+    ```
+  category: cat-agentic
+  tags:
+    - mcp
+    - mcp-protocol
+    - mcp-server
+    - mcp-servers
+  url: https://github.com/iarsystems/cspy-mcp
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/iarsystems/cspy-mcp
+  github_url: https://github.com/iarsystems/cspy-mcp
+  license: MIT
+  install_command: pip install -c
+  install_candidates:
+    - pip install -c
+    - pip install --upgrade
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-21T13:58:47.335Z
+    lane: extract

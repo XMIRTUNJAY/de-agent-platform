@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-i-don-t-open-vs-code-anymore
+  slug: i-don-t-open-vs-code-anymore
+  type: reference
+  title: I don't open VS Code anymore
+  description: Summary pending review — see the source.
+  category: cat-python
+  tags: []
+  url: https://www.youtube.com/shorts/f2COK-pzgqs
+  publisher: ArjanCodes (software design, Python)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/shorts/f2COK-pzgqs
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-arjancodes
+    extracted_at: 2026-12-21T13:57:11.874Z
+    published: 2026-12-18T20:00:19+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

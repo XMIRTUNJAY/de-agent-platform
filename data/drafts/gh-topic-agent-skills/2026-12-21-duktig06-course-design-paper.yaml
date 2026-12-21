@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duktig06-course-design-paper
+  slug: duktig06-course-design-paper
+  type: skill
+  title: duktig06/course-design-paper
+  description: 面向中文课设、实验报告和论文的 Agent Skill 与 Python CLI。把 Markdown 排成可编辑的
+    Word，核对引文、实验数据和学校格式，附逐项验收报告。
+  category: cat-agentic
+  tags:
+    - academic-writing
+    - agent-skills
+    - bibtex
+    - chinese
+    - course-design
+    - docx
+    - gbt7714
+    - markdown
+  url: https://github.com/duktig06/course-design-paper
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/duktig06/course-design-paper
+  github_url: https://github.com/duktig06/course-design-paper
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-21T13:58:33.525Z
+    lane: extract

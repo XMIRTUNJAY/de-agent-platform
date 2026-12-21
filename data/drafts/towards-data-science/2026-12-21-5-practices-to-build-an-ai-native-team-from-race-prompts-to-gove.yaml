@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-5-practices-to-build-an-ai-native-team-from-race-prompts-to-gove
+  slug: 5-practices-to-build-an-ai-native-team-from-race-prompts-to-gove
+  type: reference
+  title: 5 Practices to Build an AI-Native Team, From RACE Prompts to Governance
+  description: "For analytics leads whose teams have AI tools but uneven use:
+    office hours, reusable prompts, and one rule, experiment quickly but scale
+    deliberately. The post 5 Practices to Build an AI-Native Team, From RACE
+    Prompts to Governance appeared first on Towards Data Science ."
+  category: cat-governance
+  tags: []
+  url: https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-21T13:57:02.319Z
+    published: Wed, 16 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-governance
+      - cat-agentic
+    suggested_type: tutorial

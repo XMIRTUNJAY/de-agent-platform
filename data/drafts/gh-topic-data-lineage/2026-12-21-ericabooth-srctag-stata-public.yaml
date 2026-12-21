@@ -1,0 +1,55 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-ericabooth-srctag-stata-public
+  slug: ericabooth-srctag-stata-public
+  type: reference
+  title: ericabooth/srctag-stata-public
+  description: |-
+    Stamp Stata variables with source lineage (srctag) and search it, in memory or across a warehouse (srcfind). Booth & Teas.
+
+    Install (from source README):
+    ```stata
+    ssc install srctag
+    ```
+
+    To install the development version from this repository instead:
+
+    ```stata
+    net install srctag, from("https://raw.githubusercontent.com/ericabooth/srctag-stata-public/main/") replace
+    ```
+
+    Requires Stata 16.0 or newer. One install provides both commands.
+
+
+    <img width="2400" height="1260" alt="projectbuilder and srctag" src="assets/projectbuilder_srctag_suite.png" />
+
+
+    ```stata
+    sysuse auto, clear
+
+    * stamp the sources once, at import
+    srctag price mpg, source(dealer file 2026) vintage(2026-07)
+    srctag headroom, agency(TWC) dataset(wage ledger) url(https://example.gov
+  category: cat-data-lineage
+  tags:
+    - data-documentation
+    - data-lineage
+    - data-provenance
+    - metadata
+    - reproducible-research
+    - stata
+  url: https://github.com/ericabooth/srctag-stata-public
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/ericabooth/srctag-stata-public
+  github_url: https://github.com/ericabooth/srctag-stata-public
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-21T13:59:58.043Z
+    lane: extract

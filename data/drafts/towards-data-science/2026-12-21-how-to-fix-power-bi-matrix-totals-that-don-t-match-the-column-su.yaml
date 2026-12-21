@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-fix-power-bi-matrix-totals-that-don-t-match-the-column-su
+  slug: how-to-fix-power-bi-matrix-totals-that-don-t-match-the-column-su
+  type: reference
+  title: How to Fix Power BI Matrix Totals That Don't Match the Column Sums
+  description: A limited many-to-many relationship leaves the total unfiltered;
+    this walkthrough fixes it with Visual Totals or a SUMMARIZECOLUMNS and SUMX
+    measure. The post How to Fix Power BI Matrix Totals That Don't Match the
+    Column Sums appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-21T13:57:02.320Z
+    published: Tue, 15 Dec 2026 14:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

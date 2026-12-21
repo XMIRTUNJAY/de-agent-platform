@@ -1,0 +1,49 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-duckdb-dux
+  slug: duckdb-dux
+  type: agent
+  title: duckdb/dux
+  description: >-
+    Prototype builds of the DUX desktop app and their update feeds
+
+
+    Install (from source README):
+
+    1. Open the disk image and drag dux to the Applications folder.
+
+    2. Open dux from Applications. If you open it from the disk image instead,
+    it offers to
+       move itself to Applications.
+
+    No administrator is needed. If your account may not change the Applications
+    folder, the
+
+    Finder asks for an administrator's name and password at step 1: open dux
+    from the disk
+
+    image instead and choose "Move to Applications". It then goes to the
+    Applications folder
+
+    in your home folder (`~/Applications`), where it also keeps itself up to
+    date without one.
+
+
+    The app and the disk image are signed with the Developer ID
+  category: cat-databases
+  tags: []
+  url: https://github.com/duckdb/dux
+  publisher: GitHub org — DuckDB
+  source_url: https://github.com/duckdb/dux
+  github_url: https://github.com/duckdb/dux
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-duckdb
+    extracted_at: 2026-12-21T14:01:25.456Z
+    lane: extract

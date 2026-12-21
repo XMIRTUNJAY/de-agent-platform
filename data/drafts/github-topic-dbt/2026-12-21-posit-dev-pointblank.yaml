@@ -1,0 +1,81 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-posit-dev-pointblank
+  slug: posit-dev-pointblank
+  type: skill
+  title: posit-dev/pointblank
+  description: >-
+    Data validation toolkit for assessing and monitoring data quality.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install pointblank
+
+    ```
+
+
+    or, from conda-forge:
+
+
+    ```bash
+
+    conda install conda-forge::pointblank
+
+    ```
+
+
+    Pointblank needs Python 3.10 or later, and a DataFrame library to work with.
+    Extras add one, or the backend for a database:
+
+
+    ```bash
+
+    pip install "pointblank[pl]"         # with Polars
+
+    pip install "pointblank[pd]"         # with Pandas
+
+    pip install "pointblank[duckdb]"     # DuckDB (and likewise postgres, mysql,
+    sqlite, mssql,
+                                         # snowflake, bigquery, databricks and pyspark)
+    ```
+
+
+    Other extras turn on features: `generate` (plans drafted by an LLM), `mcp`
+  category: cat-data-quality
+  tags:
+    - cdisc
+    - data-contracts
+    - data-drift
+    - data-engineering
+    - data-pipelines
+    - data-profiling
+    - data-quality
+    - data-reconciliation
+  url: https://github.com/posit-dev/pointblank
+  publisher: GitHub topic — dbt
+  source_url: https://github.com/posit-dev/pointblank
+  github_url: https://github.com/posit-dev/pointblank
+  license: MIT
+  install_command: pip install pointblank
+  install_candidates:
+    - pip install pointblank
+    - pip install pointblank.
+  skill_files:
+    - skills/check-training-data/SKILL.md
+    - skills/define-contracts/SKILL.md
+    - skills/draft-validation/SKILL.md
+    - skills/generate-data/SKILL.md
+    - skills/pointblank/SKILL.md
+    - skills/scan-and-profile/SKILL.md
+    - skills/validate-yaml/SKILL.md
+    - skills/write-validation/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-dbt
+    extracted_at: 2026-12-21T13:58:56.678Z
+    lane: extract

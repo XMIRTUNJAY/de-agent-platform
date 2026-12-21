@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-b
+  slug: giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-b
+  type: reference
+  title: Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for
+    2027
+  description: More than 3.5 million donors gave to 157,000 organizations on
+    Stripe this Giving Tuesday. We’ve also added new features to help nonprofits
+    accept agentic donations, distribute money globally, and expand their
+    impact.
+  category: cat-agentic
+  tags: []
+  url: https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/giving-tuesday-2026-on-stripe-and-four-new-ways-nonprofits-can-build-for-2027
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-12-21T13:56:54.606Z
+    published: Tue, 15 Dec 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,79 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-paymos-labs-dbt-paymos
+  slug: paymos-labs-dbt-paymos
+  type: agent
+  title: Paymos-labs/dbt_paymos
+  description: >-
+    Cross-warehouse dbt models for Paymos Merchant API analytics (invoices,
+    payment channels, confirmed channel deposits, and daily stablecoin/XAUT
+    treasury flows).
+
+
+    Install (from source README):
+
+    Add `dbt_paymos` to your project's `packages.yml`:
+
+
+    ```yaml
+
+    packages:
+      - package: Paymos-labs/dbt_paymos
+        version: [">=1.0.0", "<2.0.0"]
+    ```
+
+
+    Or install directly from GitHub before the next dbt Package Hub index sync:
+
+
+    ```yaml
+
+    packages:
+      - git: "https://github.com/Paymos-labs/dbt_paymos.git"
+        revision: v1.0.0
+    ```
+
+
+    Then run:
+
+
+    ```bash
+
+    dbt deps
+
+    dbt run --select dbt_paymos
+
+    dbt test --select dbt_paymos
+
+    ```
+
+
+    Requires **dbt Core `>=1.7.0, <2.0.0`**.
+
+
+    ---
+  category: cat-dbt
+  tags:
+    - analytics
+    - bigquery
+    - crypto-payments
+    - dbt
+    - dbt-package
+    - duckdb
+    - paymos
+    - postgresql
+  url: https://github.com/Paymos-labs/dbt_paymos
+  publisher: GitHub topic — dbt packages
+  source_url: https://github.com/Paymos-labs/dbt_paymos
+  github_url: https://github.com/Paymos-labs/dbt_paymos
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-dbt-packages
+    extracted_at: 2026-12-21T13:59:04.902Z
+    lane: extract

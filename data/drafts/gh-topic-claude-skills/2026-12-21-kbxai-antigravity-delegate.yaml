@@ -1,0 +1,55 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-kbxai-antigravity-delegate
+  slug: kbxai-antigravity-delegate
+  type: skill
+  title: kbxai/antigravity-delegate
+  description: >-
+    Claude Code skill: hand read-only reviews, wide reads, log triage, visual
+    checks and research to the Antigravity CLI (agy) and optionally Muse, then
+    verify. ~90% lower agy overhead with a lean agent.
+
+
+    Install (from source README):
+
+    Plugin (recommended):
+
+    ```
+
+    /plugin marketplace add kbxai/antigravity-delegate
+
+    /plugin install antigravity-delegate@antigravity-delegate-marketplace
+
+    ```
+
+    Or with the skills CLI: `npx skills add kbxai/antigravity-delegate`
+
+
+    Or by hand: copy `skills/antigravity-delegate` into `~/.claude/skills/`.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - antigravity
+    - claude-code
+    - claude-code-plugin
+    - claude-skills
+    - code-review
+    - gemini
+  url: https://github.com/kbxai/antigravity-delegate
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/kbxai/antigravity-delegate
+  github_url: https://github.com/kbxai/antigravity-delegate
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/antigravity-delegate/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-21T14:00:46.283Z
+    lane: extract

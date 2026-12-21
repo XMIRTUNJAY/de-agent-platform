@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-thank-you-to-our-2026-contributors-a-coin-is-waiting-for-you
+  slug: thank-you-to-our-2026-contributors-a-coin-is-waiting-for-you
+  type: reference
+  title: "Thank you to our 2026 contributors: a coin is waiting for you"
+  description: This year, a lot of you spent evenings and weekends on our open
+    source software. You chased down bugs, fixed docs, added the features you
+    needed, and sent it all back to us as pull requests. We saw every one of
+    them, and we wanted to say thank you properly. This year, we wanted t
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/thank-you-to-our-2026-contributors-a-coin-is-waiting-for-you/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/thank-you-to-our-2026-contributors-a-coin-is-waiting-for-you/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-12-21T13:57:11.374Z
+    published: Thu, 17 Dec 2026 15:28:41 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

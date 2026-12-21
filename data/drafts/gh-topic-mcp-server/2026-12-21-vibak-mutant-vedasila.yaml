@@ -1,0 +1,59 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-vibak-mutant-vedasila
+  slug: vibak-mutant-vedasila
+  type: reference
+  title: vibak-mutant/vedasila
+  description: >-
+    Search Markdown in Git and cite the exact section through MCP. Self-hosted
+    hybrid search with PostgreSQL, pgvector and a built-in web interface.
+
+
+    Install (from source README):
+
+    With Helm 3 and a default Kubernetes StorageClass, install the public chart:
+
+
+    ```sh
+
+    helm upgrade --install vedasila oci://ghcr.io/vibak-mutant/charts/vedasila \
+      --version 0.3.1 --namespace vedasila --create-namespace \
+      --wait --timeout 30m
+    kubectl -n vedasila port-forward svc/vs-vedasila 8000:8000
+
+    ```
+
+
+    Connect your MCP client to `http://localhost:8000/mcp`. Retrieve the API key
+
+    from the `vs-vedasila-credentials` Secret and configure it as `X-Api-Key`.
+
+    The chart provisions PostgreSQL with pgvector, Ollama, and persistent
+    volumes.
+
+    See the [Helm guide](charts/vedasila/README.md) for external 
+  category: cat-agentic
+  tags:
+    - git
+    - golang
+    - hybrid-search
+    - markdown
+    - mcp
+    - mcp-server
+    - ollama
+    - pgvector
+  url: https://github.com/vibak-mutant/vedasila
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/vibak-mutant/vedasila
+  github_url: https://github.com/vibak-mutant/vedasila
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-21T13:58:23.405Z
+    lane: extract

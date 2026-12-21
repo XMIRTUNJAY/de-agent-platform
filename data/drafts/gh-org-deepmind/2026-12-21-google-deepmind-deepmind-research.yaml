@@ -1,0 +1,25 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-deepmind-deepmind-research
+  slug: google-deepmind-deepmind-research
+  type: reference
+  title: google-deepmind/deepmind-research
+  description: This repository contains implementations and illustrative code to
+    accompany DeepMind publications
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/deepmind-research
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/deepmind-research
+  github_url: https://github.com/google-deepmind/deepmind-research
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-12-21T13:57:23.689Z
+    lane: extract

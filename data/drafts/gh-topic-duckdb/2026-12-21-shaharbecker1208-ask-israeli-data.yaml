@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-shaharbecker1208-ask-israeli-data
+  slug: shaharbecker1208-ask-israeli-data
+  type: reference
+  title: shaharbecker1208/ask-israeli-data
+  description: Ask questions in Hebrew or English about Israeli open data (vehicle
+    registry, WLTP emissions) - text-to-SQL over DuckDB + dbt, Streamlit UI
+  category: cat-warehouses
+  tags: []
+  url: https://github.com/shaharbecker1208/ask-israeli-data
+  publisher: GitHub topic — DuckDB tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/shaharbecker1208/ask-israeli-data
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-21T13:59:27.592Z
+    published: 2026-12-21T13:59:07Z
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+      - cat-dbt
+    suggested_type: null

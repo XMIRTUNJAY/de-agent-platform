@@ -1,0 +1,46 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-renjiegod-godbot
+  slug: renjiegod-godbot
+  type: skill
+  title: renjiegod/godbot
+  description: |-
+    Open-source distributed AIOS platform: one-command setup for solo devs, self-hosted relay & multi-node cloud clusters for production AI agent teams.
+
+    Install (from source README):
+    Run this in a **macOS or Linux** terminal on arm64 or amd64 — whether on a personal laptop or a cloud Linux node. The installer verifies the publisher signature and SHA-256 checksum and starts Godbot under your user account. Linux works without systemd.
+
+    ```sh
+    curl -fsSL https://raw.githubusercontent.com/renjiegod/godbot/main/scripts/go-rewrite/install.sh | sh
+    ```
+
+    On a desktop, the workbench opens automatically. To return, run `godbot open` or visit [127.0.0.1:3090](http://127.0.0.1:3090/) in the same browser. [SSH and CLI-only installs](#installation-options)
+  category: cat-agentic
+  tags:
+    - agent-orchestration
+    - ai-agents
+    - aios
+    - android
+    - claude-code
+    - codex
+    - coding-agents
+    - deepseek-harness
+  url: https://github.com/renjiegod/godbot
+  publisher: GitHub topic — claude-code
+  source_url: https://github.com/renjiegod/godbot
+  github_url: https://github.com/renjiegod/godbot
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - src/host/team-runtime/core/skills/goal-grill/SKILL.md
+    - src/host/team-runtime/office/skills/office-tools/SKILL.md
+    - src/host/team-runtime/office/skills/office/SKILL.md
+    - test/fixtures/go-migration/v0.2.71/dsh/godbot/web/team-workspace/skills/bots/session-6a8cd05f-57bd-43b0-8a4e-d7653cbb93b6/fixture-check/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-code
+    extracted_at: 2026-12-21T13:58:19.197Z
+    lane: extract

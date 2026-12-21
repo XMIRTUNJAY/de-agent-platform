@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-maltzsama-sumeh
+  slug: maltzsama-sumeh
+  type: agent
+  title: maltzsama/sumeh
+  description: >-
+    Sumeh — Unified Data Quality Framework Sumeh is a unified data quality
+    validation framework supporting multiple backends (PySpark, Dask, Polars,
+    DuckDB, Pandas) with centralized rule configuration.
+
+
+    Install (from source README):
+
+    ```bash
+
+    pip install sumeh[polars,duckdb,bigquery]
+
+
+    ```
+
+
+    **Requirements:** Python 3.11+ (3.11, 3.12, 3.13, 3.14 and 3.15 are
+    supported; 3.10 reached end of life and is no longer supported).
+
+
+    **Engine availability on the newest Python versions.** Last verified by
+    dependency resolution against wheels only:
+
+
+    | Python | Engines |
+
+    |--------|---------|
+
+    | 3.11 - 3.14 | all extras install from wheels (`pyspark` and `pyflink` are
+    source distributions) |
+
+    | 3.15 | all extras install except `ray`, which has no cp315 wheels yet (the
+    Ray engine tests are skipped when Ray is not installed). `lz4`, pulled in b
+  category: cat-warehouses
+  tags:
+    - dask-dataframes
+    - data
+    - data-quality
+    - data-quality-analysis
+    - data-quality-assessment
+    - data-quality-checks
+    - data-quality-framework
+    - data-quality-measurement
+  url: https://github.com/maltzsama/sumeh
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/maltzsama/sumeh
+  github_url: https://github.com/maltzsama/sumeh
+  license: Apache-2.0
+  install_command: pip install sumeh[polars,duckdb,bigquery]
+  install_candidates:
+    - pip install sumeh[polars,duckdb,bigquery]
+    - pip install sumeh
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-21T13:59:30.475Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-a-framework-for-anonymizing-unstructured-data
+  slug: a-framework-for-anonymizing-unstructured-data
+  type: reference
+  title: A Framework for Anonymizing Unstructured Data
+  description: Anonymization of unstructured data is a hard problem for the
+    industry to solve. At Meta, we’ve developed a set of data transformation
+    techniques that reduce identifiability rates of unstructured text so that
+    the possibility of re-identification, whether by an external intruder or
+  category: null
+  tags: []
+  url: https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-12-21T13:56:53.001Z
+    published: Thu, 17 Dec 2026 00:30:37 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

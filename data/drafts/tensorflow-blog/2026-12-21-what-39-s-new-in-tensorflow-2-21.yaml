@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-39-s-new-in-tensorflow-2-21
+  slug: what-39-s-new-in-tensorflow-2-21
+  type: reference
+  title: What&#39;s new in TensorFlow 2.21
+  description: "Posted by the TensorFlow team TensorFlow 2.21 has been released!
+    You can find a complete list of all changes in the full release notes on
+    GitHub . What’s new in the LiteRT stack? At Google I/O ‘25, we shared a
+    preview of the evolution to LiteRT: a high-performance runtime designe"
+  category: cat-agentic
+  tags: []
+  url: https://blog.tensorflow.org/2026/03/whats-new-in-tensorflow-221.html
+  publisher: TensorFlow Blog (Google)
+  kind: blog
+  why: null
+  source_url: https://blog.tensorflow.org/2026/03/whats-new-in-tensorflow-221.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: tensorflow-blog
+    extracted_at: 2026-12-21T13:56:59.124Z
+    published: 2026-03-06T12:49:00.000-08:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-python
+      - cat-data-formats
+    suggested_type: tutorial

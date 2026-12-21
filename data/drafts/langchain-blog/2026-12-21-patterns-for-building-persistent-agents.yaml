@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-patterns-for-building-persistent-agents
+  slug: patterns-for-building-persistent-agents
+  type: reference
+  title: Patterns for building persistent agents
+  description: Six patterns for building persistent agents with LangSmith Managed
+    Agents, each with the code to set it up.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/patterns-for-building-persistent-agents
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/patterns-for-building-persistent-agents
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-21T13:56:59.747Z
+    published: Sat, 19 Dec 2026 17:04:47 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

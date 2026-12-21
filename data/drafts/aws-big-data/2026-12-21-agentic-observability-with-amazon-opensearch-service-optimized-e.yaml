@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-agentic-observability-with-amazon-opensearch-service-optimized-e
+  slug: agentic-observability-with-amazon-opensearch-service-optimized-e
+  type: reference
+  title: Agentic observability with Amazon OpenSearch Service optimized engine
+  description: See what an AI agent did and why, alongside your service logs and
+    traces. The Amazon OpenSearch Service optimized engine stores OpenTelemetry
+    spans in columnar form and answers analytics and text-search questions with
+    PPL or SQL. This post queries agent traces on real demo traffi
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/
+  publisher: AWS Big Data Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/big-data/agentic-observability-with-amazon-opensearch-service-optimized-engine/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-big-data
+    extracted_at: 2026-12-21T13:56:45.754Z
+    published: Tue, 15 Dec 2026 21:39:42 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-sql
+      - cat-data-observability
+    suggested_type: tutorial

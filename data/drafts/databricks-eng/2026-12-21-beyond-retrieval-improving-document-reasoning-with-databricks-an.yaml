@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-beyond-retrieval-improving-document-reasoning-with-databricks-an
+  slug: beyond-retrieval-improving-document-reasoning-with-databricks-an
+  type: reference
+  title: "Beyond retrieval: Improving document reasoning with Databricks and NVIDIA"
+  description: Much of an enterprise’s knowledge lives in unstructured documents,
+    from financial...
+  category: cat-databricks
+  tags: []
+  url: https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-12-21T13:56:49.320Z
+    published: Thu, 17 Dec 2026 20:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databricks
+      - cat-agentic
+    suggested_type: null

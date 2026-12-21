@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-xogtatech-artio-etl
+  slug: xogtatech-artio-etl
+  type: reference
+  title: XogtaTech/artio-etl
+  description: "Routine ETL without the cluster: Spark-compatible pipelines on one
+    machine, in Go."
+  category: cat-spark
+  tags: []
+  url: https://github.com/XogtaTech/artio-etl
+  publisher: GitHub topic — Iceberg tooling
+  kind: blog
+  why: null
+  source_url: https://github.com/XogtaTech/artio-etl
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-12-21T13:59:16.017Z
+    published: 2026-12-21T13:21:19Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-spark
+    suggested_type: null

@@ -1,0 +1,43 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-charlietlamb-avazal
+  slug: charlietlamb-avazal
+  type: skill
+  title: charlietlamb/avazal
+  description: An open-source, self-hostable Slack client for macOS and the web
+    with searchable team knowledge, tasks and MCP support.
+  category: cat-agentic
+  tags:
+    - electron
+    - knowledge-management
+    - macos
+    - mcp
+    - mcp-server
+    - productivity
+    - react
+    - self-hosted
+  url: https://github.com/charlietlamb/avazal
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/charlietlamb/avazal
+  github_url: https://github.com/charlietlamb/avazal
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/pstack/skills/architect/SKILL.md
+    - .agents/pstack/skills/arena/SKILL.md
+    - .agents/pstack/skills/automate-me/SKILL.md
+    - .agents/pstack/skills/benchmark-checklist/SKILL.md
+    - .agents/pstack/skills/blast-radius/SKILL.md
+    - .agents/pstack/skills/bro/SKILL.md
+    - .agents/pstack/skills/correct/SKILL.md
+    - .agents/pstack/skills/create-formal-verification-skill/SKILL.md
+    - .agents/pstack/skills/create-verification-skill/SKILL.md
+    - .agents/pstack/skills/figure-it-out/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-21T13:58:24.252Z
+    lane: extract

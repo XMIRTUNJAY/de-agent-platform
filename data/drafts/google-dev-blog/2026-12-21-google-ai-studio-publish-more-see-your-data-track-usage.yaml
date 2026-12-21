@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-google-ai-studio-publish-more-see-your-data-track-usage
+  slug: google-ai-studio-publish-more-see-your-data-track-usage
+  type: reference
+  title: "Google AI Studio: Publish more, see your data, track usage"
+  description: "Google AI Studio is rolling out three upgrades for building apps:
+    publish up to 10 apps at no cost, inspect and edit live data with a built-in
+    Firestore Database Viewer, and monitor real-time traffic with automatic
+    Published App Analytics."
+  category: cat-cost-engineering
+  tags: []
+  url: https://developers.googleblog.com/publish-more-apps-google-ai-studio/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/publish-more-apps-google-ai-studio/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-12-21T13:56:48.827Z
+    published: null
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-cost-engineering
+    suggested_type: null

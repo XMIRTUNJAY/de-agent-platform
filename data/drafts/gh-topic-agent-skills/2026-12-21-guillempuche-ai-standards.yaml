@@ -1,0 +1,66 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-guillempuche-ai-standards
+  slug: guillempuche-ai-standards
+  type: skill
+  title: guillempuche/ai-standards
+  description: >-
+    Open-source AI coding skills for Claude Code, Cursor, Copilot, and AI agents
+
+
+    Install (from source README):
+
+    /plugin install powersync --marketplace guillempuche/ai-skill-powersync
+
+    /plugin install effect-lookup --marketplace
+    guillempuche/ai-skill-effect-lookup
+
+    /plugin install unikraft --marketplace guillempuche/ai-skill-unikraft
+
+    /plugin install tamagui --marketplace guillempuche/ai-skill-tamagui
+
+    /plugin install test-bdd --marketplace guillempuche/ai-skill-test-bdd
+
+    /plugin install commit --marketplace guillempuche/ai-skill-commit
+
+    /plugin install pr --marketplace guillempuche/ai-skill-pr
+
+    /plugin install issue --marketplace guillempuche/ai-skill-issue
+
+    /plugin install plan-ship --marketplace guillempuche
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - ai-skills
+    - claude-code
+    - copilot
+    - cursor
+    - effect-ts
+    - local-first
+  url: https://github.com/guillempuche/ai-standards
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/guillempuche/ai-standards
+  github_url: https://github.com/guillempuche/ai-standards
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - .claude/skills/commit/SKILL.md
+    - .claude/skills/release/SKILL.md
+    - skills/commit/SKILL.md
+    - skills/effect-lookup/SKILL.md
+    - skills/issue/SKILL.md
+    - skills/plan-ship/SKILL.md
+    - skills/powersync/SKILL.md
+    - skills/pr/SKILL.md
+    - skills/tamagui/SKILL.md
+    - skills/test-bdd/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-21T13:58:32.938Z
+    lane: extract

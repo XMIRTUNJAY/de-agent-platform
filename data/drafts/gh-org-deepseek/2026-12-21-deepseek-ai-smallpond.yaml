@@ -1,0 +1,40 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-deepseek-ai-smallpond
+  slug: deepseek-ai-smallpond
+  type: agent
+  title: deepseek-ai/smallpond
+  description: |-
+    A lightweight data processing framework built on DuckDB and 3FS.
+
+    Install (from source README):
+    Python 3.8 to 3.12 is supported.
+
+    ```bash
+    pip install smallpond
+    ```
+
+
+    ```bash
+  category: cat-agentic
+  tags:
+    - data-processing
+    - duckdb
+  url: https://github.com/deepseek-ai/smallpond
+  publisher: GitHub org — DeepSeek
+  source_url: https://github.com/deepseek-ai/smallpond
+  github_url: https://github.com/deepseek-ai/smallpond
+  license: MIT
+  install_command: pip install smallpond
+  install_candidates:
+    - pip install smallpond
+    - pip install .[dev]
+    - pip install .[docs]
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepseek
+    extracted_at: 2026-12-21T13:57:40.827Z
+    lane: extract

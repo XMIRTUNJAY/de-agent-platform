@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-harrypatria-proof-cv
+  slug: harrypatria-proof-cv
+  type: reference
+  title: Harrypatria/proof-cv
+  description: A cross-platform AI career and academic application skill. It
+    combines specialised subskills, evidence-based workflows, and practical
+    templates to help create credible, tailored CVs, compelling applic
+  category: cat-production-operations
+  tags: []
+  url: https://github.com/Harrypatria/proof-cv
+  publisher: GitHub topic — Claude skills
+  kind: blog
+  why: null
+  source_url: https://github.com/Harrypatria/proof-cv
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-21T14:00:43.808Z
+    published: 2026-12-21T13:56:48Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-production-operations
+    suggested_type: null

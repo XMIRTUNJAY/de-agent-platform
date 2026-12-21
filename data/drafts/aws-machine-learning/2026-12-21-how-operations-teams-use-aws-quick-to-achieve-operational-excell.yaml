@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-operations-teams-use-aws-quick-to-achieve-operational-excell
+  slug: how-operations-teams-use-aws-quick-to-achieve-operational-excell
+  type: reference
+  title: How operations teams use AWS Quick to achieve operational excellence
+  description: Operations teams manage data across disconnected systems, so simple
+    questions from leadership take days to answer. Learn how AWS Quick helps
+    operations teams achieve operational excellence by automating cross-system
+    workflows, delivering scheduled reports, and answering questions
+  category: cat-aws
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-21T13:56:46.232Z
+    published: Thu, 17 Dec 2026 18:12:48 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+    suggested_type: tutorial

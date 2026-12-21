@@ -1,0 +1,76 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-momsesimspcl-unity-performance
+  slug: momsesimspcl-unity-performance
+  type: skill
+  title: MomSesImSpcl/Unity-Performance
+  description: >-
+    Claude Code and Codex plugin for Unity / C#: performance and zero-GC rules,
+    code standards and review, content and editor how-to, a Unity package
+    catalog, and a find_helper search that finds existing helpers before new
+    ones are written. Loaded only where a task needs them.
+
+
+    Install (from source README):
+
+    ```bash
+
+    /plugin marketplace add MomSesImSpcl/Unity-Performance
+
+    /plugin install unity-perf@gqy-plugins
+
+    ```
+
+
+    Then start a new session (or run `/reload-plugins`). `code-standards` loads
+
+    automatically whenever Claude edits C#. The other three load when your
+    request
+
+    matches them (stutter, FPS, zero-GC, content or editor work and so on), and
+
+    Claude suggests them when edited code looks like it needs one. To call one
+
+    explicitly:
+
+
+    ```
+
+    /unity-perf:unity-performance
+
+    /unity-perf:csharp-zero-gc
+
+    /unity-perf:code-standards
+
+    /unity-perf:unity-authoring
+
+    ```
+  category: cat-agentic
+  tags:
+    - claude-code
+    - claude-code-plugin
+    - claude-skills
+    - code-review
+    - codex
+    - coding-standards
+    - csharp
+    - dots
+  url: https://github.com/MomSesImSpcl/Unity-Performance
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/MomSesImSpcl/Unity-Performance
+  github_url: https://github.com/MomSesImSpcl/Unity-Performance
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/code-standards/SKILL.md
+    - skills/csharp-zero-gc/SKILL.md
+    - skills/unity-authoring/SKILL.md
+    - skills/unity-performance/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-21T14:00:43.483Z
+    lane: extract

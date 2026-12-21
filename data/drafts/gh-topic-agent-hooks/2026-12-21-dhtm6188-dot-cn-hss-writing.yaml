@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-dhtm6188-dot-cn-hss-writing
+  slug: dhtm6188-dot-cn-hss-writing
+  type: skill
+  title: dhtm6188-dot/cn-hss-writing
+  description: 自动触发的中文论文修改 Skill，支持 Codex 和 Antigravity（反重力）。修改、润色或给中文人文社科论文降 AI
+    率时，自动读取分章手册，交付前复核。附 AI 代安装指引与新窗口自检。
+  category: cat-agentic
+  tags:
+    - academic-editing
+    - academic-writing
+    - agent-hooks
+    - agent-skills
+    - antigravity
+    - chinese
+    - codex
+    - codex-skills
+  url: https://github.com/dhtm6188-dot/cn-hss-writing
+  publisher: GitHub topic — agent hooks
+  source_url: https://github.com/dhtm6188-dot/cn-hss-writing
+  github_url: https://github.com/dhtm6188-dot/cn-hss-writing
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-hooks
+    extracted_at: 2026-12-21T14:00:35.600Z
+    lane: extract

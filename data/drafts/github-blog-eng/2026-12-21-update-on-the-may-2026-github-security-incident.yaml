@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-update-on-the-may-2026-github-security-incident
+  slug: update-on-the-may-2026-github-security-incident
+  type: reference
+  title: Update on the May 2026 GitHub security incident
+  description: We have completed our review of this incident. In this post, we’re
+    sharing the root cause, impact, and what we’re changing. The post Update on
+    the May 2026 GitHub security incident appeared first on The GitHub Blog .
+  category: cat-production-operations
+  tags: []
+  url: https://blog.github.com/security/update-on-the-may-2026-github-security-incident/
+  publisher: GitHub Blog — Engineering
+  kind: blog
+  why: null
+  source_url: https://blog.github.com/security/update-on-the-may-2026-github-security-incident/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: github-blog-eng
+    extracted_at: 2026-12-21T13:56:52.445Z
+    published: Thu, 10 Dec 2026 22:01:44 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-production-operations
+    suggested_type: runbook

@@ -1,0 +1,70 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-apostra-public-apostra
+  slug: apostra-public-apostra
+  type: skill
+  title: apostra-public/apostra
+  description: >-
+    Apostra (formerly Scope3 and Interchange): Plan, run, and understand
+    advertising across sellers from one connected place.
+
+
+    Install (from source README):
+
+    ```sh
+
+    codex plugin marketplace add https://github.com/apostra-public/apostra.git
+
+    codex plugin add apostra-developer@apostra
+
+    ```
+
+
+    The native plugin installs both the `build-with-apostra` skill and the
+    Apostra
+
+    MCP connection. Ask Codex: "Review my active Meta campaigns using Apostra.
+
+    Verify the exact Meta connection, advertiser mapping, and active campaign
+    roster
+
+    before reading live delivery for each exact campaign. Compare the latest
+    seven complete days with the
+
+    preceding seven. If authorization is missing, give me the secure browser URL
+
+    and wait; never ask me to paste credentials. Treat a resp
+  category: cat-agentic
+  tags:
+    - adcp
+    - advertising
+    - ai-agents
+    - mcp
+    - mcp-server
+    - programmatic
+  url: https://github.com/apostra-public/apostra
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/apostra-public/apostra
+  github_url: https://github.com/apostra-public/apostra
+  license: Apache-2.0
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - plugins/amc-distribution/skills/publish-an-openai-app/SKILL.md
+    - plugins/amc-self-serve-buyer/skills/buy-from-seller/SKILL.md
+    - plugins/amc-self-serve-buyer/skills/generate-campaign-creatives/SKILL.md
+    - plugins/amc-self-serve-buyer/skills/get-account-ready-to-buy/SKILL.md
+    - plugins/amc-self-serve-buyer/skills/inspect-tag-sheet/SKILL.md
+    - plugins/amc-self-serve-buyer/skills/manage-a-campaign/SKILL.md
+    - plugins/amc-self-serve-buyer/skills/set-up-a-campaign/SKILL.md
+    - plugins/amc-self-serve-buyer/skills/set-up-an-event-source/SKILL.md
+    - plugins/apostra-developer/skills/build-with-apostra/SKILL.md
+    - plugins/buyer-account-setup/skills/get-account-ready-to-buy/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-21T13:58:24.916Z
+    lane: extract

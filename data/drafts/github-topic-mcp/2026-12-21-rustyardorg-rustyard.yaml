@@ -1,0 +1,57 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-rustyardorg-rustyard
+  slug: rustyardorg-rustyard
+  type: agent
+  title: rustyardorg/rustyard
+  description: >-
+    Free, open-source app store and package manager for Rust apps. Includes an
+    MCP server for AI agents, a REST API and an open registry.
+
+
+    Install (from source README):
+
+    | System | Runs on | Command |
+
+    |---|---|---|
+
+    | **Windows** | 10 and 11 · x64, Arm64 | `irm
+    https://rustyard.store/install.ps1 \| iex` in PowerShell, [no administrator
+    rights](docs/INSTALL.md#windows). Not in WinGet yet: `winget install
+    Rustyard.Rustyard` works once it is accepted. |
+
+    | **Windows, Scoop** | 10 and 11 · x64, Arm64 | `scoop bucket add rustyard
+    https://github.com/rustyardorg/scoop-bucket`, then `scoop install
+    rustyard/rustyard` |
+
+    | **macOS** | 11 or later · Apple silicon, Intel | `brew install --cask
+    rustyardorg/tap/rustyard` |
+
+    | **Command line only** | macOS and Linux · x86-64, AR
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - app-store
+    - cli
+    - cross-platform
+    - desktop-app
+    - developer-tools
+    - iced
+    - linux
+  url: https://github.com/rustyardorg/rustyard
+  publisher: GitHub topic — mcp
+  source_url: https://github.com/rustyardorg/rustyard
+  github_url: https://github.com/rustyardorg/rustyard
+  license: MIT
+  install_command: brew install --cask
+  install_candidates:
+    - brew install --cask
+    - brew install rustyardorg/tap/rustyard-cli
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: github-topic-mcp
+    extracted_at: 2026-12-21T13:58:47.921Z
+    lane: extract

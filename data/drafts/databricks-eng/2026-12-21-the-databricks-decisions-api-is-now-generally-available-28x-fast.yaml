@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-the-databricks-decisions-api-is-now-generally-available-28x-fast
+  slug: the-databricks-decisions-api-is-now-generally-available-28x-fast
+  type: reference
+  title: "The Databricks Decisions API is now generally available: 28x faster and
+    10x cheaper than frontier LLMs"
+  description: Intelligence is eating software. Every day, we see developers
+    migrate hard-coded...
+  category: cat-databricks
+  tags: []
+  url: https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-12-21T13:56:49.319Z
+    published: Fri, 18 Dec 2026 03:17:27 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databricks
+      - cat-agentic
+    suggested_type: null

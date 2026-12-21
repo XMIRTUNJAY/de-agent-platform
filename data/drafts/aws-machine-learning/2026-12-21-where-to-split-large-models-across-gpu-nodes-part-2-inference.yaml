@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-where-to-split-large-models-across-gpu-nodes-part-2-inference
+  slug: where-to-split-large-models-across-gpu-nodes-part-2-inference
+  type: reference
+  title: "Where to split large models across GPU nodes, Part 2: Inference"
+  description: "Serving a large model across GPU nodes exposes the network on
+    every token. This second of two posts turns the part 1 workflow to inference
+    on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put
+    pipeline parallelism across nodes when it doesn't, go wide on experts "
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-21T13:56:46.233Z
+    published: Thu, 17 Dec 2026 16:07:06 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-deoliveiraphe-lakehouse-olist
+  slug: deoliveiraphe-lakehouse-olist
+  type: reference
+  title: deoliveiraphe/lakehouse-olist
+  description: Pipeline de Engenharia de Dados com arquitetura Medallion (Bronze,
+    Silver, Gold) usando PySpark, Delta Lake e PostgreSQL sobre o dataset Olist.
+  category: cat-lakehouse
+  tags:
+    - data-engineering
+    - delta-lake
+    - docker
+    - lakehouse
+    - medallion-architecture
+    - olist
+    - postgresql
+    - pyspark
+  url: https://github.com/deoliveiraphe/lakehouse-olist
+  publisher: GitHub topic — Delta Lake tooling
+  source_url: https://github.com/deoliveiraphe/lakehouse-olist
+  github_url: https://github.com/deoliveiraphe/lakehouse-olist
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-delta-lake
+    extracted_at: 2026-12-21T13:59:20.683Z
+    lane: extract

@@ -1,0 +1,41 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-marmotdata-marmot
+  slug: marmotdata-marmot
+  type: skill
+  title: marmotdata/marmot
+  description: The open source knowledgehouse for your company. Marmot knows what
+    your data means, governs who may use it and runs every query your people and
+    agents make, checked and recorded. Catalog, lineage, governed SQL and an MCP
+    server in one Go binary.
+  category: cat-agentic
+  tags:
+    - agentic-ai
+    - ai-agents
+    - bigdata
+    - data-catalog
+    - data-collaboration
+    - data-discovery
+    - data-exploration
+    - data-governance
+  url: https://github.com/marmotdata/marmot
+  publisher: GitHub topic — data observability
+  source_url: https://github.com/marmotdata/marmot
+  github_url: https://github.com/marmotdata/marmot
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - .agents/skills/add-api-endpoint/SKILL.md
+    - .agents/skills/add-migration/SKILL.md
+    - .agents/skills/add-plugin/SKILL.md
+    - .agents/skills/run-e2e-gate/SKILL.md
+    - .agents/skills/write-docs/SKILL.md
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-observability
+    extracted_at: 2026-12-21T14:00:08.583Z
+    lane: extract

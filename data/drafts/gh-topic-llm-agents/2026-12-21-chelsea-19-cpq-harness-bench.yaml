@@ -1,0 +1,47 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-chelsea-19-cpq-harness-bench
+  slug: chelsea-19-cpq-harness-bench
+  type: agent
+  title: Chelsea-19/CPQ-Harness-Bench
+  description: |-
+    Evaluating and governing AI agents in stateful enterprise quoting workflows.
+
+    Install (from source README):
+    ```sh
+    python -m pip install -e ".[dev,demo]"
+    cpq-bench verify-data
+    cpq-bench validate-protocol
+    cpq-bench quickstart
+    python -m pytest -q
+    ```
+
+    Launch the interactive Streamlit demo offline:
+
+    ```sh
+    streamlit run demo/app.py
+    ```
+  category: cat-agentic
+  tags:
+    - agent-evaluation
+    - benchmark
+    - cpq
+    - governance
+    - llm-agents
+    - neuro-symbolic
+  url: https://github.com/Chelsea-19/CPQ-Harness-Bench
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/Chelsea-19/CPQ-Harness-Bench
+  github_url: https://github.com/Chelsea-19/CPQ-Harness-Bench
+  license: MIT
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-21T13:58:38.147Z
+    lane: extract

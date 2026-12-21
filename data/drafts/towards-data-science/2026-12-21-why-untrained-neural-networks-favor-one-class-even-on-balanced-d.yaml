@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-why-untrained-neural-networks-favor-one-class-even-on-balanced-d
+  slug: why-untrained-neural-networks-favor-one-class-even-on-balanced-d
+  type: reference
+  title: Why Untrained Neural Networks Favor One Class Even on Balanced Data
+  description: ReLU, max pooling, and norm placement set how biased a fresh model
+    is, and the edge-of-chaos initializations that train best sit inside biased
+    phases. The post Why Untrained Neural Networks Favor One Class Even on
+    Balanced Data appeared first on Towards Data Science .
+  category: null
+  tags: []
+  url: https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/
+  publisher: Towards Data Science
+  kind: blog
+  why: null
+  source_url: https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: towards-data-science
+    extracted_at: 2026-12-21T13:57:02.319Z
+    published: Thu, 17 Dec 2026 12:00:00 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

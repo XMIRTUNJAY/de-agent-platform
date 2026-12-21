@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-thehackdesk-sentinel
+  slug: thehackdesk-sentinel
+  type: skill
+  title: thehackdesk/sentinel
+  description: >-
+    OpenClaw agent that quarantines and scans skills/repos before install —
+    nothing installs without human approval.
+
+
+    Install (from source README):
+
+    ```bash
+
+    git clone https://github.com/thehackdesk/sentinel && cd sentinel
+
+    python3 sentinel.py https://github.com/owner/repo
+
+    ```
+
+
+    Stdlib-only Python 3.9+ — no dependencies, runs anywhere OpenClaw does. The
+    OpenClaw skill lives in `skills/sentinel/SKILL.md` (copy into
+    `~/.openclaw/workspace/skills/`).
+
+
+    Optional Rust core, for speed:
+
+
+    ```bash
+
+    cd sentinel-core && cargo build --release
+
+    ```
+
+
+    Scanning is the hot path, so it has a **Rust core** (`sentinel-core/`,
+    std-only, zero crates): parallel file walk + an Aho-Corasick automaton
+    matching every literal trigger in one pass per file. It prints the sam
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agent
+    - malware-scanner
+    - openclaw
+    - python
+    - rust
+    - security
+    - supply-chain-security
+  url: https://github.com/thehackdesk/sentinel
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/thehackdesk/sentinel
+  github_url: https://github.com/thehackdesk/sentinel
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - skills/sentinel/SKILL.md
+    - tests/fixtures/safe/SKILL.md
+    - tests/fixtures/wrapper/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-21T13:58:29.963Z
+    lane: extract

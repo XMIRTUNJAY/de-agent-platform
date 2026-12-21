@@ -1,0 +1,55 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-greyskullanalytics-dbt-duckuments
+  slug: greyskullanalytics-dbt-duckuments
+  type: agent
+  title: GreyskullAnalytics/dbt-duckuments
+  description: >-
+    dbt docs, with a quack: publish dbt projects into DuckDB or MotherDuck and
+    browse them in a MotherDuck Dive.
+
+
+    Install (from source README):
+
+    A shared setup takes four steps, and CI does the rest: it creates the
+    database, a read-only share and the Dive, then keeps them up to date on
+    every push.
+
+
+    1. **Get a service account token.** In MotherDuck, create a service account
+    and copy its token. Add it to your GitHub repository as a secret called
+    `MOTHERDUCK_TOKEN` (a repository or an environment secret both work).
+
+    2. **Add the package** to `packages.yml` and run `dbt deps`:
+
+       ```yaml
+       packages:
+         - git: "https://github.com/GreyskullAnalytics/dbt-duckuments.git"
+           revision: v0.2.0-beta.12
+       ```
+
+    3. **Write the workflow into y
+  category: cat-data-quality
+  tags:
+    - data-documentation
+    - data-lineage
+    - dbt
+    - dbt-docs
+    - dbt-package
+    - duckdb
+    - motherduck
+  url: https://github.com/GreyskullAnalytics/dbt-duckuments
+  publisher: GitHub topic — dbt packages
+  source_url: https://github.com/GreyskullAnalytics/dbt-duckuments
+  github_url: https://github.com/GreyskullAnalytics/dbt-duckuments
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-dbt-packages
+    extracted_at: 2026-12-21T13:59:01.850Z
+    lane: extract

@@ -1,0 +1,57 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-salt784-cloudflare-stream-video-cloudflare-websockets-do-kit
+  slug: salt784-cloudflare-stream-video-cloudflare-websockets-do-kit
+  type: skill
+  title: salt784/cloudflare-stream-video-cloudflare-websockets-do-kit
+  description: |-
+    Production Agent Skills for Cloudflare Stream Video & Cloudflare Websockets Do Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+
+    Install (from source README):
+    Install any individual skill directly with the [`skills`](https://www.npmjs.com/package/skills) CLI:
+
+    ```bash
+    npx skills add salt784/cloudflare-stream-video-cloudflare-websockets-do-kit@cloudflare-stream-video
+    ```
+
+    Or install interactively across all skills in this repository:
+
+    ```bash
+    npx skills add salt784/cloudflare-stream-video-cloudflare-websockets-do-kit
+    ```
+
+    ---
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-code
+    - cloudflare-stream-vi
+    - cloudflare-websocket
+    - codex
+    - cursor
+  url: https://github.com/salt784/cloudflare-stream-video-cloudflare-websockets-do-kit
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/salt784/cloudflare-stream-video-cloudflare-websockets-do-kit
+  github_url: https://github.com/salt784/cloudflare-stream-video-cloudflare-websockets-do-kit
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/ace-step/SKILL.md
+    - skills/active-directory/SKILL.md
+    - skills/ai-music/SKILL.md
+    - skills/cloudflare-stream-video/SKILL.md
+    - skills/cloudflare-websockets-do/SKILL.md
+    - skills/codex-pet/SKILL.md
+    - skills/comfyui-custom-nodes/SKILL.md
+    - skills/crawlee-apify-ts/SKILL.md
+    - skills/credential-manager-dpapi/SKILL.md
+    - skills/electron-updater-win/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-21T13:58:28.808Z
+    lane: extract

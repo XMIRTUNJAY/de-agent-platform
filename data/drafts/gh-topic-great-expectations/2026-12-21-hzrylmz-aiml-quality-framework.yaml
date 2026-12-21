@@ -1,0 +1,42 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-hzrylmz-aiml-quality-framework
+  slug: hzrylmz-aiml-quality-framework
+  type: agent
+  title: hzrylmz/aiml-quality-framework
+  description: >-
+    pytest-based AI/ML quality gate: test data, business rules and models, get a
+    GO / CONDITIONAL GO / NO-GO decision.
+
+
+    Install (from source README):
+
+    python -m venv .venv && source .venv/bin/activate
+
+    pip install aiml-quality-framework
+  category: cat-testing
+  tags:
+    - cli
+    - data-drift
+    - data-quality
+    - data-validation
+    - evidently
+    - great-expectations
+    - machine-learning
+    - mlops
+  url: https://github.com/hzrylmz/aiml-quality-framework
+  publisher: GitHub topic — Great Expectations ecosystem
+  source_url: https://github.com/hzrylmz/aiml-quality-framework
+  github_url: https://github.com/hzrylmz/aiml-quality-framework
+  license: MIT
+  install_command: pip install aiml-quality-framework
+  install_candidates:
+    - pip install aiml-quality-framework
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-great-expectations
+    extracted_at: 2026-12-21T14:00:23.042Z
+    lane: extract

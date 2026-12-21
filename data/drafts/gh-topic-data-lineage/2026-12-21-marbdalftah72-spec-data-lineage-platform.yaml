@@ -1,0 +1,56 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-marbdalftah72-spec-data-lineage-platform
+  slug: marbdalftah72-spec-data-lineage-platform
+  type: reference
+  title: marbdalftah72-spec/data-lineage-platform
+  description: >-
+    Data lineage, catalog, impact, quality and governance platform (stdlib
+    only).
+
+
+    Install (from source README):
+
+    ```bash
+
+    python -m data_lineage_platform demo
+
+    python -m data_lineage_platform --db lineage.json demo
+
+    python -m data_lineage_platform --db lineage.json impact raw_orders
+
+    python -m data_lineage_platform --db lineage.json search orders
+
+    python -m data_lineage_platform --db lineage.json export --format mermaid
+
+    python -m data_lineage_platform --db lineage.json add-node mart_sales "Sales
+    Mart" --kind table --owner analytics
+
+    python -m unittest discover -s tests -v
+
+    ```
+  category: cat-data-observability
+  tags:
+    - cli
+    - data
+    - data-catalog
+    - data-governance
+    - data-lineage
+    - etl
+    - lineage
+    - metadata
+  url: https://github.com/marbdalftah72-spec/data-lineage-platform
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/marbdalftah72-spec/data-lineage-platform
+  github_url: https://github.com/marbdalftah72-spec/data-lineage-platform
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-21T13:59:56.392Z
+    lane: extract

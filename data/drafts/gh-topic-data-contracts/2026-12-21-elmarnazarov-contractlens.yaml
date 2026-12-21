@@ -1,0 +1,63 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-elmarnazarov-contractlens
+  slug: elmarnazarov-contractlens
+  type: agent
+  title: ElmarNazarov/ContractLens
+  description: >-
+    Prove that a data mapping between schemas is safe, or see the exact records
+    that break it. Z3 proofs, replayed counterexamples, signed WASM adapters.
+
+
+    Install (from source README):
+
+    Requirements: Docker and [`just`](https://github.com/casey/just). The
+    `build`, `test`, `lint`,
+
+    `e2e` and `bench` recipes run cargo, Z3, Python and Node inside the pinned
+    toolchain image (build
+
+    output goes to the `cl-target` Docker volume), so no host Rust toolchain is
+    needed:
+
+
+    ```sh
+
+    just image                 # build contractlens-dev:local (Rust 1.100, Z3
+    4.13.3, Python, Node)
+
+    just build                 # workspace + wasm runtime + reference plugin,
+    inside the image
+
+    just e2e                   # every example end to end through the CLI,
+    inside the image
+
+    ```
+
+
+    On Windows without `just`: `./script
+  category: cat-governance
+  tags:
+    - data-contracts
+    - data-quality
+    - formal-verification
+    - json-schema
+    - mcp
+    - openapi
+    - rust
+    - schema-drift
+  url: https://github.com/ElmarNazarov/ContractLens
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/ElmarNazarov/ContractLens
+  github_url: https://github.com/ElmarNazarov/ContractLens
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-21T13:59:51.315Z
+    lane: extract

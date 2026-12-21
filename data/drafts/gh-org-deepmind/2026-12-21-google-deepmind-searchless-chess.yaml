@@ -1,0 +1,65 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-deepmind-searchless-chess
+  slug: google-deepmind-searchless-chess
+  type: reference
+  title: google-deepmind/searchless_chess
+  description: >-
+    Grandmaster-Level Chess Without Search
+
+
+    Install (from source README):
+
+    Clone the source code into a local directory:
+
+
+    ```bash
+
+    git clone https://github.com/google-deepmind/searchless_chess.git
+
+    cd searchless_chess
+
+    ```
+
+
+    This repository requires Python 3.10.
+
+    `pip install -r requirements.txt` will install all required dependencies.
+
+    This is best done inside a [conda environment](https://www.anaconda.com/).
+
+    To that end, install
+    [Anaconda](https://www.anaconda.com/download#downloads).
+
+    Then, create and activate the conda environment:
+
+
+    ```bash
+
+    conda create --name searchless_chess python=3.10
+
+    conda activate searchless_chess
+
+    ```
+
+
+    Install `pip` and use it to install all the d
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/searchless_chess
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/searchless_chess
+  github_url: https://github.com/google-deepmind/searchless_chess
+  license: Apache-2.0
+  install_command: pip install -r
+  install_candidates:
+    - pip install -r
+    - pip install --upgrade
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-12-21T13:57:25.768Z
+    lane: extract

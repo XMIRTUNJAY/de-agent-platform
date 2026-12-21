@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendat
+  slug: set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendat
+  type: reference
+  title: Set numeric targets in Amazon SageMaker AI inference recommendations
+  description: Amazon SageMaker AI inference recommendations now support numeric
+    performance targets. Instead of optimizing toward a direction such as lowest
+    cost or lowest latency, you set the exact latency, throughput, or cost
+    number your application needs, and get ranked, deployment-ready re
+  category: cat-cost-engineering
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-21T13:56:46.230Z
+    published: Fri, 18 Dec 2026 18:44:55 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-cost-engineering
+    suggested_type: null

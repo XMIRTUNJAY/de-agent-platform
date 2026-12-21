@@ -1,0 +1,62 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-agentskillspro-blogus
+  slug: agentskillspro-blogus
+  type: skill
+  title: agentskillspro/blogus
+  description: >-
+    Catch prompt and agent-skill changes in CI. Locks the prompts, SKILL.md
+    files, AGENTS.md and LLM calls a repo ships. Part of AgentSkillsPro.
+
+
+    Install (from source README):
+
+    ```sh
+
+    uvx blogus                                # run without installing
+
+    uv tool install blogus                    # or: pipx install blogus / pip
+    install blogus
+
+    brew install agentskillspro/tap/blogus    # Homebrew, macOS and Linux
+
+    yay -S blogus                             # Arch Linux, from the AUR
+
+    docker run --rm -v "$PWD:/repo" ghcr.io/agentskillspro/blogus verify
+
+    ```
+
+
+    Python 3.11+. Commands that call a model (`exec`, `compare`, `analyze`,
+
+    `test`) need the extra: `uv tool install 'blogus[llm]'`.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - agentskillspro
+    - artificial-intelligence
+    - ci
+    - claude-code
+    - claude-skills
+    - developer-tools
+    - github-actions
+  url: https://github.com/agentskillspro/blogus
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/agentskillspro/blogus
+  github_url: https://github.com/agentskillspro/blogus
+  license: MIT
+  install_command: pip install blogus
+  install_candidates:
+    - pip install blogus
+    - brew install agentskillspro/tap/blogus
+  skill_files:
+    - skills/blogus/SKILL.md
+    - tests/fixtures/project/.claude/skills/review/SKILL.md
+    - tests/fixtures/project/node_modules/pkg/skills/x/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-21T14:00:45.043Z
+    lane: extract

@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-3-13-quadrillion-tokens-processed-on-openrouter-show-about-
+  slug: what-3-13-quadrillion-tokens-processed-on-openrouter-show-about-
+  type: reference
+  title: What 3.13 quadrillion tokens processed on OpenRouter show about the AI
+    economy in 2026
+  description: OpenRouter analyzed quadrillions of tokens used across 209 billion
+    requests from December 2025 through November 30, 2026 to track which models
+    people used, what they used them for, and how token prices changed.
+  category: null
+  tags: []
+  url: https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026
+  publisher: Stripe Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://stripe.com/blog/analyzing-quadrillions-of-tokens-processed-on-openrouter-2026
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: stripe-eng
+    extracted_at: 2026-12-21T13:56:54.608Z
+    published: Tue, 08 Dec 2026 00:00:00 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

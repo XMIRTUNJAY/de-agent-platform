@@ -1,0 +1,27 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-network-engineer-career-why-i-quit-after-1-month
+  slug: network-engineer-career-why-i-quit-after-1-month
+  type: reference
+  title: "Network Engineer Career: Why I Quit After 1 Month"
+  description: Summary pending review — see the source.
+  category: null
+  tags: []
+  url: https://www.youtube.com/shorts/n-5pojx0cLU
+  publisher: TechWorld with Nana (devops/data infra)
+  kind: blog
+  why: null
+  source_url: https://www.youtube.com/shorts/n-5pojx0cLU
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: yt-nana
+    extracted_at: 2026-12-21T13:57:12.759Z
+    published: 2026-12-14T16:00:28+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

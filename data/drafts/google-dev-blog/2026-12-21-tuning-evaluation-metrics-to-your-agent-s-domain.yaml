@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-tuning-evaluation-metrics-to-your-agent-s-domain
+  slug: tuning-evaluation-metrics-to-your-agent-s-domain
+  type: reference
+  title: Tuning evaluation metrics to your agent's domain
+  description: "Built-in AutoRaters give you zero-setup triage across simulated
+    and production agent traces, but hill-climbing prompt, tool, and harness
+    fixes needs metrics tuned to your domain rules. This walkthrough shows how
+    to inspect failing sessions with an open-source coding-agent skill, "
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-12-21T13:56:48.827Z
+    published: null
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

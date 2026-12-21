@@ -1,0 +1,74 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ref-google-deepmind-dm-control
+  slug: google-deepmind-dm-control
+  type: reference
+  title: google-deepmind/dm_control
+  description: >-
+    Google DeepMind's software stack for physics-based simulation and
+    Reinforcement Learning environments, using MuJoCo.
+
+
+    Install (from source README):
+
+    Install `dm_control` from PyPI by running
+
+
+    ```sh
+
+    pip install dm_control
+
+    ```
+
+
+    > **Note**: **`dm_control` cannot be installed in "editable" mode** (i.e.
+    `pip
+
+    > install -e`).
+
+    >
+
+    > While `dm_control` has been largely updated to use the pybind11-based
+    bindings
+
+    > provided via the `mujoco` package, at this time it still relies on some
+    legacy
+
+    > components that are automatically generated from MuJoCo header files in a
+    way
+
+    > that is incompatible with editable mode. Attempting to install
+    `dm_control` in
+
+    > editable mode will result in import errors like:
+
+    >
+
+    > ```
+
+    > ImportError: cannot import name 'constants
+  category: cat-data-formats
+  tags:
+    - artificial-intelligence
+    - deep-learning
+    - machine-learning
+    - mujoco
+    - neural-networks
+    - physics-simulation
+    - reinforcement-learning
+  url: https://github.com/google-deepmind/dm_control
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/dm_control
+  github_url: https://github.com/google-deepmind/dm_control
+  license: Apache-2.0
+  install_command: pip install dm_control
+  install_candidates:
+    - pip install dm_control
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-12-21T13:57:23.165Z
+    lane: extract

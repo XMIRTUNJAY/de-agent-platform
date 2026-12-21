@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2
+  slug: agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2
+  type: reference
+  title: Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2
+  description: GS Caltex and GS Neotek moved their existing machine learning
+    models onto one standard template and a single Jenkins pipeline, and built
+    an agent on Claude Code and Amazon Bedrock to run many ML projects at once.
+    Onboarding a new model dropped from a week of work to a median of 4
+  category: cat-agentic
+  tags: []
+  url: https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/
+  publisher: AWS Machine Learning Blog
+  kind: blog
+  why: null
+  source_url: https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: aws-machine-learning
+    extracted_at: 2026-12-21T13:56:46.231Z
+    published: Thu, 17 Dec 2026 18:31:34 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: tutorial

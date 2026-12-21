@@ -1,0 +1,28 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-google-deepmind-lab
+  slug: google-deepmind-lab
+  type: reference
+  title: google-deepmind/lab
+  description: A customisable 3D platform for agent-based AI research
+  category: cat-agentic
+  tags: []
+  url: https://github.com/google-deepmind/lab
+  publisher: GitHub org — Google DeepMind
+  kind: blog
+  why: null
+  source_url: https://github.com/google-deepmind/lab
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-12-21T13:57:25.189Z
+    published: 2023-01-04T15:38:37Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

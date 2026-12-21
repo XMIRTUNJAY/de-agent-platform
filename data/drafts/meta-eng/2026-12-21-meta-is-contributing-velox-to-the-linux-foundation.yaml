@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-meta-is-contributing-velox-to-the-linux-foundation
+  slug: meta-is-contributing-velox-to-the-linux-foundation
+  type: reference
+  title: Meta Is Contributing Velox to the Linux Foundation
+  description: Today, we’re announcing that Velox, Meta’s open-source unified
+    execution engine, is being released to the Linux Foundation. Under the Linux
+    Foundation, Velox will have the resources and neutrality required to
+    continue fostering its open source community, and advocating for its lo
+  category: null
+  tags: []
+  url: https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/
+  publisher: Meta Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: meta-eng
+    extracted_at: 2026-12-21T13:56:53.003Z
+    published: Mon, 07 Dec 2026 17:06:43 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: null

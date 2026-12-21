@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-raven-1-a-model-for-evaluating-agent-trajectories
+  slug: raven-1-a-model-for-evaluating-agent-trajectories
+  type: reference
+  title: "raven-1: a model for evaluating agent trajectories"
+  description: raven-1 evaluates agent trajectories spanning millions of tokens at
+    90% of Opus 5.5 s accuracy for 450x less, and points to the evidence behind
+    each answer.
+  category: cat-agentic
+  tags: []
+  url: https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories
+  publisher: LangChain Blog
+  kind: blog
+  why: null
+  source_url: https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: langchain-blog
+    extracted_at: 2026-12-21T13:56:59.747Z
+    published: Fri, 18 Dec 2026 22:06:59 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

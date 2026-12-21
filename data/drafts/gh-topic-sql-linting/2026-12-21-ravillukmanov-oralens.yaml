@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ravillukmanov-oralens
+  slug: ravillukmanov-oralens
+  type: agent
+  title: RavilLukmanov/OraLens
+  description: Review Oracle SQL and PL/SQL locally with 35 static checks. Trace
+    dependencies, compare DBMS_XPLAN output and annotate pull requests without a
+    database connection.
+  category: cat-sql
+  tags:
+    - code-review
+    - execution-plan
+    - github-actions
+    - oracle
+    - oracle-sql
+    - plsql
+    - python
+    - sql
+  url: https://github.com/RavilLukmanov/OraLens
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/RavilLukmanov/OraLens
+  github_url: https://github.com/RavilLukmanov/OraLens
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-12-21T14:00:48.228Z
+    lane: extract

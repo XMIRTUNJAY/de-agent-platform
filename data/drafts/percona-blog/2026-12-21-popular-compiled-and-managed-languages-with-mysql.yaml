@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-popular-compiled-and-managed-languages-with-mysql
+  slug: popular-compiled-and-managed-languages-with-mysql
+  type: reference
+  title: Popular compiled and managed languages with MySQL
+  description: "How popular programming languages perform with MySQL: Compiled and
+    managed languages C, C++, Swift, Rust, Go, Java and C# all keep pace with C
+    when they write to MySQL. Reading is where they split. Languages whose
+    driver is built on MySQL s C client library stay with C. Drivers w"
+  category: cat-databases
+  tags: []
+  url: https://www.percona.com/blog/popular-compiled-and-managed-languages-with-mysql/
+  publisher: Percona Database Performance Blog
+  kind: blog
+  why: null
+  source_url: https://www.percona.com/blog/popular-compiled-and-managed-languages-with-mysql/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: percona-blog
+    extracted_at: 2026-12-21T13:57:11.370Z
+    published: Mon, 21 Dec 2026 10:49:38 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-sql
+      - cat-databases
+    suggested_type: null

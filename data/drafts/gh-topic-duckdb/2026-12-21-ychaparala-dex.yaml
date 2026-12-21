@@ -1,0 +1,68 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ychaparala-dex
+  slug: ychaparala-dex
+  type: agent
+  title: ychaparala/dex
+  description: >-
+    Plain-English requests in, ready-to-edit data engineering shell commands
+    out. A tiny local model: offline, no API key, never runs the command.
+
+
+    Install (from source README):
+
+    ```sh
+
+    uv tool install dex-cli   # or: pipx install dex-cli
+
+    ```
+
+
+    The model comes as its own package, `dex-model`, which dex-cli pins to one
+    exact version and installs into the same
+
+    environment; nothing is downloaded when dex runs.
+
+
+    The model is about 330 MB. PyPI takes files up to 100 MB, so for now
+    `dex-model` installs it as parts
+
+    (`dex-model-1`, `dex-model-2`, ...) that land side by side in one folder;
+    you only ever name `dex-model`. The
+
+    model's weights are Apache-2.0, modified from Qwen2.5-Coder-0.5B-Instruct
+    (see the wheel's `NOTICE`).
+
+
+    To use another GGUF instead, point dex at it:
+
+
+    ```sh
+
+    e
+  category: cat-warehouses
+  tags:
+    - airflow
+    - aws
+    - cli
+    - command-line
+    - data-engineering
+    - databricks
+    - dbt
+    - duckdb
+  url: https://github.com/ychaparala/dex
+  publisher: GitHub topic — DuckDB tooling
+  source_url: https://github.com/ychaparala/dex
+  github_url: https://github.com/ychaparala/dex
+  license: MIT
+  install_command: brew install duckdb
+  install_candidates:
+    - brew install duckdb
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-duckdb
+    extracted_at: 2026-12-21T13:59:31.941Z
+    lane: extract

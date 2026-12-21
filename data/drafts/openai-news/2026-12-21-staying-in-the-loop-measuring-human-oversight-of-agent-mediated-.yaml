@@ -1,0 +1,31 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-staying-in-the-loop-measuring-human-oversight-of-agent-mediated-
+  slug: staying-in-the-loop-measuring-human-oversight-of-agent-mediated-
+  type: reference
+  title: "Staying in the loop: Measuring human oversight of agent-mediated AI
+    research"
+  description: OpenAI measures human oversight in AI research, tracking the
+    decisions Codex makes when designing experiments and how often researchers
+    can identify them.
+  category: cat-agentic
+  tags: []
+  url: https://openai.com/index/human-oversight-of-ai-research
+  publisher: OpenAI News
+  kind: blog
+  why: null
+  source_url: https://openai.com/index/human-oversight-of-ai-research
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: openai-news
+    extracted_at: 2026-12-21T13:56:56.760Z
+    published: Fri, 18 Dec 2026 11:30:00 GMT
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

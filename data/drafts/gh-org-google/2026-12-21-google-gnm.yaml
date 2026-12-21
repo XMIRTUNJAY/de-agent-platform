@@ -1,0 +1,52 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-gnm
+  slug: google-gnm
+  type: agent
+  title: google/GNM
+  description: >-
+    An open ecosystem of parametric human models and perception stacks, starting
+    with GNM Head.
+
+
+    Install (from source README):
+
+    Install the full ecosystem using the commands below. If you prefer to
+    install
+
+    the independent ecosystem components, please see instructions on their
+
+    designated README pages.
+
+
+    ```bash
+
+    git clone https://github.com/google/gnm.git
+
+    cd gnm
+
+    pip install -e ".[all]"
+
+    ```
+  category: cat-agentic
+  tags:
+    - 3dmm
+    - digital-human
+    - gnm
+    - parametric-model
+  url: https://github.com/google/GNM
+  publisher: GitHub org — Google (incl. Gemini samples)
+  source_url: https://github.com/google/GNM
+  github_url: https://github.com/google/GNM
+  license: Apache-2.0
+  install_command: pip install -e
+  install_candidates:
+    - pip install -e
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-google
+    extracted_at: 2026-12-21T13:57:29.278Z
+    lane: extract

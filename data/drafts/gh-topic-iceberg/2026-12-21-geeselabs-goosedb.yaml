@@ -1,0 +1,69 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-geeselabs-goosedb
+  slug: geeselabs-goosedb
+  type: agent
+  title: GeeseLabs/goosedb
+  description: >-
+    Analytical SQL engine in Rust with native .goose columnar format and Apache
+    Iceberg support
+
+
+    Install (from source README):
+
+    goose serve --http 127.0.0.1:8080
+
+    ```
+
+
+    Or embed directly in Python (zero third-party Python dependencies, zero-copy
+    Arrow export to PyArrow / Polars):
+
+
+    ```sh
+
+    python -m pip install pygoose
+
+    ```
+
+
+    ```python
+
+    import pygoose
+
+
+    pygoose.sql("""
+        SELECT side, COUNT(*) AS trades
+        FROM sample.market.trades
+        GROUP BY side
+        ORDER BY side
+    """).show()
+
+
+    result = pygoose.sql("SELECT * FROM read_parquet('events/*.parquet') LIMIT
+    10")
+  category: cat-lakehouse
+  tags:
+    - analytics
+    - apache-iceberg
+    - database
+    - olap
+    - parquet
+    - rust
+    - sql
+  url: https://github.com/GeeseLabs/goosedb
+  publisher: GitHub topic — Iceberg tooling
+  source_url: https://github.com/GeeseLabs/goosedb
+  github_url: https://github.com/GeeseLabs/goosedb
+  license: Apache-2.0
+  install_command: pip install pygoose
+  install_candidates:
+    - pip install pygoose
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-iceberg
+    extracted_at: 2026-12-21T13:59:14.517Z
+    lane: extract

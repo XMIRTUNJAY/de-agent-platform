@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a
+  slug: beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a
+  type: reference
+  title: "Beyond the chat window: Calling Gemini Enterprise agents with A2A"
+  description: Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow
+    Builder chat agents registered in Gemini Enterprise from external apps,
+    custom portals, and multi-agent orchestrators without standing up a
+    standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON)
+    pro
+  category: cat-agentic
+  tags: []
+  url: https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/
+  publisher: Google Developers Blog
+  kind: blog
+  why: null
+  source_url: https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: google-dev-blog
+    extracted_at: 2026-12-21T13:56:48.823Z
+    published: null
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-python
+      - cat-data-formats
+    suggested_type: tutorial

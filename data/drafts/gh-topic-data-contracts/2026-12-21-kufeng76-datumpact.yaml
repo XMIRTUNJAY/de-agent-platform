@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-kufeng76-datumpact
+  slug: kufeng76-datumpact
+  type: agent
+  title: kufeng76/datumpact
+  description: Share reviewed SQL metrics with apps and AI agents via REST and
+    MCP. Check permissions and batch completeness before returning a count.
+  category: cat-agentic
+  tags:
+    - ai-agents
+    - business-metrics
+    - data-contracts
+    - data-engineering
+    - data-products
+    - data-quality
+    - mcp
+    - mcp-server
+  url: https://github.com/kufeng76/datumpact
+  publisher: GitHub topic — data contracts
+  source_url: https://github.com/kufeng76/datumpact
+  github_url: https://github.com/kufeng76/datumpact
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-21T13:59:54.173Z
+    lane: extract

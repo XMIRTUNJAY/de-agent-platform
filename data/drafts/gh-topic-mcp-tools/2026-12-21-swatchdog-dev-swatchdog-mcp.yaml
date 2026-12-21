@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-swatchdog-dev-swatchdog-mcp
+  slug: swatchdog-dev-swatchdog-mcp
+  type: reference
+  title: swatchdog-dev/swatchdog-mcp
+  description: MCP design system validator for agentic coding. Detects design
+    drift in agent-built UI.
+  category: cat-agentic
+  tags: []
+  url: https://github.com/swatchdog-dev/swatchdog-mcp
+  publisher: GitHub topic — MCP tools
+  kind: blog
+  why: null
+  source_url: https://github.com/swatchdog-dev/swatchdog-mcp
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-mcp-tools
+    extracted_at: 2026-12-21T14:00:29.701Z
+    published: 2026-12-02T02:51:01Z
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+    suggested_type: null

@@ -1,0 +1,33 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-looker-brings-governed-business-metrics-to-the-data-agent-in-cha
+  slug: looker-brings-governed-business-metrics-to-the-data-agent-in-cha
+  type: reference
+  title: Looker brings governed business metrics to the Data agent in ChatGPT Work
+  description: "Today, we’re introducing the Looker plugin for the Data agent in
+    ChatGPT Work . The plugin connects ChatGPT Work directly to the Looker
+    semantic layer, so your teams can ask business questions in plain language
+    and build interactive charts and dashboards from governed enterprise "
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-21T13:56:48.060Z
+    published: Fri, 18 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: high
+    suggested_categories:
+      - cat-agentic
+      - cat-gcp
+      - cat-dbt
+    suggested_type: tutorial

@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-redpeak-software-sql-cost-antipatterns
+  slug: redpeak-software-sql-cost-antipatterns
+  type: agent
+  title: redpeak-software/sql-cost-antipatterns
+  description: 10 real Snowflake & BigQuery SQL/dbt cost anti-patterns with
+    reproducible before/after benchmarks (QueryTroll)
+  category: cat-warehouses
+  tags:
+    - benchmarks
+    - bigquery
+    - cost-optimization
+    - data-engineering
+    - dbt
+    - finops
+    - github-actions
+    - snowflake
+  url: https://github.com/redpeak-software/sql-cost-antipatterns
+  publisher: GitHub topic — SQL linting & review
+  source_url: https://github.com/redpeak-software/sql-cost-antipatterns
+  github_url: https://github.com/redpeak-software/sql-cost-antipatterns
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-sql-linting
+    extracted_at: 2026-12-21T14:00:52.210Z
+    lane: extract

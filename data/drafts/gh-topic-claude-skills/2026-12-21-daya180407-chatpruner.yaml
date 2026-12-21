@@ -1,0 +1,41 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-daya180407-chatpruner
+  slug: daya180407-chatpruner
+  type: skill
+  title: Daya180407/ChatPruner
+  description: >-
+    Agent skill that stops your AI coding agent from re-reading the whole chat
+    history.
+
+
+    Install (from source README):
+
+    Requirements: `bash`, and `curl` or `wget` for the one-liner. Python 3.9+ is
+    needed only for the optional helper scripts and tests.
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - ai-skills
+    - chat-history
+    - chatpruner
+    - claude-code
+    - claude-skills
+    - context-compression
+  url: https://github.com/Daya180407/ChatPruner
+  publisher: GitHub topic — Claude skills
+  source_url: https://github.com/Daya180407/ChatPruner
+  github_url: https://github.com/Daya180407/ChatPruner
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files:
+    - SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-claude-skills
+    extracted_at: 2026-12-21T14:00:41.341Z
+    lane: extract

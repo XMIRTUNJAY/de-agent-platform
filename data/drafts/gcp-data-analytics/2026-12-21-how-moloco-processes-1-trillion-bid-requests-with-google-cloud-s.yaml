@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-moloco-processes-1-trillion-bid-requests-with-google-cloud-s
+  slug: how-moloco-processes-1-trillion-bid-requests-with-google-cloud-s
+  type: reference
+  title: How Moloco processes 1 trillion bid requests with Google Cloud’s
+    borderless Lakehouse
+  description: Processing more than one trillion programmatic ad bid requests and
+    six billion events every day forces hard engineering trade-offs between
+    query speed, pipeline stability, and storage bills. When your data platform
+    ingests tens of terabytes of telemetry an hour, storing every raw
+  category: cat-agentic
+  tags: []
+  url: https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/
+  publisher: Google Cloud — Data Analytics blog
+  kind: blog
+  why: null
+  source_url: https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gcp-data-analytics
+    extracted_at: 2026-12-21T13:56:48.070Z
+    published: Wed, 16 Dec 2026 17:00:00 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-agentic
+      - cat-gcp
+      - cat-spark
+    suggested_type: tutorial

@@ -1,0 +1,34 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-making-healthcare-pricing-data-accessible-in-the-browser
+  slug: making-healthcare-pricing-data-accessible-in-the-browser
+  type: reference
+  title: Making Healthcare Pricing Data Accessible in the Browser
+  description: "[Felix Haba](https://www.felixhaba.com/), an independent developer
+    passionate about healthcare economics, transformed the US government's
+    fragmented Transparency in Coverage dataset into AccessMRF—a
+    browser-accessible, queryable resource powered by DuckDB-Wasm and Frozen
+    DuckLake"
+  category: cat-databases
+  tags: []
+  url: https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html
+  publisher: DuckDB News
+  kind: blog
+  why: null
+  source_url: https://duckdb.org/2026/12/15/accessmrf-browser-healthcare-prices.html
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: duckdb
+    extracted_at: 2026-12-21T13:56:51.373Z
+    published: 2026-12-15T00:00:00+00:00
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databases
+      - cat-cost-engineering
+      - cat-agentic
+    suggested_type: null

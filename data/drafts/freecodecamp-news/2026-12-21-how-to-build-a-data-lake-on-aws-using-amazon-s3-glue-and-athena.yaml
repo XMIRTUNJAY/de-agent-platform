@@ -1,0 +1,32 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-build-a-data-lake-on-aws-using-amazon-s3-glue-and-athena
+  slug: how-to-build-a-data-lake-on-aws-using-amazon-s3-glue-and-athena
+  type: reference
+  title: How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena
+  description: Most teams don't push every dataset into one expensive database.
+    They drop raw files into cheap storage, describe those files in a catalog,
+    and let analysts query them with SQL whenever they need to.
+  category: cat-aws
+  tags: []
+  url: https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-21T13:57:01.215Z
+    published: Tue, 15 Dec 2026 00:46:47 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-aws
+      - cat-lakes
+      - cat-sql
+    suggested_type: tutorial

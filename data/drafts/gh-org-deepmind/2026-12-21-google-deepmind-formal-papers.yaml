@@ -1,0 +1,44 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-google-deepmind-formal-papers
+  slug: google-deepmind-formal-papers
+  type: agent
+  title: google-deepmind/formal-papers
+  description: >-
+    Open collection of machine-checked mathematical and computer science
+    formalizations in Lean 4
+
+
+    Install (from source README):
+
+    **Prerequisites:** `git` (`>= 2.25`), `curl`, and
+    [`elan`](https://github.com/leanprover/elan):
+
+
+    ```bash
+
+    curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
+
+    ```
+  category: cat-agentic
+  tags:
+    - autoformalization
+    - formal-verification
+    - lean4
+    - mathematics
+    - mathlib
+  url: https://github.com/google-deepmind/formal-papers
+  publisher: GitHub org — Google DeepMind
+  source_url: https://github.com/google-deepmind/formal-papers
+  github_url: https://github.com/google-deepmind/formal-papers
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: false
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-org-deepmind
+    extracted_at: 2026-12-21T13:57:22.526Z
+    lane: extract

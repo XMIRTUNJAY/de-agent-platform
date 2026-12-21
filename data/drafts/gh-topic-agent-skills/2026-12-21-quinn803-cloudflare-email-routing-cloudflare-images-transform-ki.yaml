@@ -1,0 +1,57 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-quinn803-cloudflare-email-routing-cloudflare-images-transform-ki
+  slug: quinn803-cloudflare-email-routing-cloudflare-images-transform-ki
+  type: skill
+  title: quinn803/cloudflare-email-routing-cloudflare-images-transform-kit
+  description: |-
+    Production Agent Skills for Cloudflare Email Routing & Cloudflare Images Transform Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+
+    Install (from source README):
+    Install any individual skill directly with the [`skills`](https://www.npmjs.com/package/skills) CLI:
+
+    ```bash
+    npx skills add quinn803/cloudflare-email-routing-cloudflare-images-transform-kit@cloudflare-email-routing
+    ```
+
+    Or install interactively across all skills in this repository:
+
+    ```bash
+    npx skills add quinn803/cloudflare-email-routing-cloudflare-images-transform-kit
+    ```
+
+    ---
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - claude-code
+    - cloudflare-email-rou
+    - cloudflare-images-tr
+    - codex
+    - cursor
+  url: https://github.com/quinn803/cloudflare-email-routing-cloudflare-images-transform-kit
+  publisher: GitHub topic — agent-skills
+  source_url: https://github.com/quinn803/cloudflare-email-routing-cloudflare-images-transform-kit
+  github_url: https://github.com/quinn803/cloudflare-email-routing-cloudflare-images-transform-kit
+  license: MIT
+  install_command: npx skills
+  install_candidates:
+    - npx skills
+  skill_files:
+    - skills/ai-agent-performance/SKILL.md
+    - skills/ai-image-performance/SKILL.md
+    - skills/ai-video-performance/SKILL.md
+    - skills/browser-agent-performance/SKILL.md
+    - skills/cloudflare-email-routing/SKILL.md
+    - skills/cloudflare-images-transform/SKILL.md
+    - skills/firecrawl-performance/SKILL.md
+    - skills/mcp-performance/SKILL.md
+    - skills/remotion-performance/SKILL.md
+    - skills/supabase-performance/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-agent-skills
+    extracted_at: 2026-12-21T13:58:29.356Z
+    lane: extract

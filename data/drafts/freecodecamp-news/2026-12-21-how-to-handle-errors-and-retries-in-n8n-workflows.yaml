@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-to-handle-errors-and-retries-in-n8n-workflows
+  slug: how-to-handle-errors-and-retries-in-n8n-workflows
+  type: reference
+  title: How to Handle Errors and Retries in n8n Workflows
+  description: A workflow that runs successfully during testing can behave quite
+    differently when you schedule it to run every day. An external API might
+    stop responding, an authentication token might expire, or a s
+  category: null
+  tags: []
+  url: https://www.freecodecamp.org/news/n8n-error-handling-and-retries/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/n8n-error-handling-and-retries/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-21T13:57:01.213Z
+    published: Fri, 18 Dec 2026 01:30:53 +0000
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories: []
+    suggested_type: tutorial

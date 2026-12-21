@@ -1,0 +1,71 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-clidey-whodb
+  slug: clidey-whodb
+  type: skill
+  title: clidey/whodb
+  description: >-
+    Where data access meets operational intelligence
+
+
+    Install (from source README):
+
+    Run WhoDB with Docker:
+
+
+    ```bash
+
+    docker run --rm -it -p 8080:8080 -v whodb-data:/data clidey/whodb
+
+    ```
+
+
+    Then open [http://localhost:8080](http://localhost:8080) and enter your
+    database connection details. The `whodb-data` volume keeps your connections
+    when the container is updated or replaced.
+
+
+    Want to help us decide which versions and platforms to support? [Optional
+    installation reports](docs/installation.mdx#optional-installation-reporting)
+    share build and platform details with PostHog using a persistent random
+    installation ID. They're off by default and independent of product
+    analytics.
+
+
+    Wan
+  category: cat-data-observability
+  tags:
+    - ai-agent
+    - data-catalog
+    - data-governance
+    - data-integration
+    - data-lineage
+    - data-pipeline
+    - data-platform
+    - database-management
+  url: https://github.com/clidey/whodb
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/clidey/whodb
+  github_url: https://github.com/clidey/whodb
+  license: Apache-2.0
+  install_command: npm install -g @clidey/whodb
+  install_candidates:
+    - npm install -g @clidey/whodb
+  skill_files:
+    - .agents/skills/add-translation/SKILL.md
+    - .agents/skills/apollo-client/SKILL.md
+    - .agents/skills/cli-feature/SKILL.md
+    - .agents/skills/desktop-feature/SKILL.md
+    - .agents/skills/frontend-design/SKILL.md
+    - .agents/skills/graphql-schema/SKILL.md
+    - .agents/skills/new-frontend-page/SKILL.md
+    - .agents/skills/new-graphql-field/SKILL.md
+    - .agents/skills/new-plugin/SKILL.md
+    - .agents/skills/platform-constrained-handler/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-21T13:59:59.805Z
+    lane: extract

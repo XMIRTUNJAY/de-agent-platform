@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-how-we-swap-the-paxos-quorum-behind-every-lakebase-postgres-comm
+  slug: how-we-swap-the-paxos-quorum-behind-every-lakebase-postgres-comm
+  type: reference
+  title: How we swap the Paxos quorum behind every Lakebase Postgres commit
+  description: In Lakebase Postgres, high availability starts in storage. Every
+    commit is written...
+  category: cat-databases
+  tags: []
+  url: https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit
+  publisher: Databricks Engineering Blog
+  kind: blog
+  why: null
+  source_url: https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: databricks-eng
+    extracted_at: 2026-12-21T13:56:49.319Z
+    published: Thu, 17 Dec 2026 22:04:44 GMT
+  classification:
+    backend: rules
+    confidence: low
+    suggested_categories:
+      - cat-databases
+      - cat-agentic
+    suggested_type: null

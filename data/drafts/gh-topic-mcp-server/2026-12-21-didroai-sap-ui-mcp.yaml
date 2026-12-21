@@ -1,0 +1,53 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-didroai-sap-ui-mcp
+  slug: didroai-sap-ui-mcp
+  type: skill
+  title: DidroAI/sap-ui-mcp
+  description: |-
+    MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.
+
+    Install (from source README):
+    1. Add the [SAP UI MCP](https://chromewebstore.google.com/detail/ui-automation-for-sap/geglpbkaklfpmnbidfcpflegmdkjodkn)
+       extension to Chrome. In Edge, first turn on **Allow extensions from
+       other stores** at `edge://extensions`.
+    2. Run one command (Node.js 22 or later):
+
+       ```sh
+       npx -y sap-ui-automation setup --extension
+       ```
+
+       In Windows PowerShell, type `npx.cmd -y sap-ui-automation setup --extension`:
+       PowerShell blocks `npx` when scripts are disabled ([FAQ](docs/faq.md#npx-cannot-be-loaded-because-running-scripts-is-disabled)).
+
+       It finds the coding agents on your machine 
+  category: cat-agentic
+  tags:
+    - agent-skills
+    - ai-agents
+    - browser-automation
+    - chrome-extension
+    - claude
+    - claude-code
+    - claude-desktop
+    - codex
+  url: https://github.com/DidroAI/sap-ui-mcp
+  publisher: GitHub topic — mcp-server
+  source_url: https://github.com/DidroAI/sap-ui-mcp
+  github_url: https://github.com/DidroAI/sap-ui-mcp
+  license: MIT
+  install_command: npx -y
+  install_candidates:
+    - npx -y
+  skill_files:
+    - skills/sap-ui-automation-cli/SKILL.md
+    - skills/sap-ui-automation-setup/SKILL.md
+    - skills/sap-ui-automation/SKILL.md
+    - skills/sap-ui-workflow-authoring/SKILL.md
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-mcp-server
+    extracted_at: 2026-12-21T13:58:27.254Z
+    lane: extract

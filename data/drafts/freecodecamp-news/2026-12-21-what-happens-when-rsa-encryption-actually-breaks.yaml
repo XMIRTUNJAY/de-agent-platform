@@ -1,0 +1,30 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-what-happens-when-rsa-encryption-actually-breaks
+  slug: what-happens-when-rsa-encryption-actually-breaks
+  type: reference
+  title: What Happens When RSA Encryption Actually Breaks
+  description: "RSA-2048 protects a large part of the internet, and its security
+    depends on integer factorization: multiplying two large prime numbers is
+    easy, but factoring their 617-digit product back into those pr"
+  category: cat-security
+  tags: []
+  url: https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/
+  publisher: freeCodeCamp News
+  kind: blog
+  why: null
+  source_url: https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: freecodecamp-news
+    extracted_at: 2026-12-21T13:57:01.214Z
+    published: Wed, 16 Dec 2026 16:15:40 +0000
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-security
+    suggested_type: tutorial

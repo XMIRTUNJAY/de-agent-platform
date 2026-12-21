@@ -1,0 +1,29 @@
+# DRAFT — not published. Review, then move to data/curated/references/.
+- id: ref-giftyowusuafriyie-data-contract-schema-validator-cli
+  slug: giftyowusuafriyie-data-contract-schema-validator-cli
+  type: reference
+  title: giftyowusuafriyie/data-contract-schema-validator-cli
+  description: Declarative JSON data contract validator CLI for schema checks,
+    null thresholds, uniqueness, bounds, and CI gating
+  category: cat-data-contracts
+  tags: []
+  url: https://github.com/giftyowusuafriyie/data-contract-schema-validator-cli
+  publisher: GitHub topic — data contracts
+  kind: blog
+  why: null
+  source_url: https://github.com/giftyowusuafriyie/data-contract-schema-validator-cli
+  license: Proprietary
+  verification: community
+  curation_state: draft
+  draft_kind: brief
+  body: ""
+  discovered_from:
+    source: gh-topic-data-contracts
+    extracted_at: 2026-12-21T13:59:50.134Z
+    published: 2026-12-21T11:31:58Z
+  classification:
+    backend: rules
+    confidence: medium
+    suggested_categories:
+      - cat-data-contracts
+    suggested_type: null

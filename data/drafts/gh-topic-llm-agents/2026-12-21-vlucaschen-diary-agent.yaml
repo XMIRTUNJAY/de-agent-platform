@@ -1,0 +1,33 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-vlucaschen-diary-agent
+  slug: vlucaschen-diary-agent
+  type: agent
+  title: VLucasChen/diary-agent
+  description: Agent that answers clinician questions about a recovery diary;
+    every claim must carry a verifiable quote
+  category: cat-agentic
+  tags:
+    - bm25
+    - claude
+    - embeddings
+    - gemini
+    - healthtech
+    - llm-agents
+    - llm-evaluation
+    - python
+  url: https://github.com/VLucasChen/diary-agent
+  publisher: GitHub topic — llm agents
+  source_url: https://github.com/VLucasChen/diary-agent
+  github_url: https://github.com/VLucasChen/diary-agent
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-llm-agents
+    extracted_at: 2026-12-21T13:58:35.628Z
+    lane: extract

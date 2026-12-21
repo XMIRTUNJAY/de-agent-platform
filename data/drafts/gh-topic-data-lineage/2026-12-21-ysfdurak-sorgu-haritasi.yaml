@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-ysfdurak-sorgu-haritasi
+  slug: ysfdurak-sorgu-haritasi
+  type: agent
+  title: ysfdurak/sorgu-haritasi
+  description: "Query Map: read any SQL without running it - join map, column
+    lineage, 38 risk rules. 8 dialects, dbt, Power BI, VS Code & MCP. Runs in
+    your browser."
+  category: cat-data-observability
+  tags:
+    - data-lineage
+    - data-quality
+    - dbt
+    - mcp-server
+    - power-bi
+    - sql
+    - sql-linter
+    - vscode-extension
+  url: https://github.com/ysfdurak/sorgu-haritasi
+  publisher: GitHub topic — data lineage
+  source_url: https://github.com/ysfdurak/sorgu-haritasi
+  github_url: https://github.com/ysfdurak/sorgu-haritasi
+  license: Apache-2.0
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-data-lineage
+    extracted_at: 2026-12-21T14:00:01.154Z
+    lane: extract

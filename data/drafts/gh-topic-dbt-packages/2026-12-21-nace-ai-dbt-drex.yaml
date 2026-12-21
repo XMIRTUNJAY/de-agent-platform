@@ -1,0 +1,34 @@
+# DRAFT extract — not published. Auto-gates or a curator promotes it.
+- id: ext-nace-ai-dbt-drex
+  slug: nace-ai-dbt-drex
+  type: agent
+  title: nace-ai/dbt-drex
+  description: Classify text and score rows in dbt models with calibrated
+    probabilities, on Snowflake, BigQuery, Databricks, Postgres, ClickHouse and
+    DuckDB
+  category: cat-data-quality
+  tags:
+    - bigquery
+    - calibrated-probabilities
+    - clickhouse
+    - content-moderation
+    - databricks
+    - dbt
+    - dbt-macros
+    - dbt-package
+  url: https://github.com/nace-ai/dbt-drex
+  publisher: GitHub topic — dbt packages
+  source_url: https://github.com/nace-ai/dbt-drex
+  github_url: https://github.com/nace-ai/dbt-drex
+  license: MIT
+  install_command: null
+  install_candidates: []
+  skill_files: []
+  executables: true
+  verification: community
+  curation_state: draft
+  draft_kind: extract
+  discovered_from:
+    source: gh-topic-dbt-packages
+    extracted_at: 2026-12-21T13:59:02.475Z
+    lane: extract
